@@ -32,17 +32,16 @@ const PROVIDERS = {
     label: 'Groq',
     envKey: 'GROQ_API_KEY',
     models: [
-      { id: 'llama-3.3-70b-versatile', label: 'Llama 3.3 70B — recommandé' },
-      { id: 'llama-3.1-8b-instant',    label: 'Llama 3.1 8B — rapide / économique' },
+      { id: 'openai/gpt-oss-120b', label: 'GPT-OSS 120B — recommandé' },
+      { id: 'openai/gpt-oss-20b',  label: 'GPT-OSS 20B — rapide / économique' },
     ],
   },
   deepseek: {
     label: 'DeepSeek',
     envKey: 'DEEPSEEK_API_KEY',
     models: [
-      { id: 'deepseek-v4-flash', label: 'DeepSeek V4 Flash' },
+      { id: 'deepseek-flash',    label: 'DeepSeek Flash' },
       { id: 'deepseek-v4-pro',   label: 'DeepSeek V4 Pro (Raisonnement)' },
-      { id: 'deepseek-chat',     label: 'DeepSeek Chat (Déprécié)' },
     ],
   },
   gemini: {
@@ -50,8 +49,7 @@ const PROVIDERS = {
     envKey: 'GEMINI_API_KEY',
     models: [
       { id: 'gemini-2.5-flash',        label: 'Gemini 2.5 Flash — recommandé' },
-      { id: 'gemini-2.5-pro',          label: 'Gemini 2.5 Pro — performant' },
-      { id: 'gemini-flash-latest',     label: 'Gemini 1.5 Flash — stable' },
+      { id: 'gemini-flash-latest',     label: 'Gemini Flash — dernière version' },
     ],
   },
   github: {
@@ -65,16 +63,32 @@ const PROVIDERS = {
   },
 };
 
+// Modèles retirés par les fournisseurs (vérifié le 19/12/2026 avec
+// /api/admin/key-health) → remplaçant. Couvre les choix déjà enregistrés en
+// base (config admin, préférences utilisateur) sans migration.
+const RETIRED_MODELS = {
+  'llama-3.3-70b-versatile': 'openai/gpt-oss-120b',
+  'llama-3.1-8b-instant':    'openai/gpt-oss-20b',
+  'gemini-2.5-pro':          'gemini-2.5-flash',
+  'deepseek-chat':           'deepseek-flash',
+  'deepseek-v4-flash':       'deepseek-flash',
+};
+
+function withCurrentModel(cfg) {
+  const replacement = cfg && RETIRED_MODELS[cfg.model];
+  return replacement ? { ...cfg, model: replacement } : cfg;
+}
+
 async function getAiConfig() {
   if (_cache && Date.now() - _cache.ts < CACHE_TTL) return _cache.cfg;
   const rows = await prepare(
     "SELECT key, value FROM app_config WHERE key IN (?, ?)"
   ).all('ai_provider', 'ai_model');
   const map = Object.fromEntries(rows.map(r => [r.key, r.value]));
-  const cfg = {
+  const cfg = withCurrentModel({
     provider: map.ai_provider || 'mistral',
     model:    map.ai_model    || 'mistral-small-latest',
-  };
+  });
   _cache = { cfg, ts: Date.now() };
   return cfg;
 }
@@ -96,7 +110,7 @@ async function getUserAiConfig(userId) {
       'SELECT ai_provider, ai_model FROM users WHERE id = ? AND ai_provider IS NOT NULL'
     ).get(userId);
     if (row?.ai_provider && row?.ai_model) {
-      return { provider: row.ai_provider, model: row.ai_model };
+      return withCurrentModel({ provider: row.ai_provider, model: row.ai_model });
     }
   }
   return getAiConfig();
@@ -115,7 +129,7 @@ async function getJsonAiConfig() {
 //
 // Ordre de préférence pour les actions standard :
 //   1. Mistral Small  (~$0.001/action)   si MISTRAL_API_KEY disponible
-//   2. Groq Llama 70B (~$0.00/action)    si GROQ_API_KEY* disponible
+//   2. Groq GPT-OSS 120B (~$0.00/action) si GROQ_API_KEY* disponible
 //   3. Fallback → config globale admin    (peut être Claude — dernier recours)
 //
 // Règle : Claude/DeepSeek ne sont jamais utilisés automatiquement pour les
@@ -126,7 +140,7 @@ const CHEAP_PRIORITY = [
   { available: hasUsableGeminiApiKey,
     provider: 'gemini',  model: 'gemini-2.5-flash' },
   { keys: ['GROQ_API_KEY', 'GROQ_API_KEY_1', 'GROQ_API_KEY_2', 'GROQ_API_KEY_3'],
-    provider: 'groq',    model: 'llama-3.3-70b-versatile' },
+    provider: 'groq',    model: 'openai/gpt-oss-120b' },
   { keys: ['GITHUB_TOKEN'],
     provider: 'github',  model: 'gpt-4o-mini' },
   { keys: ['MISTRAL_API_KEY'],
@@ -153,9 +167,9 @@ const ARABIC_PRIORITY = [
     provider: 'gemini', model: 'gemini-2.5-flash' },
   { keys: ['MISTRAL_API_KEY'],
     provider: 'mistral', model: 'mistral-small-latest' },
-  // Llama en dernier recours seulement
+  // Groq en dernier recours seulement
   { keys: ['GROQ_API_KEY', 'GROQ_API_KEY_1', 'GROQ_API_KEY_2', 'GROQ_API_KEY_3'],
-    provider: 'groq', model: 'llama-3.3-70b-versatile' },
+    provider: 'groq', model: 'openai/gpt-oss-120b' },
 ];
 
 /**
@@ -179,7 +193,9 @@ async function getAiConfigForAction(action, { lang, textLength } = {}) {
   // Évite le chunking multi-passes qui dégrade la qualité de fusion.
   // Seuil : 80 000 chars ≈ 40 pages ≈ 20 000 tokens.
   if (STRUCTURED_ACTIONS.has(action) && textLength > 80_000 && hasUsableGeminiApiKey()) {
-    return { provider: 'gemini', model: 'gemini-2.5-pro' };
+    // Gemini 2.5 Pro n'est plus accessible avec la clé (404, 19/12/2026) :
+    // 2.5 Flash a la même fenêtre de 1M tokens.
+    return { provider: 'gemini', model: 'gemini-2.5-flash' };
   }
 
   // ── 2. Cours en arabe → prioriser GPT-4o mini ou Gemini ──────────────────
@@ -219,4 +235,4 @@ async function setUserAiConfig(userId, provider, model) {
   await prepare('UPDATE users SET ai_provider = ?, ai_model = ? WHERE id = ?').run(provider, model, userId);
 }
 
-module.exports = { PROVIDERS, getAiConfig, setAiConfig, getUserAiConfig, setUserAiConfig, getJsonAiConfig, getAiConfigForAction };
+module.exports = { PROVIDERS, RETIRED_MODELS, withCurrentModel, getAiConfig, setAiConfig, getUserAiConfig, setUserAiConfig, getJsonAiConfig, getAiConfigForAction };

@@ -34,9 +34,9 @@ jest.mock('openai', () => ({
 }));
 jest.mock('@anthropic-ai/sdk', () => class Anthropic {});
 jest.mock('../db', () => ({ prepare: () => ({ get: async () => null, run: async () => ({}) }) }));
-jest.mock('../services/aiConfig', () => ({ getAiConfig: async () => ({ provider: 'groq', model: 'llama-3.3-70b-versatile' }) }));
+jest.mock('../services/aiConfig', () => ({ getAiConfig: async () => ({ provider: 'groq', model: 'openai/gpt-oss-120b' }) }));
 
-const { aiComplete, aiStream } = require('../services/ai');
+const { aiComplete, aiCompleteFast, aiStream } = require('../services/ai');
 
 function ok(text, provider = 'mock') {
   return {
@@ -62,7 +62,7 @@ async function collect(gen) {
   return out;
 }
 
-const GROQ_CFG = { provider: 'groq', model: 'llama-3.3-70b-versatile' };
+const GROQ_CFG = { provider: 'groq', model: 'openai/gpt-oss-120b' };
 
 beforeEach(() => {
   for (const k of Object.keys(mockHandlers)) delete mockHandlers[k];
@@ -72,7 +72,7 @@ test('aiComplete : provider primaire OK, pas de fallback', async () => {
   setHandler('groq.com', () => ok('réponse groq'));
   const r = await aiComplete('test', 100, GROQ_CFG);
   expect(r.text).toBe('réponse groq');
-  expect(r.model).toBe('Groq · Llama 3.3');
+  expect(r.model).toBe('Groq · GPT-OSS 120B');
   expect(r.usage.provider).toBe('Groq');
 });
 
@@ -132,4 +132,20 @@ test('aiComplete : erreur non-quota sur Mistral → cascade par défaut vers Gro
   const r = await aiComplete('test', 100, { provider: 'mistral', model: 'mistral-small-latest' });
   expect(r.text).toBe('secours groq');
   expect(r.usage.provider).toBe('Groq');
+});
+
+test('Groq GPT-OSS : raisonnement « low » par défaut, sans écraser un choix explicite', async () => {
+  const seen = [];
+  setHandler('groq.com', (params) => { seen.push(params); return ok('ok'); });
+  await aiComplete('test', 100, GROQ_CFG);
+  expect(seen[0].reasoning_effort).toBe('low');
+  expect(seen[0].model).toBe('openai/gpt-oss-120b');
+});
+
+test('aiCompleteFast : modèle Groq rapide GPT-OSS 20B', async () => {
+  const seen = [];
+  setHandler('groq.com', (params) => { seen.push(params.model); return ok('rapide'); });
+  const r = await aiCompleteFast('test', 100);
+  expect(seen).toEqual(['openai/gpt-oss-20b']);
+  expect(r.model).toBe('Groq · GPT-OSS 20B');
 });

@@ -76,8 +76,8 @@ const ANTHROPIC_LABELS = {
 function anthropicLabel(model) { return ANTHROPIC_LABELS[model] || `Claude (${model})`; }
 
 const LABELS = {
-  groq:     m => m.includes('8b') ? 'Groq · Llama 3.1-8b' : 'Groq · Llama 3.3',
-  deepseek: () => 'DeepSeek · Chat',
+  groq:     m => m.includes('gpt-oss-20b') ? 'Groq · GPT-OSS 20B' : m.includes('gpt-oss-120b') ? 'Groq · GPT-OSS 120B' : `Groq · ${m}`,
+  deepseek: m => m.includes('pro') ? 'DeepSeek · V4 Pro' : 'DeepSeek · Flash',
   mistral:  m => m.includes('large') ? 'Mistral Large' : m.includes('small') ? 'Mistral Small' : 'Mistral 7B',
   gemini:   m => m.includes('2.5') ? 'Gemini 2.5 Flash' : m.includes('2.0') ? 'Gemini 2.0 Flash' : 'Gemini 1.5 Flash',
   github:   m => m === 'gpt-4o-mini' ? 'GitHub · GPT-4o Mini' : m === 'gpt-4o' ? 'GitHub · GPT-4o' : 'GitHub · Phi-4',
@@ -89,8 +89,20 @@ const USAGE_PROVIDERS = {
 
 // ── Groq helpers (rotation multi-clés sur 429) ────────────────────────────────
 
-async function groqRequest(params) {
+const GROQ_FAST_MODEL = 'openai/gpt-oss-20b';
+
+// Les modèles GPT-OSS raisonnent avant de répondre, et ce raisonnement
+// consomme max_tokens : effort « low » pour garder le budget pour la réponse.
+function withGroqDefaults(params) {
+  if (String(params.model).startsWith('openai/gpt-oss') && params.reasoning_effort === undefined) {
+    return { ...params, reasoning_effort: 'low' };
+  }
+  return params;
+}
+
+async function groqRequest(rawParams) {
   if (!groqClients.length) throw new Error('Aucune clé Groq configurée (GROQ_API_KEY)');
+  const params = withGroqDefaults(rawParams);
   let lastErr;
   for (let i = 0; i < groqClients.length; i++) {
     const idx = (_groqIdx + i) % groqClients.length;
@@ -233,7 +245,7 @@ const CASCADES = {
   default: ['groq', 'github', 'mistral'],
 };
 const FALLBACK_MODELS = {
-  groq:    'llama-3.3-70b-versatile',
+  groq:    'openai/gpt-oss-120b',
   gemini:  'gemini-2.5-flash',
   github:  'gpt-4o-mini',
   mistral: 'mistral-small-latest',
@@ -326,8 +338,8 @@ async function aiCompleteFast(prompt, maxTokens = 2000, config = null) {
   // Sinon modèle Groq rapide en priorité, puis provider global actif
   if (groqClients.length) {
     try {
-      const r = await groqRequest({ model: 'llama-3.1-8b-instant', max_tokens: maxTokens, messages: [{ role: 'user', content: prompt }] });
-      return { text: r.choices[0].message.content, model: 'Groq · Llama 3.1-8b', usage: usageOf('groq', r.usage) };
+      const r = await groqRequest({ model: GROQ_FAST_MODEL, max_tokens: maxTokens, messages: [{ role: 'user', content: prompt }] });
+      return { text: r.choices[0].message.content, model: LABELS.groq(GROQ_FAST_MODEL), usage: usageOf('groq', r.usage) };
     } catch (err) {
       logger.warn('Groq fast fallback to active provider', { message: err?.message });
     }
@@ -401,6 +413,6 @@ function calcMaxTokens(type, textLen, count = 0) {
 
 module.exports = {
   IS_PROD, MODEL_LABEL, deepseek, mistral, github,
-  DEEPSEEK_MODEL: 'deepseek-chat',
+  DEEPSEEK_MODEL: 'deepseek-flash',
   aiComplete, aiCompleteFast, aiStream, aiChat, aiChatStream, calcMaxTokens,
 };

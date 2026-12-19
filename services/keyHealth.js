@@ -22,21 +22,20 @@ const OPENAI_COMPAT = [
   { provider: 'groq',     label: 'Groq',          envKeys: ['GROQ_API_KEY', 'GROQ_API_KEY_1', 'GROQ_API_KEY_2', 'GROQ_API_KEY_3'],
     baseURL: 'https://api.groq.com/openai/v1',
     models: [
-      { id: 'llama-3.3-70b-versatile', usedFor: 'actions standard et secours' },
-      { id: 'llama-3.1-8b-instant',    usedFor: 'génération rapide (aiCompleteFast : sujets, fiche d\'examen)' },
+      { id: 'openai/gpt-oss-120b', usedFor: 'actions standard et secours' },
+      { id: 'openai/gpt-oss-20b',  usedFor: 'génération rapide (aiCompleteFast : sujets, fiche d\'examen)' },
     ] },
   { provider: 'gemini',   label: 'Gemini',        envKeys: ['GEMINI_API_KEY', 'GOOGLE_API_KEY'], firstOnly: true,
     baseURL: 'https://generativelanguage.googleapis.com/v1beta/openai/',
     models: [
-      { id: 'gemini-2.5-flash', usedFor: '1er choix des actions, OCR, images de documents' },
-      { id: 'gemini-2.5-pro',   usedFor: 'très longs cours (> 80 000 caractères)' },
+      { id: 'gemini-2.5-flash', usedFor: '1er choix des actions, très longs cours, OCR, images de documents' },
     ] },
   { provider: 'mistral',  label: 'Mistral',       envKeys: ['MISTRAL_API_KEY'],
     baseURL: 'https://api.mistral.ai/v1',
     models: [{ id: 'mistral-small-latest', usedFor: 'config par défaut et dernier secours' }] },
   { provider: 'deepseek', label: 'DeepSeek',      envKeys: ['DEEPSEEK_API_KEY'],
     baseURL: 'https://api.deepseek.com/v1',
-    models: [{ id: 'deepseek-chat', usedFor: 'seulement si choisi en admin' }] },
+    models: [{ id: 'deepseek-flash', usedFor: 'seulement si choisi en admin' }] },
   { provider: 'github',   label: 'GitHub Models', envKeys: ['GITHUB_TOKEN'],
     baseURL: 'https://models.github.ai/inference',
     models: [{ id: 'gpt-4o-mini', usedFor: 'secours, cours en arabe' }] },
@@ -135,7 +134,9 @@ async function listModels(def, env, deps) {
         signal: AbortSignal.timeout(TIMEOUT_MS),
       });
       if (!res.ok) throw Object.assign(new Error(`HTTP ${res.status}`), { status: res.status });
-      const body = await res.json();
+      const body = await res.json().catch(() => {
+        throw new Error('Catalogue GitHub illisible (réponse non JSON)');
+      });
       ids = (Array.isArray(body) ? body : body?.data || []).map(m => m.id || m.name).filter(Boolean);
     } else {
       const client = new deps.OpenAI({ apiKey: env[envKey], baseURL: def.baseURL, maxRetries: 0, timeout: TIMEOUT_MS });

@@ -51,7 +51,7 @@ describe('getAiConfigForAction - cheap actions', () => {
     process.env.GROQ_API_KEY = 'x';
     const cfg = await getAiConfigForAction('quiz');
     expect(cfg.provider).toBe('groq');
-    expect(cfg.model).toBe('llama-3.3-70b-versatile');
+    expect(cfg.model).toBe('openai/gpt-oss-120b');
   });
 
   it('routes to GitHub when GITHUB_TOKEN is present and Gemini/Groq are absent', async () => {
@@ -97,4 +97,24 @@ describe('getAiConfigForAction - structured actions', () => {
       expect(cfg.model).toBe('gemini-2.5-flash');
     }
   );
+});
+
+describe('withCurrentModel (modèles retirés)', () => {
+  const { withCurrentModel, RETIRED_MODELS, PROVIDERS } = jest.requireActual('../services/aiConfig');
+
+  it('remplace un modèle retiré enregistré en base', () => {
+    expect(withCurrentModel({ provider: 'groq', model: 'llama-3.3-70b-versatile' }))
+      .toEqual({ provider: 'groq', model: 'openai/gpt-oss-120b' });
+    expect(withCurrentModel({ provider: 'gemini', model: 'gemini-2.5-pro' }).model).toBe('gemini-2.5-flash');
+  });
+
+  it('laisse intact un modèle encore en service', () => {
+    const cfg = { provider: 'gemini', model: 'gemini-2.5-flash' };
+    expect(withCurrentModel(cfg)).toBe(cfg);
+  });
+
+  it('chaque remplaçant est proposé dans la page admin', () => {
+    const offered = new Set(Object.values(PROVIDERS).flatMap(p => p.models.map(m => m.id)));
+    for (const replacement of Object.values(RETIRED_MODELS)) expect(offered.has(replacement)).toBe(true);
+  });
 });

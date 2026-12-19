@@ -54,9 +54,9 @@ describe('runKeyHealth', () => {
     const groq = report.results.filter(r => r.provider === 'groq');
     // chaque clé avec le modèle principal, l'autre modèle avec la 1re clé seulement
     expect(groq.map(r => [r.envKey, r.model, r.status])).toEqual([
-      ['GROQ_API_KEY',   'llama-3.3-70b-versatile', 'ok'],
-      ['GROQ_API_KEY_2', 'llama-3.3-70b-versatile', 'invalid'],
-      ['GROQ_API_KEY',   'llama-3.1-8b-instant',    'ok'],
+      ['GROQ_API_KEY',   'openai/gpt-oss-120b', 'ok'],
+      ['GROQ_API_KEY_2', 'openai/gpt-oss-120b', 'invalid'],
+      ['GROQ_API_KEY',   'openai/gpt-oss-20b',    'ok'],
     ]);
     expect(groq.every(r => r.usedFor)).toBe(true);
     expect(report.allOk).toBe(false);
@@ -65,12 +65,12 @@ describe('runKeyHealth', () => {
 
   it('signale un modèle retiré sans le confondre avec une clé refusée', async () => {
     const OpenAI = fakeOpenAI((apiKey, baseURL, model) => {
-      if (model === 'llama-3.1-8b-instant') throw Object.assign(new Error('model does not exist'), { status: 404 });
+      if (model === 'openai/gpt-oss-20b') throw Object.assign(new Error('model does not exist'), { status: 404 });
       return {};
     });
     const report = await runKeyHealth({ env: { GROQ_API_KEY: 'k' }, deps: { OpenAI, Anthropic: FakeAnthropic, fetch: okFetch } });
     const byModel = Object.fromEntries(report.results.filter(r => r.provider === 'groq').map(r => [r.model, r.status]));
-    expect(byModel).toEqual({ 'llama-3.3-70b-versatile': 'ok', 'llama-3.1-8b-instant': 'model_error' });
+    expect(byModel).toEqual({ 'openai/gpt-oss-120b': 'ok', 'openai/gpt-oss-20b': 'model_error' });
   });
 
   it('ajoute le modèle choisi en admin et le signale', async () => {
@@ -87,7 +87,7 @@ describe('runKeyHealth', () => {
     const adminConfig = { provider: 'gemini', model: 'gemini-2.5-flash' };
     const report = await runKeyHealth({ env: { GEMINI_API_KEY: 'k' }, deps: { OpenAI: fakeOpenAI(() => ({})), Anthropic: FakeAnthropic, fetch: okFetch }, adminConfig });
     const gemini = report.results.filter(r => r.provider === 'gemini');
-    expect(gemini.map(r => r.model)).toEqual(['gemini-2.5-flash', 'gemini-2.5-pro']);
+    expect(gemini.map(r => r.model)).toEqual(['gemini-2.5-flash']);
     expect(gemini[0].usedFor).toMatch(/choix admin/);
   });
 
