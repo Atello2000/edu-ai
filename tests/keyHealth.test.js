@@ -1,9 +1,12 @@
 const { runKeyHealth, classifyError, safeMessage } = require('../services/keyHealth');
 
 // Faux SDK OpenAI : le comportement dépend de la clé reçue.
-function fakeOpenAI(behaviour) {
+function fakeOpenAI(behaviour, modelIds = ['m-b', 'models/m-a']) {
   return class {
     constructor({ apiKey, baseURL }) { this.apiKey = apiKey; this.baseURL = baseURL; }
+    get models() {
+      return { list: () => (async function* () { for (const id of modelIds) yield { id }; })() };
+    }
     get chat() {
       return { completions: { create: async (params) => behaviour(this.apiKey, this.baseURL, params.model) } };
     }
@@ -117,5 +120,21 @@ describe('runKeyHealth', () => {
     expect(google.status).toBe('not_configured');
     expect(google.missing).toEqual(['GOOGLE_CLIENT_SECRET']);
     expect(fetch).not.toHaveBeenCalled(); // pas de RESEND_API_KEY → aucun fetch
+  });
+
+  it('liste les modèles disponibles par fournisseur, sans la clé', async () => {
+    const fetch = jest.fn(async () => ({ ok: true, status: 200, json: async () => [{ id: 'openai/gpt-4o-mini' }] }));
+    const env = { GROQ_API_KEY: 'gsk_secret_zzzzzzzzzz', GITHUB_TOKEN: 'ghp_secret_zzzzzzzzzz' };
+    const report = await runKeyHealth({ env, deps: { OpenAI: fakeOpenAI(() => ({})), Anthropic: FakeAnthropic, fetch } });
+    expect(report.availableModels.groq).toEqual({ envKey: 'GROQ_API_KEY', count: 2, models: ['m-a', 'm-b'] });
+    expect(report.availableModels.github.models).toEqual(['openai/gpt-4o-mini']);
+    expect(report.availableModels.gemini).toBeUndefined(); // pas de clé → pas de liste
+    expect(JSON.stringify(report)).not.toMatch(/secret_zzz/);
+  });
+
+  it('signale une liste impossible à lire sans faire échouer le diagnostic', async () => {
+    const fetch = async () => ({ ok: false, status: 401, json: async () => ({}) });
+    const report = await runKeyHealth({ env: { GITHUB_TOKEN: 't' }, deps: { OpenAI: fakeOpenAI(() => ({})), Anthropic: FakeAnthropic, fetch } });
+    expect(report.availableModels.github.status).toBe('invalid');
   });
 });

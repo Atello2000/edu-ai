@@ -119,6 +119,38 @@ async function checkAnthropic(env, deps, adminConfig) {
   }));
 }
 
+// Liste gratuite des modèles qu'une clé peut appeler (aucun token consommé).
+// GitHub Models n'expose pas /models sur l'endpoint d'inférence : catalogue dédié.
+const MAX_MODELS = 200;
+
+async function listModels(def, env, deps) {
+  const keys = presentKeys(def, env);
+  if (!keys.length) return null;
+  const envKey = keys[0];
+  try {
+    let ids = [];
+    if (def.provider === 'github') {
+      const res = await deps.fetch('https://models.github.ai/catalog/models', {
+        headers: { Authorization: `Bearer ${env[envKey]}`, Accept: 'application/json' },
+        signal: AbortSignal.timeout(TIMEOUT_MS),
+      });
+      if (!res.ok) throw Object.assign(new Error(`HTTP ${res.status}`), { status: res.status });
+      const body = await res.json();
+      ids = (Array.isArray(body) ? body : body?.data || []).map(m => m.id || m.name).filter(Boolean);
+    } else {
+      const client = new deps.OpenAI({ apiKey: env[envKey], baseURL: def.baseURL, maxRetries: 0, timeout: TIMEOUT_MS });
+      for await (const m of client.models.list()) {
+        if (m?.id) ids.push(m.id);
+        if (ids.length >= MAX_MODELS) break;
+      }
+    }
+    ids = [...new Set(ids.map(id => String(id).replace(/^models\//, '')))].sort();
+    return { envKey, count: ids.length, models: ids };
+  } catch (err) {
+    return { envKey, ...classifyError(err), message: safeMessage(err) };
+  }
+}
+
 async function checkResend(env, deps) {
   const base = { provider: 'resend', label: 'Resend (e-mails)', envKey: 'RESEND_API_KEY' };
   if (!env.RESEND_API_KEY) return { ...base, status: 'not_configured' };
@@ -153,11 +185,13 @@ function presenceOnly(provider, label, envKeys, env, note) {
 
 async function runKeyHealth({ env = process.env, deps = {}, adminConfig = null } = {}) {
   const d = { OpenAI, Anthropic, fetch: globalThis.fetch, ...deps };
-  const [compat, anthropic, resend] = await Promise.all([
+  const [compat, anthropic, resend, lists] = await Promise.all([
     Promise.all(OPENAI_COMPAT.map(def => checkOpenAICompat(def, env, d, adminConfig))).then(r => r.flat()),
     checkAnthropic(env, d, adminConfig),
     checkResend(env, d),
+    Promise.all(OPENAI_COMPAT.map(async def => [def.provider, await listModels(def, env, d)])),
   ]);
+  const availableModels = Object.fromEntries(lists.filter(([, v]) => v));
   const results = [
     ...compat,
     ...anthropic,
@@ -173,6 +207,7 @@ async function runKeyHealth({ env = process.env, deps = {}, adminConfig = null }
     allOk: failing.length === 0,
     adminConfig: adminConfig ? { provider: adminConfig.provider, model: adminConfig.model } : null,
     results,
+    availableModels,
   };
 }
 
