@@ -5,7 +5,7 @@
  */
 require('dotenv').config();
 const { prepare } = require('../db');
-const { hasUsableGeminiApiKey } = require('./geminiKey');
+const { hasUsableGeminiApiKey, GEMINI_MODEL } = require('./geminiKey');
 
 let _cache = null;
 const CACHE_TTL = 30_000; // 30 s
@@ -48,8 +48,7 @@ const PROVIDERS = {
     label: 'Google Gemini',
     envKey: 'GEMINI_API_KEY',
     models: [
-      { id: 'gemini-2.5-flash',        label: 'Gemini 2.5 Flash — recommandé' },
-      { id: 'gemini-flash-latest',     label: 'Gemini Flash — dernière version' },
+      { id: GEMINI_MODEL,              label: 'Gemini 3.5 Flash-Lite — recommandé' },
     ],
   },
 };
@@ -60,7 +59,11 @@ const PROVIDERS = {
 const RETIRED_MODELS = {
   'llama-3.3-70b-versatile': 'openai/gpt-oss-120b',
   'llama-3.1-8b-instant':    'openai/gpt-oss-20b',
-  'gemini-2.5-pro':          'gemini-2.5-flash',
+  'gemini-2.5-pro':          GEMINI_MODEL,
+  // 2.5 Flash : retiré le 01/12/2026 (redirigé par Google) ; « latest » ne
+  // répondait pas en 20 s le 19/12/2026.
+  'gemini-2.5-flash':        GEMINI_MODEL,
+  'gemini-flash-latest':     GEMINI_MODEL,
   'deepseek-chat':           'deepseek-flash',
   'deepseek-v4-flash':       'deepseek-flash',
 };
@@ -68,7 +71,7 @@ const RETIRED_MODELS = {
 // Fournisseurs fermés : GitHub Models (API retirée le 30/07/2026, confirmé
 // par /api/admin/key-health le 19/12/2026) → Gemini.
 const RETIRED_PROVIDERS = {
-  github: { provider: 'gemini', model: 'gemini-2.5-flash' },
+  github: { provider: 'gemini', model: GEMINI_MODEL },
 };
 
 function withCurrentModel(cfg) {
@@ -136,7 +139,7 @@ async function getJsonAiConfig() {
 // Gemini en premier (tier gratuit généreux : 1M TPM) → Groq → Mistral en fallback
 const CHEAP_PRIORITY = [
   { available: hasUsableGeminiApiKey,
-    provider: 'gemini',  model: 'gemini-2.5-flash' },
+    provider: 'gemini',  model: GEMINI_MODEL },
   { keys: ['GROQ_API_KEY', 'GROQ_API_KEY_1', 'GROQ_API_KEY_2', 'GROQ_API_KEY_3'],
     provider: 'groq',    model: 'openai/gpt-oss-120b' },
   { keys: ['MISTRAL_API_KEY'],
@@ -159,7 +162,7 @@ const STRUCTURED_ACTIONS = new Set(['summarize', 'exam-sheet', 'compare']);
 // (GitHub Models / GPT-4o mini retiré : API fermée le 30/07/2026.)
 const ARABIC_PRIORITY = [
   { available: hasUsableGeminiApiKey,
-    provider: 'gemini', model: 'gemini-2.5-flash' },
+    provider: 'gemini', model: GEMINI_MODEL },
   { keys: ['GROQ_API_KEY', 'GROQ_API_KEY_1', 'GROQ_API_KEY_2', 'GROQ_API_KEY_3'],
     provider: 'groq', model: 'openai/gpt-oss-120b' },
   { keys: ['MISTRAL_API_KEY'],
@@ -188,8 +191,8 @@ async function getAiConfigForAction(action, { lang, textLength } = {}) {
   // Seuil : 80 000 chars ≈ 40 pages ≈ 20 000 tokens.
   if (STRUCTURED_ACTIONS.has(action) && textLength > 80_000 && hasUsableGeminiApiKey()) {
     // Gemini 2.5 Pro n'est plus accessible avec la clé (404, 19/12/2026) :
-    // 2.5 Flash a la même fenêtre de 1M tokens.
-    return { provider: 'gemini', model: 'gemini-2.5-flash' };
+    // 3.5 Flash-Lite a aussi une fenêtre de 1M tokens.
+    return { provider: 'gemini', model: GEMINI_MODEL };
   }
 
   // ── 2. Cours en arabe → prioriser GPT-4o mini ou Gemini ──────────────────

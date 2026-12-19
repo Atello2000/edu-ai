@@ -87,10 +87,10 @@ describe('runKeyHealth', () => {
   });
 
   it('marque le modèle déjà testé quand c\'est aussi le choix admin', async () => {
-    const adminConfig = { provider: 'gemini', model: 'gemini-2.5-flash' };
+    const adminConfig = { provider: 'gemini', model: 'gemini-3.5-flash-lite' };
     const report = await runKeyHealth({ env: { GEMINI_API_KEY: 'k' }, deps: { OpenAI: fakeOpenAI(() => COMPLETION), Anthropic: FakeAnthropic, fetch: okFetch }, adminConfig });
     const gemini = report.results.filter(r => r.provider === 'gemini');
-    expect(gemini.map(r => r.model)).toEqual(['gemini-2.5-flash', 'gemini-3.5-flash-lite', 'gemini-3.5-flash', 'gemini-3.6-flash', 'gemini-flash-latest', 'gemini-3.8-flash']);
+    expect(gemini.map(r => r.model)).toEqual(['gemini-3.5-flash-lite', 'gemini-3.6-flash', 'gemini-3.8-flash']);
     expect(gemini[0].usedFor).toMatch(/choix admin/);
   });
 
@@ -162,8 +162,9 @@ describe('runKeyHealth', () => {
     expect(calls['gemini-3.8-flash'].params.reasoning_effort).toBe('low');
     expect(calls['gemini-3.8-flash'].timeout).toBe(45_000);
     expect(calls['gemini-helium']).toBeUndefined();
-    expect(calls['gemini-2.5-flash'].params.reasoning_effort).toBeUndefined();
-    expect(calls['gemini-2.5-flash'].timeout).toBe(20_000);
+    expect(calls['gemini-3.5-flash-lite'].params.reasoning_effort).toBeUndefined();
+    expect(calls['gemini-3.5-flash-lite'].timeout).toBe(20_000);
+    expect(calls['gemini-2.5-flash']).toBeUndefined();
   });
 
   it('Cloudflare : URL du compte, modèle par défaut et catalogue, sans le jeton', async () => {
@@ -197,7 +198,7 @@ describe('runKeyHealth', () => {
     expect(v.status).toBe('ok');
     expect(v.note).toMatch(/Rouge/);
     const [url, opts] = fetch.mock.calls.find(([u]) => u.includes(':generateContent'));
-    expect(url).toContain('gemini-2.5-flash:generateContent');
+    expect(url).toContain('gemini-3.5-flash-lite:generateContent');
     expect(url).not.toMatch(/key=/);
     expect(JSON.parse(opts.body).contents[0].parts[1].inline_data.mime_type).toBe('image/png');
     expect(JSON.stringify(report)).not.toMatch(/secret_zzz|secret-zzz/);

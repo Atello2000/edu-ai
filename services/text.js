@@ -7,6 +7,7 @@ const pdfParse     = require('pdf-parse');
 const officeParser = require('officeparser');
 const AdmZip       = require('adm-zip');
 const {
+  GEMINI_GENERATE_URL,
   getGeminiApiKey,
   isGeminiCoolingDown,
   markGeminiRateLimited,
@@ -52,7 +53,7 @@ async function describeImageWithGemini(base64, mimeType) {
   if (!apiKey) return null;
   try {
     const res = await fetchGeminiWithRetry(
-      'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent',
+      GEMINI_GENERATE_URL,
       {
         method: 'POST',
         // Clé en header (pas en query string) : les URLs fuient dans les logs de proxy
@@ -406,7 +407,7 @@ async function ocrPdfWithGemini(buffer) {
   try {
     const base64 = buffer.toString('base64');
     const res = await fetchGeminiWithRetry(
-      'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent',
+      GEMINI_GENERATE_URL,
       {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'x-goog-api-key': apiKey },
@@ -436,7 +437,7 @@ async function describePdfFiguresWithGemini(buffer) {
   try {
     const base64 = buffer.toString('base64');
     const res = await fetchGeminiWithRetry(
-      'https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent',
+      GEMINI_GENERATE_URL,
       {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'x-goog-api-key': apiKey },

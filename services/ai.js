@@ -8,6 +8,7 @@ const {
   getGeminiCooldownMs,
   isGeminiCoolingDown,
   markGeminiRateLimited,
+  GEMINI_MODEL,
 } = require('./geminiKey');
 
 const IS_PROD = process.env.NODE_ENV === 'production';
@@ -90,7 +91,7 @@ const LABELS = {
   groq:     m => m.includes('gpt-oss-20b') ? 'Groq · GPT-OSS 20B' : m.includes('gpt-oss-120b') ? 'Groq · GPT-OSS 120B' : `Groq · ${m}`,
   deepseek: m => m.includes('pro') ? 'DeepSeek · V4 Pro' : 'DeepSeek · Flash',
   mistral:  m => m.includes('large') ? 'Mistral Large' : m.includes('small') ? 'Mistral Small' : 'Mistral 7B',
-  gemini:   m => m.includes('2.5') ? 'Gemini 2.5 Flash' : m.includes('2.0') ? 'Gemini 2.0 Flash' : 'Gemini 1.5 Flash',
+  gemini:   m => m.includes('3.5-flash-lite') ? 'Gemini 3.5 Flash-Lite' : m.includes('2.5') ? 'Gemini 2.5 Flash' : `Gemini · ${m}`,
   github:   m => m === 'gpt-4o-mini' ? 'GitHub · GPT-4o Mini' : m === 'gpt-4o' ? 'GitHub · GPT-4o' : 'GitHub · Phi-4',
   cloudflare: m => `Cloudflare · ${String(m).split('/').pop()}`,
 };
@@ -260,7 +261,7 @@ const CASCADES = {
 };
 const FALLBACK_MODELS = {
   groq:    'openai/gpt-oss-120b',
-  gemini:  'gemini-2.5-flash',
+  gemini:  GEMINI_MODEL,
   mistral: 'mistral-small-latest',
   cloudflare: CLOUDFLARE_MODEL,
 };

@@ -37,14 +37,14 @@ describe('getAiConfigForAction - cheap actions', () => {
     process.env.GOOGLE_API_KEY = 'x';
     const cfg = await getAiConfigForAction('quiz');
     expect(cfg.provider).toBe('gemini');
-    expect(cfg.model).toBe('gemini-2.5-flash');
+    expect(cfg.model).toBe('gemini-3.5-flash-lite');
   });
 
   it('routes to Gemini when GEMINI_API_KEY is present', async () => {
     process.env.GEMINI_API_KEY = 'x';
     const cfg = await getAiConfigForAction('quiz');
     expect(cfg.provider).toBe('gemini');
-    expect(cfg.model).toBe('gemini-2.5-flash');
+    expect(cfg.model).toBe('gemini-3.5-flash-lite');
   });
 
   it('routes to Groq when Groq is present and Gemini is absent', async () => {
@@ -94,7 +94,7 @@ describe('getAiConfigForAction - structured actions', () => {
       process.env.GOOGLE_API_KEY = 'x';
       const cfg = await getAiConfigForAction(action);
       expect(cfg.provider).toBe('gemini');
-      expect(cfg.model).toBe('gemini-2.5-flash');
+      expect(cfg.model).toBe('gemini-3.5-flash-lite');
     }
   );
 });
@@ -105,17 +105,19 @@ describe('withCurrentModel (modèles retirés)', () => {
   it('remplace un modèle retiré enregistré en base', () => {
     expect(withCurrentModel({ provider: 'groq', model: 'llama-3.3-70b-versatile' }))
       .toEqual({ provider: 'groq', model: 'openai/gpt-oss-120b' });
-    expect(withCurrentModel({ provider: 'gemini', model: 'gemini-2.5-pro' }).model).toBe('gemini-2.5-flash');
+    expect(withCurrentModel({ provider: 'gemini', model: 'gemini-2.5-pro' }).model).toBe('gemini-3.5-flash-lite');
+    expect(withCurrentModel({ provider: 'gemini', model: 'gemini-2.5-flash' }).model).toBe('gemini-3.5-flash-lite');
+    expect(withCurrentModel({ provider: 'gemini', model: 'gemini-flash-latest' }).model).toBe('gemini-3.5-flash-lite');
   });
 
   it('convertit un choix GitHub Models enregistré vers Gemini', () => {
     expect(withCurrentModel({ provider: 'github', model: 'gpt-4o-mini' }))
-      .toEqual({ provider: 'gemini', model: 'gemini-2.5-flash' });
+      .toEqual({ provider: 'gemini', model: 'gemini-3.5-flash-lite' });
     expect(PROVIDERS.github).toBeUndefined();
   });
 
   it('laisse intact un modèle encore en service', () => {
-    const cfg = { provider: 'gemini', model: 'gemini-2.5-flash' };
+    const cfg = { provider: 'gemini', model: 'gemini-3.5-flash-lite' };
     expect(withCurrentModel(cfg)).toBe(cfg);
   });
 

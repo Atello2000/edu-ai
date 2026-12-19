@@ -11,6 +11,7 @@
 
 const { OpenAI } = require('openai');
 const Anthropic  = require('@anthropic-ai/sdk');
+const { GEMINI_MODEL, GEMINI_GENERATE_URL } = require('./geminiKey');
 
 const TIMEOUT_MS = 20_000;
 const PING = [{ role: 'user', content: 'ping' }];
@@ -28,15 +29,11 @@ const OPENAI_COMPAT = [
   { provider: 'gemini',   label: 'Gemini',        envKeys: ['GEMINI_API_KEY', 'GOOGLE_API_KEY'], firstOnly: true,
     baseURL: 'https://generativelanguage.googleapis.com/v1beta/openai/',
     models: [
-      { id: 'gemini-2.5-flash', usedFor: '1er choix des actions, très longs cours, OCR, images de documents (retiré le 01/12/2026, redirigé par Google)' },
-      // Candidats de remplacement (stables et gratuits d'après la doc Google).
-      // 19/12/2026 : 3.5 Flash-Lite OK ; 3.8 Flash 503 (surcharge) ; Helium
-      // sans réponse en 45 s (retiré du test).
-      { id: 'gemini-3.5-flash-lite', usedFor: 'candidat : remplaçant léger (cible de la redirection Google)' },
-      { id: 'gemini-3.5-flash',      usedFor: 'candidat : Flash complet' },
-      { id: 'gemini-3.6-flash',      usedFor: 'candidat : Flash complet' },
-      { id: 'gemini-flash-latest',   usedFor: 'candidat : alias « dernier Flash » de Google' },
-      { id: 'gemini-3.8-flash',      usedFor: 'candidat : 503 au dernier test, retesté',
+      { id: GEMINI_MODEL, usedFor: '1er choix des actions, très longs cours, secours' },
+      // Candidats « Flash complet » (19/12/2026 : 3.6 Flash OK mais 7 s ;
+      // 3.8 Flash 503 deux fois ; 3.5 Flash et flash-latest sans réponse).
+      { id: 'gemini-3.6-flash', usedFor: 'candidat : Flash complet (lent au dernier test)' },
+      { id: 'gemini-3.8-flash', usedFor: 'candidat : Flash complet (503 aux derniers tests)',
         extra: { reasoning_effort: 'low' }, timeoutMs: 45_000 },
     ] },
   { provider: 'mistral',  label: 'Mistral',       envKeys: ['MISTRAL_API_KEY'],
@@ -192,17 +189,17 @@ async function listModels(def, env, deps) {
 }
 
 // Lecture d'image comme services/text.js (API Gemini native, modèle
-// gemini-2.5-flash) : un carré rouge de 16 px, réponse attendue non vide.
+// GEMINI_MODEL) : un carré rouge de 16 px, réponse attendue non vide.
 const TEST_PNG = 'iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAAGElEQVR4nGP4z8BAEiJN9aiGUQ0MQ0kDAJD5/wGaM2eTAAAAAElFTkSuQmCC';
 
 async function checkGeminiVision(env, deps) {
-  const base = { provider: 'gemini_vision', label: 'Gemini (lecture d\'images)', model: 'gemini-2.5-flash',
+  const base = { provider: 'gemini_vision', label: 'Gemini (lecture d\'images)', model: GEMINI_MODEL,
     usedFor: 'images importées (chat, documents), schémas des PDF/PPTX' };
   const envKey = ['GEMINI_API_KEY', 'GOOGLE_API_KEY'].find(k => env[k]);
   if (!envKey) return { ...base, envKey: 'GEMINI_API_KEY', status: 'not_configured' };
   const start = Date.now();
   try {
-    const res = await deps.fetch('https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent', {
+    const res = await deps.fetch(GEMINI_GENERATE_URL, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'x-goog-api-key': env[envKey] },
       body: JSON.stringify({
