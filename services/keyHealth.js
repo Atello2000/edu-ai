@@ -45,6 +45,12 @@ const OPENAI_COMPAT = [
   { provider: 'deepseek', label: 'DeepSeek',      envKeys: ['DEEPSEEK_API_KEY'],
     baseURL: 'https://api.deepseek.com/v1',
     models: [{ id: 'deepseek-flash', usedFor: 'seulement si choisi en admin' }] },
+  // 3e secours gratuit. URL propre au compte ; modèle surchargeable par
+  // CLOUDFLARE_MODEL (même défaut que services/ai.js).
+  { provider: 'cloudflare', label: 'Cloudflare Workers AI', envKeys: ['CLOUDFLARE_API_TOKEN'],
+    alsoRequires: ['CLOUDFLARE_ACCOUNT_ID'],
+    baseURLFor: env => `https://api.cloudflare.com/client/v4/accounts/${env.CLOUDFLARE_ACCOUNT_ID}/ai/v1`,
+    modelsFor: env => [{ id: env.CLOUDFLARE_MODEL || '@cf/meta/llama-3.3-70b-instruct-fp8-fast', usedFor: '3e secours (après Gemini et Groq)' }] },
 ];
 
 const ANTHROPIC_MODELS = [{ id: 'claude-haiku-4-5-20251001', usedFor: 'images dans le chat (aucun secours)' }];
@@ -128,9 +134,12 @@ async function checkOpenAICompat(def, env, deps, adminConfig) {
   const keys = presentKeys(def, env);
   const base = { provider: def.provider, label: def.label };
   if (!keys.length) return [{ ...base, envKey: def.envKeys[0], status: 'not_configured' }];
-  const models = withAdminModel(def.provider, def.models, adminConfig);
+  const missing = (def.alsoRequires || []).filter(k => !env[k]);
+  if (missing.length) return [{ ...base, envKey: def.envKeys[0], status: 'not_configured', missing }];
+  const baseURL = def.baseURLFor ? def.baseURLFor(env) : def.baseURL;
+  const models = withAdminModel(def.provider, def.modelsFor ? def.modelsFor(env) : def.models, adminConfig);
   return Promise.all(plan(keys, models).map(async ({ envKey, model }) => {
-    const client = new deps.OpenAI({ apiKey: env[envKey], baseURL: def.baseURL, maxRetries: 0, timeout: model.timeoutMs || TIMEOUT_MS });
+    const client = new deps.OpenAI({ apiKey: env[envKey], baseURL, maxRetries: 0, timeout: model.timeoutMs || TIMEOUT_MS });
     const body = { model: model.id, max_tokens: 1, messages: PING, ...(model.extra || {}) };
     const r = await timed(() => client.chat.completions.create(body), isChatCompletion);
     return { ...base, envKey, model: model.id, usedFor: model.usedFor, ...r };
@@ -155,12 +164,25 @@ async function listModels(def, env, deps) {
   const keys = presentKeys(def, env);
   if (!keys.length) return null;
   const envKey = keys[0];
+  if ((def.alsoRequires || []).some(k => !env[k])) return null;
   try {
     let ids = [];
-    const client = new deps.OpenAI({ apiKey: env[envKey], baseURL: def.baseURL, maxRetries: 0, timeout: TIMEOUT_MS });
-    for await (const m of client.models.list()) {
-      if (m?.id) ids.push(m.id);
-      if (ids.length >= MAX_MODELS) break;
+    if (def.provider === 'cloudflare') {
+      // Pas de /models compatible OpenAI : catalogue Cloudflare (génération de texte).
+      const url = `https://api.cloudflare.com/client/v4/accounts/${env.CLOUDFLARE_ACCOUNT_ID}/ai/models/search?task=Text%20Generation&per_page=${MAX_MODELS}`;
+      const res = await deps.fetch(url, {
+        headers: { Authorization: `Bearer ${env[envKey]}` },
+        signal: AbortSignal.timeout(TIMEOUT_MS),
+      });
+      if (!res.ok) throw Object.assign(new Error(`HTTP ${res.status}`), { status: res.status });
+      const body = await res.json().catch(() => { throw new Error('Catalogue Cloudflare illisible (réponse non JSON)'); });
+      ids = (body?.result || []).map(m => m.name).filter(Boolean);
+    } else {
+      const client = new deps.OpenAI({ apiKey: env[envKey], baseURL: def.baseURL, maxRetries: 0, timeout: TIMEOUT_MS });
+      for await (const m of client.models.list()) {
+        if (m?.id) ids.push(m.id);
+        if (ids.length >= MAX_MODELS) break;
+      }
     }
     ids = [...new Set(ids.map(id => String(id).replace(/^models\//, '')))].sort();
     return { envKey, count: ids.length, models: ids };

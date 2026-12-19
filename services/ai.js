@@ -57,6 +57,17 @@ const github = process.env.GITHUB_TOKEN
     })
   : null;
 
+// Cloudflare Workers AI (endpoint compatible OpenAI) — 3e secours gratuit
+// (10 000 neurones/jour). Modèle modifiable sans déploiement : CLOUDFLARE_MODEL.
+const CLOUDFLARE_MODEL = process.env.CLOUDFLARE_MODEL || '@cf/meta/llama-3.3-70b-instruct-fp8-fast';
+const cloudflare = process.env.CLOUDFLARE_API_TOKEN && process.env.CLOUDFLARE_ACCOUNT_ID
+  ? new OpenAI({
+      apiKey:  process.env.CLOUDFLARE_API_TOKEN,
+      baseURL: `https://api.cloudflare.com/client/v4/accounts/${process.env.CLOUDFLARE_ACCOUNT_ID}/ai/v1`,
+      ...CLIENT_OPTS,
+    })
+  : null;
+
 const MODEL_LABEL = 'IA';
 
 function geminiCooldownError() {
@@ -81,10 +92,12 @@ const LABELS = {
   mistral:  m => m.includes('large') ? 'Mistral Large' : m.includes('small') ? 'Mistral Small' : 'Mistral 7B',
   gemini:   m => m.includes('2.5') ? 'Gemini 2.5 Flash' : m.includes('2.0') ? 'Gemini 2.0 Flash' : 'Gemini 1.5 Flash',
   github:   m => m === 'gpt-4o-mini' ? 'GitHub · GPT-4o Mini' : m === 'gpt-4o' ? 'GitHub · GPT-4o' : 'GitHub · Phi-4',
+  cloudflare: m => `Cloudflare · ${String(m).split('/').pop()}`,
 };
 
 const USAGE_PROVIDERS = {
   groq: 'Groq', deepseek: 'DeepSeek', mistral: 'Mistral', gemini: 'Gemini', github: 'GitHub',
+  cloudflare: 'Cloudflare',
 };
 
 // ── Groq helpers (rotation multi-clés sur 429) ────────────────────────────────
@@ -193,6 +206,7 @@ const PROVIDERS = {
   mistral:  makeOpenAIProvider('mistral',  clientRequest(() => mistral,  'Clé Mistral non configurée (MISTRAL_API_KEY)')),
   deepseek: makeOpenAIProvider('deepseek', clientRequest(() => deepseek, 'Clé DeepSeek non configurée')),
   github:   makeOpenAIProvider('github',   clientRequest(() => github,   'Clé GitHub Models non configurée (GITHUB_TOKEN)')),
+  cloudflare: makeOpenAIProvider('cloudflare', clientRequest(() => cloudflare, 'Cloudflare non configuré (CLOUDFLARE_API_TOKEN + CLOUDFLARE_ACCOUNT_ID)')),
 };
 
 function providerConfigured(name) {
@@ -200,6 +214,7 @@ function providerConfigured(name) {
   if (name === 'gemini')   return !!gemini;
   if (name === 'mistral')  return !!mistral;
   if (name === 'deepseek') return !!deepseek;
+  if (name === 'cloudflare') return !!cloudflare;
   // GitHub Models : API fermée le 30/07/2026 → jamais utilisé en secours.
   return false;
 }
@@ -239,14 +254,15 @@ async function* anthropicStream({ model, messages, maxTokens, system }) {
 
 const QUOTA_STATUSES = { groq: [429, 413], gemini: [429, 503] };
 const CASCADES = {
-  gemini:  ['groq', 'mistral'],
-  groq:    ['gemini', 'mistral'],
-  default: ['groq', 'gemini', 'mistral'],
+  gemini:  ['groq', 'cloudflare', 'mistral'],
+  groq:    ['gemini', 'cloudflare', 'mistral'],
+  default: ['groq', 'gemini', 'cloudflare', 'mistral'],
 };
 const FALLBACK_MODELS = {
   groq:    'openai/gpt-oss-120b',
   gemini:  'gemini-2.5-flash',
   mistral: 'mistral-small-latest',
+  cloudflare: CLOUDFLARE_MODEL,
 };
 const ALL_DOWN_MSG = 'Tous les providers IA sont indisponibles. Réessayez dans quelques minutes.';
 
@@ -410,7 +426,7 @@ function calcMaxTokens(type, textLen, count = 0) {
 }
 
 module.exports = {
-  IS_PROD, MODEL_LABEL, deepseek, mistral, github,
+  IS_PROD, MODEL_LABEL, deepseek, mistral, github, CLOUDFLARE_MODEL,
   DEEPSEEK_MODEL: 'deepseek-flash',
   aiComplete, aiCompleteFast, aiStream, aiChat, aiChatStream, calcMaxTokens,
 };

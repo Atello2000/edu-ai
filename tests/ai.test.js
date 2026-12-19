@@ -9,6 +9,8 @@ process.env.GROQ_API_KEY     = 'groq-key-test';
 process.env.GEMINI_API_KEY   = 'gemini-key-test';
 process.env.MISTRAL_API_KEY  = 'mistral-key-test';
 delete process.env.GITHUB_TOKEN;
+delete process.env.CLOUDFLARE_API_TOKEN;
+delete process.env.CLOUDFLARE_ACCOUNT_ID;
 delete process.env.ANTHROPIC_API_KEY;
 delete process.env.GROQ_API_KEY_1;
 delete process.env.GROQ_API_KEY_2;
@@ -84,7 +86,7 @@ test('aiComplete : Groq 429 → fallback Gemini', async () => {
   expect(r.usage.provider).toBe('Gemini');
 });
 
-test('aiComplete : Groq 413 + Gemini KO → Mistral (GitHub non configuré)', async () => {
+test('aiComplete : Groq 413 + Gemini KO → Mistral (Cloudflare non configuré)', async () => {
   setHandler('groq.com', () => { throw quotaError(413); });
   setHandler('generativelanguage', () => { throw new Error('boom'); });
   setHandler('mistral.ai', () => ok('réponse mistral'));

@@ -224,6 +224,7 @@ export function Confidentialite() {
           <li>Google (Gemini) — y compris pour l'extraction de texte de documents,</li>
           <li>Mistral AI,</li>
           <li>Groq,</li>
+          <li>Cloudflare (Workers AI) — en secours,</li>
           <li>Anthropic (Claude) — pour l'analyse d'images,</li>
           <li>DeepSeek, le cas échéant.</li>
         </ul>

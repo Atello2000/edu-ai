@@ -167,6 +167,30 @@ describe('runKeyHealth', () => {
     expect(calls['gemini-2.5-flash'].timeout).toBe(20_000);
   });
 
+  it('Cloudflare : URL du compte, modèle par défaut et catalogue, sans le jeton', async () => {
+    const seen = [];
+    const OpenAI = fakeOpenAI((key, url, model) => { seen.push({ url, model }); return COMPLETION; });
+    const fetch = jest.fn(async () => ({ ok: true, status: 200, json: async () => ({ result: [{ name: '@cf/b' }, { name: '@cf/a' }] }) }));
+    const env = { CLOUDFLARE_API_TOKEN: 'cf_secret_zzzzzzzzzz', CLOUDFLARE_ACCOUNT_ID: 'acc9' };
+    const report = await runKeyHealth({ env, deps: { OpenAI, Anthropic: FakeAnthropic, fetch } });
+    const cf = report.results.find(r => r.provider === 'cloudflare');
+    expect(cf.status).toBe('ok');
+    expect(cf.model).toBe('@cf/meta/llama-3.3-70b-instruct-fp8-fast');
+    expect(seen[0].url).toBe('https://api.cloudflare.com/client/v4/accounts/acc9/ai/v1');
+    expect(fetch.mock.calls[0][0]).toContain('/accounts/acc9/ai/models/search');
+    expect(report.availableModels.cloudflare.models).toEqual(['@cf/a', '@cf/b']);
+    expect(JSON.stringify(report)).not.toMatch(/secret_zzz/);
+  });
+
+  it('Cloudflare sans Account ID : non configuré, aucun appel', async () => {
+    const OpenAI = fakeOpenAI(() => { throw new Error('ne doit pas être appelé'); });
+    const report = await runKeyHealth({ env: { CLOUDFLARE_API_TOKEN: 't' }, deps: { OpenAI, Anthropic: FakeAnthropic, fetch: okFetch } });
+    const cf = report.results.find(r => r.provider === 'cloudflare');
+    expect(cf.status).toBe('not_configured');
+    expect(cf.missing).toEqual(['CLOUDFLARE_ACCOUNT_ID']);
+    expect(report.availableModels.cloudflare).toBeUndefined();
+  });
+
   it('accepte une réponse au texte vide (modèle qui raisonne d\'abord)', async () => {
     const OpenAI = fakeOpenAI(() => ({ choices: [{ index: 0, message: { role: 'assistant', content: null }, finish_reason: 'length' }] }));
     const report = await runKeyHealth({ env: { GROQ_API_KEY: 'k' }, deps: { OpenAI, Anthropic: FakeAnthropic, fetch: okFetch } });
