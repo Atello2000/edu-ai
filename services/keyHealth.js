@@ -76,11 +76,34 @@ function safeMessage(err) {
     .slice(0, 200);
 }
 
-async function timed(fn) {
+// Un appel « réussi » ne suffit pas : un service fermé peut répondre 200 avec
+// un simple texte (« OK »), que le SDK renvoie sans lever d'erreur. On exige
+// la forme d'une vraie réponse de modèle. Le texte lui-même peut être vide
+// (1 token, ou modèle qui raisonne d'abord) : seule la forme compte.
+function isChatCompletion(r) {
+  return !!r && typeof r === 'object' && Array.isArray(r.choices) && r.choices.length > 0
+    && !!r.choices[0] && typeof r.choices[0] === 'object';
+}
+
+function isAnthropicMessage(r) {
+  return !!r && typeof r === 'object' && r.type === 'message' && Array.isArray(r.content);
+}
+
+function describeBody(r) {
+  if (typeof r === 'string') return `réponse texte au lieu de JSON : « ${r.trim().slice(0, 40)} »`;
+  if (r && typeof r === 'object') return `réponse JSON inattendue (clés : ${Object.keys(r).slice(0, 5).join(', ') || 'aucune'})`;
+  return `réponse vide (${typeof r})`;
+}
+
+async function timed(fn, isValid) {
   const start = Date.now();
   try {
-    await fn();
-    return { status: 'ok', ms: Date.now() - start };
+    const r = await fn();
+    const ms = Date.now() - start;
+    if (isValid && !isValid(r)) {
+      return { status: 'bad_response', ms, message: safeMessage({ message: describeBody(r) }) };
+    }
+    return { status: 'ok', ms };
   } catch (err) {
     return { ...classifyError(err), ms: Date.now() - start, message: safeMessage(err) };
   }
@@ -107,7 +130,7 @@ async function checkOpenAICompat(def, env, deps, adminConfig) {
   const models = withAdminModel(def.provider, def.models, adminConfig);
   return Promise.all(plan(keys, models).map(async ({ envKey, model }) => {
     const client = new deps.OpenAI({ apiKey: env[envKey], baseURL: def.baseURL, maxRetries: 0, timeout: TIMEOUT_MS });
-    const r = await timed(() => client.chat.completions.create({ model: model.id, max_tokens: 1, messages: PING }));
+    const r = await timed(() => client.chat.completions.create({ model: model.id, max_tokens: 1, messages: PING }), isChatCompletion);
     return { ...base, envKey, model: model.id, usedFor: model.usedFor, ...r };
   }));
 }
@@ -118,7 +141,7 @@ async function checkAnthropic(env, deps, adminConfig) {
   if (!env.ANTHROPIC_API_KEY) return [{ ...base, status: 'not_configured', usedFor: models.map(m => m.usedFor).join(' ; ') }];
   const client = new deps.Anthropic({ apiKey: env.ANTHROPIC_API_KEY, maxRetries: 0, timeout: TIMEOUT_MS });
   return Promise.all(models.map(async model => {
-    const r = await timed(() => client.messages.create({ model: model.id, max_tokens: 1, messages: PING }));
+    const r = await timed(() => client.messages.create({ model: model.id, max_tokens: 1, messages: PING }), isAnthropicMessage);
     return { ...base, model: model.id, usedFor: model.usedFor, ...r };
   }));
 }

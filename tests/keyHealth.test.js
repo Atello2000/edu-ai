@@ -16,9 +16,11 @@ function fakeOpenAI(behaviour, modelIds = ['m-b', 'models/m-a']) {
 class FakeAnthropic {
   constructor({ apiKey }) { this.apiKey = apiKey; }
   get messages() {
-    return { create: async () => { if (this.apiKey === 'bad') throw Object.assign(new Error('invalid x-api-key'), { status: 401 }); return {}; } };
+    return { create: async () => { if (this.apiKey === 'bad') throw Object.assign(new Error('invalid x-api-key'), { status: 401 }); return { type: 'message', content: [] }; } };
   }
 }
+
+const COMPLETION = { choices: [{ index: 0, message: { role: 'assistant', content: 'p' } }] };
 
 const okFetch = async () => ({ ok: true, status: 200, json: async () => ({}) });
 
@@ -48,7 +50,7 @@ describe('runKeyHealth', () => {
     const env = { GROQ_API_KEY: 'gsk_good_key_aaaaaaaa', GROQ_API_KEY_2: 'gsk_bad_key_bbbbbbbb' };
     const OpenAI = fakeOpenAI(apiKey => {
       if (apiKey.includes('bad')) throw Object.assign(new Error('Invalid API Key'), { status: 401 });
-      return {};
+      return COMPLETION;
     });
     const report = await runKeyHealth({ env, deps: { OpenAI, Anthropic: FakeAnthropic, fetch: okFetch } });
     const groq = report.results.filter(r => r.provider === 'groq');
@@ -66,7 +68,7 @@ describe('runKeyHealth', () => {
   it('signale un modèle retiré sans le confondre avec une clé refusée', async () => {
     const OpenAI = fakeOpenAI((apiKey, baseURL, model) => {
       if (model === 'openai/gpt-oss-20b') throw Object.assign(new Error('model does not exist'), { status: 404 });
-      return {};
+      return COMPLETION;
     });
     const report = await runKeyHealth({ env: { GROQ_API_KEY: 'k' }, deps: { OpenAI, Anthropic: FakeAnthropic, fetch: okFetch } });
     const byModel = Object.fromEntries(report.results.filter(r => r.provider === 'groq').map(r => [r.model, r.status]));
@@ -75,7 +77,7 @@ describe('runKeyHealth', () => {
 
   it('ajoute le modèle choisi en admin et le signale', async () => {
     const models = [];
-    const OpenAI = fakeOpenAI((apiKey, baseURL, model) => { models.push(model); return {}; });
+    const OpenAI = fakeOpenAI((apiKey, baseURL, model) => { models.push(model); return COMPLETION; });
     const adminConfig = { provider: 'mistral', model: 'mistral-large-latest' };
     const report = await runKeyHealth({ env: { MISTRAL_API_KEY: 'k' }, deps: { OpenAI, Anthropic: FakeAnthropic, fetch: okFetch }, adminConfig });
     expect(models.sort()).toEqual(['mistral-large-latest', 'mistral-small-latest']);
@@ -85,14 +87,14 @@ describe('runKeyHealth', () => {
 
   it('marque le modèle déjà testé quand c\'est aussi le choix admin', async () => {
     const adminConfig = { provider: 'gemini', model: 'gemini-2.5-flash' };
-    const report = await runKeyHealth({ env: { GEMINI_API_KEY: 'k' }, deps: { OpenAI: fakeOpenAI(() => ({})), Anthropic: FakeAnthropic, fetch: okFetch }, adminConfig });
+    const report = await runKeyHealth({ env: { GEMINI_API_KEY: 'k' }, deps: { OpenAI: fakeOpenAI(() => COMPLETION), Anthropic: FakeAnthropic, fetch: okFetch }, adminConfig });
     const gemini = report.results.filter(r => r.provider === 'gemini');
     expect(gemini.map(r => r.model)).toEqual(['gemini-2.5-flash', 'gemini-3.8-flash', 'gemini-3.5-flash-lite', 'gemini-helium']);
     expect(gemini[0].usedFor).toMatch(/choix admin/);
   });
 
   it('signale les fournisseurs non configurés sans les compter comme pannes', async () => {
-    const report = await runKeyHealth({ env: {}, deps: { OpenAI: fakeOpenAI(() => ({})), Anthropic: FakeAnthropic, fetch: okFetch } });
+    const report = await runKeyHealth({ env: {}, deps: { OpenAI: fakeOpenAI(() => COMPLETION), Anthropic: FakeAnthropic, fetch: okFetch } });
     expect(report.allOk).toBe(true);
     expect(report.results.every(r => r.status === 'not_configured')).toBe(true);
   });
@@ -107,14 +109,14 @@ describe('runKeyHealth', () => {
 
   it('accepte une clé Resend limitée à l\'envoi', async () => {
     const fetch = async () => ({ ok: false, status: 401, json: async () => ({ name: 'restricted_api_key' }) });
-    const report = await runKeyHealth({ env: { RESEND_API_KEY: 're_xxx' }, deps: { OpenAI: fakeOpenAI(() => ({})), Anthropic: FakeAnthropic, fetch } });
+    const report = await runKeyHealth({ env: { RESEND_API_KEY: 're_xxx' }, deps: { OpenAI: fakeOpenAI(() => COMPLETION), Anthropic: FakeAnthropic, fetch } });
     expect(report.results.find(r => r.provider === 'resend').status).toBe('ok');
   });
 
   it('PayTech et Google : présence seulement, aucun appel', async () => {
     const fetch = jest.fn(okFetch);
     const env = { PAYTECH_API_KEY: 'k', PAYTECH_API_SECRET: 's', GOOGLE_CLIENT_ID: 'id' };
-    const report = await runKeyHealth({ env, deps: { OpenAI: fakeOpenAI(() => ({})), Anthropic: FakeAnthropic, fetch } });
+    const report = await runKeyHealth({ env, deps: { OpenAI: fakeOpenAI(() => COMPLETION), Anthropic: FakeAnthropic, fetch } });
     expect(report.results.find(r => r.provider === 'paytech').status).toBe('configured');
     const google = report.results.find(r => r.provider === 'google_oauth');
     expect(google.status).toBe('not_configured');
@@ -125,7 +127,7 @@ describe('runKeyHealth', () => {
   it('liste les modèles disponibles par fournisseur, sans la clé', async () => {
     const fetch = jest.fn(async () => ({ ok: true, status: 200, json: async () => [{ id: 'openai/gpt-4o-mini' }] }));
     const env = { GROQ_API_KEY: 'gsk_secret_zzzzzzzzzz', GITHUB_TOKEN: 'ghp_secret_zzzzzzzzzz' };
-    const report = await runKeyHealth({ env, deps: { OpenAI: fakeOpenAI(() => ({})), Anthropic: FakeAnthropic, fetch } });
+    const report = await runKeyHealth({ env, deps: { OpenAI: fakeOpenAI(() => COMPLETION), Anthropic: FakeAnthropic, fetch } });
     expect(report.availableModels.groq).toEqual({ envKey: 'GROQ_API_KEY', count: 2, models: ['m-a', 'm-b'] });
     expect(report.availableModels.github.models).toEqual(['openai/gpt-4o-mini']);
     expect(report.availableModels.gemini).toBeUndefined(); // pas de clé → pas de liste
@@ -134,7 +136,28 @@ describe('runKeyHealth', () => {
 
   it('signale une liste impossible à lire sans faire échouer le diagnostic', async () => {
     const fetch = async () => ({ ok: false, status: 401, json: async () => ({}) });
-    const report = await runKeyHealth({ env: { GITHUB_TOKEN: 't' }, deps: { OpenAI: fakeOpenAI(() => ({})), Anthropic: FakeAnthropic, fetch } });
+    const report = await runKeyHealth({ env: { GITHUB_TOKEN: 't' }, deps: { OpenAI: fakeOpenAI(() => COMPLETION), Anthropic: FakeAnthropic, fetch } });
     expect(report.availableModels.github.status).toBe('invalid');
+  });
+
+  it('ne prend pas un « OK » en texte brut pour une réponse de modèle', async () => {
+    const OpenAI = fakeOpenAI(() => 'OK\r\n');
+    const report = await runKeyHealth({ env: { GITHUB_TOKEN: 't' }, deps: { OpenAI, Anthropic: FakeAnthropic, fetch: okFetch } });
+    const gh = report.results.find(r => r.provider === 'github');
+    expect(gh.status).toBe('bad_response');
+    expect(gh.message).toMatch(/texte au lieu de JSON/);
+    expect(report.allOk).toBe(false);
+  });
+
+  it('accepte une réponse au texte vide (modèle qui raisonne d\'abord)', async () => {
+    const OpenAI = fakeOpenAI(() => ({ choices: [{ index: 0, message: { role: 'assistant', content: null }, finish_reason: 'length' }] }));
+    const report = await runKeyHealth({ env: { GROQ_API_KEY: 'k' }, deps: { OpenAI, Anthropic: FakeAnthropic, fetch: okFetch } });
+    expect(report.results.filter(r => r.provider === 'groq').every(r => r.status === 'ok')).toBe(true);
+  });
+
+  it('rejette une réponse Anthropic sans forme de message', async () => {
+    class OddAnthropic { get messages() { return { create: async () => ({ ok: true }) }; } }
+    const report = await runKeyHealth({ env: { ANTHROPIC_API_KEY: 'k' }, deps: { OpenAI: fakeOpenAI(() => COMPLETION), Anthropic: OddAnthropic, fetch: okFetch } });
+    expect(report.results.find(r => r.provider === 'anthropic').status).toBe('bad_response');
   });
 });
