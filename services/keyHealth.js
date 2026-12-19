@@ -15,20 +15,43 @@ const Anthropic  = require('@anthropic-ai/sdk');
 const TIMEOUT_MS = 20_000;
 const PING = [{ role: 'user', content: 'ping' }];
 
+// Modèles réellement appelés par l'app (garder en phase avec services/ai.js
+// et services/aiConfig.js). La 1re entrée sert à tester chaque clé ; les
+// suivantes ne sont testées qu'avec la première clé.
 const OPENAI_COMPAT = [
   { provider: 'groq',     label: 'Groq',          envKeys: ['GROQ_API_KEY', 'GROQ_API_KEY_1', 'GROQ_API_KEY_2', 'GROQ_API_KEY_3'],
-    baseURL: 'https://api.groq.com/openai/v1',                        model: 'llama-3.1-8b-instant' },
+    baseURL: 'https://api.groq.com/openai/v1',
+    models: [
+      { id: 'llama-3.3-70b-versatile', usedFor: 'actions standard et secours' },
+      { id: 'llama-3.1-8b-instant',    usedFor: 'génération rapide (aiCompleteFast : sujets, fiche d\'examen)' },
+    ] },
   { provider: 'gemini',   label: 'Gemini',        envKeys: ['GEMINI_API_KEY', 'GOOGLE_API_KEY'], firstOnly: true,
-    baseURL: 'https://generativelanguage.googleapis.com/v1beta/openai/', model: 'gemini-2.5-flash' },
+    baseURL: 'https://generativelanguage.googleapis.com/v1beta/openai/',
+    models: [
+      { id: 'gemini-2.5-flash', usedFor: '1er choix des actions, OCR, images de documents' },
+      { id: 'gemini-2.5-pro',   usedFor: 'très longs cours (> 80 000 caractères)' },
+    ] },
   { provider: 'mistral',  label: 'Mistral',       envKeys: ['MISTRAL_API_KEY'],
-    baseURL: 'https://api.mistral.ai/v1',                             model: 'mistral-small-latest' },
+    baseURL: 'https://api.mistral.ai/v1',
+    models: [{ id: 'mistral-small-latest', usedFor: 'config par défaut et dernier secours' }] },
   { provider: 'deepseek', label: 'DeepSeek',      envKeys: ['DEEPSEEK_API_KEY'],
-    baseURL: 'https://api.deepseek.com/v1',                           model: 'deepseek-chat' },
+    baseURL: 'https://api.deepseek.com/v1',
+    models: [{ id: 'deepseek-chat', usedFor: 'seulement si choisi en admin' }] },
   { provider: 'github',   label: 'GitHub Models', envKeys: ['GITHUB_TOKEN'],
-    baseURL: 'https://models.github.ai/inference',                    model: 'gpt-4o-mini' },
+    baseURL: 'https://models.github.ai/inference',
+    models: [{ id: 'gpt-4o-mini', usedFor: 'secours, cours en arabe' }] },
 ];
 
-const ANTHROPIC_MODEL = 'claude-haiku-4-5-20251001';
+const ANTHROPIC_MODELS = [{ id: 'claude-haiku-4-5-20251001', usedFor: 'images dans le chat (aucun secours)' }];
+
+// Ajoute le modèle choisi dans la page admin s'il n'est pas déjà testé.
+function withAdminModel(provider, models, adminConfig) {
+  if (!adminConfig || adminConfig.provider !== provider || !adminConfig.model) return models;
+  if (models.some(m => m.id === adminConfig.model)) {
+    return models.map(m => m.id === adminConfig.model ? { ...m, usedFor: `${m.usedFor} · choix admin` } : m);
+  }
+  return [...models, { id: adminConfig.model, usedFor: 'choix admin' }];
+}
 
 // Statut lisible à partir d'une erreur SDK / HTTP.
 function classifyError(err) {
@@ -64,21 +87,36 @@ function presentKeys(def, env) {
   return def.firstOnly ? keys.slice(0, 1) : keys;
 }
 
-async function checkOpenAICompat(def, env, deps) {
+// Une ligne par (clé, modèle) : chaque clé avec le 1er modèle, puis les
+// autres modèles avec la 1re clé seulement (inutile de payer N×M requêtes).
+function plan(keys, models) {
+  return [
+    ...keys.map(envKey => ({ envKey, model: models[0] })),
+    ...models.slice(1).map(model => ({ envKey: keys[0], model })),
+  ];
+}
+
+async function checkOpenAICompat(def, env, deps, adminConfig) {
   const keys = presentKeys(def, env);
-  if (!keys.length) return [{ provider: def.provider, label: def.label, envKey: def.envKeys[0], status: 'not_configured' }];
-  return Promise.all(keys.map(async envKey => {
+  const base = { provider: def.provider, label: def.label };
+  if (!keys.length) return [{ ...base, envKey: def.envKeys[0], status: 'not_configured' }];
+  const models = withAdminModel(def.provider, def.models, adminConfig);
+  return Promise.all(plan(keys, models).map(async ({ envKey, model }) => {
     const client = new deps.OpenAI({ apiKey: env[envKey], baseURL: def.baseURL, maxRetries: 0, timeout: TIMEOUT_MS });
-    const r = await timed(() => client.chat.completions.create({ model: def.model, max_tokens: 1, messages: PING }));
-    return { provider: def.provider, label: def.label, envKey, model: def.model, ...r };
+    const r = await timed(() => client.chat.completions.create({ model: model.id, max_tokens: 1, messages: PING }));
+    return { ...base, envKey, model: model.id, usedFor: model.usedFor, ...r };
   }));
 }
 
-async function checkAnthropic(env, deps) {
-  if (!env.ANTHROPIC_API_KEY) return { provider: 'anthropic', label: 'Anthropic', envKey: 'ANTHROPIC_API_KEY', status: 'not_configured' };
+async function checkAnthropic(env, deps, adminConfig) {
+  const base = { provider: 'anthropic', label: 'Anthropic', envKey: 'ANTHROPIC_API_KEY' };
+  const models = withAdminModel('anthropic', ANTHROPIC_MODELS, adminConfig);
+  if (!env.ANTHROPIC_API_KEY) return [{ ...base, status: 'not_configured', usedFor: models.map(m => m.usedFor).join(' ; ') }];
   const client = new deps.Anthropic({ apiKey: env.ANTHROPIC_API_KEY, maxRetries: 0, timeout: TIMEOUT_MS });
-  const r = await timed(() => client.messages.create({ model: ANTHROPIC_MODEL, max_tokens: 1, messages: PING }));
-  return { provider: 'anthropic', label: 'Anthropic', envKey: 'ANTHROPIC_API_KEY', model: ANTHROPIC_MODEL, ...r };
+  return Promise.all(models.map(async model => {
+    const r = await timed(() => client.messages.create({ model: model.id, max_tokens: 1, messages: PING }));
+    return { ...base, model: model.id, usedFor: model.usedFor, ...r };
+  }));
 }
 
 async function checkResend(env, deps) {
@@ -113,16 +151,16 @@ function presenceOnly(provider, label, envKeys, env, note) {
   };
 }
 
-async function runKeyHealth({ env = process.env, deps = {} } = {}) {
+async function runKeyHealth({ env = process.env, deps = {}, adminConfig = null } = {}) {
   const d = { OpenAI, Anthropic, fetch: globalThis.fetch, ...deps };
   const [compat, anthropic, resend] = await Promise.all([
-    Promise.all(OPENAI_COMPAT.map(def => checkOpenAICompat(def, env, d))).then(r => r.flat()),
-    checkAnthropic(env, d),
+    Promise.all(OPENAI_COMPAT.map(def => checkOpenAICompat(def, env, d, adminConfig))).then(r => r.flat()),
+    checkAnthropic(env, d, adminConfig),
     checkResend(env, d),
   ]);
   const results = [
     ...compat,
-    anthropic,
+    ...anthropic,
     resend,
     presenceOnly('paytech', 'PayTech', ['PAYTECH_API_KEY', 'PAYTECH_API_SECRET'], env,
       'Présence seulement : aucun appel, pour ne pas créer de paiement.'),
@@ -130,7 +168,12 @@ async function runKeyHealth({ env = process.env, deps = {} } = {}) {
       'Présence seulement : la connexion Google se teste en se connectant.'),
   ];
   const failing = results.filter(r => !['ok', 'configured', 'not_configured'].includes(r.status));
-  return { checkedAt: new Date().toISOString(), allOk: failing.length === 0, results };
+  return {
+    checkedAt: new Date().toISOString(),
+    allOk: failing.length === 0,
+    adminConfig: adminConfig ? { provider: adminConfig.provider, model: adminConfig.model } : null,
+    results,
+  };
 }
 
 module.exports = { runKeyHealth, classifyError, safeMessage };

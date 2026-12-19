@@ -331,17 +331,26 @@ router.get('/analytics', requireAdmin, async (req, res) => {
 });
 
 // ── GET /api/admin/key-health — teste réellement chaque clé API configurée ──
-// Coût : ~1 token par clé IA. Limité à un appel par minute pour éviter les
-// abus (même admin) et ne pas brûler les quotas gratuits.
-let lastKeyHealthAt = 0;
+// Coût : ~1 token par (clé, modèle). Au plus un vrai test par minute : pendant
+// cette minute, on renvoie le dernier résultat (cached: true) ; deux appels
+// simultanés partagent le même test.
+const KEY_HEALTH_TTL_MS = 60_000;
+let keyHealthCache = null;   // { at, report }
+let keyHealthRunning = null; // Promise<report>
 router.get('/key-health', requireAdmin, async (req, res) => {
-  const now = Date.now();
-  if (now - lastKeyHealthAt < 60_000) {
-    return res.status(429).json({ error: 'Diagnostic déjà lancé il y a moins d\'une minute.' });
+  if (keyHealthCache && Date.now() - keyHealthCache.at < KEY_HEALTH_TTL_MS) {
+    return res.json({ ...keyHealthCache.report, cached: true });
   }
-  lastKeyHealthAt = now;
   try {
-    const report = await runKeyHealth();
+    if (!keyHealthRunning) {
+      keyHealthRunning = (async () => {
+        const adminConfig = await getAiConfig().catch(() => null);
+        const report = await runKeyHealth({ adminConfig });
+        keyHealthCache = { at: Date.now(), report };
+        return report;
+      })().finally(() => { keyHealthRunning = null; });
+    }
+    const report = await keyHealthRunning;
     logger.info('ADMIN', { action: 'key_health', adminId: req.user.id, allOk: report.allOk });
     res.json(report);
   } catch (err) {
