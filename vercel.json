@@ -25,8 +25,8 @@
     }
   ],
   "rewrites": [
-    { "source": "/api/:path*", "destination": "https://api.jangalai.online/api/:path*" },
-    { "source": "/payment-success", "destination": "https://api.jangalai.online/payment-success" },
+    { "source": "/api/:path*", "destination": "https://jangalai-api-docker.onrender.com/api/:path*" },
+    { "source": "/payment-success", "destination": "https://jangalai-api-docker.onrender.com/payment-success" },
     { "source": "/(.*)",       "destination": "/index.html" }
   ]
 }
