@@ -7,12 +7,29 @@ import Logo from '../components/Logo';
 import LanguageSwitcher from '../components/LanguageSwitcher';
 import './Landing.css';
 
+// Même règle que PlansModal : verrouillé tant que VITE_PAYMENTS_LOCKED ne vaut pas 'false'.
+const PAYMENTS_LOCKED = import.meta.env.VITE_PAYMENTS_LOCKED !== 'false';
+
 function useFadeUp() {
   useEffect(() => {
     const obs = new IntersectionObserver(entries => {
       entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } });
     }, { threshold: 0.12 });
-    document.querySelectorAll('.fade-up').forEach(el => obs.observe(el));
+    const viewportH = window.innerHeight || document.documentElement.clientHeight;
+    document.querySelectorAll('.fade-up').forEach(el => {
+      // Ce qui est déjà à l'écran au montage s'affiche tout de suite, sans fondu :
+      // la page pré-rendue montre déjà ce contenu, et React la remplace au
+      // démarrage (createRoot) → sans ça, le haut de page disparaît puis
+      // réapparaît en fondu. Les sections plus bas gardent leur animation.
+      if (el.getBoundingClientRect().top < viewportH) {
+        el.style.transition = 'none';
+        el.classList.add('visible');
+        void el.offsetHeight; // applique l'état visible avant de rétablir la transition
+        el.style.transition = '';
+      } else {
+        obs.observe(el);
+      }
+    });
     return () => obs.disconnect();
   }, []);
 }
@@ -271,7 +288,7 @@ export default function Landing() {
           <FaqItem q={t('landing.faq.q7')} a={t('landing.faq.a7')} />
           <FaqItem q={t('landing.faq.q8')} a={t('landing.faq.a8')} />
           <FaqItem q={t('landing.faq.q9')} a={t('landing.faq.a9')} />
-          <FaqItem q={t('landing.faq.q10')} a={t('landing.faq.a10')} />
+          <FaqItem q={t('landing.faq.q10')} a={t(PAYMENTS_LOCKED ? 'landing.faq.a10Locked' : 'landing.faq.a10')} />
           <FaqItem q={t('landing.faq.q11')} a={t('landing.faq.a11')} />
         </div>
       </div>

@@ -1,11 +1,44 @@
+import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import Logo from '../components/Logo.jsx';
 import './Legal.css';
 
 const CONTACT_EMAIL = 'contact@jangalai.online';
 const LAST_UPDATE   = '11 juin 2026';
+const SITE_URL      = 'https://jangalai.online';
 
-function LegalLayout({ title, children }) {
+// Donne à la page son propre titre, sa description et son URL canonique
+// (sinon elle hérite de ceux de l'accueil, définis dans index.html, et Google
+// la traite comme un doublon). Le pré-rendu capture le <head> après ce hook.
+// Les valeurs d'origine sont restaurées en quittant la page (navigation SPA).
+function usePageMeta({ title, description, path }) {
+  useEffect(() => {
+    const url = SITE_URL + path;
+    const fullTitle = `${title} — Jangalai`;
+    const targets = [
+      [document.querySelector('meta[name="description"]'), 'content', description],
+      [document.querySelector('link[rel="canonical"]'), 'href', url],
+      [document.querySelector('meta[property="og:title"]'), 'content', fullTitle],
+      [document.querySelector('meta[property="og:description"]'), 'content', description],
+      [document.querySelector('meta[property="og:url"]'), 'content', url],
+      [document.querySelector('meta[name="twitter:title"]'), 'content', fullTitle],
+      [document.querySelector('meta[name="twitter:description"]'), 'content', description],
+    ].filter(([el]) => el);
+    const previous = targets.map(([el, attr]) => el.getAttribute(attr));
+    const previousTitle = document.title;
+
+    document.title = fullTitle;
+    targets.forEach(([el, attr, value]) => el.setAttribute(attr, value));
+
+    return () => {
+      document.title = previousTitle;
+      targets.forEach(([el, attr], i) => el.setAttribute(attr, previous[i]));
+    };
+  }, [title, description, path]);
+}
+
+function LegalLayout({ title, description, path, children }) {
+  usePageMeta({ title, description, path });
   return (
     <div className="legal-page">
       <header className="legal-header">
@@ -27,7 +60,11 @@ function LegalLayout({ title, children }) {
 
 export function CGU() {
   return (
-    <LegalLayout title="Conditions Générales d'Utilisation">
+    <LegalLayout
+      title="Conditions Générales d'Utilisation"
+      path="/cgu"
+      description="Conditions générales d'utilisation de Jangalai : compte, jetons et formules, paiement via PayTech, contenus générés par IA, responsabilités et droit applicable (Sénégal)."
+    >
       <section>
         <h2>1. Objet</h2>
         <p>
@@ -144,7 +181,11 @@ export function CGU() {
 
 export function Confidentialite() {
   return (
-    <LegalLayout title="Politique de confidentialité">
+    <LegalLayout
+      title="Politique de confidentialité"
+      path="/confidentialite"
+      description="Politique de confidentialité de Jangalai : données collectées, finalités, fournisseurs d'IA, durée de conservation et vos droits (loi sénégalaise 2008-12 et RGPD)."
+    >
       <section>
         <h2>1. Responsable du traitement</h2>
         <p>
