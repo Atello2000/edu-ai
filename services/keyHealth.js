@@ -28,7 +28,12 @@ const OPENAI_COMPAT = [
   { provider: 'gemini',   label: 'Gemini',        envKeys: ['GEMINI_API_KEY', 'GOOGLE_API_KEY'], firstOnly: true,
     baseURL: 'https://generativelanguage.googleapis.com/v1beta/openai/',
     models: [
-      { id: 'gemini-2.5-flash', usedFor: '1er choix des actions, très longs cours, OCR, images de documents' },
+      { id: 'gemini-2.5-flash', usedFor: '1er choix des actions, très longs cours, OCR, images de documents (retiré le 01/12/2026, redirigé par Google)' },
+      // Candidats de remplacement (stables et gratuits d'après la doc Google,
+      // 19/12/2026) : testés ici avant de basculer l'app dessus.
+      { id: 'gemini-3.8-flash',      usedFor: 'candidat : remplaçant principal (images, 1M tokens)' },
+      { id: 'gemini-3.5-flash-lite', usedFor: 'candidat : remplaçant léger (cible de la redirection Google)' },
+      { id: 'gemini-helium',         usedFor: 'candidat : alternative recommandée par Google' },
     ] },
   { provider: 'mistral',  label: 'Mistral',       envKeys: ['MISTRAL_API_KEY'],
     baseURL: 'https://api.mistral.ai/v1',

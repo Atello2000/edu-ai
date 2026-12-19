@@ -87,7 +87,7 @@ describe('runKeyHealth', () => {
     const adminConfig = { provider: 'gemini', model: 'gemini-2.5-flash' };
     const report = await runKeyHealth({ env: { GEMINI_API_KEY: 'k' }, deps: { OpenAI: fakeOpenAI(() => ({})), Anthropic: FakeAnthropic, fetch: okFetch }, adminConfig });
     const gemini = report.results.filter(r => r.provider === 'gemini');
-    expect(gemini.map(r => r.model)).toEqual(['gemini-2.5-flash']);
+    expect(gemini.map(r => r.model)).toEqual(['gemini-2.5-flash', 'gemini-3.8-flash', 'gemini-3.5-flash-lite', 'gemini-helium']);
     expect(gemini[0].usedFor).toMatch(/choix admin/);
   });
 
