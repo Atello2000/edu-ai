@@ -41,14 +41,21 @@ const express = require('express');
 // Dégradation gracieuse : si rien n'est disponible, on saute le prerender.
 async function resolveBrowser() {
   if (process.env.VERCEL) {
-    const chromium  = require('@sparticuz/chromium');
-    const puppeteer = require('puppeteer-core');
+    // @sparticuz/chromium est un module ES pur depuis la v13x : via require(),
+    // ses fonctions se retrouvent sous `.default` (sinon "executablePath is not
+    // a function"). import() dynamique + repli couvre les deux formats.
+    const chromiumMod = await import('@sparticuz/chromium');
+    const chromium    = chromiumMod.default ?? chromiumMod;
+    const puppeteer   = require('puppeteer-core');
     return {
       puppeteer,
+      // Réglages recommandés par @sparticuz/chromium (README v14x) : le binaire
+      // fourni est chrome-headless-shell, d'où headless "shell" ; `chromium.headless`
+      // n'existe plus dans ces versions.
       launchOptions: {
-        args: chromium.args,
+        args: await puppeteer.defaultArgs({ args: chromium.args, headless: 'shell' }),
         executablePath: await chromium.executablePath(),
-        headless: chromium.headless,
+        headless: 'shell',
       },
     };
   }
