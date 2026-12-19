@@ -3,12 +3,13 @@ const { runKeyHealth, classifyError, safeMessage } = require('../services/keyHea
 // Faux SDK OpenAI : le comportement dépend de la clé reçue.
 function fakeOpenAI(behaviour, modelIds = ['m-b', 'models/m-a']) {
   return class {
-    constructor({ apiKey, baseURL }) { this.apiKey = apiKey; this.baseURL = baseURL; }
+    constructor({ apiKey, baseURL, timeout }) { this.apiKey = apiKey; this.baseURL = baseURL; this.timeout = timeout; }
     get models() {
+      if (modelIds instanceof Error) return { list: () => (async function* () { throw modelIds; })() };
       return { list: () => (async function* () { for (const id of modelIds) yield { id }; })() };
     }
     get chat() {
-      return { completions: { create: async (params) => behaviour(this.apiKey, this.baseURL, params.model) } };
+      return { completions: { create: async (params) => behaviour(this.apiKey, this.baseURL, params.model, params, this.timeout) } };
     }
   };
 }
@@ -125,28 +126,45 @@ describe('runKeyHealth', () => {
   });
 
   it('liste les modèles disponibles par fournisseur, sans la clé', async () => {
-    const fetch = jest.fn(async () => ({ ok: true, status: 200, json: async () => [{ id: 'openai/gpt-4o-mini' }] }));
-    const env = { GROQ_API_KEY: 'gsk_secret_zzzzzzzzzz', GITHUB_TOKEN: 'ghp_secret_zzzzzzzzzz' };
-    const report = await runKeyHealth({ env, deps: { OpenAI: fakeOpenAI(() => COMPLETION), Anthropic: FakeAnthropic, fetch } });
+    const env = { GROQ_API_KEY: 'gsk_secret_zzzzzzzzzz' };
+    const report = await runKeyHealth({ env, deps: { OpenAI: fakeOpenAI(() => COMPLETION), Anthropic: FakeAnthropic, fetch: okFetch } });
     expect(report.availableModels.groq).toEqual({ envKey: 'GROQ_API_KEY', count: 2, models: ['m-a', 'm-b'] });
-    expect(report.availableModels.github.models).toEqual(['openai/gpt-4o-mini']);
     expect(report.availableModels.gemini).toBeUndefined(); // pas de clé → pas de liste
     expect(JSON.stringify(report)).not.toMatch(/secret_zzz/);
   });
 
   it('signale une liste impossible à lire sans faire échouer le diagnostic', async () => {
-    const fetch = async () => ({ ok: false, status: 401, json: async () => ({}) });
-    const report = await runKeyHealth({ env: { GITHUB_TOKEN: 't' }, deps: { OpenAI: fakeOpenAI(() => COMPLETION), Anthropic: FakeAnthropic, fetch } });
-    expect(report.availableModels.github.status).toBe('invalid');
+    const OpenAI = fakeOpenAI(() => COMPLETION, Object.assign(new Error('Unauthorized'), { status: 401 }));
+    const report = await runKeyHealth({ env: { MISTRAL_API_KEY: 't' }, deps: { OpenAI, Anthropic: FakeAnthropic, fetch: okFetch } });
+    expect(report.availableModels.mistral.status).toBe('invalid');
+    expect(report.results.find(r => r.provider === 'mistral').status).toBe('ok');
   });
 
   it('ne prend pas un « OK » en texte brut pour une réponse de modèle', async () => {
     const OpenAI = fakeOpenAI(() => 'OK\r\n');
-    const report = await runKeyHealth({ env: { GITHUB_TOKEN: 't' }, deps: { OpenAI, Anthropic: FakeAnthropic, fetch: okFetch } });
-    const gh = report.results.find(r => r.provider === 'github');
+    const report = await runKeyHealth({ env: { MISTRAL_API_KEY: 't' }, deps: { OpenAI, Anthropic: FakeAnthropic, fetch: okFetch } });
+    const gh = report.results.find(r => r.provider === 'mistral');
     expect(gh.status).toBe('bad_response');
     expect(gh.message).toMatch(/texte au lieu de JSON/);
     expect(report.allOk).toBe(false);
+  });
+
+  it('ne teste plus GitHub Models (API fermée)', async () => {
+    const report = await runKeyHealth({ env: { GITHUB_TOKEN: 't' }, deps: { OpenAI: fakeOpenAI(() => COMPLETION), Anthropic: FakeAnthropic, fetch: okFetch } });
+    expect(report.results.some(r => r.provider === 'github')).toBe(false);
+    expect(report.availableModels.github).toBeUndefined();
+  });
+
+  it('candidats Gemini lents : réflexion minimale et délai de 45 s', async () => {
+    const calls = {};
+    const OpenAI = fakeOpenAI((key, url, model, params, timeout) => { calls[model] = { params, timeout }; return COMPLETION; });
+    await runKeyHealth({ env: { GEMINI_API_KEY: 'k' }, deps: { OpenAI, Anthropic: FakeAnthropic, fetch: okFetch } });
+    for (const m of ['gemini-3.8-flash', 'gemini-helium']) {
+      expect(calls[m].params.reasoning_effort).toBe('low');
+      expect(calls[m].timeout).toBe(45_000);
+    }
+    expect(calls['gemini-2.5-flash'].params.reasoning_effort).toBeUndefined();
+    expect(calls['gemini-2.5-flash'].timeout).toBe(20_000);
   });
 
   it('accepte une réponse au texte vide (modèle qui raisonne d\'abord)', async () => {

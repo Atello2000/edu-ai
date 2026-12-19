@@ -54,11 +54,11 @@ describe('getAiConfigForAction - cheap actions', () => {
     expect(cfg.model).toBe('openai/gpt-oss-120b');
   });
 
-  it('routes to GitHub when GITHUB_TOKEN is present and Gemini/Groq are absent', async () => {
+  it('never routes to GitHub Models (API closed), even with GITHUB_TOKEN', async () => {
     process.env.GITHUB_TOKEN = 'x';
+    process.env.MISTRAL_API_KEY = 'x';
     const cfg = await getAiConfigForAction('quiz');
-    expect(cfg.provider).toBe('github');
-    expect(cfg.model).toBe('gpt-4o-mini');
+    expect(cfg.provider).toBe('mistral');
   });
 
   it('falls back to Mistral when only MISTRAL_API_KEY is present', async () => {
@@ -106,6 +106,12 @@ describe('withCurrentModel (modèles retirés)', () => {
     expect(withCurrentModel({ provider: 'groq', model: 'llama-3.3-70b-versatile' }))
       .toEqual({ provider: 'groq', model: 'openai/gpt-oss-120b' });
     expect(withCurrentModel({ provider: 'gemini', model: 'gemini-2.5-pro' }).model).toBe('gemini-2.5-flash');
+  });
+
+  it('convertit un choix GitHub Models enregistré vers Gemini', () => {
+    expect(withCurrentModel({ provider: 'github', model: 'gpt-4o-mini' }))
+      .toEqual({ provider: 'gemini', model: 'gemini-2.5-flash' });
+    expect(PROVIDERS.github).toBeUndefined();
   });
 
   it('laisse intact un modèle encore en service', () => {

@@ -31,9 +31,13 @@ const OPENAI_COMPAT = [
       { id: 'gemini-2.5-flash', usedFor: '1er choix des actions, très longs cours, OCR, images de documents (retiré le 01/12/2026, redirigé par Google)' },
       // Candidats de remplacement (stables et gratuits d'après la doc Google,
       // 19/12/2026) : testés ici avant de basculer l'app dessus.
-      { id: 'gemini-3.8-flash',      usedFor: 'candidat : remplaçant principal (images, 1M tokens)' },
+      // 3.8 Flash et Helium dépassaient 20 s le 19/12/2026 : modèles qui
+      // réfléchissent → réflexion au minimum et délai plus long.
+      { id: 'gemini-3.8-flash',      usedFor: 'candidat : remplaçant principal (images, 1M tokens)',
+        extra: { reasoning_effort: 'low' }, timeoutMs: 45_000 },
       { id: 'gemini-3.5-flash-lite', usedFor: 'candidat : remplaçant léger (cible de la redirection Google)' },
-      { id: 'gemini-helium',         usedFor: 'candidat : alternative recommandée par Google' },
+      { id: 'gemini-helium',         usedFor: 'candidat : alternative recommandée par Google',
+        extra: { reasoning_effort: 'low' }, timeoutMs: 45_000 },
     ] },
   { provider: 'mistral',  label: 'Mistral',       envKeys: ['MISTRAL_API_KEY'],
     baseURL: 'https://api.mistral.ai/v1',
@@ -41,9 +45,6 @@ const OPENAI_COMPAT = [
   { provider: 'deepseek', label: 'DeepSeek',      envKeys: ['DEEPSEEK_API_KEY'],
     baseURL: 'https://api.deepseek.com/v1',
     models: [{ id: 'deepseek-flash', usedFor: 'seulement si choisi en admin' }] },
-  { provider: 'github',   label: 'GitHub Models', envKeys: ['GITHUB_TOKEN'],
-    baseURL: 'https://models.github.ai/inference',
-    models: [{ id: 'gpt-4o-mini', usedFor: 'secours, cours en arabe' }] },
 ];
 
 const ANTHROPIC_MODELS = [{ id: 'claude-haiku-4-5-20251001', usedFor: 'images dans le chat (aucun secours)' }];
@@ -129,8 +130,9 @@ async function checkOpenAICompat(def, env, deps, adminConfig) {
   if (!keys.length) return [{ ...base, envKey: def.envKeys[0], status: 'not_configured' }];
   const models = withAdminModel(def.provider, def.models, adminConfig);
   return Promise.all(plan(keys, models).map(async ({ envKey, model }) => {
-    const client = new deps.OpenAI({ apiKey: env[envKey], baseURL: def.baseURL, maxRetries: 0, timeout: TIMEOUT_MS });
-    const r = await timed(() => client.chat.completions.create({ model: model.id, max_tokens: 1, messages: PING }), isChatCompletion);
+    const client = new deps.OpenAI({ apiKey: env[envKey], baseURL: def.baseURL, maxRetries: 0, timeout: model.timeoutMs || TIMEOUT_MS });
+    const body = { model: model.id, max_tokens: 1, messages: PING, ...(model.extra || {}) };
+    const r = await timed(() => client.chat.completions.create(body), isChatCompletion);
     return { ...base, envKey, model: model.id, usedFor: model.usedFor, ...r };
   }));
 }
@@ -147,7 +149,6 @@ async function checkAnthropic(env, deps, adminConfig) {
 }
 
 // Liste gratuite des modèles qu'une clé peut appeler (aucun token consommé).
-// GitHub Models n'expose pas /models sur l'endpoint d'inférence : catalogue dédié.
 const MAX_MODELS = 200;
 
 async function listModels(def, env, deps) {
@@ -156,22 +157,10 @@ async function listModels(def, env, deps) {
   const envKey = keys[0];
   try {
     let ids = [];
-    if (def.provider === 'github') {
-      const res = await deps.fetch('https://models.github.ai/catalog/models', {
-        headers: { Authorization: `Bearer ${env[envKey]}`, Accept: 'application/json' },
-        signal: AbortSignal.timeout(TIMEOUT_MS),
-      });
-      if (!res.ok) throw Object.assign(new Error(`HTTP ${res.status}`), { status: res.status });
-      const body = await res.json().catch(() => {
-        throw new Error('Catalogue GitHub illisible (réponse non JSON)');
-      });
-      ids = (Array.isArray(body) ? body : body?.data || []).map(m => m.id || m.name).filter(Boolean);
-    } else {
-      const client = new deps.OpenAI({ apiKey: env[envKey], baseURL: def.baseURL, maxRetries: 0, timeout: TIMEOUT_MS });
-      for await (const m of client.models.list()) {
-        if (m?.id) ids.push(m.id);
-        if (ids.length >= MAX_MODELS) break;
-      }
+    const client = new deps.OpenAI({ apiKey: env[envKey], baseURL: def.baseURL, maxRetries: 0, timeout: TIMEOUT_MS });
+    for await (const m of client.models.list()) {
+      if (m?.id) ids.push(m.id);
+      if (ids.length >= MAX_MODELS) break;
     }
     ids = [...new Set(ids.map(id => String(id).replace(/^models\//, '')))].sort();
     return { envKey, count: ids.length, models: ids };

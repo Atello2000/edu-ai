@@ -225,7 +225,7 @@ export function Confidentialite() {
           <li>Mistral AI,</li>
           <li>Groq,</li>
           <li>Anthropic (Claude) — pour l'analyse d'images,</li>
-          <li>DeepSeek et GitHub Models, le cas échéant.</li>
+          <li>DeepSeek, le cas échéant.</li>
         </ul>
         <p>
           Ces transmissions sont limitées au contenu nécessaire à la génération demandée et sont

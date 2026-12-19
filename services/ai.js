@@ -200,7 +200,7 @@ function providerConfigured(name) {
   if (name === 'gemini')   return !!gemini;
   if (name === 'mistral')  return !!mistral;
   if (name === 'deepseek') return !!deepseek;
-  if (name === 'github')   return !!github;
+  // GitHub Models : API fermée le 30/07/2026 → jamais utilisé en secours.
   return false;
 }
 
@@ -237,17 +237,15 @@ async function* anthropicStream({ model, messages, maxTokens, system }) {
 // Erreur de quota sur le provider primaire → ordre de cascade dédié.
 // Toute autre erreur → ordre par défaut, en sautant le provider qui a échoué.
 
-const QUOTA_STATUSES = { groq: [429, 413], gemini: [429, 503], github: [429, 403] };
+const QUOTA_STATUSES = { groq: [429, 413], gemini: [429, 503] };
 const CASCADES = {
-  github:  ['gemini', 'groq', 'mistral'],
-  gemini:  ['groq', 'github', 'mistral'],
-  groq:    ['gemini', 'github', 'mistral'],
-  default: ['groq', 'github', 'mistral'],
+  gemini:  ['groq', 'mistral'],
+  groq:    ['gemini', 'mistral'],
+  default: ['groq', 'gemini', 'mistral'],
 };
 const FALLBACK_MODELS = {
   groq:    'openai/gpt-oss-120b',
   gemini:  'gemini-2.5-flash',
-  github:  'gpt-4o-mini',
   mistral: 'mistral-small-latest',
 };
 const ALL_DOWN_MSG = 'Tous les providers IA sont indisponibles. Réessayez dans quelques minutes.';

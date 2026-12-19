@@ -52,15 +52,6 @@ const PROVIDERS = {
       { id: 'gemini-flash-latest',     label: 'Gemini Flash — dernière version' },
     ],
   },
-  github: {
-    label: 'GitHub Models',
-    envKey: 'GITHUB_TOKEN',
-    models: [
-      { id: 'gpt-4o-mini',             label: 'GPT-4o Mini — rapide & structuré' },
-      { id: 'gpt-4o',                  label: 'GPT-4o — très performant' },
-      { id: 'phi-4',                   label: 'Phi-4 — équilibré & rapide' },
-    ],
-  },
 };
 
 // Modèles retirés par les fournisseurs (vérifié le 19/12/2026 avec
@@ -74,7 +65,14 @@ const RETIRED_MODELS = {
   'deepseek-v4-flash':       'deepseek-flash',
 };
 
+// Fournisseurs fermés : GitHub Models (API retirée le 30/07/2026, confirmé
+// par /api/admin/key-health le 19/12/2026) → Gemini.
+const RETIRED_PROVIDERS = {
+  github: { provider: 'gemini', model: 'gemini-2.5-flash' },
+};
+
 function withCurrentModel(cfg) {
+  if (cfg && RETIRED_PROVIDERS[cfg.provider]) return { ...cfg, ...RETIRED_PROVIDERS[cfg.provider] };
   const replacement = cfg && RETIRED_MODELS[cfg.model];
   return replacement ? { ...cfg, model: replacement } : cfg;
 }
@@ -135,14 +133,12 @@ async function getJsonAiConfig() {
 // Règle : Claude/DeepSeek ne sont jamais utilisés automatiquement pour les
 // actions standard. Le x50 de surcoût par rapport à Mistral est trop risqué.
 
-// Gemini en premier (tier gratuit généreux : 1M TPM) → Groq → GitHub (gpt-4o-mini) → Mistral en fallback
+// Gemini en premier (tier gratuit généreux : 1M TPM) → Groq → Mistral en fallback
 const CHEAP_PRIORITY = [
   { available: hasUsableGeminiApiKey,
     provider: 'gemini',  model: 'gemini-2.5-flash' },
   { keys: ['GROQ_API_KEY', 'GROQ_API_KEY_1', 'GROQ_API_KEY_2', 'GROQ_API_KEY_3'],
     provider: 'groq',    model: 'openai/gpt-oss-120b' },
-  { keys: ['GITHUB_TOKEN'],
-    provider: 'github',  model: 'gpt-4o-mini' },
   { keys: ['MISTRAL_API_KEY'],
     provider: 'mistral', model: 'mistral-small-latest' },
 ];
@@ -159,17 +155,15 @@ const CHEAP_ACTIONS = new Set([
 const STRUCTURED_ACTIONS = new Set(['summarize', 'exam-sheet', 'compare']);
 
 // Providers fiables sur l'arabe (script RTL, morphologie complexe) :
-// GPT-4o mini et Gemini surclassent Llama 3.3 sur les langues sémitiques.
+// Gemini d'abord, puis GPT-OSS 120B (Groq), puis Mistral.
+// (GitHub Models / GPT-4o mini retiré : API fermée le 30/07/2026.)
 const ARABIC_PRIORITY = [
-  { keys: ['GITHUB_TOKEN'],
-    provider: 'github', model: 'gpt-4o-mini' },
   { available: hasUsableGeminiApiKey,
     provider: 'gemini', model: 'gemini-2.5-flash' },
-  { keys: ['MISTRAL_API_KEY'],
-    provider: 'mistral', model: 'mistral-small-latest' },
-  // Groq en dernier recours seulement
   { keys: ['GROQ_API_KEY', 'GROQ_API_KEY_1', 'GROQ_API_KEY_2', 'GROQ_API_KEY_3'],
     provider: 'groq', model: 'openai/gpt-oss-120b' },
+  { keys: ['MISTRAL_API_KEY'],
+    provider: 'mistral', model: 'mistral-small-latest' },
 ];
 
 /**
