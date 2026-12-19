@@ -4,6 +4,7 @@ const { prepare } = require('../db');
 const { PROVIDERS, getAiConfig, setAiConfig, setUserAiConfig, getUserAiConfig } = require('../services/aiConfig');
 const { addJetons, getBalance, JETON_COSTS, MONTHLY_JETONS } = require('../services/jetons');
 const { hasGeminiApiKey } = require('../services/geminiKey');
+const { runKeyHealth } = require('../services/keyHealth');
 const logger = require('../services/logger');
 
 const TOKEN_PROVIDER_LABELS = {
@@ -327,6 +328,26 @@ router.get('/analytics', requireAdmin, async (req, res) => {
     revenue,
     growth,
   });
+});
+
+// ── GET /api/admin/key-health — teste réellement chaque clé API configurée ──
+// Coût : ~1 token par clé IA. Limité à un appel par minute pour éviter les
+// abus (même admin) et ne pas brûler les quotas gratuits.
+let lastKeyHealthAt = 0;
+router.get('/key-health', requireAdmin, async (req, res) => {
+  const now = Date.now();
+  if (now - lastKeyHealthAt < 60_000) {
+    return res.status(429).json({ error: 'Diagnostic déjà lancé il y a moins d\'une minute.' });
+  }
+  lastKeyHealthAt = now;
+  try {
+    const report = await runKeyHealth();
+    logger.info('ADMIN', { action: 'key_health', adminId: req.user.id, allOk: report.allOk });
+    res.json(report);
+  } catch (err) {
+    logger.error('key-health failed', { message: err.message });
+    res.status(500).json({ error: 'Diagnostic impossible.' });
+  }
 });
 
 module.exports = router;

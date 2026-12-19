@@ -1,0 +1,90 @@
+const { runKeyHealth, classifyError, safeMessage } = require('../services/keyHealth');
+
+// Faux SDK OpenAI : le comportement dépend de la clé reçue.
+function fakeOpenAI(behaviour) {
+  return class {
+    constructor({ apiKey, baseURL }) { this.apiKey = apiKey; this.baseURL = baseURL; }
+    get chat() {
+      return { completions: { create: async () => behaviour(this.apiKey, this.baseURL) } };
+    }
+  };
+}
+
+class FakeAnthropic {
+  constructor({ apiKey }) { this.apiKey = apiKey; }
+  get messages() {
+    return { create: async () => { if (this.apiKey === 'bad') throw Object.assign(new Error('invalid x-api-key'), { status: 401 }); return {}; } };
+  }
+}
+
+const okFetch = async () => ({ ok: true, status: 200, json: async () => ({}) });
+
+describe('classifyError', () => {
+  it.each([
+    [401, 'invalid'], [403, 'invalid'], [429, 'quota'], [402, 'no_credit'],
+    [404, 'model_error'], [503, 'provider_down'],
+  ])('HTTP %i → %s', (status, expected) => {
+    expect(classifyError({ status }).status).toBe(expected);
+  });
+
+  it('détecte un timeout', () => {
+    expect(classifyError(new Error('Request timed out.')).status).toBe('timeout');
+  });
+});
+
+describe('safeMessage', () => {
+  it('masque tout ce qui ressemble à une clé', () => {
+    const msg = safeMessage(new Error('Incorrect API key provided: gsk_ABCDEFGHIJKLMNOP1234'));
+    expect(msg).not.toMatch(/gsk_ABCDEF/);
+    expect(msg).toMatch(/\[masqué\]/);
+  });
+});
+
+describe('runKeyHealth', () => {
+  it('teste chaque clé Groq séparément et ne renvoie jamais la clé', async () => {
+    const env = { GROQ_API_KEY: 'gsk_good_key_aaaaaaaa', GROQ_API_KEY_2: 'gsk_bad_key_bbbbbbbb' };
+    const OpenAI = fakeOpenAI(apiKey => {
+      if (apiKey.includes('bad')) throw Object.assign(new Error('Invalid API Key'), { status: 401 });
+      return {};
+    });
+    const report = await runKeyHealth({ env, deps: { OpenAI, Anthropic: FakeAnthropic, fetch: okFetch } });
+    const groq = report.results.filter(r => r.provider === 'groq');
+    expect(groq.map(r => [r.envKey, r.status])).toEqual([
+      ['GROQ_API_KEY', 'ok'],
+      ['GROQ_API_KEY_2', 'invalid'],
+    ]);
+    expect(report.allOk).toBe(false);
+    expect(JSON.stringify(report)).not.toMatch(/gsk_good_key|gsk_bad_key/);
+  });
+
+  it('signale les fournisseurs non configurés sans les compter comme pannes', async () => {
+    const report = await runKeyHealth({ env: {}, deps: { OpenAI: fakeOpenAI(() => ({})), Anthropic: FakeAnthropic, fetch: okFetch } });
+    expect(report.allOk).toBe(true);
+    expect(report.results.every(r => r.status === 'not_configured')).toBe(true);
+  });
+
+  it('distingue quota dépassé et clé Anthropic refusée', async () => {
+    const env = { GEMINI_API_KEY: 'AIza-something-long', ANTHROPIC_API_KEY: 'bad' };
+    const OpenAI = fakeOpenAI(() => { throw Object.assign(new Error('Resource exhausted'), { status: 429 }); });
+    const report = await runKeyHealth({ env, deps: { OpenAI, Anthropic: FakeAnthropic, fetch: okFetch } });
+    expect(report.results.find(r => r.provider === 'gemini').status).toBe('quota');
+    expect(report.results.find(r => r.provider === 'anthropic').status).toBe('invalid');
+  });
+
+  it('accepte une clé Resend limitée à l\'envoi', async () => {
+    const fetch = async () => ({ ok: false, status: 401, json: async () => ({ name: 'restricted_api_key' }) });
+    const report = await runKeyHealth({ env: { RESEND_API_KEY: 're_xxx' }, deps: { OpenAI: fakeOpenAI(() => ({})), Anthropic: FakeAnthropic, fetch } });
+    expect(report.results.find(r => r.provider === 'resend').status).toBe('ok');
+  });
+
+  it('PayTech et Google : présence seulement, aucun appel', async () => {
+    const fetch = jest.fn(okFetch);
+    const env = { PAYTECH_API_KEY: 'k', PAYTECH_API_SECRET: 's', GOOGLE_CLIENT_ID: 'id' };
+    const report = await runKeyHealth({ env, deps: { OpenAI: fakeOpenAI(() => ({})), Anthropic: FakeAnthropic, fetch } });
+    expect(report.results.find(r => r.provider === 'paytech').status).toBe('configured');
+    const google = report.results.find(r => r.provider === 'google_oauth');
+    expect(google.status).toBe('not_configured');
+    expect(google.missing).toEqual(['GOOGLE_CLIENT_SECRET']);
+    expect(fetch).not.toHaveBeenCalled(); // pas de RESEND_API_KEY → aucun fetch
+  });
+});
