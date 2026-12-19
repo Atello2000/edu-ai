@@ -29,14 +29,14 @@ const OPENAI_COMPAT = [
     baseURL: 'https://generativelanguage.googleapis.com/v1beta/openai/',
     models: [
       { id: 'gemini-2.5-flash', usedFor: '1er choix des actions, très longs cours, OCR, images de documents (retiré le 01/12/2026, redirigé par Google)' },
-      // Candidats de remplacement (stables et gratuits d'après la doc Google,
-      // 19/12/2026) : testés ici avant de basculer l'app dessus.
-      // 3.8 Flash et Helium dépassaient 20 s le 19/12/2026 : modèles qui
-      // réfléchissent → réflexion au minimum et délai plus long.
-      { id: 'gemini-3.8-flash',      usedFor: 'candidat : remplaçant principal (images, 1M tokens)',
-        extra: { reasoning_effort: 'low' }, timeoutMs: 45_000 },
+      // Candidats de remplacement (stables et gratuits d'après la doc Google).
+      // 19/12/2026 : 3.5 Flash-Lite OK ; 3.8 Flash 503 (surcharge) ; Helium
+      // sans réponse en 45 s (retiré du test).
       { id: 'gemini-3.5-flash-lite', usedFor: 'candidat : remplaçant léger (cible de la redirection Google)' },
-      { id: 'gemini-helium',         usedFor: 'candidat : alternative recommandée par Google',
+      { id: 'gemini-3.5-flash',      usedFor: 'candidat : Flash complet' },
+      { id: 'gemini-3.6-flash',      usedFor: 'candidat : Flash complet' },
+      { id: 'gemini-flash-latest',   usedFor: 'candidat : alias « dernier Flash » de Google' },
+      { id: 'gemini-3.8-flash',      usedFor: 'candidat : 503 au dernier test, retesté',
         extra: { reasoning_effort: 'low' }, timeoutMs: 45_000 },
     ] },
   { provider: 'mistral',  label: 'Mistral',       envKeys: ['MISTRAL_API_KEY'],
@@ -53,7 +53,7 @@ const OPENAI_COMPAT = [
     modelsFor: env => [{ id: env.CLOUDFLARE_MODEL || '@cf/meta/llama-3.3-70b-instruct-fp8-fast', usedFor: '3e secours (après Gemini et Groq)' }] },
 ];
 
-const ANTHROPIC_MODELS = [{ id: 'claude-haiku-4-5-20251001', usedFor: 'images dans le chat (aucun secours)' }];
+const ANTHROPIC_MODELS = [{ id: 'claude-haiku-4-5-20251001', usedFor: 'seulement si choisi en admin (les images passent par Gemini)' }];
 
 // Ajoute le modèle choisi dans la page admin s'il n'est pas déjà testé.
 function withAdminModel(provider, models, adminConfig) {
@@ -191,6 +191,41 @@ async function listModels(def, env, deps) {
   }
 }
 
+// Lecture d'image comme services/text.js (API Gemini native, modèle
+// gemini-2.5-flash) : un carré rouge de 16 px, réponse attendue non vide.
+const TEST_PNG = 'iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAAGElEQVR4nGP4z8BAEiJN9aiGUQ0MQ0kDAJD5/wGaM2eTAAAAAElFTkSuQmCC';
+
+async function checkGeminiVision(env, deps) {
+  const base = { provider: 'gemini_vision', label: 'Gemini (lecture d\'images)', model: 'gemini-2.5-flash',
+    usedFor: 'images importées (chat, documents), schémas des PDF/PPTX' };
+  const envKey = ['GEMINI_API_KEY', 'GOOGLE_API_KEY'].find(k => env[k]);
+  if (!envKey) return { ...base, envKey: 'GEMINI_API_KEY', status: 'not_configured' };
+  const start = Date.now();
+  try {
+    const res = await deps.fetch('https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'x-goog-api-key': env[envKey] },
+      body: JSON.stringify({
+        contents: [{ parts: [
+          { text: 'Quelle est la couleur de cette image ? Un seul mot.' },
+          { inline_data: { mime_type: 'image/png', data: TEST_PNG } },
+        ] }],
+        generationConfig: { maxOutputTokens: 400 }, // même budget que services/text.js
+      }),
+      signal: AbortSignal.timeout(TIMEOUT_MS),
+    });
+    const ms = Date.now() - start;
+    const body = await res.json().catch(() => null);
+    if (!res.ok) return { ...base, envKey, ...classifyError({ status: res.status }), ms, message: safeMessage({ message: body?.error?.message || `HTTP ${res.status}` }) };
+    const cand = body?.candidates?.[0];
+    const text = (cand?.content?.parts || []).map(p => p.text || '').join('').trim();
+    if (!text) return { ...base, envKey, status: 'bad_response', ms, message: `réponse vide (finishReason : ${cand?.finishReason || 'inconnu'})` };
+    return { ...base, envKey, status: 'ok', ms, note: `Réponse : « ${text.slice(0, 40)} »` };
+  } catch (err) {
+    return { ...base, envKey, ...classifyError(err), ms: Date.now() - start, message: safeMessage(err) };
+  }
+}
+
 async function checkResend(env, deps) {
   const base = { provider: 'resend', label: 'Resend (e-mails)', envKey: 'RESEND_API_KEY' };
   if (!env.RESEND_API_KEY) return { ...base, status: 'not_configured' };
@@ -225,8 +260,9 @@ function presenceOnly(provider, label, envKeys, env, note) {
 
 async function runKeyHealth({ env = process.env, deps = {}, adminConfig = null } = {}) {
   const d = { OpenAI, Anthropic, fetch: globalThis.fetch, ...deps };
-  const [compat, anthropic, resend, lists] = await Promise.all([
+  const [compat, vision, anthropic, resend, lists] = await Promise.all([
     Promise.all(OPENAI_COMPAT.map(def => checkOpenAICompat(def, env, d, adminConfig))).then(r => r.flat()),
+    checkGeminiVision(env, d),
     checkAnthropic(env, d, adminConfig),
     checkResend(env, d),
     Promise.all(OPENAI_COMPAT.map(async def => [def.provider, await listModels(def, env, d)])),
@@ -234,6 +270,7 @@ async function runKeyHealth({ env = process.env, deps = {}, adminConfig = null }
   const availableModels = Object.fromEntries(lists.filter(([, v]) => v));
   const results = [
     ...compat,
+    vision,
     ...anthropic,
     resend,
     presenceOnly('paytech', 'PayTech', ['PAYTECH_API_KEY', 'PAYTECH_API_SECRET'], env,

@@ -90,7 +90,7 @@ describe('runKeyHealth', () => {
     const adminConfig = { provider: 'gemini', model: 'gemini-2.5-flash' };
     const report = await runKeyHealth({ env: { GEMINI_API_KEY: 'k' }, deps: { OpenAI: fakeOpenAI(() => COMPLETION), Anthropic: FakeAnthropic, fetch: okFetch }, adminConfig });
     const gemini = report.results.filter(r => r.provider === 'gemini');
-    expect(gemini.map(r => r.model)).toEqual(['gemini-2.5-flash', 'gemini-3.8-flash', 'gemini-3.5-flash-lite', 'gemini-helium']);
+    expect(gemini.map(r => r.model)).toEqual(['gemini-2.5-flash', 'gemini-3.5-flash-lite', 'gemini-3.5-flash', 'gemini-3.6-flash', 'gemini-flash-latest', 'gemini-3.8-flash']);
     expect(gemini[0].usedFor).toMatch(/choix admin/);
   });
 
@@ -155,14 +155,13 @@ describe('runKeyHealth', () => {
     expect(report.availableModels.github).toBeUndefined();
   });
 
-  it('candidats Gemini lents : réflexion minimale et délai de 45 s', async () => {
+  it('candidat Gemini lent : réflexion minimale et délai de 45 s', async () => {
     const calls = {};
     const OpenAI = fakeOpenAI((key, url, model, params, timeout) => { calls[model] = { params, timeout }; return COMPLETION; });
     await runKeyHealth({ env: { GEMINI_API_KEY: 'k' }, deps: { OpenAI, Anthropic: FakeAnthropic, fetch: okFetch } });
-    for (const m of ['gemini-3.8-flash', 'gemini-helium']) {
-      expect(calls[m].params.reasoning_effort).toBe('low');
-      expect(calls[m].timeout).toBe(45_000);
-    }
+    expect(calls['gemini-3.8-flash'].params.reasoning_effort).toBe('low');
+    expect(calls['gemini-3.8-flash'].timeout).toBe(45_000);
+    expect(calls['gemini-helium']).toBeUndefined();
     expect(calls['gemini-2.5-flash'].params.reasoning_effort).toBeUndefined();
     expect(calls['gemini-2.5-flash'].timeout).toBe(20_000);
   });
@@ -189,6 +188,33 @@ describe('runKeyHealth', () => {
     expect(cf.status).toBe('not_configured');
     expect(cf.missing).toEqual(['CLOUDFLARE_ACCOUNT_ID']);
     expect(report.availableModels.cloudflare).toBeUndefined();
+  });
+
+  it('lecture d\'image Gemini : envoie une vraie image et exige un texte', async () => {
+    const fetch = jest.fn(async () => ({ ok: true, status: 200, json: async () => ({ candidates: [{ content: { parts: [{ text: 'Rouge' }] }, finishReason: 'STOP' }] }) }));
+    const report = await runKeyHealth({ env: { GEMINI_API_KEY: 'AIza-secret-zzzzzzzzzz' }, deps: { OpenAI: fakeOpenAI(() => COMPLETION), Anthropic: FakeAnthropic, fetch } });
+    const v = report.results.find(r => r.provider === 'gemini_vision');
+    expect(v.status).toBe('ok');
+    expect(v.note).toMatch(/Rouge/);
+    const [url, opts] = fetch.mock.calls.find(([u]) => u.includes(':generateContent'));
+    expect(url).toContain('gemini-2.5-flash:generateContent');
+    expect(url).not.toMatch(/key=/);
+    expect(JSON.parse(opts.body).contents[0].parts[1].inline_data.mime_type).toBe('image/png');
+    expect(JSON.stringify(report)).not.toMatch(/secret_zzz|secret-zzz/);
+  });
+
+  it('lecture d\'image Gemini : réponse vide signalée avec la raison', async () => {
+    const fetch = async () => ({ ok: true, status: 200, json: async () => ({ candidates: [{ content: { parts: [] }, finishReason: 'MAX_TOKENS' }] }) });
+    const report = await runKeyHealth({ env: { GEMINI_API_KEY: 'k' }, deps: { OpenAI: fakeOpenAI(() => COMPLETION), Anthropic: FakeAnthropic, fetch } });
+    const v = report.results.find(r => r.provider === 'gemini_vision');
+    expect(v.status).toBe('bad_response');
+    expect(v.message).toMatch(/MAX_TOKENS/);
+  });
+
+  it('lecture d\'image Gemini : quota dépassé', async () => {
+    const fetch = async () => ({ ok: false, status: 429, json: async () => ({ error: { message: 'Resource exhausted' } }) });
+    const report = await runKeyHealth({ env: { GEMINI_API_KEY: 'k' }, deps: { OpenAI: fakeOpenAI(() => COMPLETION), Anthropic: FakeAnthropic, fetch } });
+    expect(report.results.find(r => r.provider === 'gemini_vision').status).toBe('quota');
   });
 
   it('accepte une réponse au texte vide (modèle qui raisonne d\'abord)', async () => {
