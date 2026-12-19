@@ -9,6 +9,10 @@ import './Landing.css';
 
 // Même règle que PlansModal : verrouillé tant que VITE_PAYMENTS_LOCKED ne vaut pas 'false'.
 const PAYMENTS_LOCKED = import.meta.env.VITE_PAYMENTS_LOCKED !== 'false';
+// Tant que les paiements sont fermés, l'accueil ne montre ni tarifs ni options
+// payantes (section Tarifs, liens, questions FAQ abonnement/recharge). Ils
+// réapparaissent d'eux-mêmes avec VITE_PAYMENTS_LOCKED=false sur Vercel.
+const SHOW_PRICING = !PAYMENTS_LOCKED;
 
 function useFadeUp() {
   useEffect(() => {
@@ -91,7 +95,7 @@ export default function Landing() {
         <Link to="/" className="nav-logo"><Logo size={28} /></Link>
         <div className="nav-links">
           <a href="#features">{t('landing.nav.features')}</a>
-          <a href="#pricing">{t('landing.nav.pricing')}</a>
+          {SHOW_PRICING && <a href="#pricing">{t('landing.nav.pricing')}</a>}
           <a href="#faq">{t('landing.nav.faq')}</a>
         </div>
         <div className="nav-actions">
@@ -201,6 +205,7 @@ export default function Landing() {
       </div>
 
 
+      {SHOW_PRICING && (
       <div className="pricing-section" id="pricing">
         <div className="pricing-inner">
           <div className="section-label fade-up">{t('landing.pricing.label')}</div>
@@ -274,22 +279,23 @@ export default function Landing() {
 
         </div>
       </div>
- 
+      )}
+
       <div className="section" id="faq">
         <div className="section-label fade-up">{t('landing.faq.label')}</div>
         <h2 className="fade-up fade-up-delay-1">{t('landing.faq.title')}<em>{t('landing.faq.titleEm')}</em></h2>
         <div className="faq fade-up fade-up-delay-2">
-          <FaqItem q={t('landing.faq.q1')} a={t('landing.faq.a1')} />
+          <FaqItem q={t('landing.faq.q1')} a={t(SHOW_PRICING ? 'landing.faq.a1' : 'landing.faq.a1Free')} />
           <FaqItem q={t('landing.faq.q2')} a={t('landing.faq.a2')} />
           <FaqItem q={t('landing.faq.q3')} a={t('landing.faq.a3')} />
           <FaqItem q={t('landing.faq.q4')} a={t('landing.faq.a4')} />
           <FaqItem q={t('landing.faq.q5')} a={t('landing.faq.a5')} />
           <FaqItem q={t('landing.faq.q6')} a={t('landing.faq.a6')} />
-          <FaqItem q={t('landing.faq.q7')} a={t('landing.faq.a7')} />
+          <FaqItem q={t('landing.faq.q7')} a={t(SHOW_PRICING ? 'landing.faq.a7' : 'landing.faq.a7Free')} />
           <FaqItem q={t('landing.faq.q8')} a={t('landing.faq.a8')} />
           <FaqItem q={t('landing.faq.q9')} a={t('landing.faq.a9')} />
-          <FaqItem q={t('landing.faq.q10')} a={t(PAYMENTS_LOCKED ? 'landing.faq.a10Locked' : 'landing.faq.a10')} />
-          <FaqItem q={t('landing.faq.q11')} a={t('landing.faq.a11')} />
+          {SHOW_PRICING && <FaqItem q={t('landing.faq.q10')} a={t('landing.faq.a10')} />}
+          {SHOW_PRICING && <FaqItem q={t('landing.faq.q11')} a={t('landing.faq.a11')} />}
         </div>
       </div>
 
@@ -304,7 +310,7 @@ export default function Landing() {
         <div className="footer-brand"><Logo size={24} /></div>
         <div className="footer-links">
           <a href="#features">{t('landing.footer.features')}</a>
-          <a href="#pricing">{t('landing.footer.pricing')}</a>
+          {SHOW_PRICING && <a href="#pricing">{t('landing.footer.pricing')}</a>}
           <a href="#faq">{t('landing.footer.faq')}</a>
           <Link to="/login">{t('landing.footer.login')}</Link>
           <Link to="/login?tab=register" className="footer-cta-link">{t('landing.footer.register')}</Link>
