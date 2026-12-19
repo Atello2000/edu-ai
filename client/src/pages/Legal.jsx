@@ -37,7 +37,7 @@ function usePageMeta({ title, description, path }) {
   }, [title, description, path]);
 }
 
-function LegalLayout({ title, description, path, children }) {
+function LegalLayout({ title, description, path, updated = LAST_UPDATE, children }) {
   usePageMeta({ title, description, path });
   return (
     <div className="legal-page">
@@ -46,7 +46,7 @@ function LegalLayout({ title, description, path, children }) {
       </header>
       <main className="legal-content">
         <h1>{title}</h1>
-        <p className="legal-updated">Dernière mise à jour : {LAST_UPDATE}</p>
+        <p className="legal-updated">Dernière mise à jour : {updated}</p>
         {children}
       </main>
       <footer className="legal-footer">
@@ -184,6 +184,7 @@ export function Confidentialite() {
     <LegalLayout
       title="Politique de confidentialité"
       path="/confidentialite"
+      updated="19 décembre 2026"
       description="Politique de confidentialité de Jangalai : données collectées, finalités, fournisseurs d'IA, durée de conservation et vos droits (loi sénégalaise 2008-12 et RGPD)."
     >
       <section>
@@ -247,7 +248,7 @@ export function Confidentialite() {
       <section>
         <h2>5. Sous-traitants et hébergement</h2>
         <ul>
-          <li><strong>DigitalOcean</strong> (Londres, Royaume-Uni) — hébergement du serveur applicatif.</li>
+          <li><strong>Render</strong> (Francfort, Allemagne) — hébergement du serveur applicatif.</li>
           <li><strong>Vercel</strong> — diffusion de l'interface web.</li>
           <li><strong>Neon</strong> — base de données PostgreSQL.</li>
           <li><strong>Resend</strong> — envoi des e-mails transactionnels.</li>
