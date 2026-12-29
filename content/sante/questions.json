@@ -47703,6 +47703,561 @@
    "mediqal": "",
    "modifiee": false,
    "niveau": "L2"
+  },
+  {
+   "id": "t1054",
+   "type": "qcm",
+   "theme": "Virologie",
+   "cas": "",
+   "question": "Quel est le matériel génétique d’un virus ?",
+   "options": [
+    "De l’ADN ou de l’ARN",
+    "Toujours de l’ADN",
+    "Toujours de l’ARN",
+    "Toujours les deux ensemble",
+    "Seulement des protéines"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 6.1",
+     "url": "https://openstax.org/books/microbiology/pages/6-1-viruses",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1055",
+   "type": "qcm",
+   "theme": "Virologie",
+   "cas": "",
+   "question": "Comment appelle-t-on la coque de protéines qui entoure le génome viral ?",
+   "options": [
+    "La capsule",
+    "L’enveloppe",
+    "La paroi",
+    "Le peplos",
+    "La capside"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 6.1",
+     "url": "https://openstax.org/books/microbiology/pages/6-1-viruses",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1056",
+   "type": "qcm",
+   "theme": "Virologie",
+   "cas": "",
+   "question": "Pourquoi un virus est-il un parasite intracellulaire obligatoire ?",
+   "options": [
+    "Il possède ses propres ribosomes",
+    "Il se nourrit de glucose dans le sang",
+    "Il ne supporte pas l’eau",
+    "Il se divise par scissiparité",
+    "Il se multiplie grâce à la cellule hôte"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 6.1",
+     "url": "https://openstax.org/books/microbiology/pages/6-1-viruses",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1057",
+   "type": "qcm",
+   "theme": "Virologie",
+   "cas": "",
+   "question": "Sur quoi repose la classification de Baltimore ?",
+   "options": [
+    "Le génome et la production d’ARNm",
+    "La taille et la couleur du virus",
+    "La maladie et sa gravité",
+    "L’hôte et le pays",
+    "La forme de l’enveloppe seulement"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 6.1",
+     "url": "https://openstax.org/books/microbiology/pages/6-1-viruses",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1058",
+   "type": "qcm",
+   "theme": "Virologie",
+   "cas": "",
+   "question": "Qu’est-ce qu’un bactériophage ?",
+   "options": [
+    "Une bactérie qui mange des virus",
+    "Un globule blanc",
+    "Un virus qui infecte les bactéries",
+    "Un antibiotique naturel",
+    "Un champignon"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 6.1",
+     "url": "https://openstax.org/books/microbiology/pages/6-1-viruses",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1059",
+   "type": "qcm",
+   "theme": "Virologie",
+   "cas": "",
+   "question": "Dans un cycle lytique, que devient la bactérie infectée ?",
+   "options": [
+    "Elle garde le phage sans dommage",
+    "Elle devient une spore",
+    "Elle éclate et libère de nouveaux phages",
+    "Elle détruit le phage",
+    "Elle devient résistante à la chaleur"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 6.2",
+     "url": "https://openstax.org/books/microbiology/pages/6-2-the-viral-life-cycle",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1060",
+   "type": "qcm",
+   "theme": "Virologie",
+   "cas": "",
+   "question": "Comment appelle-t-on l’ADN d’un phage intégré au chromosome bactérien ?",
+   "options": [
+    "Un plasmide",
+    "Un provirus libre",
+    "Un prion",
+    "Un prophage",
+    "Un virion"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 6.2",
+     "url": "https://openstax.org/books/microbiology/pages/6-2-the-viral-life-cycle",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1061",
+   "type": "qcm",
+   "theme": "Virologie",
+   "cas": "",
+   "question": "De quoi dépend surtout l’attachement d’un virus à une cellule ?",
+   "options": [
+    "De la taille du noyau",
+    "De récepteurs à la surface de la cellule",
+    "De la quantité d’ATP dans le virus",
+    "Du groupe sanguin seul",
+    "De la température du sang seulement"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 6.2",
+     "url": "https://openstax.org/books/microbiology/pages/6-2-the-viral-life-cycle",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 6.1",
+     "url": "https://openstax.org/books/microbiology/pages/6-1-viruses",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1062",
+   "type": "qcm",
+   "theme": "Virologie",
+   "cas": "",
+   "question": "Qu’est-ce qu’un prion ?",
+   "options": [
+    "Un petit ARN circulaire sans capside",
+    "Une protéine infectieuse mal repliée",
+    "Un virus sans enveloppe",
+    "Une bactérie sans paroi",
+    "Un fragment d’ADN"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 6.4",
+     "url": "https://openstax.org/books/microbiology/pages/6-4-viroids-virusoids-and-prions",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1063",
+   "type": "qcm",
+   "theme": "Virologie",
+   "cas": "",
+   "question": "Qu’est-ce qu’un viroïde ?",
+   "options": [
+    "Une protéine infectieuse",
+    "Un ADN double brin de bactérie",
+    "Un petit ARN circulaire sans capside",
+    "Un virus géant",
+    "Une capside vide"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 6.4",
+     "url": "https://openstax.org/books/microbiology/pages/6-4-viroids-virusoids-and-prions",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1064",
+   "type": "qcm",
+   "theme": "Virologie",
+   "cas": "",
+   "question": "Quel est le mode d’action de l’aciclovir ?",
+   "options": [
+    "Il bloque la protéase virale",
+    "Il arrête la copie de l’ADN viral",
+    "Il empêche l’entrée du virus",
+    "Il détruit l’enveloppe",
+    "Il bloque l’intégrase"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 14.4",
+     "url": "https://openstax.org/books/microbiology/pages/14-4-mechanisms-of-other-antimicrobial-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1065",
+   "type": "qcm",
+   "theme": "Virologie",
+   "cas": "",
+   "question": "Quelle enzyme active l’aciclovir dans la cellule infectée ?",
+   "options": [
+    "La transcriptase inverse",
+    "La thymidine kinase virale",
+    "L’intégrase",
+    "La neuraminidase",
+    "L’ARN polymérase bactérienne"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 14.4",
+     "url": "https://openstax.org/books/microbiology/pages/14-4-mechanisms-of-other-antimicrobial-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1066",
+   "type": "qcm",
+   "theme": "Virologie",
+   "cas": "",
+   "question": "Quel est l’effet d’un inhibiteur de protéase comme le ritonavir ?",
+   "options": [
+    "Il bloque l’entrée du virus",
+    "Il coupe l’ARN viral",
+    "Il active les lymphocytes",
+    "Il bloque la neuraminidase",
+    "Il empêche la maturation des virus"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 14.4",
+     "url": "https://openstax.org/books/microbiology/pages/14-4-mechanisms-of-other-antimicrobial-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1067",
+   "type": "qcm",
+   "theme": "Virologie",
+   "cas": "",
+   "question": "Quelle enzyme le raltégravir bloque-t-il ?",
+   "options": [
+    "L’intégrase du VIH",
+    "La protéase du VIH",
+    "La transcriptase inverse",
+    "La thymidine kinase",
+    "La neuraminidase"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 14.4",
+     "url": "https://openstax.org/books/microbiology/pages/14-4-mechanisms-of-other-antimicrobial-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1068",
+   "type": "qcm",
+   "theme": "Virologie",
+   "cas": "",
+   "question": "Comment appelle-t-on les changements visibles d’une cellule infectée par un virus ?",
+   "options": [
+    "L’effet bactéricide",
+    "La lyse osmotique",
+    "La phagocytose",
+    "La sporulation",
+    "L’effet cytopathique"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 6.3",
+     "url": "https://openstax.org/books/microbiology/pages/6-3-isolation-culture-and-identification-of-viruses",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1069",
+   "type": "qcm",
+   "theme": "Virologie",
+   "cas": "",
+   "question": "Que montre une plage claire dans un tapis de bactéries infecté par un phage ?",
+   "options": [
+    "Des bactéries détruites",
+    "Une colonie de champignons",
+    "Un manque de milieu",
+    "Des bactéries résistantes",
+    "Une contamination par l’eau"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 6.3",
+     "url": "https://openstax.org/books/microbiology/pages/6-3-isolation-culture-and-identification-of-viruses",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1070",
+   "type": "qcm",
+   "theme": "Virologie",
+   "cas": "",
+   "question": "Pourquoi ne peut-on pas cultiver un virus sur une gélose nutritive seule ?",
+   "options": [
+    "Il lui faut du sel",
+    "La gélose est trop froide",
+    "Il lui faut de la lumière",
+    "Il lui faut des cellules vivantes",
+    "La gélose détruit l’ARN"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 6.3",
+     "url": "https://openstax.org/books/microbiology/pages/6-3-isolation-culture-and-identification-of-viruses",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1071",
+   "type": "ouverte",
+   "theme": "Virologie",
+   "cas": "",
+   "question": "Citez les grandes étapes de la multiplication d’un virus animal.",
+   "options": [],
+   "reponse": "Le virus s’attache à un récepteur de la cellule. Il pénètre dans la cellule et son génome est libéré. Le génome est copié et les protéines virales sont fabriquées. Les nouveaux virus s’assemblent, puis ils sortent de la cellule.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 6.2",
+     "url": "https://openstax.org/books/microbiology/pages/6-2-the-viral-life-cycle",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
   }
  ]
 }
