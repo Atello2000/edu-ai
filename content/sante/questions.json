@@ -57847,6 +57847,757 @@
     "Les malades chroniques",
     "Les jeunes adultes en bonne santé"
    ]
+  },
+  {
+   "id": "t1373",
+   "type": "qcm",
+   "theme": "Santé publique",
+   "cas": "",
+   "question": "À quel niveau de prévention le dépistage appartient-il ?",
+   "options": [
+    "Primordiale",
+    "Primaire",
+    "Tertiaire",
+    "Quaternaire",
+    "Secondaire"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Population Health for Nurses (manuel universitaire, en anglais), 2.5",
+     "url": "https://openstax.org/books/population-health/pages/2-5-levels-of-prevention",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1374",
+   "type": "qcm",
+   "theme": "Santé publique",
+   "cas": "",
+   "question": "Quel est le but de la prévention primaire ?",
+   "options": [
+    "Dépister la maladie tôt",
+    "Éviter les complications de la maladie",
+    "Éviter les soins inutiles",
+    "Empêcher la maladie d’apparaître",
+    "Accompagner la fin de vie"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Population Health for Nurses (manuel universitaire, en anglais), 2.5",
+     "url": "https://openstax.org/books/population-health/pages/2-5-levels-of-prevention",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1375",
+   "type": "qcm",
+   "theme": "Santé publique",
+   "cas": "",
+   "question": "La rééducation après un accident vasculaire relève de quelle prévention ?",
+   "options": [
+    "Primordiale",
+    "Primaire",
+    "Secondaire",
+    "Aucune",
+    "Tertiaire"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Population Health for Nurses (manuel universitaire, en anglais), 2.5",
+     "url": "https://openstax.org/books/population-health/pages/2-5-levels-of-prevention",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1376",
+   "type": "qcm",
+   "theme": "Santé publique",
+   "cas": "",
+   "question": "Comment la charte d’Ottawa définit-elle la promotion de la santé ?",
+   "options": [
+    "Donner aux gens plus de contrôle sur leur santé",
+    "Soigner gratuitement tous les malades",
+    "Vendre plus de médicaments utiles",
+    "Isoler les malades contagieux pour protéger les autres",
+    "Former davantage de médecins"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Population Health for Nurses (manuel universitaire, en anglais), 15.1",
+     "url": "https://openstax.org/books/population-health/pages/15-1-defining-health-promotion-and-disease-prevention",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1377",
+   "type": "qcm",
+   "theme": "Santé publique",
+   "cas": "",
+   "question": "Que veut dire « couverture sanitaire universelle » ?",
+   "options": [
+    "Vacciner toute la population mondiale",
+    "Avoir un hôpital public dans chaque village du pays",
+    "Accéder aux soins sans difficulté financière",
+    "Donner les médicaments à tout le monde",
+    "Payer les soins après guérison"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : couverture sanitaire universelle",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/universal-health-coverage-(uhc)",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1378",
+   "type": "qcm",
+   "theme": "Santé publique",
+   "cas": "",
+   "question": "Que mesure l’incidence d’une maladie ?",
+   "options": [
+    "Tous les cas, anciens et nouveaux",
+    "Les décès parmi les malades",
+    "Les guérisons sur une période",
+    "Le nombre de lits occupés",
+    "Les nouveaux cas sur une période"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Population Health for Nurses (manuel universitaire, en anglais), 12.5",
+     "url": "https://openstax.org/books/population-health/pages/12-5-epidemiologic-measures",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1379",
+   "type": "qcm",
+   "theme": "Santé publique",
+   "cas": "",
+   "question": "Que mesure la prévalence d’une maladie ?",
+   "options": [
+    "Les nouveaux cas seulement",
+    "Les décès dus à la maladie en un an",
+    "Les personnes exposées",
+    "Tous les cas, anciens et nouveaux",
+    "Les cas guéris"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Population Health for Nurses (manuel universitaire, en anglais), 12.5",
+     "url": "https://openstax.org/books/population-health/pages/12-5-epidemiologic-measures",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1380",
+   "type": "qcm",
+   "theme": "Santé publique",
+   "cas": "",
+   "question": "Un village de 1 000 habitants compte 50 hypertendus, dont 10 découverts cette année. Quelle est la prévalence ?",
+   "options": [
+    "5 %",
+    "1 %",
+    "4 %",
+    "10 %",
+    "50 %"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Population Health for Nurses (manuel universitaire, en anglais), 12.5",
+     "url": "https://openstax.org/books/population-health/pages/12-5-epidemiologic-measures",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "explication": "50 cas pour 1 000 habitants, soit 5 %."
+  },
+  {
+   "id": "t1381",
+   "type": "qcm",
+   "theme": "Santé publique",
+   "cas": "",
+   "question": "Quel est le dénominateur du taux de mortalité infantile ?",
+   "options": [
+    "Les habitants du pays",
+    "Les naissances vivantes",
+    "Les enfants de moins de 5 ans",
+    "Les femmes en âge de procréer",
+    "Les décès de l’année"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Population Health for Nurses (manuel universitaire, en anglais), 12.5",
+     "url": "https://openstax.org/books/population-health/pages/12-5-epidemiologic-measures",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1382",
+   "type": "qcm",
+   "theme": "Santé publique",
+   "cas": "",
+   "question": "Quel type d’étude compare des malades et des non-malades sur leurs expositions passées ?",
+   "options": [
+    "L’étude de cohorte prospective",
+    "L’essai randomisé",
+    "L’étude cas-témoins",
+    "L’étude transversale",
+    "L’essai communautaire"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Population Health for Nurses (manuel universitaire, en anglais), 12.4",
+     "url": "https://openstax.org/books/population-health/pages/12-4-types-of-study-design",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1383",
+   "type": "qcm",
+   "theme": "Santé publique",
+   "cas": "",
+   "question": "Quel type d’étude suit des exposés et des non-exposés pour compter les malades ?",
+   "options": [
+    "L’étude de cohorte",
+    "L’étude cas-témoins",
+    "L’étude transversale",
+    "La série de cas",
+    "L’enquête d’opinion"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Population Health for Nurses (manuel universitaire, en anglais), 12.4",
+     "url": "https://openstax.org/books/population-health/pages/12-4-types-of-study-design",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1384",
+   "type": "qcm",
+   "theme": "Santé publique",
+   "cas": "",
+   "question": "Quel type d’étude convient bien à une maladie rare ?",
+   "options": [
+    "La cohorte prospective",
+    "L’étude cas-témoins",
+    "L’étude transversale",
+    "L’essai communautaire",
+    "Le recensement"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Population Health for Nurses (manuel universitaire, en anglais), 12.4",
+     "url": "https://openstax.org/books/population-health/pages/12-4-types-of-study-design",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1385",
+   "type": "qcm",
+   "theme": "Santé publique",
+   "cas": "",
+   "question": "Quel est l’intérêt du tirage au sort dans un essai clinique ?",
+   "options": [
+    "Rendre les groupes comparables",
+    "Diminuer le coût des médicaments",
+    "Choisir les patients les plus graves",
+    "Supprimer le groupe témoin",
+    "Accélérer la guérison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Population Health for Nurses (manuel universitaire, en anglais), 12.4",
+     "url": "https://openstax.org/books/population-health/pages/12-4-types-of-study-design",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1386",
+   "type": "qcm",
+   "theme": "Santé publique",
+   "cas": "",
+   "question": "À quelle température un autoclave fonctionne-t-il habituellement ?",
+   "options": [
+    "63 °C",
+    "100 °C",
+    "180 °C",
+    "121 °C",
+    "250 °C"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 13.2",
+     "url": "https://openstax.org/books/microbiology/pages/13-2-using-physical-methods-to-control-microorganisms",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1387",
+   "type": "qcm",
+   "theme": "Santé publique",
+   "cas": "",
+   "question": "Quelle taille de pore les filtres qui retiennent les bactéries ont-ils en général ?",
+   "options": [
+    "2 µm",
+    "10 µm",
+    "0,2 µm",
+    "0,002 µm",
+    "20 µm"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 13.2",
+     "url": "https://openstax.org/books/microbiology/pages/13-2-using-physical-methods-to-control-microorganisms",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1388",
+   "type": "qcm",
+   "theme": "Santé publique",
+   "cas": "",
+   "question": "Quelle concentration d’alcool est la plus utilisée pour l’antisepsie ?",
+   "options": [
+    "10 % environ",
+    "70 % environ",
+    "30 % environ",
+    "100 %",
+    "5 % environ"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 13.3",
+     "url": "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1389",
+   "type": "qcm",
+   "theme": "Santé publique",
+   "cas": "",
+   "question": "Quel agent stérilise à l’état de gaz les cathéters déjà emballés ?",
+   "options": [
+    "La chlorhexidine",
+    "L’eau oxygénée à 3 %",
+    "L’oxyde d’éthylène",
+    "L’alcool à 70 %",
+    "La povidone iodée"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 13.3",
+     "url": "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1390",
+   "type": "qcm",
+   "theme": "Santé publique",
+   "cas": "",
+   "question": "Qu’est-ce que la povidone iodée ?",
+   "options": [
+    "Un bisbiguanide",
+    "Un aldéhyde",
+    "Un ammonium quaternaire",
+    "Un phénol",
+    "Un iodophore"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 13.3",
+     "url": "https://openstax.org/books/microbiology/pages/13-3-using-chemicals-to-control-microorganisms",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1391",
+   "type": "qcm",
+   "theme": "Santé publique",
+   "cas": "",
+   "question": "Quelle est la différence entre un antiseptique et un désinfectant ?",
+   "options": [
+    "L’antiseptique s’emploie sur les tissus vivants",
+    "L’antiseptique ne tue que les virus",
+    "Le désinfectant s’avale",
+    "Le désinfectant s’emploie sur les plaies",
+    "Aucune, ce sont des synonymes"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 13.1",
+     "url": "https://openstax.org/books/microbiology/pages/13-1-controlling-microbial-growth",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1392",
+   "type": "qcm",
+   "theme": "Santé publique",
+   "cas": "",
+   "question": "Quelle part des déchets de soins est dangereuse ?",
+   "options": [
+    "Environ 1 %",
+    "Environ 50 %",
+    "Environ 85 %",
+    "100 %",
+    "Environ 15 %"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : déchets liés aux soins de santé",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/health-care-waste",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1393",
+   "type": "qcm",
+   "theme": "Santé publique",
+   "cas": "",
+   "question": "Dans quelle catégorie range-t-on une aiguille usagée ?",
+   "options": [
+    "Les déchets piquants ou tranchants",
+    "Les déchets anatomiques",
+    "Les déchets radioactifs ou chimiques",
+    "Les déchets généraux",
+    "Les déchets cytotoxiques"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : déchets liés aux soins de santé",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/health-care-waste",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1394",
+   "type": "qcm",
+   "theme": "Santé publique",
+   "cas": "",
+   "question": "Dans quelle catégorie range-t-on un reste de médicament anticancéreux ?",
+   "options": [
+    "Les déchets cytotoxiques",
+    "Les déchets généraux",
+    "Les déchets anatomiques",
+    "Les déchets radioactifs",
+    "Les déchets ménagers"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : déchets liés aux soins de santé",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/health-care-waste",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1395",
+   "type": "qcm",
+   "theme": "Santé publique",
+   "cas": "",
+   "question": "Après piqûre avec l’aiguille d’un malade infecté, quels risques de contamination sont exacts ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : déchets liés aux soins de santé",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/health-care-waste",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "Hépatite B – 30 %",
+    "Hépatite C – 1,8 %",
+    "VIH – 0,3 %",
+    "VIH – 30 %"
+   ]
+  },
+  {
+   "id": "t1396",
+   "type": "qcm",
+   "theme": "Santé publique",
+   "cas": "",
+   "question": "Quels polluants le brûlage à basse température des déchets de soins libère-t-il ?",
+   "options": [
+    "De l’oxygène et de l’azote",
+    "De l’ozone et de l’hélium",
+    "Du chlore et du fluor purs",
+    "Des dioxines et des furanes",
+    "De la vapeur d’eau seule"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : déchets liés aux soins de santé",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/health-care-waste",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
   }
  ]
 }
