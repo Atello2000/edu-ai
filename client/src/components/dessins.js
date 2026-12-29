@@ -19,14 +19,14 @@ for (const k of Object.keys(DESSINS)) DESSINS[k][1] = DESSINS[k][1].replaceAll('
 const MOTS = [
   ['moustique', /palud|parasit|malaria|moustiqu|dengue|vecteur|tropical|animale|zoolog/],
   ['sang', /h[eé]mato|sang|dr[eé]pano|thalass|coagul|an[eé]mi/],
-  ['coeur', /cardi|c[oœ]e?ur|hta|hypertens|tension|anatom/],
-  ['adn', /g[eé]n[eé]ti|adn|chromosom/],
+  ['coeur', /cardi|c[oœ]e?ur|hta|hypertens|tension|anatom|physiolog/],
+  ['adn', /g[eé]n[eé]ti|adn|chromosom|mol[eé]culaire/],
   ['cellule', /cellul|histo|embryo|cytolog/],
   ['microbe', /microb|bact[eé]r|infect|tubercul|vih|virus|virol|h[eé]patit|antibio|immun/],
   ['mortier', /gal[eé]n|forme|pr[eé]parat|officin|formul/],
-  ['plante', /botan|plante|phyto|pharmacogn|nature/],
+  ['plante', /botan|v[eé]g[eé]tal|plante|phyto|pharmacogn|nature/],
   ['seringue', /diab|insul|endocri|vaccin|inject|h[oô]pital/],
-  ['fiole', /chim|analy|toxic|intox|dosage|calcul|labo/],
+  ['fiole', /chim|analy|biophys|toxic|intox|dosage|calcul|labo/],
   ['plaquette', /nerv|neuro|douleur|inflam|psych|respir|digest|estomac|migrain/],
   ['gelule', /pharmac|m[eé]dic/],
 ];
