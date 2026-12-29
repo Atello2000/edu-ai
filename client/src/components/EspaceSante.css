@@ -61,3 +61,4 @@
 .sante-article-texte h4, .sante-article-sources { font:600 1rem 'Outfit',sans-serif; color:var(--text); margin:1.3rem 0 .45rem; }
 .sante-article-texte ul { margin:0 0 .8rem; padding-left:1.2rem; }
 .sante-article-texte li { margin-bottom:.35rem; }
+.sante-propositions { margin: 0 0 1rem; padding-left: 1.5rem; line-height: 1.6; color: var(--text); }

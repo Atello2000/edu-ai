@@ -14398,6 +14398,1015 @@
    "verification": "Rédigée à partir de la source",
    "mediqal": "",
    "modifiee": false
+  },
+  {
+   "id": "t1",
+   "type": "qcm",
+   "theme": "Diabète",
+   "cas": "",
+   "question": "À quelle classe la metformine appartient-elle ?",
+   "options": [
+    "Sulfamides hypoglycémiants",
+    "Biguanides",
+    "Inhibiteurs de l'alpha-glucosidase",
+    "Inhibiteurs de la DPP-4",
+    "Inhibiteurs du SGLT2"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "GLUCOPHAGE 500 mg, comprimé pelliculé (metformine)",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/68583940/extrait#tab-rcp",
+     "date": "10/02/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L3",
+   "explication": "La metformine est un biguanide. Elle ne stimule pas la sécrétion d'insuline."
+  },
+  {
+   "id": "t2",
+   "type": "qcm",
+   "theme": "Diabète",
+   "cas": "",
+   "question": "Quel antidiabétique oral réduit la réabsorption du glucose dans le tubule rénal proximal ?",
+   "options": [
+    "Gliclazide",
+    "Acarbose",
+    "Sitagliptine",
+    "Dapagliflozine",
+    "Metformine"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "EMA, Forxiga (dapagliflozine), informations sur le produit",
+     "url": "https://www.ema.europa.eu/fr/documents/product-information/forxiga-epar-product-information_fr.pdf",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L3",
+   "explication": "La dapagliflozine inhibe le SGLT2 : le glucose est éliminé dans les urines."
+  },
+  {
+   "id": "t3",
+   "type": "qcm",
+   "theme": "Diabète",
+   "cas": "",
+   "question": "À propos de la metformine, quelle proposition est fausse ?",
+   "options": [
+    "Elle réduit la production hépatique de glucose",
+    "Elle stimule la sécrétion d'insuline",
+    "Elle peut diminuer le taux de vitamine B12",
+    "Elle est contre-indiquée en cas d'acidocétose diabétique",
+    "Elle peut perturber le goût"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "GLUCOPHAGE 500 mg, comprimé pelliculé (metformine)",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/68583940/extrait#tab-rcp",
+     "date": "10/02/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L3",
+   "genre": "censure",
+   "explication": "La metformine ne stimule pas la sécrétion d'insuline et ne provoque donc pas d'hypoglycémie par elle-même."
+  },
+  {
+   "id": "t4",
+   "type": "qcm",
+   "theme": "Diabète",
+   "cas": "",
+   "question": "Quelles situations contre-indiquent le gliclazide ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "DIAMICRON 60 mg, comprimé sécable à libération modifiée (gliclazide)",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/68831670/extrait#tab-rcp",
+     "date": "05/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L3",
+   "propositions": [
+    "Un diabète de type 1",
+    "Un traitement par miconazole",
+    "Une insuffisance rénale sévère",
+    "Un traitement par metformine"
+   ],
+   "explication": "L'association à la metformine est possible, avec précaution, car le risque d'hypoglycémie augmente."
+  },
+  {
+   "id": "t5",
+   "type": "ouverte",
+   "theme": "Diabète",
+   "cas": "Un patient traité par gliclazide et acarbose fait une hypoglycémie.",
+   "question": "Que faut-il lui donner pour corriger rapidement l'hypoglycémie, et pourquoi ?",
+   "options": [],
+   "reponse": "Du glucose, et non du sucre ordinaire. L'acarbose ralentit la transformation du saccharose en glucose et en fructose : le sucre ordinaire n'agit donc pas assez vite.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "ACARBOSE ARROW 50 mg, comprimé",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/69664434/extrait#tab-rcp",
+     "date": "08/08/2024"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L3"
+  },
+  {
+   "id": "t6",
+   "type": "qcm",
+   "theme": "Diabète",
+   "cas": "",
+   "question": "À propos de l'acarbose, quelle proposition est fausse ?",
+   "options": [
+    "Il inhibe l'alpha-glucosidase intestinale",
+    "Il ralentit la libération et l'absorption du glucose",
+    "Il se prend avec les premières bouchées du repas",
+    "Il stimule la sécrétion d'insuline",
+    "Il peut provoquer des flatulences"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "ACARBOSE ARROW 50 mg, comprimé",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/69664434/extrait#tab-rcp",
+     "date": "08/08/2024"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L3",
+   "genre": "censure",
+   "explication": "L'acarbose agit dans l'intestin et ne stimule pas la sécrétion d'insuline."
+  },
+  {
+   "id": "t7",
+   "type": "ouverte",
+   "theme": "Diabète",
+   "cas": "",
+   "question": "Un patient sous metformine doit recevoir un produit de contraste iodé. Que prévoit la notice officielle ?",
+   "options": [],
+   "reponse": "Arrêter la metformine avant l'examen ou au moment de l'examen. Ne la reprendre qu'après au moins 48 heures, une fois la fonction rénale réévaluée et jugée stable.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "GLUCOPHAGE 500 mg, comprimé pelliculé (metformine)",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/68583940/extrait#tab-rcp",
+     "date": "10/02/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L3"
+  },
+  {
+   "id": "t8",
+   "type": "qcm",
+   "theme": "Diabète",
+   "cas": "",
+   "question": "Quelles propositions sont exactes pour la dapagliflozine ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "EMA, Forxiga (dapagliflozine), informations sur le produit",
+     "url": "https://www.ema.europa.eu/fr/documents/product-information/forxiga-epar-product-information_fr.pdf",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L3",
+   "propositions": [
+    "Une acidocétose peut survenir même si la glycémie est peu élevée",
+    "Elle est utilisée dans le diabète de type 1",
+    "Elle augmente la diurèse",
+    "Elle inhibe la DPP-4"
+   ],
+   "explication": "Elle inhibe le SGLT2 et ne doit pas être utilisée dans le diabète de type 1."
+  },
+  {
+   "id": "t9",
+   "type": "qcm",
+   "theme": "Diabète",
+   "cas": "",
+   "question": "Comment la sitagliptine agit-elle ?",
+   "options": [
+    "Elle retarde la digestion des glucides",
+    "Elle augmente les taux des incrétines actives, comme le GLP-1",
+    "Elle bloque la réabsorption rénale du glucose",
+    "Elle inhibe la pompe à protons",
+    "Elle remplace l'insuline sur son récepteur"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "EMA, Januvia (sitagliptine), informations sur le produit",
+     "url": "https://www.ema.europa.eu/fr/documents/product-information/januvia-epar-product-information_fr.pdf",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L3",
+   "explication": "La sitagliptine inhibe la DPP-4, ce qui augmente les taux des incrétines actives."
+  },
+  {
+   "id": "t10",
+   "type": "ouverte",
+   "theme": "Diabète",
+   "cas": "Un patient traité par sitagliptine a une douleur abdominale intense et persistante.",
+   "question": "Quelle complication faut-il suspecter, et que faire du traitement ?",
+   "options": [],
+   "reponse": "Une pancréatite aiguë. La sitagliptine doit être arrêtée dès la suspicion. Si la pancréatite est confirmée, elle ne doit pas être reprise.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "EMA, Januvia (sitagliptine), informations sur le produit",
+     "url": "https://www.ema.europa.eu/fr/documents/product-information/januvia-epar-product-information_fr.pdf",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L3"
+  },
+  {
+   "id": "t11",
+   "type": "qcm",
+   "theme": "Estomac",
+   "cas": "",
+   "question": "Quelle est la cible de l'oméprazole ?",
+   "options": [
+    "Le récepteur H2 de l'histamine",
+    "Le récepteur H1 de l'histamine",
+    "La H+/K+-ATPase",
+    "La gastrine",
+    "Le récepteur muscarinique"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "MOPRAL 20 mg, gélule gastro-résistante (oméprazole)",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/64103828/extrait#tab-rcp",
+     "date": "25/08/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L3",
+   "explication": "La H+/K+-ATPase est la pompe à protons de la cellule pariétale."
+  },
+  {
+   "id": "t12",
+   "type": "qcm",
+   "theme": "Estomac",
+   "cas": "",
+   "question": "Quel médicament est un antagoniste compétitif des récepteurs H2 ?",
+   "options": [
+    "Oméprazole",
+    "Famotidine",
+    "Cétirizine",
+    "Prométhazine",
+    "Ésoméprazole"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "FAMOTIDINE EG 20 mg, comprimé pelliculé",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/60005856/extrait#tab-rcp",
+     "date": "05/10/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L3",
+   "explication": "La famotidine bloque les récepteurs H2 de l'histamine et réduit la sécrétion acide."
+  },
+  {
+   "id": "t13",
+   "type": "qcm",
+   "theme": "Estomac",
+   "cas": "",
+   "question": "Quel effet n'est pas attendu avec un traitement prolongé par oméprazole ?",
+   "options": [
+    "Une hypomagnésémie",
+    "Une baisse de l'absorption de la vitamine B12",
+    "Un risque un peu plus élevé de fracture",
+    "Une baisse de la gastrine sérique",
+    "Une néphrite tubulo-interstitielle"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "MOPRAL 20 mg, gélule gastro-résistante (oméprazole)",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/64103828/extrait#tab-rcp",
+     "date": "25/08/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L3",
+   "genre": "censure",
+   "explication": "La gastrine sérique augmente au contraire, en réaction à la baisse de l'acidité."
+  },
+  {
+   "id": "t14",
+   "type": "ouverte",
+   "theme": "Estomac",
+   "cas": "",
+   "question": "Où l'oméprazole est-il transformé en forme active, et pourquoi à cet endroit ?",
+   "options": [],
+   "reponse": "Dans les canalicules des cellules pariétales de l'estomac. L'oméprazole est une base faible : il se concentre dans ce milieu très acide, y devient actif et inhibe la pompe à protons.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "MOPRAL 20 mg, gélule gastro-résistante (oméprazole)",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/64103828/extrait#tab-rcp",
+     "date": "25/08/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L3"
+  },
+  {
+   "id": "t15",
+   "type": "qcm",
+   "theme": "Estomac",
+   "cas": "",
+   "question": "Quels médicaments voient leur absorption ou leur concentration diminuer avec l'oméprazole ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "MOPRAL 20 mg, gélule gastro-résistante (oméprazole)",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/64103828/extrait#tab-rcp",
+     "date": "25/08/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L3",
+   "propositions": [
+    "Atazanavir",
+    "Diazépam",
+    "Kétoconazole",
+    "Phénytoïne"
+   ],
+   "explication": "Pour le diazépam et la phénytoïne, c'est l'inverse : l'oméprazole inhibe le CYP2C19 et peut augmenter leur concentration."
+  },
+  {
+   "id": "t16",
+   "type": "qcm",
+   "theme": "Estomac",
+   "cas": "",
+   "question": "Quelles propositions sont exactes pour la famotidine ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "FAMOTIDINE EG 20 mg, comprimé pelliculé",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/60005856/extrait#tab-rcp",
+     "date": "05/10/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L3",
+   "propositions": [
+    "Elle bloque les récepteurs H1",
+    "Le sucralfate diminue son absorption",
+    "Elle inhibe la pompe à protons",
+    "Elle peut réduire l'absorption du kétoconazole"
+   ],
+   "explication": "La famotidine bloque les récepteurs H2. Le sucralfate se prend deux heures avant ou après elle."
+  },
+  {
+   "id": "t17",
+   "type": "qcm",
+   "theme": "Estomac",
+   "cas": "",
+   "question": "Selon la HAS, combien de temps dure la quadrithérapie avec bismuth contre Helicobacter pylori ?",
+   "options": [
+    "3 jours",
+    "5 jours",
+    "7 jours",
+    "10 jours",
+    "28 jours"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "HAS, traitement probabiliste de l'infection par Helicobacter pylori chez l'adulte",
+     "url": "https://www.has-sante.fr/jcms/p_3282793/fr/",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L3",
+   "explication": "La quadrithérapie concomitante, sans bismuth, dure 14 jours."
+  },
+  {
+   "id": "t18",
+   "type": "ouverte",
+   "theme": "Estomac",
+   "cas": "",
+   "question": "Comment et quand contrôler l'éradication d'Helicobacter pylori, selon la HAS ?",
+   "options": [],
+   "reponse": "Par un test respiratoire à l'urée marquée, à jeun. Il se fait au moins 4 semaines après la fin des antibiotiques et au moins 2 semaines après la fin de l'IPP.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "HAS, traitement probabiliste de l'infection par Helicobacter pylori chez l'adulte",
+     "url": "https://www.has-sante.fr/jcms/p_3282793/fr/",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L3"
+  },
+  {
+   "id": "t19",
+   "type": "ouverte",
+   "theme": "Estomac",
+   "cas": "",
+   "question": "Pourquoi les autorisations de la ranitidine ont-elles été suspendues en France en 2021 ?",
+   "options": [],
+   "reponse": "À cause de la présence de NDMA, une impureté cancérogène chez l'animal. Sa formation dans l'organisme après la prise de ranitidine ne pouvait pas non plus être exclue, alors que d'autres traitements existent.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "ANSM, suspension des autorisations de la ranitidine",
+     "url": "https://ansm.sante.fr/actualites/decision-du-17-02-2021-suspension-des-autorisations-de-mise-sur-le-marche-des-medicaments-ranitidine-biogaran-150-mg-comprime-pellicule-ranitidine-biogaran-300-mg-comprime-pellicule",
+     "date": "17/02/2021"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L3"
+  },
+  {
+   "id": "t20",
+   "type": "qcm",
+   "theme": "Allergie",
+   "cas": "",
+   "question": "De quel médicament la cétirizine est-elle un métabolite ?",
+   "options": [
+    "Hydroxyzine",
+    "Prométhazine",
+    "Dexchlorphéniramine",
+    "Famotidine",
+    "Sumatriptan"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "ZYRTECSET 10 mg, comprimé pelliculé sécable (cétirizine)",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/64949486/extrait#tab-rcp",
+     "date": "22/05/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L3",
+   "explication": "La cétirizine est un métabolite de l'hydroxyzine. Les deux sont des dérivés de la pipérazine."
+  },
+  {
+   "id": "t21",
+   "type": "qcm",
+   "theme": "Allergie",
+   "cas": "",
+   "question": "Quelle situation n'est pas une contre-indication de l'hydroxyzine ?",
+   "options": [
+    "Un risque de glaucome par fermeture de l'angle",
+    "Un allongement connu de l'intervalle QT",
+    "Un risque de rétention urinaire",
+    "Une porphyrie",
+    "Une urticaire"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "ATARAX 25 mg, comprimé pelliculé sécable (hydroxyzine)",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/61519586/extrait#tab-rcp",
+     "date": "16/02/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L3",
+   "genre": "censure",
+   "explication": "L'hydroxyzine a montré son efficacité dans l'urticaire."
+  },
+  {
+   "id": "t22",
+   "type": "qcm",
+   "theme": "Allergie",
+   "cas": "",
+   "question": "À quelle famille chimique la dexchlorphéniramine appartient-elle ?",
+   "options": [
+    "Phénothiazines",
+    "Dérivés de la pipérazine",
+    "Alkylamines (propylamines)",
+    "Benzimidazoles",
+    "Biguanides"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "POLARAMINE 2 mg, comprimé sécable (dexchlorphéniramine)",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/65570749/extrait#tab-rcp",
+     "date": "30/05/2024"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L3",
+   "explication": "C'est un antihistaminique H1 à structure propylamine."
+  },
+  {
+   "id": "t23",
+   "type": "qcm",
+   "theme": "Allergie",
+   "cas": "",
+   "question": "Quels effets la prométhazine possède-t-elle ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "PHENERGAN 25 mg, comprimé enrobé (prométhazine)",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/69764032/extrait#tab-rcp",
+     "date": "10/03/2025"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L3",
+   "propositions": [
+    "Un effet sédatif marqué",
+    "Un effet anticholinergique",
+    "Un risque d'hypotension orthostatique",
+    "Un effet stimulant de la dopamine"
+   ],
+   "explication": "La prométhazine est une phénothiazine : son effet est antidopaminergique."
+  },
+  {
+   "id": "t24",
+   "type": "qcm",
+   "theme": "Allergie",
+   "cas": "",
+   "question": "Quelles propositions sont exactes pour la cétirizine ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "ZYRTECSET 10 mg, comprimé pelliculé sécable (cétirizine)",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/64949486/extrait#tab-rcp",
+     "date": "22/05/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L3",
+   "propositions": [
+    "Elle a une forte affinité pour les récepteurs muscariniques",
+    "Elle est contre-indiquée dès une insuffisance rénale légère",
+    "Elle est surtout éliminée par le foie",
+    "Elle bloque de façon sélective les récepteurs H1 périphériques"
+   ],
+   "explication": "Son élimination est surtout rénale. Elle est contre-indiquée quand le débit de filtration est inférieur à 15 mL/min."
+  },
+  {
+   "id": "t25",
+   "type": "ouverte",
+   "theme": "Allergie",
+   "cas": "Un homme de 72 ans, gêné pour uriner à cause de sa prostate, demande un antihistaminique contre une rhinite.",
+   "question": "Pourquoi la dexchlorphéniramine ne convient-elle pas à ce patient ?",
+   "options": [],
+   "reponse": "Elle est contre-indiquée : son effet anticholinergique expose à une rétention urinaire en cas de trouble urétro-prostatique.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "POLARAMINE 2 mg, comprimé sécable (dexchlorphéniramine)",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/65570749/extrait#tab-rcp",
+     "date": "30/05/2024"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L3"
+  },
+  {
+   "id": "t26",
+   "type": "ouverte",
+   "theme": "Allergie",
+   "cas": "",
+   "question": "Un patient traité par citalopram reçoit une ordonnance d'hydroxyzine. Quel est le problème ?",
+   "options": [],
+   "reponse": "L'association est contre-indiquée. Les deux médicaments peuvent allonger l'intervalle QT, ce qui augmente le risque de trouble du rythme cardiaque, dont les torsades de pointes.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "ATARAX 25 mg, comprimé pelliculé sécable (hydroxyzine)",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/61519586/extrait#tab-rcp",
+     "date": "16/02/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L3"
+  },
+  {
+   "id": "t27",
+   "type": "qcm",
+   "theme": "Migraine",
+   "cas": "",
+   "question": "Quel est le mécanisme d'action des triptans ?",
+   "options": [
+    "Antagonistes des récepteurs H1",
+    "Agonistes des récepteurs 5-HT1B/1D",
+    "Antagonistes des récepteurs D2",
+    "Inhibiteurs de la recapture de la sérotonine",
+    "Inhibiteurs de la cyclo-oxygénase"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "ZOMIG 2,5 mg, comprimé pelliculé (zolmitriptan)",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/68232350/extrait#tab-rcp",
+     "date": "21/12/2023"
+    },
+    {
+     "nom": "IMIGRANE 50 mg, comprimé pelliculé (sumatriptan)",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/64676030/extrait#tab-rcp",
+     "date": "30/10/2025"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L3",
+   "explication": "Cette action entraîne une vasoconstriction des vaisseaux crâniens et freine le système du nerf trijumeau."
+  },
+  {
+   "id": "t28",
+   "type": "qcm",
+   "theme": "Migraine",
+   "cas": "",
+   "question": "Quelle situation n'est pas une contre-indication du sumatriptan ?",
+   "options": [
+    "Un antécédent d'infarctus du myocarde",
+    "Un antécédent d'accident vasculaire cérébral",
+    "Une hypertension sévère",
+    "Une crise de migraine avec aura",
+    "Un traitement par ergotamine"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "IMIGRANE 50 mg, comprimé pelliculé (sumatriptan)",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/64676030/extrait#tab-rcp",
+     "date": "30/10/2025"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L3",
+   "genre": "censure",
+   "explication": "Le sumatriptan est indiqué dans la crise de migraine, avec ou sans aura."
+  },
+  {
+   "id": "t29",
+   "type": "ouverte",
+   "theme": "Migraine",
+   "cas": "",
+   "question": "Une première dose de sumatriptan ne soulage pas la crise. Peut-on en reprendre pour la même crise ?",
+   "options": [],
+   "reponse": "Ce n'est pas recommandé. La crise peut être traitée par du paracétamol, de l'aspirine ou un AINS. Le sumatriptan pourra être utilisé pour les crises suivantes.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "IMIGRANE 50 mg, comprimé pelliculé (sumatriptan)",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/64676030/extrait#tab-rcp",
+     "date": "30/10/2025"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L3"
+  },
+  {
+   "id": "t30",
+   "type": "qcm",
+   "theme": "Migraine",
+   "cas": "",
+   "question": "Quelles propositions sont exactes pour le sumatriptan ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "IMIGRANE 50 mg, comprimé pelliculé (sumatriptan)",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/64676030/extrait#tab-rcp",
+     "date": "30/10/2025"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L3",
+   "propositions": [
+    "Attendre au moins 24 heures après une prise d'ergotamine",
+    "Il se prend chaque jour pour prévenir les crises",
+    "Un autre triptan peut être pris 6 heures après",
+    "Attendre au moins 6 heures avant de prendre de l'ergotamine"
+   ],
+   "explication": "La bonne combinaison est 1 + 4. Il faut attendre 24 heures avant un autre triptan, et le sumatriptan ne s'utilise pas en prévention."
+  },
+  {
+   "id": "t31",
+   "type": "ouverte",
+   "theme": "Migraine",
+   "cas": "",
+   "question": "Quel syndrome peut survenir quand un triptan est associé à un ISRS, et quels sont ses signes ?",
+   "options": [],
+   "reponse": "Le syndrome sérotoninergique : modification de l'état mental, manifestations neurovégétatives et troubles neuromusculaires. De rares cas ont été décrits.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "IMIGRANE 50 mg, comprimé pelliculé (sumatriptan)",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/64676030/extrait#tab-rcp",
+     "date": "30/10/2025"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L3"
+  },
+  {
+   "id": "t32",
+   "type": "ouverte",
+   "theme": "Migraine",
+   "cas": "Une patiente migraineuse a mal à la tête presque tous les jours, alors qu'elle prend régulièrement son traitement de crise.",
+   "question": "Que faut-il suspecter, et que prévoit la notice officielle ?",
+   "options": [],
+   "reponse": "Une céphalée par abus médicamenteux. Un avis médical est nécessaire et le traitement doit être interrompu.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "IMIGRANE 50 mg, comprimé pelliculé (sumatriptan)",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/64676030/extrait#tab-rcp",
+     "date": "30/10/2025"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L3"
+  },
+  {
+   "id": "t33",
+   "type": "qcm",
+   "theme": "Migraine",
+   "cas": "",
+   "question": "Quel trouble connu contre-indique le zolmitriptan ?",
+   "options": [
+    "Une hypothyroïdie",
+    "Un syndrome de Wolff-Parkinson-White",
+    "Un asthme léger",
+    "Une anémie par carence en fer",
+    "Un reflux gastro-œsophagien"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "ZOMIG 2,5 mg, comprimé pelliculé (zolmitriptan)",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/68232350/extrait#tab-rcp",
+     "date": "21/12/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L3",
+   "explication": "La notice cite les troubles du rythme liés à une voie de conduction accessoire."
   }
  ]
 }
