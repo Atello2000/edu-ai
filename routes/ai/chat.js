@@ -7,7 +7,7 @@ const { checkAndDeduct, refundJetons } = require('../../services/jetons');
 const { prepare }              = require('../../db');
 const { logTokens }            = require('../../services/tokens');
 const logger                   = require('../../services/logger');
-const { userContext, getFileText, sseSetup, clientErrorMessage } = require('./helpers');
+const { PERIMETRE_PHARMA, userContext, getFileText, sseSetup, clientErrorMessage } = require('./helpers');
 
 // POST /api/chat — chat contextuel avec le cours, réponse en streaming SSE
 router.post('/chat', async (req, res) => {
@@ -66,7 +66,7 @@ router.post('/chat', async (req, res) => {
     // Sans fichiers (chat vide, local uniquement) : assistant général — le
     // prompt « uniquement à partir des cours fournis » ferait tout refuser.
     const systemPrompt = !files.length
-      ? `${ctx}Tu es un assistant pédagogique expert et bienveillant. Tu réponds aux questions de l'étudiant. ${speedPromptStyle} Réponds toujours en français. Utilise du markdown pour structurer tes réponses (listes, gras).`
+      ? `${ctx}Tu es un assistant pédagogique expert et bienveillant. Tu réponds aux questions de l'étudiant sur ${PERIMETRE_PHARMA}. Si la question porte sur autre chose, dis poliment en une phrase que Jangpharma est réservé à la pharmacie. ${speedPromptStyle} Réponds toujours en français. Utilise du markdown pour structurer tes réponses (listes, gras).`
       : `${ctx}Tu es un assistant pédagogique expert et bienveillant. Tu réponds aux questions de l'étudiant uniquement à partir des cours fournis. ${speedPromptStyle} Réponds toujours en français. Utilise du markdown pour structurer tes réponses (listes, gras). Si la question sort du contexte des cours, dis-le poliment.
 
 Règle de citation : à la fin de ta réponse, si tu as utilisé des informations d'un cours précis, ajoute une ligne de sources sous cette forme exacte :

@@ -1,0 +1,43 @@
+.sante-intro  { color:var(--muted); font-size:.9rem; line-height:1.55; max-width:65ch; margin-bottom:1.2rem; }
+.sante-aide   { color:var(--muted); font-size:.82rem; margin-bottom:.6rem; }
+.sante-credit { color:var(--muted); font-size:.8rem; line-height:1.55; max-width:65ch; margin-top:1.6rem; }
+.sante-credit a, .sante-sources a { color:var(--blue); }
+
+.sante-onglets { display:flex; gap:.5rem; }
+.sante-onglets [aria-pressed="true"] { color:var(--gold); border-color:var(--gold); }
+
+.sante-themes { display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:.75rem; }
+.sante-theme  { background:var(--surface); border:1px solid var(--border); border-radius:var(--radius-sm); padding:1rem 1.1rem; }
+.sante-theme h3 { font:600 .95rem 'Outfit',sans-serif; color:var(--text); margin-bottom:.7rem; }
+.sante-theme-actions { display:flex; flex-wrap:wrap; gap:.5rem; }
+
+.sante-cas {
+  background:var(--card); border:1px solid var(--border); border-radius:var(--radius-xs);
+  padding:.8rem 1rem; margin-bottom:1rem; color:var(--text);
+  font-size:.86rem; line-height:1.55; white-space:pre-line; overflow-wrap:anywhere;
+}
+.sante-cas strong { display:block; color:var(--muted); font-size:.8rem; margin-bottom:.35rem; }
+
+.sante-option { width:100%; text-align:left; font-family:inherit; color:var(--text); }
+.sante-option:disabled { cursor:default; transform:none; }
+.sante-lecture { cursor:default; color:var(--text); }
+.sante-lecture:hover { transform:none; }
+
+.sante-resultat { font-weight:600; margin:1rem 0 .4rem; }
+.sante-resultat.ok  { color:var(--teal); }
+.sante-resultat.non { color:var(--rose); }
+.sante-reponse { color:var(--text); font-size:.9rem; line-height:1.6; white-space:pre-line; overflow-wrap:anywhere; }
+.sante-sources { margin:.8rem 0 0; padding-left:1.1rem; color:var(--muted); font-size:.8rem; line-height:1.6; }
+.sante-note    { color:var(--muted); font-size:.82rem; line-height:1.55; margin-top:.8rem; }
+
+.sante-actions { display:flex; flex-wrap:wrap; justify-content:flex-end; gap:.6rem; margin-top:1.1rem; }
+.sante-actions button, .sante-onglets button, .sante-theme-actions button { min-height:44px; }
+
+.sante-filtres { display:flex; flex-wrap:wrap; gap:.8rem; margin-bottom:1.1rem; }
+.sante-filtres label, .sante-edition { display:flex; flex-direction:column; gap:.35rem; color:var(--muted); font-size:.8rem; }
+.sante-filtres select, .sante-edition textarea {
+  background:var(--card); color:var(--text); border:1px solid var(--border);
+  border-radius:var(--radius-xs); padding:.6rem .8rem; font:400 .9rem 'Outfit',sans-serif; min-height:44px;
+}
+.sante-edition { margin-top:.9rem; }
+.sante-edition textarea { width:100%; resize:vertical; box-sizing:border-box; }

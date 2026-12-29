@@ -12,8 +12,7 @@ export default function ErrorAnalysisSection({ patterns, message, loading, error
     <div className="error-analysis-section">
       <div className="panel-header">
         <div>
-          <div className="panel-label">Analyse d&apos;apprentissage</div>
-          <h2 className="panel-title">Erreurs <em>récurrentes</em></h2>
+          <h2 className="panel-title">Erreurs récurrentes</h2>
         </div>
         <span className="mono-tag">{wrongCount} réponses analysées</span>
       </div>
@@ -29,7 +28,7 @@ export default function ErrorAnalysisSection({ patterns, message, loading, error
       {!patterns && !loading && (
         <div className="error-analysis-start">
           <p style={{color:'var(--muted)',fontSize:'.88rem',marginBottom:'1rem'}}>
-            Jangalai analyse vos réponses incorrectes et identifie vos confusions et lacunes récurrentes.
+            Jangpharma analyse vos réponses incorrectes et identifie vos confusions et lacunes récurrentes.
           </p>
           <button
             className="act-btn purple large"

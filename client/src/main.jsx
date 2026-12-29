@@ -10,6 +10,7 @@ import App from './App.jsx';
 import { marked } from 'marked';
 import { setupCsrfInterceptors, fetchCsrfToken } from './utils/csrf.js';
 import './style.css';
+import './refonte.css';
 
 // marked est désormais bundlé via npm (plus de CDN). On l'expose globalement pour
 // les composants qui appellent window.marked.parse(...) lors du rendu markdown.

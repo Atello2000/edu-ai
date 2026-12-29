@@ -2,7 +2,7 @@ const { Resend } = require('resend');
 const logger = require('./logger');
 
 const resend = process.env.RESEND_API_KEY ? new Resend(process.env.RESEND_API_KEY) : null;
-const FROM = process.env.EMAIL_FROM || 'Jangalai <noreply@jangalai.app>';
+const FROM = process.env.EMAIL_FROM || 'Jangpharma <noreply@jangalai.app>';
 
 function normalizeUrl(raw, fallback) {
   const value = String(raw || fallback || '').trim().replace(/^["']|["']$/g, '');
@@ -62,7 +62,7 @@ function emailTemplate(body) {
   </div>
   <div style="padding:32px;">${body}</div>
   <div style="padding:16px 32px;border-top:1px solid #e5e5e5;font-size:.78rem;color:#999;text-align:center;">
-    &copy; ${new Date().getFullYear()} Jangalai - Plateforme IA pour vos cours
+    &copy; ${new Date().getFullYear()} Jangpharma - Révision des études de pharmacie
   </div>
 </div></body></html>`;
 }
@@ -71,11 +71,11 @@ exports.sendVerifyEmail = async (to, token) => {
   const url = `${getVerifyUrl()}/api/auth/verify/${token}`;
   await sendEmail({
     to,
-    subject: 'Confirmez votre adresse email - Jangalai',
+    subject: 'Confirmez votre adresse email - Jangpharma',
     devUrl: url,
     html: emailTemplate(`
       <h2 style="margin:0 0 12px;font-size:1.3rem;font-weight:600;color:#111;">Confirmez votre adresse email</h2>
-      <p style="color:#555;line-height:1.6;">Cliquez sur le bouton ci-dessous pour activer votre compte Jangalai.</p>
+      <p style="color:#555;line-height:1.6;">Cliquez sur le bouton ci-dessous pour activer votre compte Jangpharma.</p>
       <a href="${url}" style="display:inline-block;margin:20px 0;background:#3d7eff;color:#fff;padding:12px 28px;border-radius:8px;text-decoration:none;font-weight:600;">Confirmer mon email</a>
       <p style="color:#999;font-size:.82rem;">Ce lien expire dans 24 heures. Si vous n'avez pas cree de compte, ignorez cet email.</p>
     `),
@@ -86,7 +86,7 @@ exports.sendResetEmail = async (to, token) => {
   const url = `${getClientUrl()}/reset-password?token=${token}`;
   await sendEmail({
     to,
-    subject: 'Reinitialisation de votre mot de passe - Jangalai',
+    subject: 'Reinitialisation de votre mot de passe - Jangpharma',
     devUrl: url,
     html: emailTemplate(`
       <h2 style="margin:0 0 12px;font-size:1.3rem;font-weight:600;color:#111;">R&#233;initialisez votre mot de passe</h2>
@@ -114,7 +114,7 @@ exports.sendAdminAlert = async (subject, details = {}) => {
       </tr>`).join('');
     await sendEmail({
       to,
-      subject: `[Jangalai] ${subject}`,
+      subject: `[Jangpharma] ${subject}`,
       html: emailTemplate(`
         <h2 style="margin:0 0 12px;font-size:1.15rem;font-weight:600;color:#b91c1c;">${escapeHtml(subject)}</h2>
         <table style="border-collapse:collapse;background:#fafafa;border-radius:8px;width:100%;">${rows}</table>

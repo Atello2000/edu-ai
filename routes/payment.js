@@ -23,7 +23,7 @@ const protectedRouter = express.Router();
 const PAYTECH_CHECKOUT_URL = 'https://paytech.sn/api/payment/request-payment';
 const PAYMENTS_LOCKED = process.env.PAYMENTS_LOCKED !== 'false';
 const PAYMENTS_LOCKED_MESSAGE =
-  'Les paiements sont temporairement verrouilles pendant la stabilisation de Jangalai.';
+  'Les paiements sont temporairement verrouilles pendant la stabilisation de Jangpharma.';
 
 // Tarification et quotas alloués en Francs CFA (XOF)
 const PLAN_CONFIG = {
@@ -77,7 +77,7 @@ protectedRouter.post('/checkout', async (req, res) => {
     }
 
     const payload = {
-      item_name: `Jangalai ${plan.toUpperCase()}`,
+      item_name: `Jangpharma ${plan.toUpperCase()}`,
       item_price: String(config.price),
       currency: 'XOF',
       ref_command: refCommand,

@@ -15,8 +15,7 @@ export default function PredictSection({ results, loading, progress, error, onQu
     <div className="predict-section">
       <div className="panel-header">
         <div>
-          <div className="panel-label">Analyse prédictive</div>
-          <h2 className="panel-title">Questions <em>probables</em></h2>
+          <h2 className="panel-title">Questions probables</h2>
         </div>
         {results.length > 0 && onQuizFromPredict && hotConcepts.length > 0 && (
           <button

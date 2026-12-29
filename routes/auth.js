@@ -92,7 +92,7 @@ function sendVerifyConfirmPage(res, token) {
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Confirmer votre email - Jangalai</title>
+  <title>Confirmer votre email - Jangpharma</title>
   <style>
     body{margin:0;min-height:100vh;display:grid;place-items:center;background:#070b14;color:#f8fafc;font-family:Arial,sans-serif}
     main{width:min(92vw,420px);text-align:center}
@@ -105,7 +105,7 @@ function sendVerifyConfirmPage(res, token) {
 <body>
   <main>
     <h1>Confirmer votre email</h1>
-    <p>Cliquez sur le bouton pour activer votre compte Jangalai.</p>
+    <p>Cliquez sur le bouton pour activer votre compte Jangpharma.</p>
     <form method="post" action="/api/auth/verify/${token}">
       <button type="submit">Confirmer mon email</button>
     </form>
@@ -228,9 +228,6 @@ router.get('/me', async (req, res) => {
 router.post('/onboarding', doubleCsrfProtection, async (req, res) => {
   const decoded = await getTokenUser(req, res);
   if (!decoded) return res.status(401).json({ error: 'Non connecté.' });
-
-  const PRESET_LEVELS  = ['licence','master','doctorat','professionnel','autre'];
-  const PRESET_DOMAINS = ['santé','informatique','droit','économie','sciences','langues','ingénierie','histoire','autre'];
 
   const { level, domains, specialty, name } = req.body || {};
   const lvl = (typeof level === 'string' && level.trim())

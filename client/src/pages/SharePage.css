@@ -39,10 +39,10 @@
 .share-status { text-align: center; color: #8a8f99; padding: 60px 0; }
 
 .share-kicker {
-  font-size: 0.75rem;
+  font-size: .8rem;
   font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.12em;
+  
+  
   color: #8a8f99;
   margin: 0 0 6px;
 }

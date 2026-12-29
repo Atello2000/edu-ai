@@ -14,7 +14,7 @@ const SITE_URL      = 'https://jangalai.online';
 function usePageMeta({ title, description, path }) {
   useEffect(() => {
     const url = SITE_URL + path;
-    const fullTitle = `${title} — Jangalai`;
+    const fullTitle = `${title} — Jangpharma`;
     const targets = [
       [document.querySelector('meta[name="description"]'), 'content', description],
       [document.querySelector('link[rel="canonical"]'), 'href', url],
@@ -63,12 +63,12 @@ export function CGU() {
     <LegalLayout
       title="Conditions Générales d'Utilisation"
       path="/cgu"
-      description="Conditions générales d'utilisation de Jangalai : compte, jetons et formules, paiement via PayTech, contenus générés par IA, responsabilités et droit applicable (Sénégal)."
+      description="Conditions générales d'utilisation de Jangpharma : compte, jetons et formules, paiement via PayTech, contenus générés par IA, responsabilités et droit applicable (Sénégal)."
     >
       <section>
         <h2>1. Objet</h2>
         <p>
-          Jangalai (« le Service ») est une plateforme en ligne accessible sur{' '}
+          Jangpharma (« le Service ») est une plateforme en ligne accessible sur{' '}
           <a href="https://jangalai.online">jangalai.online</a> qui permet aux étudiants de
           transformer leurs supports de cours (PDF, PowerPoint, texte, images) en outils de
           révision générés par intelligence artificielle : résumés, quiz, flashcards, cartes
@@ -103,9 +103,9 @@ export function CGU() {
       <section>
         <h2>4. Paiement</h2>
         <ul>
-          <li>Les paiements sont traités par <strong>PayTech</strong> (paytech.sn), prestataire de paiement agréé au Sénégal (Orange Money, Wave, carte bancaire…). Jangalai ne stocke aucune donnée de carte bancaire ni de compte mobile money.</li>
+          <li>Les paiements sont traités par <strong>PayTech</strong> (paytech.sn), prestataire de paiement agréé au Sénégal (Orange Money, Wave, carte bancaire…). Jangpharma ne stocke aucune donnée de carte bancaire ni de compte mobile money.</li>
           <li>L'abonnement est activé dès confirmation du paiement par PayTech et reste valable 31 jours. Il ne se renouvelle pas automatiquement.</li>
-          <li>Toute somme versée pour une période entamée reste acquise, sauf défaillance avérée du Service imputable à Jangalai, auquel cas un avoir en jetons ou un remboursement pourra être accordé après examen. Contact : <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.</li>
+          <li>Toute somme versée pour une période entamée reste acquise, sauf défaillance avérée du Service imputable à Jangpharma, auquel cas un avoir en jetons ou un remboursement pourra être accordé après examen. Contact : <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.</li>
         </ul>
       </section>
 
@@ -114,7 +114,7 @@ export function CGU() {
         <ul>
           <li>Vous conservez l'entière propriété des documents que vous chargez sur le Service. Vous garantissez disposer des droits nécessaires sur ces documents.</li>
           <li>Les contenus générés par l'IA à partir de vos documents vous sont destinés ; vous pouvez les utiliser librement dans le cadre de vos études.</li>
-          <li>La marque, l'interface et le code de Jangalai restent la propriété exclusive de l'éditeur.</li>
+          <li>La marque, l'interface et le code de Jangpharma restent la propriété exclusive de l'éditeur.</li>
         </ul>
       </section>
 
@@ -125,7 +125,7 @@ export function CGU() {
           <li>charger des contenus illégaux, diffamatoires ou portant atteinte aux droits de tiers ;</li>
           <li>tenter de contourner les limitations techniques (quotas, jetons, limites bêta) ;</li>
           <li>perturber le fonctionnement du Service (surcharge volontaire, extraction automatisée massive, ingénierie inverse) ;</li>
-          <li>frauder à l'occasion d'examens lorsque le règlement de votre établissement l'interdit. Jangalai est un outil de <em>révision</em>, pas de triche.</li>
+          <li>frauder à l'occasion d'examens lorsque le règlement de votre établissement l'interdit. Jangpharma est un outil de <em>révision</em>, pas de triche.</li>
         </ul>
         <p>Tout manquement peut entraîner la suspension ou la suppression du compte, sans remboursement.</p>
       </section>
@@ -137,15 +137,15 @@ export function CGU() {
           modèles d'intelligence artificielle. Malgré le soin apporté, <strong>ils peuvent contenir
           des erreurs, omissions ou approximations</strong>. Ils ne remplacent ni vos cours, ni vos
           enseignants. Vérifiez toujours les informations importantes dans vos supports officiels
-          avant un examen. Jangalai ne garantit aucun résultat académique.
+          avant un examen. Jangpharma ne garantit aucun résultat académique.
         </p>
       </section>
 
       <section>
         <h2>8. Disponibilité et responsabilité</h2>
         <ul>
-          <li>Le Service est fourni « en l'état ». Jangalai s'efforce d'assurer une disponibilité maximale mais ne garantit pas un fonctionnement ininterrompu (maintenance, panne des fournisseurs d'IA tiers, force majeure).</li>
-          <li>La responsabilité de Jangalai, toutes causes confondues, est limitée au montant payé par l'utilisateur au cours des 3 derniers mois.</li>
+          <li>Le Service est fourni « en l'état ». Jangpharma s'efforce d'assurer une disponibilité maximale mais ne garantit pas un fonctionnement ininterrompu (maintenance, panne des fournisseurs d'IA tiers, force majeure).</li>
+          <li>La responsabilité de Jangpharma, toutes causes confondues, est limitée au montant payé par l'utilisateur au cours des 3 derniers mois.</li>
         </ul>
       </section>
 
@@ -185,13 +185,13 @@ export function Confidentialite() {
       title="Politique de confidentialité"
       path="/confidentialite"
       updated="19 décembre 2026"
-      description="Politique de confidentialité de Jangalai : données collectées, finalités, fournisseurs d'IA, durée de conservation et vos droits (loi sénégalaise 2008-12 et RGPD)."
+      description="Politique de confidentialité de Jangpharma : données collectées, finalités, fournisseurs d'IA, durée de conservation et vos droits (loi sénégalaise 2008-12 et RGPD)."
     >
       <section>
         <h2>1. Responsable du traitement</h2>
         <p>
           Le responsable du traitement des données collectées sur{' '}
-          <a href="https://jangalai.online">jangalai.online</a> est l'éditeur de Jangalai,
+          <a href="https://jangalai.online">jangalai.online</a> est l'éditeur de Jangpharma,
           joignable à <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.
         </p>
         <p>
@@ -276,7 +276,7 @@ export function Confidentialite() {
       <section>
         <h2>7. Cookies</h2>
         <p>
-          Jangalai n'utilise que des cookies <strong>strictement nécessaires</strong> au
+          Jangpharma n'utilise que des cookies <strong>strictement nécessaires</strong> au
           fonctionnement du Service : cookies d'authentification (session et reconnexion) et
           cookie de protection contre les attaques CSRF. Aucun cookie publicitaire, aucun
           traceur tiers, aucune revente de données. C'est pourquoi aucune bannière de

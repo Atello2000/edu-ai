@@ -59,7 +59,7 @@ export default function GoalModal({ onSelect, balance = null }) {
     <div className="goal-overlay">
       <div className="goal-modal">
         <h2>Quel est votre <em>objectif</em> ?</h2>
-        <p>Jangalai adaptera les générations à votre besoin.</p>
+        <p>Jangpharma adaptera les générations à votre besoin.</p>
 
         {balance !== null && (
           <p className="goal-balance">

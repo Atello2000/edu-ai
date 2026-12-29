@@ -148,7 +148,7 @@ export default function PlansModal({ currentPlan = 'free', onClose, onSelectPlan
         {/* ── Cartes abonnements + Recharge dans la même grille ── */}
         {PAYMENTS_LOCKED && (
           <div className="plans-payment-lock">
-            Paiements temporairement verrouilles pendant la stabilisation de Jangalai.
+            Paiements temporairement verrouilles pendant la stabilisation de Jangpharma.
           </div>
         )}
 

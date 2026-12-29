@@ -145,6 +145,9 @@ const csrfAndAuth = [requireAuth, doubleCsrfProtection];
 app.use('/api/share', require('./routes/share'));
 app.use('/api/push',  require('./routes/push'));
 
+// Espace santé : questions déjà rédigées, sans IA — monté avant aiLimiter pour ne pas entamer son quota.
+app.use('/api/sante', csrfAndAuth, require('./routes/sante'));
+
 app.use('/api',         csrfAndAuth, aiLimiter, require('./routes/ai'));
 app.use('/api',         csrfAndAuth, require('./routes/jetons'));
 app.use('/api/payment', csrfAndAuth, require('./routes/payment').protectedRouter);

@@ -1,4 +1,5 @@
 import { useRef, useState } from 'react';
+import Dessin from './Dessin.jsx';
 import { useUpload } from '../hooks/useUpload';
 import toast from '../utils/toast';
 
@@ -70,7 +71,7 @@ export default function UploadZone({ onUploaded, onError, userPlan }) {
 
   return (
     <>
-      <h2 className="panel-title">Charger vos <em>fichiers</em></h2>
+      <h2 className="panel-title">Charger vos fichiers</h2>
       <p className="panel-desc">
         Importez vos cours en PDF, PPT, PPTX ou DOCX - jusqu&apos;a <span>{maxMb} Mo</span> par fichier,
         {' '}<span>{maxFiles}</span> fichier{maxFiles > 1 ? 's' : ''} par import
@@ -92,13 +93,7 @@ export default function UploadZone({ onUploaded, onError, userPlan }) {
           }
         }}
       >
-        <div className="drop-icon">
-          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
-            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-            <polyline points="17 8 12 3 7 8"/>
-            <line x1="12" y1="3" x2="12" y2="15"/>
-          </svg>
-        </div>
+        <div className="drop-dessins"><Dessin type="fiole" /><Dessin type="mortier" /><Dessin type="gelule" /></div>
         <p className="drop-main">Glissez vos fichiers ici</p>
         <p className="drop-or">ou</p>
         <label className="dz-btn" htmlFor="file-input-react" onClick={e => e.stopPropagation()}>
@@ -147,7 +142,7 @@ export default function UploadZone({ onUploaded, onError, userPlan }) {
         <div className="upload-actions" style={{ marginTop: '1.5rem', display: 'flex', flexDirection: 'column', gap: '1rem' }}>
           {uploading ? (
             <div className="progress-container" style={{ width: '100%', animation: 'fadeIn 0.3s ease' }}>
-              <div className="progress-label" style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.8rem', color: 'var(--muted)', marginBottom: '0.5rem', fontFamily: 'DM Mono, monospace' }}>
+              <div className="progress-label" style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.8rem', color: 'var(--muted)', marginBottom: '0.5rem', fontFamily: 'inherit' }}>
                 <span style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
                   <span className="spinner" style={{ width: '12px', height: '12px', border: '1.5px solid var(--muted)', borderTopColor: 'var(--gold)', animation: 'spin 0.8s linear infinite' }} />
                   {status === 'processing' ? 'Extraction du texte par le serveur...' : 'Transmission du fichier...'}

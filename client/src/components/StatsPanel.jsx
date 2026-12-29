@@ -74,8 +74,7 @@ export default function StatsPanel() {
     <>
       <div className="panel-header">
         <div>
-          <div className="panel-label">Progression</div>
-          <h2 className="panel-title">Mes <em>statistiques</em></h2>
+          <h2 className="panel-title">Mes statistiques</h2>
         </div>
         <button className="ghost-btn" onClick={reset}>Réinitialiser quiz</button>
       </div>

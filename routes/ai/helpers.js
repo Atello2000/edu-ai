@@ -9,23 +9,38 @@ function langLabel(lang) {
   return { fr: 'en français', en: 'in English', ar: 'باللغة العربية' }[lang] || 'en français';
 }
 
+// Jangpharma est réservé aux études de pharmacie : ce cadre précède tous les prompts.
+const CADRE_PHARMA = "[Cadre : Jangpharma est réservé aux études de pharmacie, surtout au Sénégal et en Afrique de l'Ouest. Prends tes exemples dans la pharmacie. Reste fidèle au cours fourni. N'invente jamais une posologie : si une dose n'est pas dans le cours, invite à la vérifier dans le protocole national ou la notice.]\n\n";
+
+// À ajouter quand l'étudiant choisit librement son sujet (sans cours à l'appui).
+const PERIMETRE_PHARMA = "la pharmacie (pharmacologie, thérapeutique, toxicologie, galénique, chimie du médicament, pharmacognosie, biologie médicale, officine, hôpital, industrie, réglementation…) et les matières utiles à ces études (biologie, maladies et leur traitement, chimie, physique, statistiques, santé publique, anglais médical, droit et gestion pharmaceutiques…)";
+
+// Anciens choix d'inscription hors santé : gardés en base, ignorés dans les prompts.
+const DOMAINES_HORS_SANTE = new Set(['informatique', 'droit', 'économie', 'langues', 'ingénierie', 'histoire']);
+
 function userContext(user) {
+  return CADRE_PHARMA + profil(user);
+}
+
+function profil(user) {
   if (!user?.level && !user?.domains && !user?.specialty) return '';
   const levelLabels = {
     licence:       'étudiant en Licence (Bac+3)',
     master:        'étudiant en Master (Bac+5)',
-    doctorat:      'doctorant (PhD)',
+    doctorat:      'étudiant ou diplômé en doctorat',
     professionnel: 'professionnel en activité',
     autre:         'apprenant',
   };
-  const level = levelLabels[user.level] || '';
+  const level = levelLabels[user.level] || (user.level ? `niveau : ${user.level}` : '');
   let domains = [];
   try {
     const raw = user.domains;
     domains = Array.isArray(raw) ? raw : JSON.parse(raw || '[]');
   } catch {}
-  const domStr    = domains.length ? domains.join(', ') : '';
-  const specialty = user.specialty?.trim() || '';
+  const sante     = domains.filter(d => !DOMAINES_HORS_SANTE.has(d));
+  const domStr    = sante.join(', ');
+  // Une spécialité rattachée à un ancien domaine hors santé n'a plus de sens ici.
+  const specialty = domains.length && !sante.length ? '' : (user.specialty?.trim() || '');
   if (!level && !domStr && !specialty) return '';
   const parts = [
     level,
@@ -84,4 +99,4 @@ function sseSetup(req, res) {
   return (data) => { res.write(`data: ${JSON.stringify(data)}\n\n`); res.flush?.(); };
 }
 
-module.exports = { VALID_LANGS, langLabel, userContext, getFileText, parseJsonResponse, sseSetup, clientErrorMessage };
+module.exports = { VALID_LANGS, langLabel, PERIMETRE_PHARMA, userContext, getFileText, parseJsonResponse, sseSetup, clientErrorMessage };

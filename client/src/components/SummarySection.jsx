@@ -263,8 +263,7 @@ export default function SummaryResults({ results = [], streaming, progress, onCo
       {/* Barre d'actions en-tête */}
       <div className="panel-header">
         <div>
-          <div className="panel-label">Résultats</div>
-          <h2 className="panel-title">Résumés <em>générés</em></h2>
+          <h2 className="panel-title">Résumés générés</h2>
         </div>
         <div style={{ display: 'flex', gap: '.5rem', alignItems: 'center' }}>
           {allDone && onCopyAll && (

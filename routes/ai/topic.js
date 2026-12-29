@@ -6,7 +6,7 @@ const { LIMITS }                        = require('../../middleware/quota');
 const { checkAndDeduct, refundJetons } = require('../../services/jetons');
 const { logTokens }                     = require('../../services/tokens');
 const logger                            = require('../../services/logger');
-const { VALID_LANGS, langLabel, userContext, parseJsonResponse } = require('./helpers');
+const { VALID_LANGS, langLabel, PERIMETRE_PHARMA, userContext, parseJsonResponse } = require('./helpers');
 const { topicCacheKey, getCachedTopic, setCachedTopic }         = require('./topicCache');
 
 // POST /api/topic — flashcards ou quiz sur un sujet libre (sans fichier)
@@ -34,11 +34,18 @@ router.post('/topic', async (req, res, next) => {
   if (!jeton.ok)
     return res.status(402).json({ error: `Solde insuffisant : ${jeton.needed} jeton${jeton.needed > 1 ? 's' : ''} requis, vous en avez ${jeton.balance}.` });
 
+  async function refuserHorsPharma() {
+    await refundJetons(req.user?.id, jAction, jeton.cost || 0);
+    return res.status(422).json({ error: 'Jangpharma est réservé à la pharmacie. Essayez un sujet de vos études de pharmacie.' });
+  }
+
   const aiCfg = await getAiConfigForAction(jAction); // flashcards ou quiz → provider cheap
 
   try {
     if (type === 'flashcards') {
       const prompt = `${ctx}Tu es un tuteur pédagogique expert. Génère ${count} flashcards ${inLang} sur le sujet : "${topic}".
+
+Si le sujet n'a aucun rapport avec ${PERIMETRE_PHARMA}, réponds UNIQUEMENT {"hors_pharma": true}.
 
 Consignes :
 - Adapte le contenu au profil de l'étudiant indiqué dans [Profil] (niveau, domaine, spécialité)
@@ -61,6 +68,7 @@ Réponds UNIQUEMENT avec ce JSON, sans texte autour :
       logTokens(req.user?.id, 'flashcards', usage?.provider, usage?.input, usage?.output);
 
       const parsed = parseJsonResponse(raw, { flashcards: [] });
+      if (parsed.hors_pharma) return await refuserHorsPharma();
       const result = { flashcards: parsed.flashcards || [] };
       await setCachedTopic(cacheKey, result);
       return res.json(result);
@@ -68,6 +76,8 @@ Réponds UNIQUEMENT avec ce JSON, sans texte autour :
 
     // type === 'quiz'
     const prompt = `${ctx}Tu es un tuteur pédagogique expert. Génère ${count} QCM ${inLang} sur le sujet : "${topic}".
+
+Si le sujet n'a aucun rapport avec ${PERIMETRE_PHARMA}, réponds UNIQUEMENT {"hors_pharma": true}.
 
 Consignes :
 - Adapte les questions au profil indiqué dans [Profil] (niveau, domaine, spécialité)
@@ -91,6 +101,7 @@ Format JSON strict, sans texte autour :
     logTokens(req.user?.id, 'quiz', usage?.provider, usage?.input, usage?.output);
 
     const parsed = parseJsonResponse(raw, { questions: [] });
+    if (parsed.hors_pharma) return await refuserHorsPharma();
     const result = { questions: parsed.questions || [] };
     await setCachedTopic(cacheKey, result);
     return res.json(result);

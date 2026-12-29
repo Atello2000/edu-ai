@@ -9,7 +9,9 @@ import StatsPanel from '../components/StatsPanel.jsx';
 import HistoryPanel from '../components/HistoryPanel.jsx';
 import SettingsDrawer from '../components/SettingsDrawer.jsx';
 import UploadZone from '../components/UploadZone.jsx';
-import FloatNav from '../components/FloatNav.jsx';
+import NavApp from '../components/NavApp.jsx';
+import OngletsCours from '../components/OngletsCours.jsx';
+import { useSanteOuvert } from '../hooks/useSanteOuvert';
 import SaveFolderModal from '../components/SaveFolderModal.jsx';
 import LibraryPanel from '../components/LibraryPanel.jsx';
 const MindmapModal = lazy(() => import('../components/MindmapModal.jsx'));
@@ -38,6 +40,7 @@ const SocraticSection      = lazy(() => import('../components/SocraticSection.js
 const StudyPlanSection     = lazy(() => import('../components/StudyPlanSection.jsx'));
 const PredictSection       = lazy(() => import('../components/PredictSection.jsx'));
 const ErrorAnalysisSection = lazy(() => import('../components/ErrorAnalysisSection.jsx'));
+const EspaceSante          = lazy(() => import('../components/EspaceSante.jsx'));
 import toast from '../utils/toast';
 import PlansModal from '../components/PlansModal';
 import eventBus from '../utils/eventBus';
@@ -92,6 +95,7 @@ export default function AppPage() {
 
   // ── Panel navigation ──────────────────────────────────────────────────────
   const [activePanel, setActivePanel] = useState('dashboard-panel');
+  const santeVisible = useSanteOuvert(user);
 
   // Mount-once : les sections lazy ne sont montées qu'à leur première visite,
   // puis restent dans le DOM (CSS hidden) pour préserver leur état.
@@ -182,10 +186,7 @@ export default function AppPage() {
   const handleDashContinue = useCallback(() => {
     if (lastSession) restoreSession(lastSession);
   }, [lastSession, restoreSession]);
-  const handleDashHistory  = useCallback(() => setActivePanel('history-panel'), []);
-  const handleDashStats    = useCallback(() => setActivePanel('stats-panel'), []);
-  const handleDashFolders  = useCallback(() => setActivePanel('folders-panel'), []);
-  const handleDashLibrary  = useCallback(() => setActivePanel('library-panel'), []);
+  const handleDashSante    = useCallback(() => setActivePanel('sante-panel'), []);
 
   // ── Révision SRS depuis le dashboard ──────────────────────────────────────
   const handleSRSReview = useCallback(() => {
@@ -677,6 +678,8 @@ export default function AppPage() {
         showPomodoro={showPomodoro}
       />
 
+      <NavApp hasFiles={uploadedFiles.length > 0} activePanel={activePanel} santeVisible={santeVisible} onNavigate={setActivePanel} />
+
       <main>
 
         {/* DASHBOARD */}
@@ -688,15 +691,22 @@ export default function AppPage() {
             activityKey={activityKey}
             onUpload={handleDashUpload}
             onContinue={handleDashContinue}
-            onFolders={handleDashFolders}
-            onLibrary={handleDashLibrary}
-            onHistory={handleDashHistory}
-            onStats={handleDashStats}
+            santeVisible={santeVisible}
+            onSante={handleDashSante}
             onLastSession={setLastSession}
             onActivity={() => setActivityKey(k => k + 1)}
             onSRSReview={handleSRSReview}
           />
         </div>
+
+        {/* QUESTIONS DE PHARMACIE */}
+        {mountedPanels.has('sante-panel') && <div className={`panel${activePanel !== 'sante-panel' ? ' hidden' : ''}`} id="sante-panel">
+          <ErrorBoundary>
+            <Suspense fallback={<div className="loader-inline"><div className="spinner" style={{width:20,height:20}}/></div>}>
+              <EspaceSante isAdmin={!!user?.is_admin} />
+            </Suspense>
+          </ErrorBoundary>
+        </div>}
 
         {/* STATISTIQUES */}
         <div className={`panel${activePanel !== 'stats-panel' ? ' hidden' : ''}`} id="stats-panel">
@@ -706,6 +716,7 @@ export default function AppPage() {
         {/* HISTORIQUE */}
         <div className={`panel${activePanel !== 'history-panel' ? ' hidden' : ''}`} id="history-panel">
           <ErrorBoundary>
+            <OngletsCours actif="history-panel" onNavigate={setActivePanel} />
             <HistoryPanel onRestore={restoreSession} userPlan={user?.plan} />
           </ErrorBoundary>
         </div>
@@ -713,6 +724,7 @@ export default function AppPage() {
         {/* MES MATIÈRES */}
         <div className={`panel${activePanel !== 'folders-panel' ? ' hidden' : ''}`} id="folders-panel">
           <ErrorBoundary>
+            <OngletsCours actif="folders-panel" onNavigate={setActivePanel} />
             <FoldersPanel onGoUpload={handleGoUploadForFolder} onUseFiles={handleUseFiles} userPlan={user?.plan} />
           </ErrorBoundary>
         </div>
@@ -720,6 +732,7 @@ export default function AppPage() {
         {/* BIBLIOTHÈQUE */}
         <div className={`panel${activePanel !== 'library-panel' ? ' hidden' : ''}`} id="library-panel">
           <ErrorBoundary>
+            <OngletsCours actif="library-panel" onNavigate={setActivePanel} />
             <LibraryPanel onUseFiles={handleUseFiles} userPlan={user?.plan} />
           </ErrorBoundary>
         </div>
@@ -863,8 +876,7 @@ export default function AppPage() {
         {mountedPanels.has('quiz-section') && <div className={`panel${activePanel !== 'quiz-section' ? ' hidden' : ''}`} id="quiz-section">
           <div className="panel-header">
             <div>
-              <div className="panel-label">Évaluation</div>
-              <h2 className="panel-title">Quiz <em>QCM</em></h2>
+              <h2 className="panel-title">Quiz QCM</h2>
             </div>
             <span className="mono-tag" id="quiz-progress-info">
               {questions.length > 0 && `${questions.length} question${questions.length > 1 ? 's' : ''}`}
@@ -917,8 +929,7 @@ export default function AppPage() {
         {mountedPanels.has('flashcard-section') && <div className={`panel${activePanel !== 'flashcard-section' ? ' hidden' : ''}`} id="flashcard-section">
           <div className="panel-header">
             <div>
-              <div className="panel-label">Mémorisation</div>
-              <h2 className="panel-title">Flash<em>cards</em></h2>
+              <h2 className="panel-title">Flashcards</h2>
             </div>
           </div>
           {fcLoading && (
@@ -1059,8 +1070,6 @@ export default function AppPage() {
         </div>}
 
       </main>
-
-      <FloatNav hasFiles={uploadedFiles.length > 0} activePanel={activePanel} onNavigate={setActivePanel} />
 
       <Suspense fallback={null}>
         <MindmapModal

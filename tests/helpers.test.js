@@ -52,9 +52,19 @@ describe('langLabel', () => {
 
 // ── userContext ─────────────────────────────────────────────────────────────────
 describe('userContext', () => {
-  it('retourne une chaîne vide sans profil', () => {
-    expect(userContext(null)).toBe('');
-    expect(userContext({})).toBe('');
+  it('rappelle le cadre pharmacie même sans profil', () => {
+    for (const u of [null, {}]) {
+      expect(userContext(u)).toContain('réservé aux études de pharmacie');
+      expect(userContext(u)).not.toContain('[Profil :');
+    }
+  });
+
+  it('ignore les anciens domaines hors santé et leur spécialité', () => {
+    const ctx = userContext({ level: 'master', domains: ['droit'], specialty: 'Droit pénal' });
+    expect(ctx).toContain('Master');
+    expect(ctx).not.toMatch(/spécialisé en|Droit pénal/);
+    expect(userContext({ level: '5e ou 6e année de pharmacie' })).toContain('5e ou 6e année');
+    expect(userContext({ domains: ['pharmacie'], specialty: 'Officine' })).toMatch(/pharmacie.*Officine/);
   });
 
   it('construit un préfixe de profil à partir du niveau', () => {

@@ -63,7 +63,7 @@ router.post('/notify-due', requireAuth, doubleCsrfProtection, async (req, res) =
   if (!subs.length) return res.json({ sent: false });
 
   const payload = JSON.stringify({
-    title: 'Jangalai — Révision du jour',
+    title: 'Jangpharma — Révision du jour',
     body:  `${dueCount} flashcard${dueCount > 1 ? 's' : ''} à réviser aujourd'hui !`,
     icon:  '/icon.svg',
     url:   '/app'

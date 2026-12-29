@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import { Vide } from './Dessin.jsx';
 import { useConfirm } from './ConfirmModal';
 import { apiFetch } from '../utils/apiFetch';
 import eventBus from '../utils/eventBus';
@@ -111,8 +112,7 @@ export default function LibraryPanel({ onUseFiles, userPlan }) {
     <>
       <div className="panel-header">
         <div>
-          <div className="panel-label">Tous les cours</div>
-          <h2 className="panel-title">Ma <em>bibliothèque</em></h2>
+          <h2 className="panel-title">Ma bibliothèque</h2>
         </div>
         {filtered.length > 1 && (
           <button className="ghost-btn" style={{ fontSize: '.74rem' }} onClick={toggleSelectAll}>
@@ -152,10 +152,7 @@ export default function LibraryPanel({ onUseFiles, userPlan }) {
       )}
 
       {!loading && files.length === 0 && (
-        <div className="folders-empty">
-          Aucun cours dans vos matières pour l&apos;instant.<br />
-          Ajoutez des cours depuis « Mes matières ».
-        </div>
+        <Vide type="gelule">Aucun cours rangé pour l&apos;instant. Ajoutez un cours, puis classez-le dans une matière.</Vide>
       )}
 
       {!loading && files.length > 0 && filtered.length === 0 && (

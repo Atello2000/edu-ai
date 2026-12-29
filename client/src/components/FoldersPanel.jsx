@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef } from 'react';
+import { Vide } from './Dessin.jsx';
 import { apiFetch } from '../utils/apiFetch';
 import toast from '../utils/toast';
 import { useConfirm } from './ConfirmModal';
@@ -242,8 +243,7 @@ export default function FoldersPanel({ onGoUpload, onUseFiles, userPlan }) {
     <>
       <div className="panel-header">
         <div>
-          <div className="panel-label">Organisation</div>
-          <h2 className="panel-title">Mes <em>matières</em></h2>
+          <h2 className="panel-title">Mes matières</h2>
         </div>
         {view === 'list' && (
           <button className="ghost-btn" onClick={openCreateModal}>+ Nouvelle matière</button>
@@ -294,10 +294,7 @@ export default function FoldersPanel({ onGoUpload, onUseFiles, userPlan }) {
               </div>
             )}
       {folders.length === 0 ? (
-          <div className="folders-empty">
-            Aucune matière créée.<br />
-            Cliquez sur « + Nouvelle matière » pour commencer.
-          </div>
+          <Vide type="plaquette">Une case par matière : créez la première avec « + Nouvelle matière ».</Vide>
         ) : (
           <div className="folder-grid">
             {folders.map(f => (
@@ -398,7 +395,7 @@ export default function FoldersPanel({ onGoUpload, onUseFiles, userPlan }) {
                 ref={modalNameRef}
                 type="text"
                 className="input-field"
-                placeholder="Ex : Biochimie S3"
+                placeholder="Ex : Pharmacologie S5"
                 value={modalName}
                 onChange={e => setModalName(e.target.value)}
                 onKeyDown={e => { if (e.key === 'Enter') handleModalConfirm(); }}

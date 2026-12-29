@@ -46,7 +46,7 @@ router.post('/socratic', async (req, res) => {
     if (historyLen === 0) {
       // Premier appel : générer la PREMIÈRE question
       const courseText = fullText.slice(0, 4000);
-      systemPrompt = `Tu es un tuteur pédagogique utilisant la méthode socratique. À partir du cours fourni, engage un dialogue d'apprentissage en posant des questions ouvertes qui font réfléchir l'étudiant.
+      systemPrompt = `${userContext(req.user)}Tu es un tuteur pédagogique utilisant la méthode socratique. À partir du cours fourni, engage un dialogue d'apprentissage en posant des questions ouvertes qui font réfléchir l'étudiant.
 
 Règles STRICTES:
 - Pose UNE SEULE question sur un concept fondamental du cours
@@ -59,7 +59,7 @@ Cours: ${courseText}`;
     } else {
       // Appel de suivi : évaluer la réponse + générer la prochaine question
       const courseText = fullText.slice(0, 2000);
-      systemPrompt = `Tu es un tuteur pédagogique utilisant la méthode socratique.
+      systemPrompt = `${userContext(req.user)}Tu es un tuteur pédagogique utilisant la méthode socratique.
 
 Cours de référence: ${courseText}
 

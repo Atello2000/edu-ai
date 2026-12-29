@@ -1,13 +1,15 @@
 {
-  "name": "Jangalai",
-  "short_name": "Jangalai",
-  "description": "Résumés, quiz et flashcards générés par IA",
+  "name": "Jangpharma",
+  "short_name": "Jangpharma",
+  "description": "Révision des études de pharmacie : résumés, quiz et flashcards",
   "start_url": "/app",
   "display": "standalone",
-  "background_color": "#080c16",
+  "background_color": "#e9effd",
   "theme_color": "#080c16",
   "orientation": "portrait-primary",
   "icons": [
-    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" },
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
   ]
 }

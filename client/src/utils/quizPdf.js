@@ -127,7 +127,7 @@ export async function exportQuizToPDF(title, questions, answers = {}, score = nu
     pdf.setFont('helvetica', 'normal');
     pdf.setFontSize(7.5);
     setRgb(C.muted);
-    pdf.text(`Jangalai · ${sanitizePdf(title)} · Page ${p}/${pages}`, ML, PH - 6);
+    pdf.text(`Jangpharma · ${sanitizePdf(title)} · Page ${p}/${pages}`, ML, PH - 6);
   }
 
   const safeName = title.replace(/[^a-zA-Z0-9À-ɏ\s-]/g, '').trim().slice(0, 50) || 'quiz';

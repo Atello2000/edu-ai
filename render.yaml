@@ -52,7 +52,7 @@ services:
       - key: RESEND_API_KEY
         sync: false
       - key: EMAIL_FROM
-        value: Jangalai <noreply@jangalai.app>
+        value: Jangpharma <noreply@jangalai.app>
       - key: PAYTECH_API_KEY
         sync: false
       - key: PAYTECH_API_SECRET
