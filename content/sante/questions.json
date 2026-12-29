@@ -67147,6 +67147,161 @@
    "mediqal": "",
    "modifiee": false,
    "niveau": "M1"
+  },
+  {
+   "id": "t1666",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "Quel champignon provoque le pityriasis versicolor ?",
+   "options": [
+    "Trichophyton rubrum",
+    "Candida albicans",
+    "Aspergillus fumigatus",
+    "Sporothrix schenckii",
+    "Malassezia furfur"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Pityriasis versicolor",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-dermatologiques/infections-mycosiques-cutan%C3%A9es/pityriasis-versicolor",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1667",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "Le pityriasis versicolor est-il contagieux ?",
+   "options": [
+    "Oui, par simple poignée de main",
+    "Oui, seulement par le sang",
+    "Non, mais il récidive souvent",
+    "Non, et il ne revient jamais",
+    "Oui, par la nourriture"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Pityriasis versicolor",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-dermatologiques/infections-mycosiques-cutan%C3%A9es/pityriasis-versicolor",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1668",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "Pourquoi le pityriasis versicolor éclaircit-il la peau ?",
+   "options": [
+    "Le champignon mange la kératine des poils",
+    "Le champignon bouche les glandes sudorales",
+    "Le champignon freine la tyrosinase",
+    "La peau perd tous ses vaisseaux sanguins",
+    "Le champignon détruit les globules rouges"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Pityriasis versicolor",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-dermatologiques/infections-mycosiques-cutan%C3%A9es/pityriasis-versicolor",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1669",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "Comment attrape-t-on une chromomycose ?",
+   "options": [
+    "Par l’inhalation de spores de fientes d’oiseaux",
+    "Par une blessure souillée par le champignon",
+    "Par la piqûre d’un moustique infecté",
+    "Par la consommation de viande mal cuite",
+    "Par contact sexuel avec une personne infectée"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Chromoblastomycose",
+     "url": "https://www.msdmanuals.com/fr/professional/maladies-infectieuses/infections-mycosiques/chromoblastomycose",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1670",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "Où la chromomycose commence-t-elle le plus souvent ?",
+   "options": [
+    "Au pied ou à la jambe",
+    "Au cuir chevelu",
+    "Dans les poumons",
+    "Aux ongles des mains",
+    "Dans la bouche"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Chromoblastomycose",
+     "url": "https://www.msdmanuals.com/fr/professional/maladies-infectieuses/infections-mycosiques/chromoblastomycose",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
   }
  ]
 }
