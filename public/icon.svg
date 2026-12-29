@@ -1,6 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" rx="96" fill="#0f1524"/>
-  <rect width="512" height="6" y="506" rx="3" fill="#d4a94c"/>
-  <text x="256" y="200" font-family="Georgia,serif" font-size="140" font-weight="300" text-anchor="middle" fill="#d4a94c" letter-spacing="4">EDU</text>
-  <text x="256" y="360" font-family="Georgia,serif" font-size="140" font-style="italic" font-weight="400" text-anchor="middle" fill="#3d7eff" letter-spacing="2">AI</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80"><rect width="80" height="80" fill="#e9effd"/><g transform="translate(16 16)"><path d="M24 11.5C19 6.5 11 5.5 3 7.5V37C11 35 19 36 24 41z" fill="#2563eb"/><path d="M24 11.5C29 6.5 37 5.5 45 7.5V37C37 35 29 36 24 41z" fill="#d4a94c"/><g transform="rotate(-38 24 23.5)"><rect x="9.5" y="16.5" width="29" height="14" rx="7" fill="#fff"/><path d="M24 16.5h7.5a7 7 0 0 1 0 14H24z" fill="#7c3aed"/></g></g></svg>

@@ -236,10 +236,10 @@ header.app-header {
   display: inline-flex; align-items: center; gap: .35em;
   line-height: 1; user-select: none;
 }
-.jlogo-spark { width: .82em; height: .82em; flex-shrink: 0; }
+.jlogo-spark { width: 1.35em; height: 1.35em; flex-shrink: 0; }
 .jlogo-word {
   font-family: 'Outfit', sans-serif;
-  font-weight: 400;  color: var(--text);
+  font-weight: 600; letter-spacing: -.02em; color: var(--text);
 }
 .jlogo .jlogo-word em {
   font-style: normal; font-weight: 700; color: var(--blue);
