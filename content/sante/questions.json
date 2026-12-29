@@ -52285,6 +52285,1480 @@
    "mediqal": "",
    "modifiee": false,
    "niveau": "L2"
+  },
+  {
+   "id": "t1199",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Quel insecte transmet la maladie du sommeil ?",
+   "options": [
+    "Le phlébotome",
+    "La simulie",
+    "La glossine",
+    "L’anophèle",
+    "Le pou"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : trypanosomiase humaine africaine",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/trypanosomiasis-human-african-(sleeping-sickness)",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2",
+   "explication": "La glossine est aussi appelée mouche tsé-tsé."
+  },
+  {
+   "id": "t1200",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Quel trypanosome cause la forme chronique d’Afrique de l’Ouest et du Centre ?",
+   "options": [
+    "Trypanosoma brucei rhodesiense",
+    "Trypanosoma cruzi",
+    "Trypanosoma brucei gambiense",
+    "Leishmania donovani",
+    "Trichomonas vaginalis"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : trypanosomiase humaine africaine",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/trypanosomiasis-human-african-(sleeping-sickness)",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1201",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Quelle forme de maladie Trypanosoma brucei rhodesiense provoque-t-il ?",
+   "options": [
+    "Une infection toujours muette",
+    "Une infection aiguë",
+    "Une infection chronique sur dix ans",
+    "Une simple éruption cutanée",
+    "Une diarrhée isolée"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : trypanosomiase humaine africaine",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/trypanosomiasis-human-african-(sleeping-sickness)",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1202",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Que montre le deuxième stade de la maladie du sommeil ?",
+   "options": [
+    "Une guérison spontanée",
+    "Une atteinte limitée à la peau",
+    "Une hématurie isolée",
+    "Une perte de cheveux",
+    "Une atteinte du cerveau"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : trypanosomiase humaine africaine",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/trypanosomiasis-human-african-(sleeping-sickness)",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1203",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Quel médicament oral traite la trypanosomose à T. b. gambiense au premier stade et au deuxième stade non grave ?",
+   "options": [
+    "Le fexinidazole",
+    "Le praziquantel",
+    "L’albendazole",
+    "Le triclabendazole",
+    "La chloroquine"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : trypanosomiase humaine africaine",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/trypanosomiasis-human-african-(sleeping-sickness)",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1204",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Quel est l’agent de la maladie de Chagas ?",
+   "options": [
+    "Trypanosoma brucei gambiense",
+    "Leishmania infantum",
+    "Plasmodium vivax",
+    "Trypanosoma cruzi",
+    "Toxoplasma gondii"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : maladie de Chagas",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/chagas-disease-(american-trypanosomiasis)",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1205",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Comment le triatome transmet-il la maladie de Chagas ?",
+   "options": [
+    "Par sa salive seulement",
+    "Par contact avec ses ailes",
+    "Par ses œufs avalés avec la viande",
+    "Par l’eau stagnante",
+    "Par ses déjections près de la piqûre"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : maladie de Chagas",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/chagas-disease-(american-trypanosomiasis)",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1206",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Quel organe est le plus souvent touché dans la forme chronique de la maladie de Chagas ?",
+   "options": [
+    "Le poumon",
+    "La peau",
+    "L’œil",
+    "L’os",
+    "Le cœur"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : maladie de Chagas",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/chagas-disease-(american-trypanosomiasis)",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1207",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Quel insecte transmet les leishmanioses ?",
+   "options": [
+    "La glossine",
+    "Le phlébotome femelle",
+    "Le moustique Culex",
+    "La simulie",
+    "La puce"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : leishmaniose",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/leishmaniasis",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1208",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Quelle forme de leishmaniose est la plus grave ?",
+   "options": [
+    "La forme cutanée",
+    "La forme cutanéomuqueuse",
+    "La forme dermique",
+    "Aucune n’est grave",
+    "La forme viscérale"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : leishmaniose",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/leishmaniasis",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1209",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Quelle forme de leishmaniose est la plus fréquente ?",
+   "options": [
+    "La forme cutanée",
+    "La forme viscérale",
+    "La forme cutanéomuqueuse",
+    "La forme cérébrale",
+    "La forme oculaire"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : leishmaniose",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/leishmaniasis",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1210",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Quels signes sont typiques de la leishmaniose viscérale ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : leishmaniose",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/leishmaniasis",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2",
+   "propositions": [
+    "Fièvre irrégulière",
+    "Grosse rate et gros foie",
+    "Anémie",
+    "Cécité"
+   ]
+  },
+  {
+   "id": "t1211",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Quel est l’agent de l’onchocercose ?",
+   "options": [
+    "Wuchereria bancrofti",
+    "Dracunculus medinensis",
+    "Brugia malayi",
+    "Onchocerca volvulus",
+    "Trichinella spiralis"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : onchocercose",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/onchocerciasis",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1212",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Où la simulie, vecteur de l’onchocercose, se reproduit-elle ?",
+   "options": [
+    "Dans les flaques stagnantes",
+    "Dans le sable sec",
+    "Dans la litière des chats",
+    "Dans les cours d’eau rapides",
+    "Dans les vêtements"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : onchocercose",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/onchocerciasis",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1213",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Quels organes l’onchocercose touche-t-elle surtout ?",
+   "options": [
+    "La peau et les yeux",
+    "Le foie et la rate",
+    "Le cœur et l’intestin",
+    "Les reins et la vessie",
+    "Les os et les dents"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : onchocercose",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/onchocerciasis",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1214",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Quel médicament est utilisé dans le traitement de masse de l’onchocercose ?",
+   "options": [
+    "Le praziquantel",
+    "L’ivermectine",
+    "Le métronidazole",
+    "Le triclabendazole",
+    "La quinine"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : onchocercose",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/onchocerciasis",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1215",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Quels moustiques peuvent transmettre la filariose lymphatique ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : filariose lymphatique",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/lymphatic-filariasis",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2",
+   "propositions": [
+    "Culex",
+    "Anopheles",
+    "Aedes",
+    "Phlebotomus"
+   ]
+  },
+  {
+   "id": "t1216",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Où les vers adultes de la filariose lymphatique vivent-ils ?",
+   "options": [
+    "Dans l’intestin grêle",
+    "Dans le foie",
+    "Sous la peau du pied",
+    "Dans les vaisseaux lymphatiques",
+    "Dans les globules rouges"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : filariose lymphatique",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/lymphatic-filariasis",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1217",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Quel schéma de masse l’OMS prévoit-elle contre la filariose lymphatique dans une zone où la loase existe aussi ?",
+   "options": [
+    "L’ivermectine seule",
+    "La diéthylcarbamazine seule",
+    "L’albendazole seul",
+    "Ivermectine et diéthylcarbamazine",
+    "Le praziquantel seul"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : filariose lymphatique",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/lymphatic-filariasis",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1218",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Comment attrape-t-on la dracunculose ?",
+   "options": [
+    "En buvant l’eau d’une mare infestée",
+    "En marchant pieds nus dans la boue",
+    "Par la piqûre d’un moustique",
+    "En mangeant du porc mal cuit",
+    "Par contact avec un chat"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : dracunculose",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/dracunculiasis-(guinea-worm-disease)",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1219",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Par où le ver de Guinée femelle sort-il le plus souvent ?",
+   "options": [
+    "La bouche",
+    "L’œil",
+    "L’anus",
+    "La jambe",
+    "Le cuir chevelu"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : dracunculose",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/dracunculiasis-(guinea-worm-disease)",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1220",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Quelle mesure simple évite la dracunculose quand l’eau vient d’une mare ?",
+   "options": [
+    "Porter une moustiquaire",
+    "Se faire vacciner",
+    "Cuire la viande",
+    "Prendre un antibiotique",
+    "Filtrer l’eau avant de la boire"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : dracunculose",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/dracunculiasis-(guinea-worm-disease)",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1221",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Quel est le traitement médicamenteux de la dracunculose ?",
+   "options": [
+    "Le praziquantel",
+    "L’ivermectine",
+    "Il n’en existe pas",
+    "L’albendazole",
+    "Le métronidazole"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : dracunculose",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/dracunculiasis-(guinea-worm-disease)",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1222",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Comment attrape-t-on la trichinose ?",
+   "options": [
+    "En buvant l’eau d’une mare",
+    "En mangeant du porc mal cuit",
+    "Par la piqûre d’une simulie",
+    "En marchant pieds nus",
+    "Par contact avec un malade"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 24.6",
+     "url": "https://openstax.org/books/microbiology/pages/24-6-helminthic-infections-of-the-gastrointestinal-tract",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1223",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Dans quel tissu les larves de Trichinella s’enkystent-elles ?",
+   "options": [
+    "Le foie",
+    "Le poumon",
+    "Le cerveau seulement",
+    "La peau",
+    "Le muscle"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 24.6",
+     "url": "https://openstax.org/books/microbiology/pages/24-6-helminthic-infections-of-the-gastrointestinal-tract",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1224",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Quel est le seul protozoaire cilié parasite de l’être humain ?",
+   "options": [
+    "Giardia intestinalis",
+    "Entamoeba histolytica",
+    "Balantidium coli",
+    "Cryptosporidium parvum",
+    "Paramecium"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 5.1",
+     "url": "https://openstax.org/books/microbiology/pages/5-1-unicellular-eukaryotic-parasites",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1225",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Quel parasite cause la cryptosporidiose ?",
+   "options": [
+    "Cryptosporidium parvum",
+    "Cyclospora cayetanensis",
+    "Balantidium coli",
+    "Giardia intestinalis",
+    "Trichomonas vaginalis"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 24.5",
+     "url": "https://openstax.org/books/microbiology/pages/24-5-protozoan-infections-of-the-gastrointestinal-tract",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1226",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Quelle est la forme connue de Trichomonas vaginalis ?",
+   "options": [
+    "Le kyste seulement",
+    "Le trophozoïte et le kyste",
+    "Le trophozoïte seulement",
+    "L’œuf embryonné",
+    "L’oocyste"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 23.6",
+     "url": "https://openstax.org/books/microbiology/pages/23-6-protozoan-infections-of-the-urogenital-system",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1227",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Comment la trichomonose se transmet-elle surtout ?",
+   "options": [
+    "Par piqûre d’insecte",
+    "Par la viande crue",
+    "Par l’air",
+    "Par voie sexuelle",
+    "Par l’eau de mer"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 23.6",
+     "url": "https://openstax.org/books/microbiology/pages/23-6-protozoan-infections-of-the-urogenital-system",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1228",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Qui faut-il traiter en cas de trichomonose ?",
+   "options": [
+    "Le patient seulement",
+    "Les enfants du foyer",
+    "Le patient et ses partenaires",
+    "Les animaux de la maison",
+    "Personne : elle guérit seule"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 23.6",
+     "url": "https://openstax.org/books/microbiology/pages/23-6-protozoan-infections-of-the-urogenital-system",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1229",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Quels animaux sont les hôtes définitifs d’Echinococcus granulosus ?",
+   "options": [
+    "Les moutons et les chèvres",
+    "Les poissons",
+    "Les chiens et autres canidés",
+    "Les moustiques",
+    "Les bovins"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : échinococcose",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/echinococcosis",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1230",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Quels organes l’échinococcose kystique touche-t-elle surtout ?",
+   "options": [
+    "La peau et les yeux",
+    "Le cœur et la vessie",
+    "L’estomac et la bouche",
+    "Les oreilles et le nez",
+    "Le foie et les poumons"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : échinococcose",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/echinococcosis",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1231",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Quelle espèce cause l’échinococcose alvéolaire ?",
+   "options": [
+    "Echinococcus multilocularis",
+    "Echinococcus granulosus",
+    "Taenia saginata",
+    "Taenia solium",
+    "Hymenolepis nana"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : échinococcose",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/echinococcosis",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1232",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Comment attrape-t-on la cysticercose ?",
+   "options": [
+    "En mangeant du bœuf cru",
+    "En avalant des œufs de Taenia solium",
+    "Par la piqûre d’une puce",
+    "En se baignant dans une rivière",
+    "En mangeant du poisson cru"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : téniasis et cysticercose",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/taeniasis-cysticercosis",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1233",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Quelle est la complication neurologique typique de la neurocysticercose ?",
+   "options": [
+    "La paralysie faciale",
+    "La surdité",
+    "L’épilepsie",
+    "La cécité des rivières",
+    "La maladie du sommeil"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : téniasis et cysticercose",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/taeniasis-cysticercosis",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1234",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Quel aliment transmet la paragonimose ?",
+   "options": [
+    "Les légumes cuits",
+    "Le lait bouilli",
+    "Les crustacés crus",
+    "Le pain",
+    "Les œufs durs"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : trématodoses d’origine alimentaire",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/foodborne-trematode-infections",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1235",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Quel est toujours le premier hôte intermédiaire des trématodes transmis par les aliments ?",
+   "options": [
+    "Un poisson de mer",
+    "Un chien",
+    "Un mollusque d’eau douce",
+    "Un moustique",
+    "Un porc"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : trématodoses d’origine alimentaire",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/foodborne-trematode-infections",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1236",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Quels signes la paragonimose donne-t-elle au stade pulmonaire ?",
+   "options": [
+    "Une hématurie avec fièvre élevée",
+    "Une cécité progressive",
+    "Une toux avec crachats sanglants",
+    "Un prurit anal la nuit",
+    "Un ictère isolé"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : trématodoses d’origine alimentaire",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/foodborne-trematode-infections",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1237",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Quelles associations entre un vecteur et une maladie sont exactes ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : maladies à transmission vectorielle",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/vector-borne-diseases",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2",
+   "propositions": [
+    "Puces – peste",
+    "Poux – typhus",
+    "Phlébotomes – leishmaniose",
+    "Simulies – paludisme"
+   ]
+  },
+  {
+   "id": "t1238",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Quelles maladies les moustiques Aedes peuvent-ils transmettre ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : maladies à transmission vectorielle",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/vector-borne-diseases",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2",
+   "propositions": [
+    "La dengue",
+    "La fièvre jaune",
+    "Le chikungunya",
+    "La maladie de Lyme"
+   ]
+  },
+  {
+   "id": "t1239",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Quel moustique transmet le paludisme ?",
+   "options": [
+    "Le Culex mâle",
+    "L’Aedes femelle",
+    "La glossine",
+    "Le phlébotome",
+    "L’anophèle femelle"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : paludisme",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/malaria",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1240",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Quels vecteurs transmettent la maladie de Lyme ?",
+   "options": [
+    "Les poux",
+    "Les puces",
+    "Les moustiques",
+    "Les triatomes",
+    "Les tiques"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : maladies à transmission vectorielle",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/vector-borne-diseases",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1241",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Quel parasite cause la gale humaine ?",
+   "options": [
+    "Pediculus humanus",
+    "Pulex irritans",
+    "Demodex canis",
+    "Sarcoptes scabiei",
+    "Cimex lectularius"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : gale",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/scabies",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1242",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Quelle lésion de la peau est typique de la gale ?",
+   "options": [
+    "La bulle géante",
+    "Le nodule sous-cutané fixe",
+    "La plaque blanche",
+    "Le sillon",
+    "L’ulcère profond"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : gale",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/scabies",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1243",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Quand le prurit de la gale est-il souvent le plus fort ?",
+   "options": [
+    "Le matin",
+    "À midi",
+    "Après le repas",
+    "La nuit",
+    "Au froid"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : gale",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/scabies",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1244",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Pourquoi faut-il renouveler le traitement de la gale ?",
+   "options": [
+    "Il ne tue pas les œufs",
+    "Il agit seulement sur les bactéries",
+    "Il perd son effet en une heure",
+    "La peau le détruit",
+    "Le parasite vit dans le sang"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : gale",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/scabies",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1245",
+   "type": "ouverte",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Un patient a une gale confirmée. Que faut-il prévoir pour les personnes du foyer, et pourquoi ?",
+   "options": [],
+   "reponse": "Il faut traiter toutes les personnes du foyer. La gale se propage par contact de peau à peau, et une personne infestée peut ne pas avoir encore de symptômes, car ils apparaissent 4 à 6 semaines après l’infestation.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : gale",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/scabies",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
   }
  ]
 }
