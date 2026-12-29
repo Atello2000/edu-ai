@@ -69868,6 +69868,286 @@
    "mediqal": "",
    "modifiee": false,
    "niveau": "M2"
+  },
+  {
+   "id": "t1750",
+   "type": "qcm",
+   "theme": "Douleur et inflammation",
+   "cas": "",
+   "question": "À partir de quelle dose par jour le paracétamol expose-t-il surtout à une atteinte du foie, selon le Manuel MSD ?",
+   "options": [
+    "Plus de 4 grammes",
+    "Plus de 100 milligrammes",
+    "Plus de 500 milligrammes",
+    "Plus de 1 gramme",
+    "Plus de 20 grammes"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Traitement de la douleur",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-neurologiques/douleur/traitement-de-la-douleur",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "explication": "Le risque existe aussi à dose plus faible en cas de maladie du foie ou d’alcool."
+  },
+  {
+   "id": "t1751",
+   "type": "qcm",
+   "theme": "Douleur et inflammation",
+   "cas": "",
+   "question": "À combien de morphine intraveineuse correspondent 30 mg de morphine orale ?",
+   "options": [
+    "10 mg",
+    "1 mg",
+    "30 mg",
+    "60 mg",
+    "90 mg"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Traitement de la douleur",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-neurologiques/douleur/traitement-de-la-douleur",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1752",
+   "type": "qcm",
+   "theme": "Douleur et inflammation",
+   "cas": "",
+   "question": "Que peut provoquer le tramadol associé à un autre médicament qui augmente la sérotonine ?",
+   "options": [
+    "Une insuffisance thyroïdienne",
+    "Une pellagre",
+    "Un syndrome néphrotique",
+    "Un syndrome sérotoninergique",
+    "Une aplasie de la moelle"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Traitement de la douleur",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-neurologiques/douleur/traitement-de-la-douleur",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1753",
+   "type": "qcm",
+   "theme": "Douleur et inflammation",
+   "cas": "",
+   "question": "Pourquoi ne pas commencer un traitement par un opioïde à longue durée d’action ?",
+   "options": [
+    "Son effet sur la douleur est toujours nul au début",
+    "Il ne se prend que par injection dans la moelle",
+    "Le risque de dépression respiratoire est plus grand",
+    "Il provoque toujours une allergie à la première prise",
+    "Il détruit la muqueuse de l’estomac en un jour"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Traitement de la douleur",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-neurologiques/douleur/traitement-de-la-douleur",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1754",
+   "type": "qcm",
+   "theme": "Douleur et inflammation",
+   "cas": "",
+   "question": "Quels médicaments sont les plus utilisés parmi les antiépileptiques contre la douleur neuropathique ?",
+   "options": [
+    "Le valproate et l’éthosuximide",
+    "Le phénobarbital et la primidone",
+    "La gabapentine et la prégabaline",
+    "Le clobazam et le diazépam",
+    "Le felbamate et la vigabatrine"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Douleur neuropathique",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-neurologiques/douleur/douleur-neuropathique",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1755",
+   "type": "qcm",
+   "theme": "Douleur et inflammation",
+   "cas": "",
+   "question": "Que faut-il faire de la dose de prégabaline en cas d’insuffisance rénale ?",
+   "options": [
+    "L’adapter",
+    "La doubler",
+    "Ne rien changer",
+    "La donner en injection",
+    "La prendre avec du lait"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Douleur neuropathique",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-neurologiques/douleur/douleur-neuropathique",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1756",
+   "type": "qcm",
+   "theme": "Douleur et inflammation",
+   "cas": "",
+   "question": "Qu’est-ce que l’allodynie ?",
+   "options": [
+    "Une douleur due à un contact normalement indolore",
+    "Une perte complète de la sensibilité à la douleur",
+    "Une douleur qui disparaît après chaque repas",
+    "Une douleur ressentie dans un membre amputé seulement",
+    "Une douleur calmée par le froid mais pas par le chaud"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Douleur neuropathique",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-neurologiques/douleur/douleur-neuropathique",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1757",
+   "type": "qcm",
+   "theme": "Douleur et inflammation",
+   "cas": "",
+   "question": "Combien de temps dure la raideur du matin dans l’arthrose ?",
+   "options": [
+    "Toute la journée",
+    "Environ 4 heures",
+    "Environ 30 minutes",
+    "Environ 10 heures",
+    "Une semaine"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Arthrose",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-musculosquelettiques-et-du-tissu-conjonctif/troubles-articulaires/arthrose",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1758",
+   "type": "qcm",
+   "theme": "Douleur et inflammation",
+   "cas": "",
+   "question": "Quelle forme d’anti-inflammatoire préfère-t-on au début pour une arthrose du genou ?",
+   "options": [
+    "Une injection intraveineuse",
+    "Une forme locale",
+    "Un suppositoire",
+    "Un collyre",
+    "Une perfusion lente"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Arthrose",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-musculosquelettiques-et-du-tissu-conjonctif/troubles-articulaires/arthrose",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
   }
  ]
 }
