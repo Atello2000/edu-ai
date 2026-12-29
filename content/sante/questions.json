@@ -64897,6 +64897,266 @@
    "niveau": "M1"
   },
   {
+   "id": "t1596",
+   "type": "qcm",
+   "theme": "Pathologie",
+   "cas": "",
+   "question": "Qu’est-ce qu’un œdème ?",
+   "options": [
+    "Un excès de graisse sous la peau",
+    "Un excès de globules rouges",
+    "Une inflammation des muscles",
+    "Un épaississement de l’os",
+    "Un excès de liquide interstitiel"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Œdème",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-cardiovasculaires/sympt%C3%B4mes-des-maladies-cardiovasculaires/%C5%93d%C3%A8me",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1597",
+   "type": "qcm",
+   "theme": "Pathologie",
+   "cas": "",
+   "question": "Quelles sont les principales causes d’un œdème généralisé ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Œdème",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-cardiovasculaires/sympt%C3%B4mes-des-maladies-cardiovasculaires/%C5%93d%C3%A8me",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "L’insuffisance cardiaque",
+    "Une piqûre d’insecte",
+    "Le syndrome néphrotique",
+    "La thrombose d’une veine du mollet"
+   ]
+  },
+  {
+   "id": "t1598",
+   "type": "qcm",
+   "theme": "Pathologie",
+   "cas": "",
+   "question": "Pourquoi un syndrome néphrotique donne-t-il des œdèmes ?",
+   "options": [
+    "La tension artérielle s’effondre d’un coup",
+    "Le cœur bat trop vite",
+    "Les lymphatiques sont bouchés",
+    "Les globules rouges éclatent",
+    "La pression oncotique du plasma baisse"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Œdème",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-cardiovasculaires/sympt%C3%B4mes-des-maladies-cardiovasculaires/%C5%93d%C3%A8me",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1599",
+   "type": "qcm",
+   "theme": "Pathologie",
+   "cas": "",
+   "question": "Chez un patient alité, où chercher surtout un œdème ?",
+   "options": [
+    "Aux chevilles",
+    "Aux doigts",
+    "Aux fesses et derrière les cuisses",
+    "Au cou",
+    "Aux chevilles et sur le dos du pied"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Œdème",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-cardiovasculaires/sympt%C3%B4mes-des-maladies-cardiovasculaires/%C5%93d%C3%A8me",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1600",
+   "type": "qcm",
+   "theme": "Pathologie",
+   "cas": "",
+   "question": "Quels médicaments peuvent donner des œdèmes ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Œdème",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-cardiovasculaires/sympt%C3%B4mes-des-maladies-cardiovasculaires/%C5%93d%C3%A8me",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "Les anti-inflammatoires non stéroïdiens",
+    "Les inhibiteurs calciques",
+    "Le minoxidil",
+    "Le paracétamol"
+   ]
+  },
+  {
+   "id": "t1601",
+   "type": "qcm",
+   "theme": "Pathologie",
+   "cas": "",
+   "question": "Quelle est la complication immédiate d’une thrombose veineuse profonde ?",
+   "options": [
+    "L’infarctus cérébral",
+    "La gangrène du pied",
+    "L’embolie pulmonaire",
+    "L’œdème de Quincke",
+    "La crise de goutte"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Thrombose veineuse profonde",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-cardiovasculaires/troubles-veineux-p%C3%A9riph%C3%A9riques/thrombose-veineuse-profonde",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1602",
+   "type": "qcm",
+   "theme": "Pathologie",
+   "cas": "",
+   "question": "Que signifie un dosage des D-dimères négatif chez un patient à faible risque ?",
+   "options": [
+    "La thrombose est certaine",
+    "La thrombose est pratiquement exclue",
+    "Le caillot est ancien",
+    "Le dosage est raté",
+    "Il faut commencer l’héparine sans attendre"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Thrombose veineuse profonde",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-cardiovasculaires/troubles-veineux-p%C3%A9riph%C3%A9riques/thrombose-veineuse-profonde",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1603",
+   "type": "qcm",
+   "theme": "Pathologie",
+   "cas": "",
+   "question": "Combien de temps dure en général le traitement anticoagulant d’une phlébite ?",
+   "options": [
+    "3 à 6 jours",
+    "2 semaines",
+    "10 ans",
+    "3 à 6 mois",
+    "24 heures"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Thrombose veineuse profonde",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-cardiovasculaires/troubles-veineux-p%C3%A9riph%C3%A9riques/thrombose-veineuse-profonde",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
    "id": "t1604",
    "type": "qcm",
    "theme": "HTA et cœur",
@@ -65702,6 +65962,390 @@
     {
      "nom": "OMS, principaux faits : tuberculose",
      "url": "https://www.who.int/fr/news-room/fact-sheets/detail/tuberculosis",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1629",
+   "type": "qcm",
+   "theme": "Pathologie",
+   "cas": "",
+   "question": "Quelle est l’origine la plus fréquente d’une angine ?",
+   "options": [
+    "Un streptocoque",
+    "Un virus",
+    "Un champignon",
+    "Une allergie",
+    "Un parasite"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Pharyngoamygdalite",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-orl/pathologies-de-la-cavit%C3%A9-orale-et-du-pharynx/pharyngoamygdalite",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1630",
+   "type": "qcm",
+   "theme": "Pathologie",
+   "cas": "",
+   "question": "Quels critères du score de Centor orientent vers un streptocoque ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Pharyngoamygdalite",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-orl/pathologies-de-la-cavit%C3%A9-orale-et-du-pharynx/pharyngoamygdalite",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "La fièvre",
+    "L’absence de toux",
+    "Un dépôt sur les amygdales",
+    "Un nez qui coule"
+   ]
+  },
+  {
+   "id": "t1631",
+   "type": "qcm",
+   "theme": "Pathologie",
+   "cas": "",
+   "question": "Quelle maladie peut suivre une angine à streptocoque non traitée ?",
+   "options": [
+    "La polyarthrite rhumatoïde",
+    "La goutte",
+    "Le rhumatisme articulaire aigu",
+    "L’asthme allergique",
+    "La mononucléose infectieuse"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Pharyngoamygdalite",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-orl/pathologies-de-la-cavit%C3%A9-orale-et-du-pharynx/pharyngoamygdalite",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1632",
+   "type": "qcm",
+   "theme": "Pathologie",
+   "cas": "",
+   "question": "Quel antibiotique est le premier choix dans l’angine à streptocoque ?",
+   "options": [
+    "La ciprofloxacine",
+    "La gentamicine",
+    "Le métronidazole",
+    "La pénicilline",
+    "La doxycycline"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Pharyngoamygdalite",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-orl/pathologies-de-la-cavit%C3%A9-orale-et-du-pharynx/pharyngoamygdalite",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1633",
+   "type": "qcm",
+   "theme": "Pathologie",
+   "cas": "",
+   "question": "Quelle situation exclure d’abord chez une femme en âge de procréer qui a mal au ventre ?",
+   "options": [
+    "Une ménopause",
+    "Une anémie",
+    "Une allergie",
+    "Une grossesse",
+    "Une migraine"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Douleurs abdominales aiguës",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-gastro-intestinaux/abdomen-aigu-et-chirurgie-digestive/douleurs-abdominales-aigu%C3%ABs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1634",
+   "type": "qcm",
+   "theme": "Pathologie",
+   "cas": "",
+   "question": "Où l’atteinte d’un organe issu de l’intestin moyen, comme l’appendice, fait-elle d’abord mal ?",
+   "options": [
+    "À l’épaule droite",
+    "Autour du nombril",
+    "Au creux de l’estomac",
+    "Dans le dos",
+    "Au bas-ventre à gauche"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Douleurs abdominales aiguës",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-gastro-intestinaux/abdomen-aigu-et-chirurgie-digestive/douleurs-abdominales-aigu%C3%ABs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1635",
+   "type": "qcm",
+   "theme": "Pathologie",
+   "cas": "",
+   "question": "Comment décrit-on une douleur viscérale ?",
+   "options": [
+    "Vague et mal localisée",
+    "Vive et précise",
+    "Limitée à la peau",
+    "Présente seulement au toucher",
+    "Électrique dans la jambe"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Douleurs abdominales aiguës",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-gastro-intestinaux/abdomen-aigu-et-chirurgie-digestive/douleurs-abdominales-aigu%C3%ABs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1636",
+   "type": "qcm",
+   "theme": "Pathologie",
+   "cas": "",
+   "question": "Combien de temps après le repas une intoxication à staphylocoque commence-t-elle ?",
+   "options": [
+    "2 à 3 jours",
+    "30 minutes à 8 heures",
+    "1 semaine",
+    "10 à 15 jours",
+    "1 mois"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Intoxication staphylococcique alimentaire",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-gastro-intestinaux/gastro-ent%C3%A9rite/intoxication-staphylococcique-alimentaire",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1637",
+   "type": "qcm",
+   "theme": "Pathologie",
+   "cas": "",
+   "question": "Pourquoi une intoxication à staphylocoque commence-t-elle si vite ?",
+   "options": [
+    "La bactérie se multiplie dans le sang",
+    "La toxine est déjà dans l’aliment",
+    "Le malade est allergique",
+    "L’aliment est trop gras",
+    "Le virus est très contagieux"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Intoxication staphylococcique alimentaire",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-gastro-intestinaux/gastro-ent%C3%A9rite/intoxication-staphylococcique-alimentaire",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1638",
+   "type": "qcm",
+   "theme": "Pathologie",
+   "cas": "",
+   "question": "Quelle bactérie incriminer après un plat de riz réchauffé ?",
+   "options": [
+    "Vibrio cholerae",
+    "Clostridium tetani",
+    "Helicobacter pylori",
+    "Neisseria meningitidis",
+    "Bacillus cereus"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Intoxication staphylococcique alimentaire",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-gastro-intestinaux/gastro-ent%C3%A9rite/intoxication-staphylococcique-alimentaire",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1639",
+   "type": "qcm",
+   "theme": "Pathologie",
+   "cas": "",
+   "question": "Dans quels cas faut-il éviter un médicament qui ralentit l’intestin ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Revue générale des gastro-entérites",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-gastro-intestinaux/gastro-ent%C3%A9rite/revue-g%C3%A9n%C3%A9rale-des-gastro-ent%C3%A9rites",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "Du sang dans les selles",
+    "Une diarrhée avec fièvre",
+    "Une prise récente d’antibiotiques",
+    "Une diarrhée simple de l’adulte sans fièvre"
+   ]
+  },
+  {
+   "id": "t1640",
+   "type": "qcm",
+   "theme": "Pathologie",
+   "cas": "",
+   "question": "Quel virus cause le plus souvent les gastro-entérites avec le rotavirus ?",
+   "options": [
+    "Le norovirus",
+    "Le virus de la grippe",
+    "Le virus de la rougeole",
+    "L’herpès",
+    "Le virus Ebola"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Revue générale des gastro-entérites",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-gastro-intestinaux/gastro-ent%C3%A9rite/revue-g%C3%A9n%C3%A9rale-des-gastro-ent%C3%A9rites",
      "date": "29/12/2026"
     }
    ],
