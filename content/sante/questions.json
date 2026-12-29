@@ -71920,6 +71920,1123 @@
    "mediqal": "",
    "modifiee": false,
    "niveau": "M2"
+  },
+  {
+   "id": "t1815",
+   "type": "qcm",
+   "theme": "Toxicologie",
+   "cas": "",
+   "question": "Quel est le traitement de base d’une envenimation grave par serpent ?",
+   "options": [
+    "Un antibiotique à large spectre",
+    "Un corticoïde injecté dans la plaie",
+    "La vitamine K par la bouche",
+    "Le sérum antivenimeux",
+    "Un garrot laissé en place 24 heures"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Morsures de serpent",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/morsures-et-piq%C3%BBres/morsures-de-serpent",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OMS, principaux faits : envenimation par morsure de serpent",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/snakebite-envenoming",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1816",
+   "type": "qcm",
+   "theme": "Toxicologie",
+   "cas": "",
+   "question": "Après une morsure de serpent, quel geste est déconseillé par le Manuel MSD ?",
+   "options": [
+    "Retirer les bagues et la montre",
+    "Inciser la plaie et aspirer le venin",
+    "Immobiliser le membre sans trop serrer",
+    "Placer le membre à peu près au niveau du cœur",
+    "Nettoyer la plaie"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Morsures de serpent",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/morsures-et-piq%C3%BBres/morsures-de-serpent",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "genre": "censure"
+  },
+  {
+   "id": "t1817",
+   "type": "qcm",
+   "theme": "Toxicologie",
+   "cas": "",
+   "question": "À quelle famille appartiennent les cobras et les mambas ?",
+   "options": [
+    "Les vipéridés",
+    "Les élapidés",
+    "Les crotalidés",
+    "Les boïdés",
+    "Les pythonidés"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Morsures de serpent",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/morsures-et-piq%C3%BBres/morsures-de-serpent",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1818",
+   "type": "qcm",
+   "theme": "Toxicologie",
+   "cas": "",
+   "question": "Quelles conséquences une morsure de serpent venimeux peut-elle avoir ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : envenimation par morsure de serpent",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/snakebite-envenoming",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "propositions": [
+    "Une paralysie qui bloque la respiration",
+    "Des troubles de la coagulation avec hémorragies",
+    "Une insuffisance rénale irréversible",
+    "Une immunité durable contre tous les venins"
+   ]
+  },
+  {
+   "id": "t1819",
+   "type": "qcm",
+   "theme": "Toxicologie",
+   "cas": "",
+   "question": "Un patient mordu saigne et sa coagulation est perturbée. Que donner avant les produits sanguins ?",
+   "options": [
+    "De l’aspirine à très forte dose",
+    "De l’héparine en continu",
+    "Assez de sérum antivenimeux",
+    "Un anti-inflammatoire",
+    "Du fer par voie orale"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Morsures de serpent",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/morsures-et-piq%C3%BBres/morsures-de-serpent",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1820",
+   "type": "qcm",
+   "theme": "Toxicologie",
+   "cas": "",
+   "question": "Chez qui les signes graves d’une piqûre de scorpion sont-ils les plus fréquents ?",
+   "options": [
+    "Les hommes de 20 à 40 ans",
+    "Les femmes enceintes",
+    "Les sportifs",
+    "Les enfants",
+    "Les personnes vaccinées"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Piqûres de scorpion",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/morsures-et-piq%C3%BBres/piq%C3%BBres-de-scorpion",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1821",
+   "type": "qcm",
+   "theme": "Toxicologie",
+   "cas": "",
+   "question": "Quelle anomalie de départ définit l’acidose métabolique ?",
+   "options": [
+    "La baisse de la pression en CO2",
+    "La hausse du bicarbonate",
+    "La baisse du bicarbonate",
+    "La hausse de la pression en oxygène",
+    "La baisse du sodium"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD professionnel : Acidose métabolique",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-endocriniens-et-m%C3%A9taboliques/r%C3%A9gulation-et-troubles-acido-basiques/acidose-m%C3%A9tabolique",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1822",
+   "type": "qcm",
+   "theme": "Toxicologie",
+   "cas": "",
+   "question": "Quelle anomalie de départ définit l’acidose respiratoire ?",
+   "options": [
+    "La baisse de la pression en CO2",
+    "La baisse du bicarbonate",
+    "La perte de bicarbonate dans les selles",
+    "La hausse de la pression en CO2",
+    "L’accumulation de corps cétoniques"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD professionnel : Acidose respiratoire",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-endocriniens-et-m%C3%A9taboliques/r%C3%A9gulation-et-troubles-acido-basiques/acidose-respiratoire",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1823",
+   "type": "qcm",
+   "theme": "Toxicologie",
+   "cas": "",
+   "question": "Quelle cause donne une acidose métabolique à trou anionique normal ?",
+   "options": [
+    "Une acidose lactique",
+    "Une acidocétose",
+    "Une insuffisance rénale avancée",
+    "Une diarrhée importante",
+    "Une ingestion de toxique acide"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD professionnel : Acidose métabolique",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-endocriniens-et-m%C3%A9taboliques/r%C3%A9gulation-et-troubles-acido-basiques/acidose-m%C3%A9tabolique",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1824",
+   "type": "qcm",
+   "theme": "Toxicologie",
+   "cas": "",
+   "question": "Quel mécanisme cause une alcalose respiratoire ?",
+   "options": [
+    "L’hypoventilation",
+    "La perte de bicarbonate",
+    "La rétention d’acide lactique",
+    "L’hyperventilation",
+    "La baisse de la filtration du rein"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD professionnel : Alcalose respiratoire",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-endocriniens-et-m%C3%A9taboliques/r%C3%A9gulation-et-troubles-acido-basiques/alcalose-respiratoire",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1825",
+   "type": "qcm",
+   "theme": "Toxicologie",
+   "cas": "",
+   "question": "Quelle est la cause la plus fréquente d’acidose métabolique chez un patient hospitalisé ?",
+   "options": [
+    "L’acidose lactique",
+    "La prise d’aspirine",
+    "La diarrhée chronique",
+    "Le jeûne prolongé",
+    "L’intoxication au méthanol"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD professionnel : Acidose métabolique",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-endocriniens-et-m%C3%A9taboliques/r%C3%A9gulation-et-troubles-acido-basiques/acidose-m%C3%A9tabolique",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1826",
+   "type": "qcm",
+   "theme": "Toxicologie",
+   "cas": "",
+   "question": "Quels signes caractérisent le syndrome malin des neuroleptiques ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Syndrome malin des neuroleptiques",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/troubles-dus-%C3%A0-la-chaleur/syndrome-malin-des-neuroleptiques",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "propositions": [
+    "Une rigidité musculaire",
+    "Une hyperthermie",
+    "Une altération de l’état mental",
+    "Une diarrhée sanglante"
+   ]
+  },
+  {
+   "id": "t1827",
+   "type": "qcm",
+   "theme": "Toxicologie",
+   "cas": "",
+   "question": "Quel mécanisme est commun aux médicaments qui causent un syndrome malin des neuroleptiques ?",
+   "options": [
+    "Une hausse de la sérotonine dans la synapse",
+    "Un blocage des récepteurs de l’histamine",
+    "Une activation des récepteurs du GABA",
+    "Une baisse de la transmission de la dopamine",
+    "Une réaction allergique aux IgE"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Syndrome malin des neuroleptiques",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/troubles-dus-%C3%A0-la-chaleur/syndrome-malin-des-neuroleptiques",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1828",
+   "type": "qcm",
+   "theme": "Toxicologie",
+   "cas": "",
+   "question": "Quel médicament peut réduire la rigidité musculaire du syndrome malin des neuroleptiques ?",
+   "options": [
+    "L’halopéridol",
+    "Le métoclopramide",
+    "Le dantrolène",
+    "La naloxone",
+    "L’atropine"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Syndrome malin des neuroleptiques",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/troubles-dus-%C3%A0-la-chaleur/syndrome-malin-des-neuroleptiques",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1829",
+   "type": "qcm",
+   "theme": "Toxicologie",
+   "cas": "",
+   "question": "Un patient arrête brusquement sa lévodopa. Quel syndrome grave peut survenir ?",
+   "options": [
+    "Un syndrome de sevrage aux opioïdes",
+    "Un syndrome de Reye",
+    "Un syndrome malin des neuroleptiques",
+    "Un syndrome néphrotique",
+    "Un syndrome anticholinergique"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Syndrome malin des neuroleptiques",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/troubles-dus-%C3%A0-la-chaleur/syndrome-malin-des-neuroleptiques",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1830",
+   "type": "qcm",
+   "theme": "Toxicologie",
+   "cas": "",
+   "question": "Quel examen des réflexes oriente vers un syndrome sérotoninergique plutôt que vers un syndrome malin ?",
+   "options": [
+    "Des réflexes diminués",
+    "Des réflexes absents",
+    "Des réflexes normaux",
+    "Un réflexe présent d’un seul côté",
+    "Des réflexes trop vifs"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Syndrome sérotoninergique",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/troubles-dus-%C3%A0-la-chaleur/syndrome-s%C3%A9rotoninergique",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1831",
+   "type": "qcm",
+   "theme": "Toxicologie",
+   "cas": "",
+   "question": "En combien de temps un syndrome sérotoninergique apparaît-il dans la plupart des cas ?",
+   "options": [
+    "En 3 à 4 jours environ",
+    "En 2 semaines",
+    "En moins de 24 heures",
+    "En 1 mois",
+    "En 6 mois"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Syndrome sérotoninergique",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/troubles-dus-%C3%A0-la-chaleur/syndrome-s%C3%A9rotoninergique",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1832",
+   "type": "qcm",
+   "theme": "Toxicologie",
+   "cas": "",
+   "question": "Quel médicament donne-t-on parfois contre un syndrome sérotoninergique ?",
+   "options": [
+    "La fluoxétine à forte dose",
+    "La cyproheptadine",
+    "Le tramadol",
+    "Le linézolide",
+    "La physostigmine"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Syndrome sérotoninergique",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/troubles-dus-%C3%A0-la-chaleur/syndrome-s%C3%A9rotoninergique",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1833",
+   "type": "qcm",
+   "theme": "Toxicologie",
+   "cas": "",
+   "question": "Sur quel récepteur les benzodiazépines et les barbituriques agissent-ils ?",
+   "options": [
+    "Le récepteur GABA-A",
+    "Le récepteur mu",
+    "Le récepteur D2",
+    "Le récepteur H1",
+    "Le récepteur NMDA"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Sédatifs",
+     "url": "https://www.msdmanuals.com/fr/professional/sujets-sp%C3%A9ciaux/drogues-illicites-et-substances-intoxicantes/s%C3%A9datifs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1834",
+   "type": "qcm",
+   "theme": "Toxicologie",
+   "cas": "",
+   "question": "Quand le sevrage commence-t-il après l’arrêt d’une benzodiazépine à courte durée d’action ?",
+   "options": [
+    "Dans les 10 minutes",
+    "Après 2 à 3 semaines",
+    "Après 1 à 2 mois",
+    "Il n’y a jamais de sevrage",
+    "Dans les 1 à 2 jours"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Sédatifs",
+     "url": "https://www.msdmanuals.com/fr/professional/sujets-sp%C3%A9ciaux/drogues-illicites-et-substances-intoxicantes/s%C3%A9datifs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1835",
+   "type": "qcm",
+   "theme": "Toxicologie",
+   "cas": "",
+   "question": "Que risque une personne qui arrête d’un coup de fortes doses de barbituriques ?",
+   "options": [
+    "Un sevrage qui peut être mortel",
+    "Une simple somnolence",
+    "Une prise de poids rapide",
+    "Une constipation passagère, sans danger",
+    "Aucun effet notable"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Sédatifs",
+     "url": "https://www.msdmanuals.com/fr/professional/sujets-sp%C3%A9ciaux/drogues-illicites-et-substances-intoxicantes/s%C3%A9datifs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1836",
+   "type": "qcm",
+   "theme": "Toxicologie",
+   "cas": "",
+   "question": "Quels signes forment ensemble la surdose d’opioïdes ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : surdose d’opioïdes",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/opioid-overdose",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "propositions": [
+    "Des pupilles contractées",
+    "Une perte de connaissance",
+    "Une difficulté à respirer",
+    "Des pupilles très dilatées"
+   ]
+  },
+  {
+   "id": "t1837",
+   "type": "qcm",
+   "theme": "Toxicologie",
+   "cas": "",
+   "question": "Quel signe ne fait pas partie du sevrage aux opioïdes ?",
+   "options": [
+    "Des pupilles très serrées",
+    "Des bâillements à répétition",
+    "Un nez qui coule",
+    "La chair de poule",
+    "Des pupilles dilatées"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Intoxication et sevrage des opioïdes",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-psychiatriques/trouble-de-la-consommation-d-opio%C3%AFdes/intoxication-et-sevrage-des-opio%C3%AFdes",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "genre": "censure"
+  },
+  {
+   "id": "t1838",
+   "type": "qcm",
+   "theme": "Toxicologie",
+   "cas": "",
+   "question": "Quel effet des opioïdes persiste même chez un consommateur chronique devenu tolérant ?",
+   "options": [
+    "L’euphorie",
+    "La constipation",
+    "La dépression respiratoire à dose stable",
+    "La mydriase",
+    "La diarrhée"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Intoxication et sevrage des opioïdes",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-psychiatriques/trouble-de-la-consommation-d-opio%C3%AFdes/intoxication-et-sevrage-des-opio%C3%AFdes",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1839",
+   "type": "qcm",
+   "theme": "Toxicologie",
+   "cas": "",
+   "question": "Comment classe-t-on la buprénorphine ?",
+   "options": [
+    "Antagoniste pur de tous les récepteurs opioïdes",
+    "Inhibiteur du recaptage de la dopamine",
+    "Agoniste partiel des récepteurs opioïdes",
+    "Agoniste des récepteurs du GABA",
+    "Antagoniste des récepteurs NMDA"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Intoxication et sevrage des opioïdes",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-psychiatriques/trouble-de-la-consommation-d-opio%C3%AFdes/intoxication-et-sevrage-des-opio%C3%AFdes",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1840",
+   "type": "qcm",
+   "theme": "Toxicologie",
+   "cas": "",
+   "question": "En quoi le sevrage à la méthadone diffère-t-il de celui à l’héroïne ?",
+   "options": [
+    "Il commence en quelques minutes",
+    "Il est toujours mortel",
+    "Il ne donne aucun symptôme",
+    "Il dure moins d’une heure",
+    "Il s’installe plus lentement"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Intoxication et sevrage des opioïdes",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-psychiatriques/trouble-de-la-consommation-d-opio%C3%AFdes/intoxication-et-sevrage-des-opio%C3%AFdes",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1841",
+   "type": "qcm",
+   "theme": "Toxicologie",
+   "cas": "",
+   "question": "Quels médicaments faut-il éviter lors d’une intoxication à la cocaïne ?",
+   "options": [
+    "Les benzodiazépines",
+    "Les solutés de perfusion",
+    "Les moyens de refroidissement",
+    "Les vasodilatateurs alpha-bloquants",
+    "Les bêta-bloqueurs"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Cocaïne",
+     "url": "https://www.msdmanuals.com/fr/professional/sujets-sp%C3%A9ciaux/drogues-illicites-et-substances-intoxicantes/coca%C3%AFne",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "explication": "Ils laissent agir la stimulation alpha-adrénergique, qui continue seule."
+  },
+  {
+   "id": "t1842",
+   "type": "qcm",
+   "theme": "Toxicologie",
+   "cas": "",
+   "question": "Pourquoi la cocaïne anesthésie-t-elle localement ?",
+   "options": [
+    "Elle active les récepteurs du GABA",
+    "Elle bloque les canaux sodiques",
+    "Elle bloque les canaux calciques",
+    "Elle stimule les récepteurs mu",
+    "Elle détruit les terminaisons nerveuses"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Cocaïne",
+     "url": "https://www.msdmanuals.com/fr/professional/sujets-sp%C3%A9ciaux/drogues-illicites-et-substances-intoxicantes/coca%C3%AFne",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1843",
+   "type": "qcm",
+   "theme": "Toxicologie",
+   "cas": "",
+   "question": "Quel produit se forme quand on consomme de l’alcool avec de la cocaïne ?",
+   "options": [
+    "Le cocaméthanol",
+    "L’acétone",
+    "Le crack",
+    "Le cocaéthylène",
+    "L’ecgonidine"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Cocaïne",
+     "url": "https://www.msdmanuals.com/fr/professional/sujets-sp%C3%A9ciaux/drogues-illicites-et-substances-intoxicantes/coca%C3%AFne",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1844",
+   "type": "qcm",
+   "theme": "Toxicologie",
+   "cas": "",
+   "question": "Quelle lésion un usage répété de cocaïne par le nez peut-il provoquer ?",
+   "options": [
+    "Un polype bénin des sinus de la face",
+    "Une surdité brutale",
+    "Une carie des incisives",
+    "Une paralysie du visage",
+    "Une perforation de la cloison nasale"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Cocaïne",
+     "url": "https://www.msdmanuals.com/fr/professional/sujets-sp%C3%A9ciaux/drogues-illicites-et-substances-intoxicantes/coca%C3%AFne",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1845",
+   "type": "qcm",
+   "theme": "Toxicologie",
+   "cas": "",
+   "question": "Quel médicament traite l’agitation, la tension élevée et les convulsions d’un surdosage en amphétamines ?",
+   "options": [
+    "Un antidépresseur sérotoninergique",
+    "De la naloxone",
+    "Un corticoïde inhalé",
+    "Du flumazénil",
+    "Une benzodiazépine intraveineuse"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Amphétamines",
+     "url": "https://www.msdmanuals.com/fr/professional/sujets-sp%C3%A9ciaux/drogues-illicites-et-substances-intoxicantes/amph%C3%A9tamines",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1846",
+   "type": "qcm",
+   "theme": "Toxicologie",
+   "cas": "",
+   "question": "Sous quel autre nom connaît-on la MDMA ?",
+   "options": [
+    "L’ecstasy",
+    "Le crack",
+    "L’héroïne",
+    "Le haschich",
+    "La kétamine"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Amphétamines",
+     "url": "https://www.msdmanuals.com/fr/professional/sujets-sp%C3%A9ciaux/drogues-illicites-et-substances-intoxicantes/amph%C3%A9tamines",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1847",
+   "type": "qcm",
+   "theme": "Toxicologie",
+   "cas": "",
+   "question": "Quel est le principal composé psychoactif du cannabis ?",
+   "options": [
+    "Le diéthylamide de l’acide lysergique",
+    "La cocaïne",
+    "La mescaline",
+    "La psilocybine",
+    "Le delta-9-tétrahydrocannabinol"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Marijuana (cannabis)",
+     "url": "https://www.msdmanuals.com/fr/professional/sujets-sp%C3%A9ciaux/drogues-illicites-et-substances-intoxicantes/marijuana-cannabis",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1848",
+   "type": "qcm",
+   "theme": "Toxicologie",
+   "cas": "",
+   "question": "Quels signes accompagnent souvent une intoxication au cannabis ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Marijuana (cannabis)",
+     "url": "https://www.msdmanuals.com/fr/professional/sujets-sp%C3%A9ciaux/drogues-illicites-et-substances-intoxicantes/marijuana-cannabis",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "propositions": [
+    "Un cœur rapide",
+    "Des yeux rouges",
+    "Une bouche sèche",
+    "Des pupilles en tête d’épingle"
+   ]
+  },
+  {
+   "id": "t1849",
+   "type": "qcm",
+   "theme": "Toxicologie",
+   "cas": "",
+   "question": "Un gros consommateur de cannabis a des vomissements qui reviennent par crises. À quoi penser ?",
+   "options": [
+    "À une intoxication chronique par le plomb",
+    "Au syndrome d’hyperémèse cannabinoïde",
+    "À un sevrage du tabac",
+    "À un syndrome malin",
+    "À une allergie au pollen"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Marijuana (cannabis)",
+     "url": "https://www.msdmanuals.com/fr/professional/sujets-sp%C3%A9ciaux/drogues-illicites-et-substances-intoxicantes/marijuana-cannabis",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
   }
  ]
 }
