@@ -1815,36 +1815,6 @@
    "modifiee": false
   },
   {
-   "id": "a45",
-   "type": "qcm",
-   "theme": "Système nerveux",
-   "cas": "",
-   "question": "Parmi les effets secondaires suivants de la chlorpromazine (Largactil®) et des neuroleptiques phénothiaziniques, quel est celui qui s'explique par leur action antidopaminergique ?",
-   "options": [
-    "Sécheresse de la bouche",
-    "Eruptions",
-    "Syndrome extrapyramidal",
-    "Constipation",
-    "Ictères"
-   ],
-   "reponse": [
-    "C"
-   ],
-   "senegal": "aucun_conflit",
-   "noteSenegal": "",
-   "sources": [
-    {
-     "nom": "LARGACTIL 100 mg, comprimé pelliculé sécable",
-     "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/62816804/extrait#tab-rcp",
-     "date": "02/10/2025"
-    }
-   ],
-   "noteRelecteur": "",
-   "verification": "Confirmée",
-   "mediqal": "11844",
-   "modifiee": false
-  },
-  {
    "id": "a46",
    "type": "qcm",
    "theme": "Système nerveux",
@@ -2276,39 +2246,9 @@
      "date": "20/11/2026"
     }
    ],
-   "noteRelecteur": "",
+   "noteRelecteur": "Les notices de la cytarabine et du méthotrexate citent aussi des péricardites : la réponse vise la toxicité cardiaque typique.",
    "verification": "Confirmée",
    "mediqal": "12235",
-   "modifiee": false
-  },
-  {
-   "id": "a108",
-   "type": "qcm",
-   "theme": "Intoxications",
-   "cas": "",
-   "question": "Parmi les drogues antimitotiques suivantes, laquelle ou lesquelles ont une toxicité cardiaque ?",
-   "options": [
-    "Adriblastine",
-    "Méthotrexate",
-    "Bléomycine",
-    "Cis-platine",
-    "Thiotépa"
-   ],
-   "reponse": [
-    "A"
-   ],
-   "senegal": "aucun_conflit",
-   "noteSenegal": "",
-   "sources": [
-    {
-     "nom": "DOXORUBICINE ACCORD 2 mg/ml, solution pour perfusion",
-     "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/62783375/extrait#tab-rcp",
-     "date": "20/11/2026"
-    }
-   ],
-   "noteRelecteur": "",
-   "verification": "Confirmée",
-   "mediqal": "394",
    "modifiee": false
   },
   {
@@ -2649,42 +2589,6 @@
    "noteRelecteur": "",
    "verification": "Confirmée",
    "mediqal": "4790",
-   "modifiee": false
-  },
-  {
-   "id": "a181",
-   "type": "qcm",
-   "theme": "Autres sujets",
-   "cas": "",
-   "question": "Parmi les 5 médicaments suivants, citez celui ou ceux qui sont des antimétabolites :",
-   "options": [
-    "Méthotrexate",
-    "Vincristine",
-    "Thiotépa",
-    "5 Fluoro-Uracile",
-    "Bléomycine"
-   ],
-   "reponse": [
-    "A",
-    "D"
-   ],
-   "senegal": "aucun_conflit",
-   "noteSenegal": "",
-   "sources": [
-    {
-     "nom": "METHOTREXATE ACCORD 10 mg, comprimé",
-     "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/60390455/extrait#tab-rcp",
-     "date": "22/10/2026"
-    },
-    {
-     "nom": "FLUOROURACILE ACCORD 50 mg/ml, solution à diluer pour perfusion",
-     "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/65502207/extrait#tab-rcp",
-     "date": "15/06/2026"
-    }
-   ],
-   "noteRelecteur": "",
-   "verification": "Confirmée",
-   "mediqal": "571",
    "modifiee": false
   },
   {
@@ -3148,37 +3052,6 @@
    "noteRelecteur": "",
    "verification": "Confirmée",
    "mediqal": "13159",
-   "modifiee": false
-  },
-  {
-   "id": "a280",
-   "type": "qcm",
-   "theme": "Système nerveux",
-   "cas": "",
-   "question": "Quelles sont les contre-indications des benzodiazépines?",
-   "options": [
-    "Myasthénie",
-    "Adénome prostatique",
-    "Insuffisance respiratoire hypercapnique",
-    "Epilepsie",
-    "Insuffisance cardiaque"
-   ],
-   "reponse": [
-    "A",
-    "C"
-   ],
-   "senegal": "aucun_conflit",
-   "noteSenegal": "",
-   "sources": [
-    {
-     "nom": "DIAZEPAM ARROW 10 mg, comprimé sécable",
-     "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/61437096/extrait#tab-rcp",
-     "date": "31/03/2023"
-    }
-   ],
-   "noteRelecteur": "",
-   "verification": "Confirmée",
-   "mediqal": "14731",
    "modifiee": false
   },
   {
@@ -4027,28 +3900,6 @@
    "modifiee": false
   },
   {
-   "id": "b6",
-   "type": "ouverte",
-   "theme": "Drépanocytose et thalassémies",
-   "cas": "A l’occasion d’une visite d’embauche dans une usine avec un risque d’exposition au benzène, Monsieur X., 20 ans, d’origine tunisienne, subit un hémogramme dont les résultats sont les suivants : Sg Erythrocytes : 6,76 T/L\n Sg Hématocrite : 0,42\n g Hémoglobine : 122 g/L\n Sg Leucocytes: 6 G/L\n Sg Thrombocytes : 275 G/L\n L’étude du frottis sanguin montre une hypochromie, une microcytose et un poikylocytose. Formule leucocytaire normale. L’examen clinique est normal.",
-   "question": "Monsieur X. demande s’il doit suivre un traitement. Quelle réponse lui apporter ?",
-   "options": [],
-   "reponse": "Aucun traitement de la bêta-thalassémie hétérozygote n'est nécessaire.",
-   "senegal": "aucun_conflit",
-   "noteSenegal": "",
-   "sources": [
-    {
-     "nom": "HAS/MCGRE, thalassémies",
-     "url": "https://has-sante.fr/upload/docs/application/pdf/2021-07/pnds_syndromes_thalassemiques_majeurs_et_intermediaires.pdf",
-     "date": "07/2021"
-    }
-   ],
-   "noteRelecteur": "",
-   "verification": "Confirmée",
-   "mediqal": "1636",
-   "modifiee": false
-  },
-  {
    "id": "b13",
    "type": "ouverte",
    "theme": "Drépanocytose et thalassémies",
@@ -4511,28 +4362,6 @@
    "modifiee": false
   },
   {
-   "id": "b81",
-   "type": "ouverte",
-   "theme": "Paludisme",
-   "cas": "Une femme de 30 ans consulte en urgence pour fièvre (40°C) d’installation brutale et accompagnée de frissons.\n 48 heures plus tôt, elle avait présenté le même tableau associant frissons puis sueurs, ces signes avaient régressé au cours de la nuit.\n Lors de l’examen clinique, la patiente est consciente et non désorientée.\n L’abdomen est modérément douloureux, sans défense. Une légère splénomégalie est décelée. L’interrogatoire ne met en évidence aucun antécédents médical mais révèle un séjour de 2 ans au Vietnam. 2 mois avant le retour en France, la patiente avait présenté un accès palustre traité par une molécule non précisée. Au cours des 2 derniers mois du séjour, elle prenait régulièrement une chimioprophylaxie par LARIAM® (méfloquine).\n Les résultats de l’hémogramme sont les suivants :\n - Sg Erythrocytes : 4,6 T/L\n - Lignée blanche normale\n - Sg thrombocytes : 90 G/L\n Devant cette fièvre élevée, plusieurs diagnostics sont évoqués et éliminés :\n - angiocholite (hypochondre droit normal et pas d’hyperleucocytose),\n - absence d’infection urinaire,\n - 3 hémocultures effectuées se sont avérées négatives.\n Le diagnostic de paludisme est évoqué.",
-   "question": "Concernant la chimioprophylaxie sous LARIAM® : quelle est la contre-indication médicamenteuse majeure ?",
-   "options": [],
-   "reponse": "Valproate de sodium (DEPAKINE®) en raison du risque de convulsions.",
-   "senegal": "conforme",
-   "noteSenegal": "La méfloquine ne figure pas sur la liste nationale 2018.",
-   "sources": [
-    {
-     "nom": "LARIAM 250 mg, comprimé sécable",
-     "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/65999556/extrait#tab-rcp",
-     "date": "22/04/2025"
-    }
-   ],
-   "noteRelecteur": "",
-   "verification": "Confirmée",
-   "mediqal": "4691",
-   "modifiee": false
-  },
-  {
    "id": "b74",
    "type": "qcm",
    "theme": "Paludisme",
@@ -4698,28 +4527,6 @@
    "noteRelecteur": "",
    "verification": "Confirmée",
    "mediqal": "2029",
-   "modifiee": false
-  },
-  {
-   "id": "b209",
-   "type": "ouverte",
-   "theme": "Paludisme",
-   "cas": "Une femme de 30 ans consulte en urgence pour fièvre (40°C) d’installation brutale et accompagnée de frissons.\n 48 heures plus tôt, elle avait présenté le même tableau associant frissons puis sueurs, ces signes avaient régressé au cours de la nuit.\n Lors de l’examen clinique, la patiente est consciente et non désorientée.\n L’abdomen est modérément douloureux, sans défense. Une légère splénomégalie est décelée. L’interrogatoire ne met en évidence aucun antécédents médical mais révèle un séjour de 2 ans au Vietnam. 2 mois avant le retour en France, la patiente avait présenté un accès palustre traité par une molécule non précisée. Au cours des 2 derniers mois du séjour, elle prenait régulièrement une chimioprophylaxie par LARIAM® (méfloquine).\n Les résultats de l’hémogramme sont les suivants :\n - Sg Erythrocytes : 4,6 T/L\n - Lignée blanche normale\n - Sg thrombocytes : 90 G/L\n Devant cette fièvre élevée, plusieurs diagnostics sont évoqués et éliminés :\n - angiocholite (hypochondre droit normal et pas d’hyperleucocytose),\n - absence d’infection urinaire,\n - 3 hémocultures effectuées se sont avérées négatives.\n Le diagnostic de paludisme est évoqué.",
-   "question": "Comment la patiente a-t-elle contractée cette parasitose ?",
-   "options": [],
-   "reponse": "Par piqûre (solénophage) d’un anophèle femelle.",
-   "senegal": "aucun_conflit",
-   "noteSenegal": "",
-   "sources": [
-    {
-     "nom": "OMS, malaria",
-     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/malaria",
-     "date": "4 décembre 2025"
-    }
-   ],
-   "noteRelecteur": "",
-   "verification": "Confirmée",
-   "mediqal": "4692",
    "modifiee": false
   },
   {
@@ -7335,28 +7142,6 @@
    "modifiee": false
   },
   {
-   "id": "b265",
-   "type": "ouverte",
-   "theme": "Tuberculose",
-   "cas": "",
-   "question": "Tuberculose. Quelle est la coloration spécifique utilisée pour mettre en évidence le bacille de la tuberculose à l’examen microscopique ?",
-   "options": [],
-   "reponse": "Ziehl-Neelsen",
-   "senegal": "aucun_conflit",
-   "noteSenegal": "",
-   "sources": [
-    {
-     "nom": "MSF, guide tuberculose",
-     "url": "https://medicalguidelines.msf.org/sites/default/files/2025-06/Tuberculose%202025_FR.pdf",
-     "date": "2025"
-    }
-   ],
-   "noteRelecteur": "",
-   "verification": "Confirmée",
-   "mediqal": "272",
-   "modifiee": false
-  },
-  {
    "id": "b313",
    "type": "ouverte",
    "theme": "Tuberculose",
@@ -7484,41 +7269,6 @@
    "modifiee": false
   },
   {
-   "id": "b263",
-   "type": "qcm",
-   "theme": "Tuberculose",
-   "cas": "",
-   "question": "Lors d'un traitement par l'isoniazide, on peut observer :",
-   "options": [
-    "Hépatite cytolytique",
-    "Polynévrite des membres inférieurs",
-    "Troubles psychiques",
-    "Syndrome lupique",
-    "Toutes ces complications"
-   ],
-   "reponse": [
-    "E"
-   ],
-   "senegal": "aucun_conflit",
-   "noteSenegal": "",
-   "sources": [
-    {
-     "nom": "RIMIFON 150 mg, comprimé",
-     "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/69568222/extrait#tab-rcp",
-     "date": "13/12/2021"
-    },
-    {
-     "nom": "Pan African Medical Journal, Lupus érythémateux systémique induit par l'isoniazide (2015)",
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4577625/",
-     "date": "29/12/2026"
-    }
-   ],
-   "noteRelecteur": "Le lupus n'est pas dans la notice consultée ; il est décrit dans un article médical (rare).",
-   "verification": "Confirmée",
-   "mediqal": "19416",
-   "modifiee": false
-  },
-  {
    "id": "b272",
    "type": "qcm",
    "theme": "Tuberculose",
@@ -7608,33 +7358,6 @@
    "modifiee": true
   },
   {
-   "id": "b282",
-   "type": "ouverte",
-   "theme": "Tuberculose",
-   "cas": "Madame E. Françoise, 31 ans, 1,65 m, 60 kg, sous contraception orale, consulte pour amaigrissement de 8 kg en 3 mois, asthénie et dyspnée. L'examen radiographique pulmonaire montre un nodule calcifié, un infiltrat du sommet pulmonaire droit et une adénopathie homolatérale hilaire. Cette femme n'a jamais été vaccinée par le BCG, et l'IDR pratiquée est positive. Les examens bactériologiques confirmeront par ailleurs le diagnostic de tuberculose pulmonaire.\n Dans un premier temps, une triple antibiothérapie est mise en route pour 3 mois associant:\n RIFADINE® (rifampicine)\n RIMIFON® (isoniazide)\n et MYAMBUTOL® (éthambutol)\n L'évolution sous ce traitement va être progressivement favorable. Toutefois le bilan de fin du 2ème mois montre une augmentation des transaminases à des taux 10 fois supérieurs à la limite supérieure de la normale.",
-   "question": "Quels sont les examens bactériologiques à pratiquer permettant de faire le diagnostic de tuberculose pulmonaire?",
-   "options": [],
-   "reponse": "Deux échantillons de crachats en 24 heures : un au premier contact, un le matin au réveil. Microscopie, test moléculaire (GeneXpert) et culture.",
-   "senegal": "adaptee",
-   "noteSenegal": "Nombre de crachats selon le guide sénégalais.",
-   "sources": [
-    {
-     "nom": "Guide de prise en charge de la tuberculose de l'enfant au Sénégal, PNT (2012), p. 17",
-     "url": "https://medbox.org/index.php/dl/5e3c3febd96b6a7b7f558003",
-     "date": ""
-    },
-    {
-     "nom": "SPLF/SPILF, tuberculose, présentation JNI",
-     "url": "https://www.infectiologie.com/UserFiles/File/jni/2026/pedagogique/spedago02-03.pdf",
-     "date": "2026"
-    }
-   ],
-   "noteRelecteur": "Le tubage n'est plus recommandé chez l'adulte.",
-   "verification": "Réponse à changer",
-   "mediqal": "1856",
-   "modifiee": true
-  },
-  {
    "id": "b321",
    "type": "ouverte",
    "theme": "Tuberculose",
@@ -7686,33 +7409,6 @@
    "noteRelecteur": "À ajouter : l'éthambutol peut être arrêté avant 2 mois si la souche est sensible.",
    "verification": "Confirmée",
    "mediqal": "4541",
-   "modifiee": false
-  },
-  {
-   "id": "b306",
-   "type": "ouverte",
-   "theme": "Tuberculose",
-   "cas": "Monsieur X., né en 1965 (36 ans), est hospitalisé suite à des hémoptysies répétées de faible abondance. Depuis 3 mois, ce patient se plaint d’asthénie, il a maigri de 6kg et présente une toux persistante. Ce patient est originaire d’Afrique noire ; il est en France dans la région parisienne depuis 5 ans et vit dans un foyer de travailleurs. Le clinicien prescrit un cliché pulmonaire. La radiographie visualise des opacités bilatérales dont une excavée au niveau du lobe supérieur droit. Le diagnostic de tuberculose pulmonaire est évoqué.",
-   "question": "Quel est le traitement à instaurer ? Pourquoi ? Quelles en sont les modalités ?",
-   "options": [],
-   "reponse": "Association d'antituberculeux obligatoire pour éviter la sélection de mutants résistants. Association quadruple pendant 2 mois: - rifampicine (RIFADINE®, RIMACTAN®) + isoniazide (RIMIFON®) (lNH) + éthambutol (MYAMBUTOL®, DEXAMBUTOL®)+ pyrazinamide (PIRILÈNE®) suivi d'une bithérapie pendant les 4 mois suivants: rifampicine + INH\n Au total 6 mois de traitement. Traitement à prendre en une seule prise le matin à jeun. Il existe d'autres schémas associant trois molécules dont obligatoirement rifampicine et isoniazide.\n Il existe des spécialités regroupant plusieurs antituberculeux pour faciliter la prise et l'observance: RIFATER® (rifampicine + INH + pyrazinamide), RIFINAH® (rifampicine + INH).",
-   "senegal": "conforme",
-   "noteSenegal": "",
-   "sources": [
-    {
-     "nom": "Guide national pour un usage rationnel des antibiotiques, Ministère de la Santé (Sénégal) (2021), p. 81",
-     "url": "https://www.prescribingcompanion.com/media/1948/guide-antibiotherapie-version-2021-final.pdf",
-     "date": ""
-    },
-    {
-     "nom": "SPLF/SPILF, tuberculose, présentation JNI",
-     "url": "https://www.infectiologie.com/UserFiles/File/jni/2026/pedagogique/spedago02-03.pdf",
-     "date": "2026"
-    }
-   ],
-   "noteRelecteur": "À ajouter : l'éthambutol peut être arrêté avant 2 mois si la souche est sensible.",
-   "verification": "Confirmée",
-   "mediqal": "2302",
    "modifiee": false
   },
   {
@@ -7920,38 +7616,6 @@
    "modifiee": true
   },
   {
-   "id": "b280",
-   "type": "ouverte",
-   "theme": "Infections et antibiotiques",
-   "cas": "Luc R., 26 ans d’origine parisienne, sans antécédents, et coopérant en Afrique de l’Ouest est hospitalisé en urgence. L’examen clinique montre un syndrome infectieux sévère avec fièvre à 40°C et frissons, ainsi qu’un syndrome méningé. Il présente de discrètes taches purpuriques disséminées au tronc et aux membres inférieurs.\n Après prélèvement du LCR et réalisation d’une hémoculture, une antibiothérapie d’urgence est instaurée. L’hémogramme effectué immédiatement montre les résultats suivants :\n Sg - - Erythrocytes 4.2 T/L\n Sg - - Hématocrite 39%\n Sg - - Hémoglobine 130 g/L\n Sg - - Leucocytes 17.3 G/L\n Formule leucocytaire\n PN neutrophiles 0.85 (85%)\n PN éosinophiles 0.01 (1%)\n Lymphocytes 0.10 (10%)\n Monocytes 0.04 (4%)\n Sg - - Thrombocytes 20 G/L\n Pl - - Fibrinogène 2.10 g/L\n L’examen parasitologique des selles effectué à titre systématique, montre de nombreux d’œufs d’ankylostome. Après trois jours de traitement, son état s’améliore nettement. Luc R. sortira guéri de l’hôpital 3 semaines plus tard.",
-   "question": "Quelles sont les mesures préventives actuellement utilisables, généralement applicables dans l’entourage du patient ?",
-   "options": [],
-   "reponse": "Signalement du cas au district sanitaire. Pour les contacts proches, en dose unique : ceftriaxone injectable (250 mg chez l'adulte, 125 mg chez l'enfant) ou ciprofloxacine 500 mg chez l'adulte. Autre option : spiramycine, 3 MUI deux fois par jour chez l'adulte. À donner dans les 24 à 48 heures. Vaccination selon le sérogroupe. Au-delà de 10 jours après le dernier contact, la prophylaxie n'est plus indiquée.",
-   "senegal": "adaptee",
-   "noteSenegal": "Le guide sénégalais cite ceftriaxone, ciprofloxacine et spiramycine, pas la rifampicine. En pleine épidémie, la prophylaxie des contacts n'est pas la règle.",
-   "sources": [
-    {
-     "nom": "Guide national pour un usage rationnel des antibiotiques, Ministère de la Santé (Sénégal) (2021), p. 148",
-     "url": "https://www.prescribingcompanion.com/media/1948/guide-antibiotherapie-version-2021-final.pdf",
-     "date": ""
-    },
-    {
-     "nom": "ONU, maladie méningococcique, janvier 2026 (01/2026), p. 3",
-     "url": "https://operationalsupport.un.org/sites/default/files/2026-01/ID_UNMD_RMP_Maladie_m%C3%A9ningococcique_M%C3%A9ningite_Jan_2026_FRENCH.pdf",
-     "date": ""
-    },
-    {
-     "nom": "ARS, aide-mémoire méningocoque",
-     "url": "https://www.corse.ars.sante.fr/media/98922/download",
-     "date": "06/2022"
-    }
-   ],
-   "noteRelecteur": "Doses et délais relus dans le guide 2021, p. 148. La durée de la spiramycine n'y est pas donnée. Le signalement du cas n'est pas écrit à cette page : à confirmer.",
-   "verification": "Réponse à changer",
-   "mediqal": "1689",
-   "modifiee": true
-  },
-  {
    "id": "b281",
    "type": "ouverte",
    "theme": "Tuberculose",
@@ -8097,38 +7761,6 @@
    "verification": "Confirmée",
    "mediqal": "1861",
    "modifiee": false
-  },
-  {
-   "id": "b289",
-   "type": "ouverte",
-   "theme": "Infections et antibiotiques",
-   "cas": "Mademoiselle D.B., âgée de 28 ans, célibataire, sans enfant, présente des céphalées intenses, une fièvre à 39,7°C, accompagnés de frissons et de vomissements. Ces signes font suite à une rhinopharyngite datant d’une dizaine de jours et suivie d’une asthénie persistante. Le médecin contacté découvre une malade prostrée et couchée en chien de fusil, il constate une raideur de la nuqye et pose un diagnostic de syndrome méningé. La malade est hospitalisée en urgence. Une ponction lombaire est pratiquée. Le liquide céphalo-rachidien (LCR) est hypertendu et trouble. Les examens cytoBactériologiques et biochimiques donnent les résultats suivants :\n LCR Leucocytes : 2500/microL\n LCR Protéines : 1,85 g/L\n LCR Glucose : 0,5 mmol/L (Pl glucose : 4,5 mmol/L)\n Présence de diplocoques à Gram négatif intra et extra-cellulaires. La culture réalisée à partir de LCR conduit à l’isolement d’une Bactérie, dont l’identification confirme l’orientation diagnostic fournie par l’examen direct.",
-   "question": "Discuter les mesures réglementaires et prophylactiques liées à cette pathologie.",
-   "options": [],
-   "reponse": "Signalement du cas au district sanitaire. Pour les contacts proches, en dose unique : ceftriaxone injectable (250 mg chez l'adulte, 125 mg chez l'enfant) ou ciprofloxacine 500 mg chez l'adulte. Autre option : spiramycine, 3 MUI deux fois par jour chez l'adulte. À donner dans les 24 à 48 heures. Vaccination selon le sérogroupe. Au-delà de 10 jours après le dernier contact, la prophylaxie n'est plus indiquée.",
-   "senegal": "adaptee",
-   "noteSenegal": "Le guide sénégalais cite ceftriaxone, ciprofloxacine et spiramycine, pas la rifampicine. En pleine épidémie, la prophylaxie des contacts n'est pas la règle.",
-   "sources": [
-    {
-     "nom": "Guide national pour un usage rationnel des antibiotiques, Ministère de la Santé (Sénégal) (2021), p. 148",
-     "url": "https://www.prescribingcompanion.com/media/1948/guide-antibiotherapie-version-2021-final.pdf",
-     "date": ""
-    },
-    {
-     "nom": "ONU, maladie méningococcique, janvier 2026 (01/2026), p. 3",
-     "url": "https://operationalsupport.un.org/sites/default/files/2026-01/ID_UNMD_RMP_Maladie_m%C3%A9ningococcique_M%C3%A9ningite_Jan_2026_FRENCH.pdf",
-     "date": ""
-    },
-    {
-     "nom": "ARS, aide-mémoire méningocoque",
-     "url": "https://www.corse.ars.sante.fr/media/98922/download",
-     "date": "06/2022"
-    }
-   ],
-   "noteRelecteur": "Doses et délais relus dans le guide 2021, p. 148. La durée de la spiramycine n'y est pas donnée. Le signalement du cas n'est pas écrit à cette page : à confirmer.",
-   "verification": "Réponse à changer",
-   "mediqal": "2368",
-   "modifiee": true
   },
   {
    "id": "b300",
@@ -8419,70 +8051,6 @@
    "verification": "Confirmée",
    "mediqal": "12751",
    "modifiee": false
-  },
-  {
-   "id": "b333",
-   "type": "ouverte",
-   "theme": "Infections et antibiotiques",
-   "cas": "Un enfant de 8 ans est adressé aux urgences d’un hôpital par son médecin traitant qui constate un syndrome méningé. La fièvre a débuté il y a 12 heures, puis a été accompagnée de céphalées et de vomissements. Dans le service, l’enfant est hyperyhermique (39,5°C), a une attitude en chien de fusil avec raideur très importante de la nuque et de tout le rachis. Examen neurologique normal, conscience normale. Examen cardiovasculaire: TA 110/70 mmHg, pouls 100/min, pas de signe digestif, ni ORL. Une ponction lombaire est pratiquée ainsi que des hémocultures. Voici les résultats obtenus sur le liquide céphalorachidien :\n - liquide trouble\n - 3500 éléments nucléés/mm3 dont 85% de polynucléaires neutrophiles\n - 370 érythrocytes /mm3\n - A l’examen direct : nombreux cocci à gram négatif\n - Protéines : 1,3 g/L\n - Glucose 0,6 mmol/L\n Hémogramme :\n Sg Leucocytes : 20,9 G/L dont polynucléaires neutrophiles 0,85\n Sg érythrocytes : 4,0 T/L\n Sg Thrombocytes : 40 G/L\n Se Protéine C Réactive : 100 mg/L",
-   "question": "Quelles sont les mesures prophylactiques à prendre dans cette infection ?",
-   "options": [],
-   "reponse": "Signalement du cas au district sanitaire. Pour les contacts proches, en dose unique : ceftriaxone injectable (250 mg chez l'adulte, 125 mg chez l'enfant) ou ciprofloxacine 500 mg chez l'adulte. Autre option : spiramycine, 3 MUI deux fois par jour chez l'adulte. À donner dans les 24 à 48 heures. Vaccination selon le sérogroupe. Au-delà de 10 jours après le dernier contact, la prophylaxie n'est plus indiquée.",
-   "senegal": "adaptee",
-   "noteSenegal": "Le guide sénégalais cite ceftriaxone, ciprofloxacine et spiramycine, pas la rifampicine. En pleine épidémie, la prophylaxie des contacts n'est pas la règle.",
-   "sources": [
-    {
-     "nom": "Guide national pour un usage rationnel des antibiotiques, Ministère de la Santé (Sénégal) (2021), p. 148",
-     "url": "https://www.prescribingcompanion.com/media/1948/guide-antibiotherapie-version-2021-final.pdf",
-     "date": ""
-    },
-    {
-     "nom": "ONU, maladie méningococcique, janvier 2026 (01/2026), p. 3",
-     "url": "https://operationalsupport.un.org/sites/default/files/2026-01/ID_UNMD_RMP_Maladie_m%C3%A9ningococcique_M%C3%A9ningite_Jan_2026_FRENCH.pdf",
-     "date": ""
-    },
-    {
-     "nom": "ARS, aide-mémoire méningocoque",
-     "url": "https://www.corse.ars.sante.fr/media/98922/download",
-     "date": "06/2022"
-    }
-   ],
-   "noteRelecteur": "Doses et délais relus dans le guide 2021, p. 148. La durée de la spiramycine n'y est pas donnée. Le signalement du cas n'est pas écrit à cette page : à confirmer.",
-   "verification": "Réponse à changer",
-   "mediqal": "2685",
-   "modifiee": true
-  },
-  {
-   "id": "b337",
-   "type": "ouverte",
-   "theme": "Infections et antibiotiques",
-   "cas": "Un homme de 23 ans, 60 kg, vivant en Ile de France, sans antécédents particuliers, a présenté au retour d'un séjour dans le sud‐ouest de la France, comme moniteur de colonie de vacances, une pharyngite érythémateuse, sans amygdalite, avec 38°C de température, traitée en ville de manière symptomatique, par paracétamol. Trois jours plus tard, la température est à 39°C. Il est admis aux urgences de l'hôpital. Il est confus, obnubilé, somnolent. La température corporelle est à 39°C, la fréquence cardiaque est à 100/min, la fréquence respiratoire est à 16 cycles par min, la tension artérielle est à 100/60 mmHg. L'examen clinique met en évidence au niveau des pieds des macules violacées qui ne s'effacent pas à la pression et une raideur méningée.",
-   "question": "Quelles sont les mesures préventives? Quels en sont les critères de mise en oeuvre?",
-   "options": [],
-   "reponse": "Signalement du cas au district sanitaire. Pour les contacts proches, en dose unique : ceftriaxone injectable (250 mg chez l'adulte, 125 mg chez l'enfant) ou ciprofloxacine 500 mg chez l'adulte. Autre option : spiramycine, 3 MUI deux fois par jour chez l'adulte. À donner dans les 24 à 48 heures. Vaccination selon le sérogroupe. Au-delà de 10 jours après le dernier contact, la prophylaxie n'est plus indiquée.",
-   "senegal": "adaptee",
-   "noteSenegal": "Le guide sénégalais cite ceftriaxone, ciprofloxacine et spiramycine, pas la rifampicine. En pleine épidémie, la prophylaxie des contacts n'est pas la règle.",
-   "sources": [
-    {
-     "nom": "Guide national pour un usage rationnel des antibiotiques, Ministère de la Santé (Sénégal) (2021), p. 148",
-     "url": "https://www.prescribingcompanion.com/media/1948/guide-antibiotherapie-version-2021-final.pdf",
-     "date": ""
-    },
-    {
-     "nom": "ONU, maladie méningococcique, janvier 2026 (01/2026), p. 3",
-     "url": "https://operationalsupport.un.org/sites/default/files/2026-01/ID_UNMD_RMP_Maladie_m%C3%A9ningococcique_M%C3%A9ningite_Jan_2026_FRENCH.pdf",
-     "date": ""
-    },
-    {
-     "nom": "ARS, aide-mémoire méningocoque",
-     "url": "https://www.corse.ars.sante.fr/media/98922/download",
-     "date": "06/2022"
-    }
-   ],
-   "noteRelecteur": "Doses et délais relus dans le guide 2021, p. 148. La durée de la spiramycine n'y est pas donnée. Le signalement du cas n'est pas écrit à cette page : à confirmer.",
-   "verification": "Réponse à changer",
-   "mediqal": "4310",
-   "modifiee": true
   },
   {
    "id": "b345",
@@ -9518,38 +9086,6 @@
    "modifiee": true
   },
   {
-   "id": "b416",
-   "type": "ouverte",
-   "theme": "VIH et hépatites",
-   "cas": "Paul, 25 ans, héroïnomane (pratique par voie intraveineuse) revient du Sud de l’Inde. Il est hospitalisé pour une diarrhée importante et aqueuse (environ 6 litres par jour). Il est apyrétique et a perdu 12 kg en 6 semaines.\nL’examen des selles est négatif en bactériologie mais révèle la présence de nombreux oocystes de 5 μm.",
-   "question": "On suspecte une infection par le VIH. Quels examens la confirment ? Préciser la démarche.",
-   "options": [],
-   "reponse": "Au Sénégal, trois tests rapides différents, selon la stratégie de l'OMS. La séropositivité est retenue quand les tests concordent, et le diagnostic est confirmé avant de commencer le traitement.",
-   "senegal": "adaptee",
-   "noteSenegal": "Le western blot n'est pas l'algorithme national.",
-   "sources": [
-    {
-     "nom": "Guide de prise en charge du VIH, Sénégal (04/11/2018), p. 14",
-     "url": "https://www.differentiatedservicedelivery.org/wp-content/uploads/Senegal_Guide-PEC-VIH_4-11-18.docx.pdf",
-     "date": ""
-    },
-    {
-     "nom": "Guide de prise en charge du VIH, Sénégal (04/11/2018), p. 16",
-     "url": "https://www.differentiatedservicedelivery.org/wp-content/uploads/Senegal_Guide-PEC-VIH_4-11-18.docx.pdf",
-     "date": ""
-    },
-    {
-     "nom": "HAS, premier traitement VIH",
-     "url": "https://anrs.fr/wp-content/uploads/2024/10/has-initiation-dun-premier-traitement-antiretroviral-chez-ladulte-vivant-avec-le-vih---recommandations.pdf",
-     "date": "08/2024"
-    }
-   ],
-   "noteRelecteur": "Le dépistage par deux techniques différentes est ancien.",
-   "verification": "Réponse à changer",
-   "mediqal": "4715",
-   "modifiee": true
-  },
-  {
    "id": "b398",
    "type": "ouverte",
    "theme": "VIH et hépatites",
@@ -9689,28 +9225,6 @@
    "noteRelecteur": "Réponse revue au second contrôle. Même problème que b395 : le second prélèvement présenté comme obligatoire est une ancienne règle française et contredit b412.",
    "verification": "Confirmée en partie",
    "mediqal": "2465",
-   "modifiee": true
-  },
-  {
-   "id": "b412",
-   "type": "ouverte",
-   "theme": "VIH et hépatites",
-   "cas": "Mr X, agé de 86 ans , est suivi pour une bronchite chronique depuis 10 ans. Il a arrêté de fumer depuis de nombreuses années et consomme un verre de vin rouge par jour. Dans les antécédents, on note il y a 22 ans un grave accident de la route ayant nécessité une transfusion sanguine. Une cirrhose avec ictère et ascite modérée a été récemment découverte associée à une hépatomégalie.\n Les résultats du bilan biologique sont les suivants :\n Sg Erythrocytes : 3,8 T/L\n Sg Hématocrite : 0,35\n Sg Hémoglobine : 7,1 mmol/L soit 115g/L\n Sg Leucocytes : 6 G/L formule leucocytaire normale\n Sg thrombocytes 80 G/L\n PlTP : 70%\n Pl Sodium : 139 mmol/L\n Pl Potassium : 4,1 mmol/L\n Pl Chlorures : 100mmol/L\n Pl CO2 total : 26 mmol/L\n Se protéines : 60g/L\n Pl urée : 4,5 mmol/L\n Pl créatinine 95 μMol/L\n Pl glucose : 4,7 mmol/L\n Se Bilirubine totale 42 μmol/L\n Se Bilirubine conjuguée 20 μmol/L\n Se ASAT 30°C SFBC 48 UI/L\n Se ALAT 30°C SFBC 59 UI/L\n Se PAL 30°C SFBC 120 UI/L\n Se GGT 30°C SFBC 40 UI/L\n Sérologie virale :\n Ag HBs : négatif\n Anticorps anti-HBs : négatif\n Anticorps anti-HBc : négatif\n Antigène HBe : négatif\n Anticorps anti-VHC positif\n Alpha-Foeto-protéine : 5ng/mL (valeur usuelle <10ng/mL)",
-   "question": "Quels sont les tests de confirmation possible pour le diagnostic de l’infection à VHC",
-   "options": [],
-   "reponse": "Un test des anticorps, puis recherche de l'ARN du virus si le test est positif.",
-   "senegal": "aucun_conflit",
-   "noteSenegal": "",
-   "sources": [
-    {
-     "nom": "OMS, hepatitis c",
-     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/hepatitis-c",
-     "date": "28 juillet 2026"
-    }
-   ],
-   "noteRelecteur": "L'ancien test de confirmation RIBA est remplacé par la recherche de l'ARN.",
-   "verification": "Réponse à changer",
-   "mediqal": "2469",
    "modifiee": true
   },
   {
