@@ -67916,6 +67916,68 @@
     "Un comprimé gastrorésistant",
     "Un comprimé dont l’écrasement est autorisé"
    ]
+  },
+  {
+   "id": "t1690",
+   "type": "qcm",
+   "theme": "Secourisme",
+   "cas": "",
+   "question": "Quel est le meilleur premier geste pour arrêter le saignement d’une plaie ?",
+   "options": [
+    "Verser de l’alcool dedans",
+    "Mettre du café moulu",
+    "Laisser couler le sang",
+    "Masser la zone autour",
+    "Appuyer directement dessus"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Lacérations cutanées",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/lac%C3%A9rations-et-excoriations/lac%C3%A9rations-cutan%C3%A9es",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1691",
+   "type": "qcm",
+   "theme": "Secourisme",
+   "cas": "",
+   "question": "Quel liquide stérile convient bien pour rincer une plaie ?",
+   "options": [
+    "Le sérum physiologique à 0,9 %",
+    "L’alcool à 90 %",
+    "L’eau de Javel pure",
+    "Le jus de citron",
+    "Le sirop de glucose"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Lacérations cutanées",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/lac%C3%A9rations-et-excoriations/lac%C3%A9rations-cutan%C3%A9es",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
   }
  ]
 }
