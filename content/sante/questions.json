@@ -76080,6 +76080,130 @@
    "mediqal": "",
    "modifiee": false,
    "niveau": "M2"
+  },
+  {
+   "id": "t1947",
+   "type": "qcm",
+   "theme": "Diabète",
+   "cas": "",
+   "question": "Pourquoi l’insuline est-elle indispensable dans le diabète de type 1 ?",
+   "options": [
+    "Le rein n’élimine plus le sodium",
+    "Le foie ne stocke plus le fer",
+    "L’intestin n’absorbe plus le sucre",
+    "Les cellules bêta sont détruites",
+    "Les muscles sont paralysés"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD professionnel : Médicaments pour le traitement du diabète sucré",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-endocriniens-et-m%C3%A9taboliques/diab%C3%A8te-sucr%C3%A9-et-troubles-du-m%C3%A9tabolisme-glucidique/traitement-m%C3%A9dicamenteux-du-diab%C3%A8te-sucr%C3%A9",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1948",
+   "type": "qcm",
+   "theme": "Diabète",
+   "cas": "",
+   "question": "Comment les sulfonylurées font-elles baisser la glycémie ?",
+   "options": [
+    "Elles bloquent l’absorption intestinale du glucose",
+    "Elles augmentent la glycosurie",
+    "Elles détruisent le glucagon",
+    "Elles remplacent l’insuline",
+    "Elles stimulent la sécrétion d’insuline"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD professionnel : Médicaments pour le traitement du diabète sucré",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-endocriniens-et-m%C3%A9taboliques/diab%C3%A8te-sucr%C3%A9-et-troubles-du-m%C3%A9tabolisme-glucidique/traitement-m%C3%A9dicamenteux-du-diab%C3%A8te-sucr%C3%A9",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1949",
+   "type": "qcm",
+   "theme": "Diabète",
+   "cas": "",
+   "question": "Quel effet la metformine a-t-elle sur le poids ?",
+   "options": [
+    "Une prise de 2 à 5 kg chez presque tous les patients",
+    "Une prise de plus de 10 kg",
+    "Une rétention d’eau",
+    "Pas de prise de poids, parfois une perte",
+    "Une prise de poids la première semaine"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD professionnel : Médicaments pour le traitement du diabète sucré",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-endocriniens-et-m%C3%A9taboliques/diab%C3%A8te-sucr%C3%A9-et-troubles-du-m%C3%A9tabolisme-glucidique/traitement-m%C3%A9dicamenteux-du-diab%C3%A8te-sucr%C3%A9",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1950",
+   "type": "qcm",
+   "theme": "Diabète",
+   "cas": "",
+   "question": "Par quelle voie injecte-t-on l’insuline à domicile ?",
+   "options": [
+    "La voie sous-cutanée",
+    "La voie intramusculaire profonde",
+    "La voie intraveineuse",
+    "La voie intradermique",
+    "La voie intra-articulaire"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD professionnel : Médicaments pour le traitement du diabète sucré",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-endocriniens-et-m%C3%A9taboliques/diab%C3%A8te-sucr%C3%A9-et-troubles-du-m%C3%A9tabolisme-glucidique/traitement-m%C3%A9dicamenteux-du-diab%C3%A8te-sucr%C3%A9",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
   }
  ]
 }
