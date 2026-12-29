@@ -51140,6 +51140,1151 @@
    "mediqal": "",
    "modifiee": false,
    "niveau": "L2"
+  },
+  {
+   "id": "t1163",
+   "type": "qcm",
+   "theme": "Chimie organique",
+   "cas": "",
+   "question": "Qu’est-ce qu’un composé méso ?",
+   "options": [
+    "Un mélange égal de deux énantiomères",
+    "Un composé chiral sans centre chiral",
+    "Un composé achiral à centres chiraux",
+    "Un composé sans carbone",
+    "Un énantiomère pur"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 5.7",
+     "url": "https://openstax.org/books/organic-chemistry/pages/5-7-meso-compounds",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1164",
+   "type": "qcm",
+   "theme": "Chimie organique",
+   "cas": "",
+   "question": "Combien de stéréoisomères au maximum une molécule à trois centres chiraux peut-elle avoir ?",
+   "options": [
+    "3",
+    "8",
+    "4",
+    "6",
+    "9"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 5.6",
+     "url": "https://openstax.org/books/organic-chemistry/pages/5-6-diastereomers",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2",
+   "explication": "2ⁿ avec n = 3, soit 8."
+  },
+  {
+   "id": "t1165",
+   "type": "qcm",
+   "theme": "Chimie organique",
+   "cas": "",
+   "question": "Quelle règle sert d’abord à classer les substituants d’un centre chiral (R ou S) ?",
+   "options": [
+    "La taille de la molécule",
+    "L’ordre alphabétique",
+    "La charge totale",
+    "La polarité du solvant",
+    "Le numéro atomique"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 5.5",
+     "url": "https://openstax.org/books/organic-chemistry/pages/5-5-sequence-rules-for-specifying-configuration",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1166",
+   "type": "qcm",
+   "theme": "Chimie organique",
+   "cas": "",
+   "question": "Qu’est-ce qu’un mélange racémique ?",
+   "options": [
+    "Un mélange de deux diastéréoisomères",
+    "Un énantiomère pur",
+    "Un mélange d’alcane et d’alcène",
+    "Un composé méso",
+    "Un mélange 50/50 de deux énantiomères"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 5.8",
+     "url": "https://openstax.org/books/organic-chemistry/pages/5-8-racemic-mixtures-and-the-resolution-of-enantiomers",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1167",
+   "type": "qcm",
+   "theme": "Chimie organique",
+   "cas": "",
+   "question": "Selon la règle de Markovnikov, où l’hydrogène de HX se fixe-t-il ?",
+   "options": [
+    "Sur le carbone le plus hydrogéné",
+    "Sur le carbone le plus substitué",
+    "Au hasard",
+    "Sur les deux carbones",
+    "Sur l’halogène"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 7.8",
+     "url": "https://openstax.org/books/organic-chemistry/pages/7-8-orientation-of-electrophilic-additions-markovnikovs-rule",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1168",
+   "type": "qcm",
+   "theme": "Chimie organique",
+   "cas": "",
+   "question": "Quel carbocation est le plus stable ?",
+   "options": [
+    "Secondaire",
+    "Primaire",
+    "Méthyle",
+    "Tertiaire",
+    "Tous ont la même stabilité"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 7.9",
+     "url": "https://openstax.org/books/organic-chemistry/pages/7-9-carbocation-structure-and-stability",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1169",
+   "type": "qcm",
+   "theme": "Chimie organique",
+   "cas": "",
+   "question": "Que donne l’hydrogénation catalytique d’un alcène ?",
+   "options": [
+    "Un alcyne",
+    "Un alcane",
+    "Un alcool",
+    "Un aldéhyde",
+    "Un ester"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 8.6",
+     "url": "https://openstax.org/books/organic-chemistry/pages/8-6-reduction-of-alkenes-hydrogenation",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1170",
+   "type": "qcm",
+   "theme": "Chimie organique",
+   "cas": "",
+   "question": "Quel produit donne l’addition de Br2 sur un alcène ?",
+   "options": [
+    "Un alcane",
+    "Un dibromure vicinal",
+    "Un alcool",
+    "Un acide bromé",
+    "Un éther"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 8.2",
+     "url": "https://openstax.org/books/organic-chemistry/pages/8-2-halogenation-of-alkenes-addition-of-x2",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1171",
+   "type": "qcm",
+   "theme": "Chimie organique",
+   "cas": "",
+   "question": "Que donne l’ozonolyse d’un alcène ?",
+   "options": [
+    "Des alcools seulement",
+    "Des alcanes",
+    "Des amines",
+    "Des éthers",
+    "Des composés carbonylés"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 8.8",
+     "url": "https://openstax.org/books/organic-chemistry/pages/8-8-oxidation-of-alkenes-cleavage-to-carbonyl-compounds",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1172",
+   "type": "qcm",
+   "theme": "Chimie organique",
+   "cas": "",
+   "question": "Quel catalyseur réduit un alcyne en alcène cis ?",
+   "options": [
+    "Le chlorure d’aluminium",
+    "Le sodium dans l’ammoniac liquide",
+    "L’acide sulfurique",
+    "Le permanganate de potassium",
+    "Le catalyseur de Lindlar"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 9.5",
+     "url": "https://openstax.org/books/organic-chemistry/pages/9-5-reduction-of-alkynes",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1173",
+   "type": "qcm",
+   "theme": "Chimie organique",
+   "cas": "",
+   "question": "De quoi la vitesse d’une réaction SN1 dépend-elle ?",
+   "options": [
+    "Du nucléophile seul",
+    "Du substrat et du nucléophile",
+    "Du produit formé",
+    "De la pression",
+    "Du substrat seul"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 11.4",
+     "url": "https://openstax.org/books/organic-chemistry/pages/11-4-the-sn1-reaction",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1174",
+   "type": "qcm",
+   "theme": "Chimie organique",
+   "cas": "",
+   "question": "Quel type d’halogénure réagit le mieux en SN2 ?",
+   "options": [
+    "Tertiaire",
+    "Vinylique",
+    "Méthyle ou primaire",
+    "Arylique",
+    "Secondaire encombré"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 11.3",
+     "url": "https://openstax.org/books/organic-chemistry/pages/11-3-characteristics-of-the-sn2-reaction",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1175",
+   "type": "qcm",
+   "theme": "Chimie organique",
+   "cas": "",
+   "question": "Quel intermédiaire se forme dans une réaction SN1 ?",
+   "options": [
+    "Un carbanion",
+    "Un radical",
+    "Un carbocation",
+    "Un carbène",
+    "Un ylure"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 11.4",
+     "url": "https://openstax.org/books/organic-chemistry/pages/11-4-the-sn1-reaction",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 11.5",
+     "url": "https://openstax.org/books/organic-chemistry/pages/11-5-characteristics-of-the-sn1-reaction",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1176",
+   "type": "qcm",
+   "theme": "Chimie organique",
+   "cas": "",
+   "question": "Quelles propositions décrivent la réaction SN2 ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 11.2",
+     "url": "https://openstax.org/books/organic-chemistry/pages/11-2-the-sn2-reaction",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2",
+   "propositions": [
+    "Elle se fait en une étape",
+    "Elle passe par un carbocation",
+    "Elle inverse la configuration",
+    "Sa vitesse ne dépend que du substrat"
+   ]
+  },
+  {
+   "id": "t1177",
+   "type": "qcm",
+   "theme": "Chimie organique",
+   "cas": "",
+   "question": "Selon la règle de Zaïtsev, quel alcène une élimination donne-t-elle surtout ?",
+   "options": [
+    "Le moins substitué",
+    "Le plus léger",
+    "Toujours l’éthylène",
+    "Un alcyne",
+    "Le plus substitué"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 11.7",
+     "url": "https://openstax.org/books/organic-chemistry/pages/11-7-elimination-reactions-zaitsevs-rule",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1178",
+   "type": "qcm",
+   "theme": "Chimie organique",
+   "cas": "",
+   "question": "Combien d’électrons π une molécule aromatique a-t-elle selon la règle de Hückel ?",
+   "options": [
+    "4n",
+    "2n",
+    "n + 4",
+    "4n + 2",
+    "6n + 1"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 15.3",
+     "url": "https://openstax.org/books/organic-chemistry/pages/15-3-aromaticity-and-the-huckel-4n-2-rule",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1179",
+   "type": "qcm",
+   "theme": "Chimie organique",
+   "cas": "",
+   "question": "Quel type de réaction le benzène donne-t-il le plus souvent ?",
+   "options": [
+    "Une addition nucléophile",
+    "Une élimination",
+    "Une polymérisation",
+    "Une addition électrophile simple",
+    "Une substitution électrophile"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 16.1",
+     "url": "https://openstax.org/books/organic-chemistry/pages/16-1-electrophilic-aromatic-substitution-reactions-bromination",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1180",
+   "type": "qcm",
+   "theme": "Chimie organique",
+   "cas": "",
+   "question": "Quel est l’électrophile de la nitration du benzène ?",
+   "options": [
+    "L’ion nitrate NO3⁻",
+    "L’ammoniac",
+    "L’ion Br⁺",
+    "L’ion nitronium NO2⁺",
+    "Le monoxyde d’azote"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 16.2",
+     "url": "https://openstax.org/books/organic-chemistry/pages/16-2-other-aromatic-substitutions",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1181",
+   "type": "qcm",
+   "theme": "Chimie organique",
+   "cas": "",
+   "question": "Où un groupe hydroxyle oriente-t-il une seconde substitution sur le benzène ?",
+   "options": [
+    "En méta",
+    "Seulement en méta et para",
+    "Sur l’oxygène",
+    "Aucune orientation",
+    "En ortho et para"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 16.4",
+     "url": "https://openstax.org/books/organic-chemistry/pages/16-4-substituent-effects-in-electrophilic-substitutions",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1182",
+   "type": "qcm",
+   "theme": "Chimie organique",
+   "cas": "",
+   "question": "Quel catalyseur utilise-t-on souvent dans l’alkylation de Friedel-Crafts ?",
+   "options": [
+    "AlCl3",
+    "NaOH",
+    "Pd/C",
+    "KMnO4",
+    "NaBH4"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 16.3",
+     "url": "https://openstax.org/books/organic-chemistry/pages/16-3-alkylation-and-acylation-of-aromatic-rings-the-friedel-crafts-reaction",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1183",
+   "type": "qcm",
+   "theme": "Chimie organique",
+   "cas": "",
+   "question": "Que donne l’oxydation d’un alcool secondaire ?",
+   "options": [
+    "Un aldéhyde",
+    "Une cétone",
+    "Un acide carboxylique",
+    "Un ester",
+    "Rien dans tous les cas"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 17.7",
+     "url": "https://openstax.org/books/organic-chemistry/pages/17-7-oxidation-of-alcohols",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1184",
+   "type": "qcm",
+   "theme": "Chimie organique",
+   "cas": "",
+   "question": "Quel alcool ne s’oxyde pas dans les conditions habituelles ?",
+   "options": [
+    "Un alcool primaire",
+    "Un alcool tertiaire",
+    "Un alcool secondaire",
+    "L’éthanol",
+    "Le méthanol"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 17.7",
+     "url": "https://openstax.org/books/organic-chemistry/pages/17-7-oxidation-of-alcohols",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1185",
+   "type": "qcm",
+   "theme": "Chimie organique",
+   "cas": "",
+   "question": "Pourquoi un phénol est-il plus acide qu’un alcool ?",
+   "options": [
+    "Il a une masse plus grande",
+    "Il contient deux oxygènes",
+    "Il est coloré",
+    "Il ne fait pas de liaison hydrogène",
+    "L’ion phénolate est stabilisé par résonance"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 17.2",
+     "url": "https://openstax.org/books/organic-chemistry/pages/17-2-properties-of-alcohols-and-phenols",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1186",
+   "type": "qcm",
+   "theme": "Chimie organique",
+   "cas": "",
+   "question": "Pourquoi un alcool bout-il plus haut qu’un alcane de même masse ?",
+   "options": [
+    "Ses molécules sont ioniques",
+    "Il contient un métal",
+    "Il est toujours solide",
+    "Il forme des liaisons hydrogène",
+    "Sa molécule est aromatique"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 17.2",
+     "url": "https://openstax.org/books/organic-chemistry/pages/17-2-properties-of-alcohols-and-phenols",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1187",
+   "type": "qcm",
+   "theme": "Chimie organique",
+   "cas": "",
+   "question": "Quel est l’analogue soufré d’un alcool ?",
+   "options": [
+    "Un thiol",
+    "Un éther",
+    "Un nitrile",
+    "Un sulfate",
+    "Un imide"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 18.7",
+     "url": "https://openstax.org/books/organic-chemistry/pages/18-7-thiols-and-sulfides",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1188",
+   "type": "qcm",
+   "theme": "Chimie organique",
+   "cas": "",
+   "question": "Quelle réaction est typique des aldéhydes et des cétones ?",
+   "options": [
+    "La substitution électrophile",
+    "L’addition électrophile",
+    "La substitution radicalaire",
+    "La saponification",
+    "L’addition nucléophile"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 19.4",
+     "url": "https://openstax.org/books/organic-chemistry/pages/19-4-nucleophilic-addition-reactions-of-aldehydes-and-ketones",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 19.1",
+     "url": "https://openstax.org/books/organic-chemistry/pages/19-1-naming-aldehydes-and-ketones",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1189",
+   "type": "qcm",
+   "theme": "Chimie organique",
+   "cas": "",
+   "question": "Que donne la réduction d’une cétone par NaBH4 ?",
+   "options": [
+    "Un alcool secondaire",
+    "Un alcool primaire",
+    "Un acide",
+    "Un alcane",
+    "Un ester"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 17.4",
+     "url": "https://openstax.org/books/organic-chemistry/pages/17-4-alcohols-from-carbonyl-compounds-reduction",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1190",
+   "type": "qcm",
+   "theme": "Chimie organique",
+   "cas": "",
+   "question": "Que forme un aldéhyde avec deux molécules d’alcool en milieu acide ?",
+   "options": [
+    "Un amide",
+    "Un ester",
+    "Un acétal",
+    "Un nitrile",
+    "Une imine"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 19.10",
+     "url": "https://openstax.org/books/organic-chemistry/pages/19-10-nucleophilic-addition-of-alcohols-acetal-formation",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1191",
+   "type": "qcm",
+   "theme": "Chimie organique",
+   "cas": "",
+   "question": "Quel réactif oxyde un aldéhyde en acide carboxylique ?",
+   "options": [
+    "Le borohydrure de sodium",
+    "L’hydrogène et le palladium",
+    "Le permanganate de potassium",
+    "L’ammoniac",
+    "L’eau pure froide"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 19.3",
+     "url": "https://openstax.org/books/organic-chemistry/pages/19-3-oxidation-of-aldehydes-and-ketones",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1192",
+   "type": "qcm",
+   "theme": "Chimie organique",
+   "cas": "",
+   "question": "Quel dérivé d’acide est le plus réactif envers les nucléophiles ?",
+   "options": [
+    "L’amide",
+    "Le chlorure d’acide",
+    "L’ester",
+    "L’anhydride",
+    "Le carboxylate"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 21.2",
+     "url": "https://openstax.org/books/organic-chemistry/pages/21-2-nucleophilic-acyl-substitution-reactions",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1193",
+   "type": "qcm",
+   "theme": "Chimie organique",
+   "cas": "",
+   "question": "Quel dérivé d’acide est le moins réactif ?",
+   "options": [
+    "Le chlorure d’acide",
+    "L’amide",
+    "L’anhydride",
+    "L’ester",
+    "Le thioester"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 21.2",
+     "url": "https://openstax.org/books/organic-chemistry/pages/21-2-nucleophilic-acyl-substitution-reactions",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 21.7",
+     "url": "https://openstax.org/books/organic-chemistry/pages/21-7-chemistry-of-amides",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1194",
+   "type": "qcm",
+   "theme": "Chimie organique",
+   "cas": "",
+   "question": "Que donne la saponification d’une graisse ?",
+   "options": [
+    "Des acides aminés",
+    "Du glucose et des esters",
+    "Des stérols",
+    "Des alcanes et de l’eau",
+    "Du glycérol et des savons"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 27.2",
+     "url": "https://openstax.org/books/organic-chemistry/pages/27-2-soap",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1195",
+   "type": "qcm",
+   "theme": "Chimie organique",
+   "cas": "",
+   "question": "Quel est l’effet d’un atome de chlore voisin sur l’acidité d’un acide carboxylique ?",
+   "options": [
+    "Il l’augmente",
+    "Il la diminue",
+    "Il ne la change pas",
+    "Il l’annule",
+    "Il transforme l’acide en base"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 20.4",
+     "url": "https://openstax.org/books/organic-chemistry/pages/20-4-substituent-effects-on-acidity",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1196",
+   "type": "qcm",
+   "theme": "Chimie organique",
+   "cas": "",
+   "question": "Quelle amine est la moins basique ?",
+   "options": [
+    "La méthylamine",
+    "La diéthylamine",
+    "La triéthylamine",
+    "L’aniline",
+    "L’éthylamine"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 24.3",
+     "url": "https://openstax.org/books/organic-chemistry/pages/24-3-basicity-of-amines",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1197",
+   "type": "qcm",
+   "theme": "Chimie organique",
+   "cas": "",
+   "question": "Pourquoi un amide est-il bien moins basique qu’une amine ?",
+   "options": [
+    "Le doublet de l’azote est délocalisé",
+    "L’azote de l’amide n’a pas de doublet",
+    "L’amide est toujours gazeux",
+    "L’amide ne contient pas d’azote",
+    "Le carbonyle donne des électrons à l’azote"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 24.3",
+     "url": "https://openstax.org/books/organic-chemistry/pages/24-3-basicity-of-amines",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1198",
+   "type": "ouverte",
+   "theme": "Chimie organique",
+   "cas": "",
+   "question": "Comparez les réactions SN1 et SN2.",
+   "options": [],
+   "reponse": "La SN2 se fait en une seule étape. Sa vitesse dépend du substrat et du nucléophile, et la configuration s’inverse. Elle est favorisée avec un substrat méthyle ou primaire. La SN1 se fait en plusieurs étapes avec un carbocation. Sa vitesse dépend du substrat seul. Elle est favorisée avec un substrat tertiaire.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 11.2",
+     "url": "https://openstax.org/books/organic-chemistry/pages/11-2-the-sn2-reaction",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 11.3",
+     "url": "https://openstax.org/books/organic-chemistry/pages/11-3-characteristics-of-the-sn2-reaction",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 11.4",
+     "url": "https://openstax.org/books/organic-chemistry/pages/11-4-the-sn1-reaction",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 11.5",
+     "url": "https://openstax.org/books/organic-chemistry/pages/11-5-characteristics-of-the-sn1-reaction",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
   }
  ]
 }
