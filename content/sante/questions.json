@@ -69504,6 +69504,142 @@
    "mediqal": "",
    "modifiee": false,
    "niveau": "M2"
+  },
+  {
+   "id": "t1739",
+   "type": "qcm",
+   "theme": "Estomac",
+   "cas": "",
+   "question": "Quelles sont les deux grandes causes d’ulcère gastroduodénal ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Ulcère gastroduodénal",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-gastro-intestinaux/gastrite-et-ulc%C3%A8re-gastroduod%C3%A9nal/ulc%C3%A8re-gastroduod%C3%A9nal",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "propositions": [
+    "L’infection à Helicobacter pylori",
+    "Une carence en fer",
+    "Les anti-inflammatoires non stéroïdiens",
+    "Une allergie au lait"
+   ]
+  },
+  {
+   "id": "t1740",
+   "type": "qcm",
+   "theme": "Estomac",
+   "cas": "",
+   "question": "Quelle douleur évoque un ulcère duodénal ?",
+   "options": [
+    "Une douleur qui descend dans la jambe",
+    "Une douleur à la miction",
+    "Une douleur seulement à la toux",
+    "Une douleur du côté droit après un effort",
+    "Une douleur qui réveille la nuit"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Ulcère gastroduodénal",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-gastro-intestinaux/gastrite-et-ulc%C3%A8re-gastroduod%C3%A9nal/ulc%C3%A8re-gastroduod%C3%A9nal",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1741",
+   "type": "qcm",
+   "theme": "Estomac",
+   "cas": "",
+   "question": "Que mesure-t-on dans l’air expiré lors du test respiratoire à l’urée ?",
+   "options": [
+    "De l’oxygène marqué",
+    "De l’hydrogène pur",
+    "Du dioxyde de carbone marqué",
+    "De l’ammoniac radioactif",
+    "De l’alcool"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Infection par Helicobacter pylori",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-gastro-intestinaux/gastrite-et-ulc%C3%A8re-gastroduod%C3%A9nal/infection-par-helicobacter-pylori",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1742",
+   "type": "qcm",
+   "theme": "Estomac",
+   "cas": "",
+   "question": "Quels médicaments composent la quadrithérapie avec bismuth contre Helicobacter pylori ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Infection par Helicobacter pylori",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-gastro-intestinaux/gastrite-et-ulc%C3%A8re-gastroduod%C3%A9nal/infection-par-helicobacter-pylori",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "propositions": [
+    "Un inhibiteur de la pompe à protons",
+    "Du métronidazole",
+    "De la tétracycline",
+    "De la gentamicine"
+   ]
   }
  ]
 }
