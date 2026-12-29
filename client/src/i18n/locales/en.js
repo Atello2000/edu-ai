@@ -133,7 +133,7 @@ export default {
     },
     how: {
       s1: 'Pick a theme or a document',
-      s1Text: 'Questions checked by a pharmacist, or your own PDF, PowerPoint or Word file. Say whether you want to understand, memorise or prepare for an upcoming exam.',
+      s1Text: 'Pharmacy questions with their sources, or your own PDF, PowerPoint or Word file. Say whether you want to understand, memorise or prepare for an upcoming exam.',
       s2: 'Revise a little every day',
       s2Text: 'Your due cards come first, then the topics you know least.',
       s2Card: "Today's revision",

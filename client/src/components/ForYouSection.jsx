@@ -13,7 +13,7 @@ const HISTORY_KEY   = 'jangalai-sessions';
 const SRS_KEY       = 'jangalai-srs';
 const EXAM_DATE_KEY = 'jangalai-exam-date';
 
-// Un thème de la banque est proposé à l'accueil dès ce nombre de questions validées.
+// Un thème de la banque est proposé à l'accueil dès ce nombre de questions.
 const MIN_VALIDEES = 5;
 
 function cleanName(fileName) {
@@ -37,7 +37,7 @@ function timeAgo(ts) {
 
 /**
  * ForYouSection — la révision du jour. Rien n'est inventé ici : tout vient d'un
- * document de la personne (session enregistrée) ou de la banque relue et sourcée.
+ * document de la personne (session enregistrée) ou de la banque sourcée.
  */
 export default function ForYouSection({ onUpload, onSRSReview, onOpenSession, santeThemes, onSanteSerie }) {
   const { user } = useAuth();
@@ -165,7 +165,7 @@ export default function ForYouSection({ onUpload, onSRSReview, onOpenSession, sa
           ? {
               eyebrow: 'Sans document, ça marche aussi',
               title: 'Que voulez-vous réviser ?',
-              detail: 'Choisissez un thème : les questions sont relues par un pharmacien et leurs sources sont indiquées.',
+              detail: 'Choisissez un thème : les sources de chaque question sont indiquées.',
               action: 'Choisir un thème',
               run: () => rechercheRef.current?.focus(),
               autre: 'Ajouter un document',
@@ -194,7 +194,7 @@ export default function ForYouSection({ onUpload, onSRSReview, onOpenSession, sa
           ref={rechercheRef}
           type="search"
           aria-label="Chercher dans les questions de pharmacie"
-          placeholder="Chercher dans les questions relues…"
+          placeholder="Chercher dans les questions…"
           value={custom}
           onChange={e => setCustom(e.target.value)}
         />
@@ -266,7 +266,7 @@ export default function ForYouSection({ onUpload, onSRSReview, onOpenSession, sa
 
       {/* Révisions secondaires */}
       <div className="foryou-header">
-        <span className="foryou-title">{recentTopics.length > 0 ? 'Mes cours à réviser' : 'Des thèmes relus et sourcés'}</span>
+        <span className="foryou-title">{recentTopics.length > 0 ? 'Mes cours à réviser' : 'Des thèmes avec leurs sources'}</span>
         {recentTopics.length > 0 && (
           <button className="fy-clear-btn" onClick={clearHistory} title="Effacer l'historique">
             <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -304,7 +304,7 @@ export default function ForYouSection({ onUpload, onSRSReview, onOpenSession, sa
           })}
         </div>
       ) : themesRelus.length === 0 ? (
-        <Vide type="mortier">Les questions relues par un pharmacien arrivent thème par thème. En attendant, révisez avec vos propres documents.</Vide>
+        <Vide type="mortier">Aucun thème disponible pour le moment. Révisez avec vos propres documents.</Vide>
       ) : (
         <div className="fy-courses-list">
           {themesRelus.map(t => (
@@ -312,7 +312,7 @@ export default function ForYouSection({ onUpload, onSRSReview, onOpenSession, sa
               <Dessin nom={t.theme} fond className="fy-image" />
               <div className="fy-course-left">
                 <span className="fy-course-name">{t.theme}</span>
-                <span className="fy-origine relu">Relu par un pharmacien, sans jeton</span>
+                <span className="fy-origine relu">Avec ses sources, sans jeton</span>
               </div>
               <div className="fy-course-actions">
                 {t.ouverte > 0 && <button className="fy-card-btn fy-flash" onClick={() => onSanteSerie({ theme: t.theme, type: 'ouverte' })}><IconCards /> {t.ouverte} carte{t.ouverte > 1 ? 's' : ''}</button>}

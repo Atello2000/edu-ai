@@ -5,7 +5,7 @@ const router  = express.Router();
 // Tout contenu doit désormais venir d'un document fourni ou de la banque relue
 // (/api/sante). La route répond encore pour les versions de l'app restées en cache.
 router.post('/topic', (req, res) => {
-  res.status(410).json({ error: "Les sujets libres créés par l'IA sont retirés. Rechargez la page pour réviser vos documents ou les questions relues." });
+  res.status(410).json({ error: "Les sujets libres créés par l'IA sont retirés. Rechargez la page pour réviser vos documents ou les questions de pharmacie." });
 });
 
 module.exports = router;

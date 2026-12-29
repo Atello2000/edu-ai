@@ -134,7 +134,7 @@ export default {
     },
     how: {
       s1: 'Choisissez un thème ou un document',
-      s1Text: 'Des questions relues par un pharmacien, ou votre PDF, PowerPoint ou Word. Dites si vous voulez comprendre, mémoriser ou préparer un examen proche.',
+      s1Text: 'Des questions de pharmacie avec leurs sources, ou votre PDF, PowerPoint ou Word. Dites si vous voulez comprendre, mémoriser ou préparer un examen proche.',
       s2: 'Révisez un peu chaque jour',
       s2Text: "Vos cartes à revoir passent en premier, puis les notions que vous maîtrisez le moins.",
       s2Card: 'Votre révision du jour',
