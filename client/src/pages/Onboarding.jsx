@@ -6,32 +6,32 @@ import './Onboarding.css';
 const LEVELS = [
   { value: 'licence',       icon: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>, label: 'Licence',       sub: 'Bac+3' },
   { value: 'master',        icon: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>, label: 'Master',        sub: 'Bac+5' },
-  { value: 'doctorat',      icon: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M9 3H5a2 2 0 0 0-2 2v4m6-6h10a2 2 0 0 1 2 2v4M9 3v18m0 0h10a2 2 0 0 0 2-2V9M9 21H5a2 2 0 0 1-2-2V9m0 0h18"/></svg>, label: 'Doctorat',      sub: 'PhD' },
+  { value: 'doctorat',      icon: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M9 3H5a2 2 0 0 0-2 2v4m6-6h10a2 2 0 0 1 2 2v4M9 3v18m0 0h10a2 2 0 0 0 2-2V9M9 21H5a2 2 0 0 1-2-2V9m0 0h18"/></svg>, label: 'Doctorat',      sub: 'Pharmacie, médecine…' },
   { value: 'professionnel', icon: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><line x1="12" y1="12" x2="12" y2="12" strokeWidth="3"/><path d="M2 12h20"/></svg>, label: 'Professionnel', sub: 'En activité' },
   { value: 'autre',         icon: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg>, label: 'Autre',         sub: 'Précisez…' },
 ];
 
 const DOMAINS = [
-  { value: 'santé',        icon: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>, label: 'Santé & Médecine' },
-  { value: 'informatique', icon: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>, label: 'Informatique' },
-  { value: 'droit',        icon: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><line x1="12" y1="3" x2="12" y2="21"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>, label: 'Droit' },
-  { value: 'économie',     icon: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M3 3v18h18"/><polyline points="18 9 12 15 9 12 3 18"/></svg>, label: 'Économie & Gestion' },
-  { value: 'sciences',     icon: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M9 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4"/><path d="M9 3v11l3-3 3 3V3"/><path d="M18 9h3a2 2 0 0 1 0 4h-3"/></svg>, label: 'Sciences' },
-  { value: 'langues',      icon: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>, label: 'Langues & Lettres' },
-  { value: 'ingénierie',   icon: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>, label: 'Ingénierie' },
-  { value: 'histoire',     icon: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>, label: 'Histoire & SHS' },
-  { value: 'autre',        icon: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg>, label: 'Autre' },
+  { value: 'pharmacie', icon: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M10.5 20.5 3.5 13.5a5 5 0 0 1 7-7l7 7a5 5 0 0 1-7 7z"/><path d="m8.5 8.5 7 7"/></svg>, label: 'Pharmacie' },
+  { value: 'médecine', icon: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 3v6a5 5 0 0 0 10 0V3"/><path d="M10 14v2a5 5 0 0 0 10 0v-3"/><circle cx="20" cy="11" r="2"/></svg>, label: 'Médecine' },
+  { value: 'soins infirmiers', icon: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M12 8v8M8 12h8"/></svg>, label: 'Soins infirmiers' },
+  { value: 'sage-femme', icon: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M5 21a7 7 0 0 1 14 0"/><circle cx="12" cy="17" r="1.5"/></svg>, label: 'Sage-femme' },
+  { value: 'odontologie', icon: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 5c-2-2-7-2-7 3 0 4 2 5 2 9 0 3 3 3 3 0 0-2 1-3 2-3s2 1 2 3c0 3 3 3 3 0 0-4 2-5 2-9 0-5-5-5-7-3z"/></svg>, label: 'Odontologie' },
+  { value: 'biologie médicale', icon: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"/><path d="M8 15h8"/></svg>, label: 'Biologie médicale' },
+  { value: 'santé publique', icon: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20z"/></svg>, label: 'Santé publique' },
+  { value: 'kinésithérapie', icon: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><circle cx="12" cy="4" r="2"/><path d="M4 9h16M12 9v6M12 15l-4 6M12 15l4 6"/></svg>, label: 'Kinésithérapie' },
+  { value: 'autre', icon: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v8M8 12h8"/></svg>, label: 'Autre filière de santé' },
 ];
 
 const SPECIALTY_SUGGESTIONS = {
-  'santé':        ['Médecine générale', 'Chirurgie', 'Pharmacie', 'Soins infirmiers', 'Kinésithérapie', 'Odontologie', 'Médecine vétérinaire', 'Sage-femme'],
-  'informatique': ['Développement web', 'Intelligence artificielle', 'Cybersécurité', 'Data Science', 'Réseaux & systèmes', 'Génie logiciel', 'Cloud & DevOps'],
-  'droit':        ['Droit des affaires', 'Droit pénal', 'Droit international', 'Droit du travail', 'Droit civil', 'Droit public', 'Droit notarial'],
-  'économie':     ['Finance de marché', 'Comptabilité & Audit', 'Marketing', 'Management', 'Commerce international', 'Ressources humaines', 'Contrôle de gestion'],
-  'sciences':     ['Mathématiques', 'Physique', 'Chimie', 'Biologie', 'Sciences de la Terre', 'Biochimie', 'Statistiques'],
-  'langues':      ['Anglais', 'Arabe', 'Espagnol', 'Traduction & Interprétation', 'Littérature', 'Linguistique', 'FLE'],
-  'ingénierie':   ['Génie civil', 'Génie électrique', 'Génie mécanique', 'Génie industriel', 'Génie informatique', 'Architecture', 'Génie chimique'],
-  'histoire':     ['Histoire contemporaine', 'Philosophie', 'Sociologie', 'Géographie', 'Sciences politiques', 'Anthropologie', 'Psychologie'],
+  'pharmacie': ['Officine', 'Pharmacie hospitalière', 'Industrie du médicament', 'Réglementation', 'Pharmacologie'],
+  'médecine': ['Médecine générale', 'Pédiatrie', 'Chirurgie', 'Gynécologie-obstétrique', 'Cardiologie', 'Maladies infectieuses'],
+  'soins infirmiers': ['Soins généraux', 'Bloc opératoire', 'Anesthésie-réanimation', 'Santé communautaire'],
+  'sage-femme': ['Suivi de grossesse', 'Accouchement', 'Nouveau-né', 'Planification familiale'],
+  'odontologie': ['Chirurgie buccale', 'Orthodontie', 'Parodontologie', 'Prothèse'],
+  'biologie médicale': ['Biochimie', 'Hématologie', 'Microbiologie', 'Parasitologie', 'Immunologie'],
+  'santé publique': ['Épidémiologie', 'Nutrition', 'Gestion des services de santé', 'Vaccination'],
+  'kinésithérapie': ['Rééducation', 'Neurologie', 'Traumatologie', 'Sport'],
 };
 
 export default function Onboarding({ onDone }) {
@@ -187,7 +187,7 @@ export default function Onboarding({ onDone }) {
               <input
                 className="ob-custom-input"
                 type="text"
-                placeholder="Ex : BTS, Terminale, Formation pro…"
+                placeholder="Ex : Diplôme d’État, DES, formation continue…"
                 value={levelCustom}
                 onChange={e => setLevelCustom(e.target.value)}
                 autoFocus
@@ -209,8 +209,8 @@ export default function Onboarding({ onDone }) {
         {step === 3 && (
           <>
             <div className="ob-header">
-              <h2>Votre <em>domaine</em> d&apos;études ?</h2>
-              <p>Choisissez celui qui correspond le mieux à votre filière.</p>
+              <h2>Votre <em>filière</em> de santé ?</h2>
+              <p>Jangalai est réservé aux études de santé.</p>
             </div>
 
             <div className="ob-grid ob-grid-3">
@@ -230,7 +230,7 @@ export default function Onboarding({ onDone }) {
               <input
                 className="ob-custom-input"
                 type="text"
-                placeholder="Ex : Architecture, Pharmacie, Marketing…"
+                placeholder="Ex : Diététique, Optique, Imagerie médicale…"
                 value={domainCustom}
                 onChange={e => setDomainCustom(e.target.value)}
                 autoFocus
@@ -265,7 +265,7 @@ export default function Onboarding({ onDone }) {
                   <input
                     className="ob-custom-input"
                     type="text"
-                    placeholder="Ex : Neurochirurgie, Finance islamique, Cyberdroit…"
+                    placeholder="Ex : Toxicologie, Neurochirurgie…"
                     value={specCustom}
                     onChange={e => setSpecCustom(e.target.value)}
                     autoFocus

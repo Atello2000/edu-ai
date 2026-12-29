@@ -229,9 +229,6 @@ router.post('/onboarding', doubleCsrfProtection, async (req, res) => {
   const decoded = await getTokenUser(req, res);
   if (!decoded) return res.status(401).json({ error: 'Non connecté.' });
 
-  const PRESET_LEVELS  = ['licence','master','doctorat','professionnel','autre'];
-  const PRESET_DOMAINS = ['santé','informatique','droit','économie','sciences','langues','ingénierie','histoire','autre'];
-
   const { level, domains, specialty, name } = req.body || {};
   const lvl = (typeof level === 'string' && level.trim())
     ? level.trim().slice(0, 60)

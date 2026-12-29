@@ -9,12 +9,25 @@ function langLabel(lang) {
   return { fr: 'en français', en: 'in English', ar: 'باللغة العربية' }[lang] || 'en français';
 }
 
+// Jangalai est réservé aux études de santé : ce cadre précède tous les prompts.
+const CADRE_SANTE = "[Cadre : Jangalai est réservé aux études de santé, surtout au Sénégal et en Afrique de l'Ouest. Prends tes exemples dans la santé. Reste fidèle au cours fourni. N'invente jamais une posologie : si une dose n'est pas dans le cours, invite à la vérifier dans le protocole national ou la notice.]\n\n";
+
+// À ajouter quand l'étudiant choisit librement son sujet (sans cours à l'appui).
+const PERIMETRE_SANTE = "la santé (pharmacie, médecine, soins infirmiers, maïeutique, odontologie, biologie médicale, santé publique…) et les matières utiles à ces études (biologie, chimie, physique, statistiques, anglais médical, droit et gestion de la santé…)";
+
+// Anciens choix d'inscription hors santé : gardés en base, ignorés dans les prompts.
+const DOMAINES_HORS_SANTE = new Set(['informatique', 'droit', 'économie', 'langues', 'ingénierie', 'histoire']);
+
 function userContext(user) {
+  return CADRE_SANTE + profil(user);
+}
+
+function profil(user) {
   if (!user?.level && !user?.domains && !user?.specialty) return '';
   const levelLabels = {
     licence:       'étudiant en Licence (Bac+3)',
     master:        'étudiant en Master (Bac+5)',
-    doctorat:      'doctorant (PhD)',
+    doctorat:      'étudiant ou diplômé en doctorat',
     professionnel: 'professionnel en activité',
     autre:         'apprenant',
   };
@@ -24,8 +37,10 @@ function userContext(user) {
     const raw = user.domains;
     domains = Array.isArray(raw) ? raw : JSON.parse(raw || '[]');
   } catch {}
-  const domStr    = domains.length ? domains.join(', ') : '';
-  const specialty = user.specialty?.trim() || '';
+  const sante     = domains.filter(d => !DOMAINES_HORS_SANTE.has(d));
+  const domStr    = sante.join(', ');
+  // Une spécialité rattachée à un ancien domaine hors santé n'a plus de sens ici.
+  const specialty = domains.length && !sante.length ? '' : (user.specialty?.trim() || '');
   if (!level && !domStr && !specialty) return '';
   const parts = [
     level,
@@ -84,4 +99,4 @@ function sseSetup(req, res) {
   return (data) => { res.write(`data: ${JSON.stringify(data)}\n\n`); res.flush?.(); };
 }
 
-module.exports = { VALID_LANGS, langLabel, userContext, getFileText, parseJsonResponse, sseSetup, clientErrorMessage };
+module.exports = { VALID_LANGS, langLabel, PERIMETRE_SANTE, userContext, getFileText, parseJsonResponse, sseSetup, clientErrorMessage };

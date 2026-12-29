@@ -398,7 +398,7 @@ export default function FoldersPanel({ onGoUpload, onUseFiles, userPlan }) {
                 ref={modalNameRef}
                 type="text"
                 className="input-field"
-                placeholder="Ex : Biochimie S3"
+                placeholder="Ex : Pharmacologie S5"
                 value={modalName}
                 onChange={e => setModalName(e.target.value)}
                 onKeyDown={e => { if (e.key === 'Enter') handleModalConfirm(); }}

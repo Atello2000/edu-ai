@@ -1,7 +1,7 @@
 {
   "name": "Jangalai",
   "short_name": "Jangalai",
-  "description": "Résumés, quiz et flashcards générés par IA",
+  "description": "Révision des études de santé : résumés, quiz et flashcards",
   "start_url": "/app",
   "display": "standalone",
   "background_color": "#080c16",

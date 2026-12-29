@@ -354,7 +354,7 @@ export default function ForYouSection({ onActivity, onUpload, onSRSReview }) {
           <input
             className="fy-search-input"
             type="text"
-            placeholder="Réviser un autre sujet…"
+            placeholder="Réviser un sujet de santé…"
             value={custom}
             onChange={e => setCustom(e.target.value)}
             onKeyDown={e => { if (e.key === 'Enter' && custom.trim()) generate(custom.trim(), 'quiz'); }}
