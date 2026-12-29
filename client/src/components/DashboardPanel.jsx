@@ -16,14 +16,14 @@ const MOTS_DU_JOUR = [
  * Le wrapper `.panel` (visibilité) reste géré par AppPage.
  */
 export default function DashboardPanel({
-  greeting, user, lastSession, activityKey, santeVisible,
-  onUpload, onContinue, onSante, onLastSession, onActivity, onSRSReview,
+  greeting, user, lastSession, activityKey, santeVisible, santeThemes, onSanteSerie,
+  onUpload, onContinue, onSante, onLastSession, onOpenSession, onSRSReview,
 }) {
   return (
     <>
       <h1 className="jour-titre">{greeting}{user ? ` ${user.name.split(' ')[0]}` : ''}</h1>
       <p className="jour-mot">{MOTS_DU_JOUR[new Date().getDay()]}</p>
-      <ForYouSection onActivity={onActivity} onUpload={onUpload} onSRSReview={onSRSReview} />
+      <ForYouSection onOpenSession={onOpenSession} onUpload={onUpload} onSRSReview={onSRSReview} santeThemes={santeThemes} onSanteSerie={onSanteSerie} />
       <div className="jour-tuiles">
         {lastSession && (
           <button type="button" className="tuile or" onClick={onContinue}>

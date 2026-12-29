@@ -81,7 +81,7 @@ export default {
     hero: {
       title1: 'La pharmacie,',
       title2: 'ça se retient.',
-      subtitle: 'En études ou en exercice, choisissez un sujet ou ajoutez vos documents, puis révisez en quiz et en cartes.',
+      subtitle: 'En études ou en exercice, révisez des questions sourcées ou vos propres documents, en quiz et en cartes.',
       cta: 'Commencer à réviser',
       noteLabel: 'votre cours',
       noteTitle: 'Le paludisme',
@@ -133,8 +133,8 @@ export default {
       audioHead: 'Pharmacologie S5',
     },
     how: {
-      s1: 'Choisissez un sujet ou un document',
-      s1Text: 'Tapez un sujet, ou ajoutez un PDF, un PowerPoint ou un Word. Dites si vous voulez comprendre, mémoriser ou préparer un examen proche.',
+      s1: 'Choisissez un thème ou un document',
+      s1Text: 'Des questions relues par un pharmacien, ou votre PDF, PowerPoint ou Word. Dites si vous voulez comprendre, mémoriser ou préparer un examen proche.',
       s2: 'Révisez un peu chaque jour',
       s2Text: "Vos cartes à revoir passent en premier, puis les notions que vous maîtrisez le moins.",
       s2Card: 'Votre révision du jour',

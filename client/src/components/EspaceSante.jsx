@@ -1,7 +1,9 @@
 import { useState, useEffect, useCallback } from 'react';
 import { apiFetch } from '../utils/apiFetch';
 import toast from '../utils/toast';
-import Dessin, { Vide } from './Dessin.jsx';
+import eventBus from '../utils/eventBus';
+import { postActivity } from '../utils/activity';
+import Dessin, { Bravo, Vide } from './Dessin.jsx';
 import './EspaceSante.css';
 
 const LETTRES = ['A', 'B', 'C', 'D', 'E'];
@@ -55,7 +57,7 @@ function Reponse({ q }) {
 }
 
 // ── Série de questions ───────────────────────────────────────────────────────
-function Serie({ questions, onFin }) {
+function Serie({ questions, sujet, onFin }) {
   const [idx, setIdx] = useState(0);
   const [choix, setChoix] = useState([]);
   const [montre, setMontre] = useState(false);
@@ -65,6 +67,7 @@ function Serie({ questions, onFin }) {
   if (fini) {
     return (
       <div id="quiz-score">
+        {justes / questions.length >= 0.7 && <Bravo />}
         <div className="score-number">{justes}/{questions.length}</div>
         <div className="score-label">Série terminée</div>
         <div className="score-actions">
@@ -88,7 +91,12 @@ function Serie({ questions, onFin }) {
   }
   function suivante(su = false) {
     if (su) setJustes(n => n + 1);
-    if (idx === questions.length - 1) { setFini(true); return; }
+    if (idx === questions.length - 1) {
+      setFini(true);
+      postActivity(sujet, estQcm ? 'quiz' : 'flashcards', justes + (su ? 1 : 0), questions.length)
+        .then(() => eventBus.emit('dashboard:refresh'));
+      return;
+    }
     setIdx(idx + 1); setChoix([]); setMontre(false);
   }
 
@@ -250,7 +258,7 @@ function Relecture({ themes, compte, onChange }) {
 }
 
 // ── Écran principal ──────────────────────────────────────────────────────────
-export default function EspaceSante({ isAdmin }) {
+export default function EspaceSante({ isAdmin, demande }) {
   const [infos, setInfos] = useState(null);
   const [erreur, setErreur] = useState('');
   const [onglet, setOnglet] = useState('reviser');
@@ -263,13 +271,21 @@ export default function EspaceSante({ isAdmin }) {
   // eslint-disable-next-line react-hooks/set-state-in-effect
   useEffect(() => { charger(); }, [charger]);
 
-  async function lancer(theme, type) {
+  const lancer = useCallback(async ({ theme, type, q }) => {
     try {
-      const d = await lireJson(`/api/sante/questions?${new URLSearchParams({ theme, type, n: TAILLE })}`);
-      if (!d.questions.length) { toast.warn('Aucune question disponible ici.'); return; }
-      setSerie(d.questions);
+      const d = await lireJson(`/api/sante/questions?${new URLSearchParams(q ? { q, n: TAILLE } : { theme, type, n: TAILLE })}`);
+      if (!d.questions.length) {
+        setSerie(null);
+        toast.warn(q ? `Aucune question relue sur « ${q} » pour l'instant.` : 'Aucune question disponible ici.');
+        return;
+      }
+      setSerie({ questions: d.questions, sujet: theme || q });
     } catch (err) { toast.error(err.message); }
-  }
+  }, []);
+
+  // Série choisie depuis l'accueil
+  // eslint-disable-next-line react-hooks/set-state-in-effect
+  useEffect(() => { if (demande) lancer(demande); }, [demande, lancer]);
 
   return (
     <>
@@ -288,10 +304,10 @@ export default function EspaceSante({ isAdmin }) {
       {erreur && <div className="error-banner" role="alert">{erreur} <button className="ghost-btn" onClick={charger}>Réessayer</button></div>}
       {!infos && !erreur && <div className="loader-inline"><div className="spinner" style={{ width: 20, height: 20 }} /></div>}
 
-      {serie && <Serie questions={serie} onFin={() => setSerie(null)} />}
+      {serie && <Serie key={serie.questions.map(q => q.id).join()} questions={serie.questions} sujet={serie.sujet} onFin={() => setSerie(null)} />}
 
       {infos && !serie && onglet === 'relire' && isAdmin && (
-        <Relecture themes={infos.tousThemes || []} compte={infos.relecture} onChange={charger} />
+        <Relecture themes={infos.tousThemes || []} compte={infos.relecture} onChange={() => { charger(); eventBus.emit('sante:relue'); }} />
       )}
 
       {infos && !serie && onglet === 'reviser' && (
@@ -308,8 +324,8 @@ export default function EspaceSante({ isAdmin }) {
                 <Dessin nom={t.theme} fond />
                 <h3>{t.theme}</h3>
                 <div className="sante-theme-actions">
-                  {t.qcm > 0 && <button className="ghost-btn" onClick={() => lancer(t.theme, 'qcm')}>{pluriel(t.qcm, 'QCM').replace('QCMs', 'QCM')}</button>}
-                  {t.ouverte > 0 && <button className="ghost-btn" onClick={() => lancer(t.theme, 'ouverte')}>{t.ouverte} question{t.ouverte > 1 ? 's' : ''} ouverte{t.ouverte > 1 ? 's' : ''}</button>}
+                  {t.qcm > 0 && <button className="ghost-btn" onClick={() => lancer({ theme: t.theme, type: 'qcm' })}>{pluriel(t.qcm, 'QCM').replace('QCMs', 'QCM')}</button>}
+                  {t.ouverte > 0 && <button className="ghost-btn" onClick={() => lancer({ theme: t.theme, type: 'ouverte' })}>{pluriel(t.ouverte, 'carte')}</button>}
                 </div>
               </div>
             ))}

@@ -76,6 +76,14 @@ describe('étudiant', () => {
     expect(res.body.questions[0].noteRelecteur).toBeUndefined();
   });
 
+  it('cherche par mots, sans tenir compte des accents ni des majuscules', async () => {
+    mockReviews.set(qcm.id, { question_id: qcm.id, version: qcm.version, verdict: 'garder', correction: null });
+    const chercher = async q => (await request(app).get('/api/sante/questions').query({ q })).body.questions.length;
+    const mot = qcm.question.split(/[^\p{L}]+/u).find(m => m.length > 6);
+    expect(await chercher(mot.toUpperCase())).toBe(1);
+    expect(await chercher(`${mot} zzzintrouvable`)).toBe(0);
+  });
+
   it('ne voit plus une question dont le contenu a changé après la relecture', async () => {
     mockReviews.set(qcm.id, { question_id: qcm.id, version: 'ancienne', verdict: 'garder', correction: null });
     expect((await request(app).get('/api/sante/questions')).body.questions).toEqual([]);

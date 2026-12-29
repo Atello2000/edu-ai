@@ -2,7 +2,7 @@
  * routes/sante.js — Espace santé (questions de pharmacie vérifiées)
  *
  * GET  /api/sante/themes         → thèmes et nombre de questions disponibles
- * GET  /api/sante/questions      → tirage au sort (theme, type, n)
+ * GET  /api/sante/questions      → tirage au sort (theme, type, q = mots cherchés, n)
  * GET  /api/sante/relecture      → questions à relire (admin)
  * PUT  /api/sante/relecture/:id  → garder / corriger / jeter (admin)
  *
@@ -63,12 +63,14 @@ router.get('/themes', async (req, res, next) => {
 router.get('/questions', async (req, res, next) => {
   try {
     const { theme, type } = req.query;
+    const mots = bank.motsDe(req.query.q);
     const n = borne(req.query.n, 10, 30);
     const reviews = await loadReviews();
     const choix = bank.QUESTIONS.filter(q =>
       bank.visible(q, reviews.get(q.id)) &&
       (!theme || q.theme === theme) &&
-      (!type || q.type === type));
+      (!type || q.type === type) &&
+      bank.contient(q, mots));
     res.json({ questions: bank.shuffle(choix).slice(0, n).map(q => pourEtudiant(bank.present(q, reviews.get(q.id)))) });
   } catch (err) { next(err); }
 });

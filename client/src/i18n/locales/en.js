@@ -80,7 +80,7 @@ export default {
     hero: {
       title1: 'Pharmacy,',
       title2: 'made to stick.',
-      subtitle: 'Studying or practising, pick a topic or add your documents, then review with quizzes and cards.',
+      subtitle: 'Studying or practising, review sourced questions or your own documents, with quizzes and cards.',
       cta: 'Start reviewing',
       noteLabel: 'your course',
       noteTitle: 'Malaria',
@@ -132,8 +132,8 @@ export default {
       audioHead: 'Pharmacology S5',
     },
     how: {
-      s1: 'Pick a topic or a document',
-      s1Text: 'Type a topic, or add a PDF, PowerPoint or Word file. Say whether you want to understand, memorise or prepare for an upcoming exam.',
+      s1: 'Pick a theme or a document',
+      s1Text: 'Questions checked by a pharmacist, or your own PDF, PowerPoint or Word file. Say whether you want to understand, memorise or prepare for an upcoming exam.',
       s2: 'Revise a little every day',
       s2Text: 'Your due cards come first, then the topics you know least.',
       s2Card: "Today's revision",

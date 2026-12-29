@@ -10,7 +10,7 @@ function langLabel(lang) {
 }
 
 // Jangpharma est réservé à la pharmacie : ce cadre précède tous les prompts.
-const CADRE_PHARMA = "[Cadre : Jangpharma est réservé aux étudiants et aux professionnels de la pharmacie, surtout au Sénégal et en Afrique de l'Ouest. Prends tes exemples dans la pharmacie. Reste fidèle au cours fourni. N'invente jamais une posologie : si une dose n'est pas dans le cours, invite à la vérifier dans le protocole national ou la notice.]\n\n";
+const CADRE_PHARMA = "[Cadre : Jangpharma est réservé aux étudiants et aux professionnels de la pharmacie, surtout au Sénégal et en Afrique de l'Ouest. Prends tes exemples dans la pharmacie. Appuie-toi uniquement sur le cours fourni : n'ajoute aucun fait, chiffre ou source qui n'y figure pas, et si une information manque, dis-le. N'invente jamais une posologie : si une dose n'est pas dans le cours, invite à la vérifier dans le protocole national ou la notice.]\n\n";
 
 // À ajouter quand l'étudiant choisit librement son sujet (sans cours à l'appui).
 const PERIMETRE_PHARMA = "la pharmacie (pharmacologie, thérapeutique, toxicologie, galénique, chimie du médicament, pharmacognosie, biologie médicale, officine, hôpital, industrie, réglementation…) et les matières utiles à ces études (biologie, maladies et leur traitement, chimie, physique, statistiques, santé publique, anglais médical, droit et gestion pharmaceutiques…)";

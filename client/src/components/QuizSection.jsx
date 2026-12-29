@@ -156,6 +156,7 @@ export default function QuizSection({
                       dangerouslySetInnerHTML={{ __html: DOMPurify.sanitize('💡 ' + (window.marked?.parseInline(q.explanation) ?? q.explanation)) }}
                     />
                   )}
+                  {q.passage && <p className="passage"><strong>Source :</strong> « {q.passage} » {q.sourceName && <cite>{q.sourceName}</cite>}</p>}
                   {q.whyWrong && userLetter && !isCorrect && q.whyWrong[userLetter] && (
                     <div className="quiz-why-wrong"
                       dangerouslySetInnerHTML={{ __html: DOMPurify.sanitize('<strong>Pourquoi ce choix bloque :</strong> ' + (window.marked?.parseInline(q.whyWrong[userLetter]) ?? q.whyWrong[userLetter])) }}

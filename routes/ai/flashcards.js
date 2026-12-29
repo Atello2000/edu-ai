@@ -8,6 +8,7 @@ const { logTokens }                            = require('../../services/tokens'
 const logger                                   = require('../../services/logger');
 const { VALID_LANGS, langLabel, userContext, getFileText, parseJsonResponse, sseSetup, clientErrorMessage } = require('./helpers');
 const { splitIntoChunks, chunkCost, chunkSizeFor } = require('../../services/chunker');
+const { CONSIGNE, avecSource } = require('../../services/passage');
 
 // POST /api/flashcards — génération de flashcards par streaming SSE (avec chunking)
 router.post('/flashcards', async (req, res) => {
@@ -72,6 +73,7 @@ router.post('/flashcards', async (req, res) => {
       const allCards = new Array(totalChunksToQuery);
       // Distribuer les cartes entre les chunks
       const perChunk = Math.ceil(count / totalChunksToQuery);
+      const demandees = perChunk + 1; // une de plus : celles sans passage vérifiable sont écartées
       const CHUNK_PARALLEL = aiCfg.provider === 'gemini' ? 1 : 3;
 
       for (let i = 0; i < totalChunksToQuery; i += CHUNK_PARALLEL) {
@@ -86,16 +88,17 @@ router.post('/flashcards', async (req, res) => {
                      message: `Partie ${idx + 1}/${totalChunksToQuery}…` });
             }
 
-            const prompt = `${userContext(req.user)}Tu es un assistant pédagogique. Génère ${perChunk} flashcards ${inLang} pour aider à mémoriser les concepts essentiels de ce contenu de cours${chunkLabel}.
+            const prompt = `${userContext(req.user)}Tu es un assistant pédagogique. Génère ${demandees} flashcards ${inLang} pour aider à mémoriser les concepts essentiels de ce contenu de cours${chunkLabel}.
 
 Chaque flashcard doit avoir :
 - Un RECTO : une question courte, un terme, ou un concept clé
 - Un VERSO : la réponse claire et concise (2-4 phrases max)
+- Un PASSAGE : ${CONSIGNE}. Une carte sans passage exact sera rejetée.
 
 Réponds UNIQUEMENT avec ce JSON, sans texte autour :
 {
   "flashcards": [
-    { "front": "...", "back": "..." }
+    { "front": "...", "back": "...", "passage": "..." }
   ]
 }
 
@@ -103,15 +106,18 @@ Réponds UNIQUEMENT avec ce JSON, sans texte autour :
 Contenu du cours "${file.name}"${chunkLabel} :
 ${chunk}`;
 
-            let raw = '';
-            for await (const c of aiStream(prompt, calcMaxTokens('flash', chunk.length, perChunk), aiCfg)) {
-              if (c.usage) { logTokens(req.user?.id, 'flashcards', c.usage.provider, c.usage.input, c.usage.output); continue; }
-              raw += c.text;
-              streamModel = c.model;
+            let cards = [];
+            for (let essai = 0; essai < 2 && !cards.length; essai++) {
+              if (essai) logger.warn('Flashcards: 0 card sourced, retrying', { file: file.name });
+              let raw = '';
+              for await (const c of aiStream(prompt, calcMaxTokens('flash', chunk.length, demandees), aiCfg)) {
+                if (c.usage) { logTokens(req.user?.id, 'flashcards', c.usage.provider, c.usage.input, c.usage.output); continue; }
+                raw += c.text;
+                streamModel = c.model;
+              }
+              cards = avecSource(parseJsonResponse(raw, { flashcards: [] }).flashcards, chunk, file.name);
             }
-
-            const parsed = parseJsonResponse(raw, { flashcards: [] });
-            allCards[idx] = parsed.flashcards || [];
+            allCards[idx] = cards.slice(0, perChunk);
           })
         );
       }

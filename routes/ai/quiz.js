@@ -8,6 +8,7 @@ const { logTokens }                            = require('../../services/tokens'
 const logger                                   = require('../../services/logger');
 const { VALID_LANGS, langLabel, userContext, getFileText, parseJsonResponse, sseSetup, clientErrorMessage } = require('./helpers');
 const { splitIntoChunks, chunkCost, chunkSizeFor } = require('../../services/chunker');
+const { CONSIGNE, avecSource } = require('../../services/passage');
 
 const VALID_DIFF = ['facile', 'moyen', 'difficile'];
 
@@ -87,6 +88,7 @@ router.post('/quiz', async (req, res) => {
       const totalChunksToQuery = selectedChunks.length;
       const allQuestions = new Array(totalChunksToQuery);
       const perChunk = Math.ceil(count / totalChunksToQuery);
+      const demandees = perChunk + 1; // une de plus : celles sans passage vérifiable sont écartées
 
       // Chunks traités en parallèle (CHUNK_PARALLEL simultanés)
       for (let i = 0; i < totalChunksToQuery; i += CHUNK_PARALLEL) {
@@ -111,7 +113,7 @@ Varie obligatoirement les types de questions parmi :
 - Identification d'erreur (ex: "Laquelle de ces affirmations est incorrecte ?")
 N'utilise pas deux fois le même type de question consécutivement.`;
 
-            const prompt = `${userContext(req.user)}Génère ${perChunk} questions QCM de niveau ${difficulty} ${inLang} basées sur ce contenu de cours${chunkLabel}.${focusPart}
+            const prompt = `${userContext(req.user)}Génère ${demandees} questions QCM de niveau ${difficulty} ${inLang} basées sur ce contenu de cours${chunkLabel}.${focusPart}
 ${difficultyGuide}
 ${questionTypes}
 
@@ -128,12 +130,14 @@ Pour chaque question, donne exactement ce format JSON :
         "C": "Erreur en 10 mots max.",
         "D": "Erreur en 10 mots max."
       },
-      "sourceHint": "Notion clé à revoir (5-8 mots)."
+      "sourceHint": "Notion clé à revoir (5-8 mots).",
+      "passage": "..."
     }
   ]
 }
 
 Règles :
+- "passage" : ${CONSIGNE}. Une question sans passage exact sera rejetée.
 - Les distracteurs doivent être plausibles mais incorrects si on maîtrise le cours.
 - whyWrong doit contenir une entrée pour chaque mauvaise option (toutes sauf answer).
 - Sois très concis : chaque question complète doit tenir en 150 mots max.
@@ -144,32 +148,33 @@ Contenu du cours "${file.name}"${chunkLabel} :
 ${chunk}`;
 
             let raw = '';
-            for await (const c of aiStream(prompt, calcMaxTokens('quiz', chunk.length, perChunk), aiCfg)) {
+            for await (const c of aiStream(prompt, calcMaxTokens('quiz', chunk.length, demandees), aiCfg)) {
               if (c.usage) { logTokens(req.user?.id, 'quiz', c.usage.provider, c.usage.input, c.usage.output); continue; }
               raw += c.text;
               streamModel = c.model;
             }
 
-            let parsed = parseJsonResponse(raw, { questions: [] });
+            let questions = avecSource(parseJsonResponse(raw, { questions: [] }).questions, chunk, file.name);
 
-            if (!parsed.questions?.length) {
-              logger.warn('Quiz: 0 questions parsed, retrying with simple prompt', { file: file.name });
-              const simplePrompt = `Génère ${perChunk} QCM ${inLang} sur ce cours.${focusPart}
+            if (!questions.length) {
+              logger.warn('Quiz: 0 question sourced, retrying with simple prompt', { file: file.name });
+              const simplePrompt = `Génère ${demandees} QCM ${inLang} sur ce cours.${focusPart}
+"passage" : ${CONSIGNE}.
 JSON strict, sans texte autour :
-{"questions":[{"question":"?","options":["A. ","B. ","C. ","D. "],"answer":"A","explanation":""}]}
+{"questions":[{"question":"?","options":["A. ","B. ","C. ","D. "],"answer":"A","explanation":"","passage":""}]}
 
 Cours :
 ${chunk.slice(0, 12000)}`;
               let rawRetry = '';
-              for await (const c of aiStream(simplePrompt, calcMaxTokens('quiz', 0, perChunk), aiCfg)) {
+              for await (const c of aiStream(simplePrompt, calcMaxTokens('quiz', 0, demandees), aiCfg)) {
                 if (c.usage) continue;
                 rawRetry += c.text;
                 streamModel = c.model;
               }
-              parsed = parseJsonResponse(rawRetry, { questions: [] });
+              questions = avecSource(parseJsonResponse(rawRetry, { questions: [] }).questions, chunk, file.name);
             }
 
-            allQuestions[idx] = parsed.questions || [];
+            allQuestions[idx] = questions.slice(0, perChunk);
           })
         );
       }

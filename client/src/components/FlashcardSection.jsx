@@ -57,6 +57,7 @@ function FlashCard({ card, cardIdx, state, onMark, isSrsMode, onNext }) {
         <div className="fc-card-back">
           <div className="fc-card-lbl">Réponse</div>
           <div className="fc-card-a">{card.back}</div>
+          {card.passage && <p className="passage"><strong>Source :</strong> « {card.passage} » {card.sourceName && <cite>{card.sourceName}</cite>}</p>}
           <div className="fc-card-btns">
             {isSrsMode ? (
               <>
