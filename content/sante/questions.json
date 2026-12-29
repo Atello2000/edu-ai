@@ -77907,6 +77907,129 @@
    "mediqal": "",
    "modifiee": false,
    "niveau": "M2"
+  },
+  {
+   "id": "t2005",
+   "type": "qcm",
+   "theme": "Phytopharmacie",
+   "cas": "",
+   "question": "Quel agent cause le mildiou de la pomme de terre ?",
+   "options": [
+    "Phytophthora infestans",
+    "Claviceps purpurea",
+    "Botrytis cinerea",
+    "Candida albicans",
+    "Plasmopara viticola"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 23.4",
+     "url": "https://openstax.org/books/biology-2e/pages/23-4-ecology-of-protists",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t2006",
+   "type": "qcm",
+   "theme": "Phytopharmacie",
+   "cas": "",
+   "question": "Quel agent cause le mildiou de la vigne ?",
+   "options": [
+    "Phytophthora infestans",
+    "Claviceps purpurea",
+    "Aspergillus fumigatus",
+    "Botrytis cinerea",
+    "Plasmopara viticola"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 23.4",
+     "url": "https://openstax.org/books/biology-2e/pages/23-4-ecology-of-protists",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t2007",
+   "type": "qcm",
+   "theme": "Phytopharmacie",
+   "cas": "",
+   "question": "Quel champignon cause l’ergot, une maladie du seigle ?",
+   "options": [
+    "Botrytis cinerea",
+    "Phytophthora infestans",
+    "Plasmopara viticola",
+    "Claviceps purpurea",
+    "Trichophyton rubrum"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax Biology 2e, 24.4 : champignons parasites et pathogènes",
+     "url": "https://openstax.org/books/biology-2e/pages/24-4-fungal-parasites-and-pathogens",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t2008",
+   "type": "qcm",
+   "theme": "Phytopharmacie",
+   "cas": "",
+   "question": "Selon l’OMS, qui court le plus grand risque avec les pesticides ?",
+   "options": [
+    "Les personnes qui lavent leurs fruits",
+    "Les personnes qui vivent en altitude",
+    "Les personnes qui les manipulent",
+    "Les personnes qui mangent du poisson"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, résidus de pesticides dans les aliments",
+     "url": "https://www.who.int/news-room/fact-sheets/detail/pesticide-residues-in-food",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
   }
  ]
 }
