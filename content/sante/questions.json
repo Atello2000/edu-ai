@@ -69095,6 +69095,260 @@
    "mediqal": "",
    "modifiee": false,
    "niveau": "M2"
+  },
+  {
+   "id": "t1726",
+   "type": "qcm",
+   "theme": "Thyroïde",
+   "cas": "",
+   "question": "Quel bilan évoque une hypothyroïdie primaire ?",
+   "options": [
+    "TSH basse et T4 haute",
+    "TSH basse et T4 normale",
+    "TSH normale et T4 haute",
+    "TSH haute et T4 basse",
+    "TSH et T4 indétectables"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Hypothyroïdie",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-endocriniens-et-m%C3%A9taboliques/troubles-thyro%C3%AFdiens/hypothyro%C3%AFdie",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1727",
+   "type": "qcm",
+   "theme": "Thyroïde",
+   "cas": "",
+   "question": "Quelle est la cause habituelle de l’hypothyroïdie par inflammation auto-immune ?",
+   "options": [
+    "La maladie de Graves-Basedow",
+    "La maladie de Plummer",
+    "Un adénome de l’hypophyse",
+    "La thyroïdite de Hashimoto",
+    "Un cancer de la parathyroïde"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Hypothyroïdie",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-endocriniens-et-m%C3%A9taboliques/troubles-thyro%C3%AFdiens/hypothyro%C3%AFdie",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1728",
+   "type": "qcm",
+   "theme": "Thyroïde",
+   "cas": "",
+   "question": "Quels produits diminuent l’absorption de la lévothyroxine ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Hypothyroïdie",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-endocriniens-et-m%C3%A9taboliques/troubles-thyro%C3%AFdiens/hypothyro%C3%AFdie",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "propositions": [
+    "Le calcium",
+    "Le paracétamol",
+    "Le fer",
+    "La vitamine B12"
+   ]
+  },
+  {
+   "id": "t1729",
+   "type": "qcm",
+   "theme": "Thyroïde",
+   "cas": "",
+   "question": "Quel médicament du cœur, riche en iode, peut provoquer une hypothyroïdie ?",
+   "options": [
+    "Le bisoprolol",
+    "La digoxine",
+    "Le vérapamil",
+    "La lidocaïne",
+    "L’amiodarone"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Hypothyroïdie",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-endocriniens-et-m%C3%A9taboliques/troubles-thyro%C3%AFdiens/hypothyro%C3%AFdie",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1730",
+   "type": "qcm",
+   "theme": "Thyroïde",
+   "cas": "",
+   "question": "Une patiente sous lévothyroxine devient enceinte. Que peut-il falloir faire de la dose ?",
+   "options": [
+    "L’arrêter",
+    "La diviser par deux",
+    "L’augmenter",
+    "La remplacer par de la T3",
+    "Ne la prendre qu’après l’accouchement"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Hypothyroïdie",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-endocriniens-et-m%C3%A9taboliques/troubles-thyro%C3%AFdiens/hypothyro%C3%AFdie",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1731",
+   "type": "qcm",
+   "theme": "Thyroïde",
+   "cas": "",
+   "question": "Quelle est la cause la plus fréquente d’hyperthyroïdie ?",
+   "options": [
+    "La maladie de Graves-Basedow",
+    "La thyroïdite de Hashimoto évoluée",
+    "Le goitre toxique multinodulaire",
+    "Un adénome de l’hypophyse",
+    "La grossesse molaire"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Hyperthyroïdie",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-endocriniens-et-m%C3%A9taboliques/troubles-thyro%C3%AFdiens/hyperthyro%C3%AFdie",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1732",
+   "type": "qcm",
+   "theme": "Thyroïde",
+   "cas": "",
+   "question": "Comment les anticorps de la maladie de Graves-Basedow agissent-ils sur la thyroïde ?",
+   "options": [
+    "Ils détruisent toutes les cellules de la thyroïde",
+    "Ils stimulent le récepteur de la TSH",
+    "Ils bloquent l’entrée de l’iode",
+    "Ils neutralisent la T4 dans le sang",
+    "Ils empêchent l’hypophyse de fabriquer la TSH"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Hyperthyroïdie",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-endocriniens-et-m%C3%A9taboliques/troubles-thyro%C3%AFdiens/hyperthyro%C3%AFdie",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1733",
+   "type": "qcm",
+   "theme": "Thyroïde",
+   "cas": "",
+   "question": "Quelle enzyme le méthimazole et le propylthio-uracile bloquent-ils ?",
+   "options": [
+    "La pompe à protons",
+    "La cyclo-oxygénase de type 1",
+    "La peroxydase thyroïdienne",
+    "La monoamine oxydase de type B",
+    "L’anhydrase carbonique"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Hyperthyroïdie",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-endocriniens-et-m%C3%A9taboliques/troubles-thyro%C3%AFdiens/hyperthyro%C3%AFdie",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
   }
  ]
 }
