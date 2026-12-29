@@ -103,6 +103,8 @@
 .form-group label { font-size: .8rem; font-weight: 500; color: var(--muted);   }
 .form-group input { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-xs); padding: .7rem 1rem; font-family: 'Outfit', sans-serif; font-size: .95rem; color: var(--text); transition: border-color .2s; }
 .form-group input:focus { border-color: var(--blue); }
+.auth-remember { display: flex; align-items: center; gap: .55rem; min-height: 32px; font-size: .85rem; color: var(--text); cursor: pointer; }
+.auth-remember input { width: 18px; height: 18px; accent-color: var(--blue); cursor: pointer; }
 .auth-btn { margin-top: .5rem; background: var(--blue); color: #fff; border: none; border-radius: var(--radius-xs); padding: .8rem; font-family: 'Outfit', sans-serif; font-size: 1rem; font-weight: 600; cursor: pointer; transition: opacity .2s; }
 .auth-btn:hover { opacity: .88; }
 .auth-btn:disabled { opacity: .5; cursor: not-allowed; }

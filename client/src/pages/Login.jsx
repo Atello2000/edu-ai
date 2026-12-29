@@ -31,6 +31,7 @@ export default function Login() {
   });
   const passwordChanged = searchParams.get('passwordChanged') === '1';
   const [loading, setLoading] = useState(false);
+  const [remember, setRemember] = useState(true);
   const [form, setForm] = useState({ name: '', email: '', password: '' });
 
   function onChange(e) {
@@ -41,7 +42,7 @@ export default function Login() {
     e.preventDefault();
     setError(''); setLoading(true);
     try {
-      await login(form.email, form.password);
+      await login(form.email, form.password, remember);
       navigate('/app');
     } catch (err) {
       setError(err.message);
@@ -154,6 +155,10 @@ export default function Login() {
                 <label>{t('auth.password')}</label>
                 <input type="password" name="password" placeholder={t('auth.passwordPlaceholder')} required autoComplete="current-password" value={form.password} onChange={onChange} />
               </div>
+              <label className="auth-remember">
+                <input type="checkbox" checked={remember} onChange={e => setRemember(e.target.checked)} />
+                {t('auth.remember')}
+              </label>
               <button type="submit" className="auth-btn" disabled={loading}>{loading ? t('auth.loginLoading') : t('auth.login')}</button>
               <p className="forgot-link"><Link to="/forgot-password">{t('auth.forgot')}</Link></p>
             </form>
