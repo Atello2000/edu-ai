@@ -74611,6 +74611,223 @@
    "mediqal": "",
    "modifiee": false,
    "niveau": "M2"
+  },
+  {
+   "id": "t1900",
+   "type": "qcm",
+   "theme": "Phytopharmacie",
+   "cas": "",
+   "question": "Contre quels organismes utilise-t-on un fongicide ?",
+   "options": [
+    "Les acariens",
+    "Les limaces",
+    "Les champignons",
+    "Les rongeurs",
+    "Les mauvaises herbes"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Académie d’agriculture de France, fiche 09.01.Q02 : qu’appelle-t-on pesticides ?",
+     "url": "https://www.academie-agriculture.fr/sites/default/files/publications/encyclopedie/quappelle-t-on_pesticides.pdf",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1901",
+   "type": "qcm",
+   "theme": "Phytopharmacie",
+   "cas": "",
+   "question": "Comment appelle-t-on les mauvaises herbes d’une culture ?",
+   "options": [
+    "Les épiphytes",
+    "Les hybrides",
+    "Les mycorhizes",
+    "Les adventices",
+    "Les rhizomes"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Académie d’agriculture de France, fiche 09.01.Q02 : qu’appelle-t-on pesticides ?",
+     "url": "https://www.academie-agriculture.fr/sites/default/files/publications/encyclopedie/quappelle-t-on_pesticides.pdf",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1902",
+   "type": "qcm",
+   "theme": "Phytopharmacie",
+   "cas": "",
+   "question": "Que combat un molluscicide ?",
+   "options": [
+    "Les limaces",
+    "Les rats",
+    "Les poux",
+    "Les moisissures",
+    "Les nématodes"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Académie d’agriculture de France, fiche 09.01.Q02 : qu’appelle-t-on pesticides ?",
+     "url": "https://www.academie-agriculture.fr/sites/default/files/publications/encyclopedie/quappelle-t-on_pesticides.pdf",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1903",
+   "type": "qcm",
+   "theme": "Phytopharmacie",
+   "cas": "",
+   "question": "À quelle famille d’insecticides doit-on certains shampooings contre les poux ?",
+   "options": [
+    "Les triazines",
+    "Les pyréthrinoïdes",
+    "Les anticoagulants",
+    "Les sels de cuivre",
+    "Les urées substituées"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Académie d’agriculture de France, fiche 09.01.Q02 : qu’appelle-t-on pesticides ?",
+     "url": "https://www.academie-agriculture.fr/sites/default/files/publications/encyclopedie/quappelle-t-on_pesticides.pdf",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1904",
+   "type": "qcm",
+   "theme": "Phytopharmacie",
+   "cas": "",
+   "question": "Selon l’Académie d’agriculture, de quoi la toxicité d’un pesticide dépend-elle peu ?",
+   "options": [
+    "De la dose reçue et de la durée d’exposition",
+    "De la substance elle-même",
+    "De son origine naturelle ou de synthèse",
+    "De l’organisme exposé",
+    "De la voie d’exposition"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Académie d’agriculture de France, fiche 09.01.Q02 : qu’appelle-t-on pesticides ?",
+     "url": "https://www.academie-agriculture.fr/sites/default/files/publications/encyclopedie/quappelle-t-on_pesticides.pdf",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1905",
+   "type": "qcm",
+   "theme": "Phytopharmacie",
+   "cas": "",
+   "question": "Quel champignon du seigle produit des alcaloïdes toxiques ?",
+   "options": [
+    "Aspergillus flavus",
+    "Claviceps purpurea",
+    "Botrytis cinerea",
+    "Candida albicans",
+    "Penicillium notatum"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 24.4",
+     "url": "https://openstax.org/books/biology-2e/pages/24-4-fungal-parasites-and-pathogens",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1906",
+   "type": "qcm",
+   "theme": "Phytopharmacie",
+   "cas": "",
+   "question": "Quel champignon provoque la pourriture grise du raisin ?",
+   "options": [
+    "Botrytis cinerea",
+    "Claviceps purpurea",
+    "Aspergillus flavus",
+    "Trichophyton rubrum",
+    "Saccharomyces cerevisiae"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 24.4",
+     "url": "https://openstax.org/books/biology-2e/pages/24-4-fungal-parasites-and-pathogens",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
   }
  ]
 }
