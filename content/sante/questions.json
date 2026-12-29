@@ -73384,6 +73384,582 @@
    "mediqal": "",
    "modifiee": false,
    "niveau": "M2"
+  },
+  {
+   "id": "t1861",
+   "type": "qcm",
+   "theme": "Pharmacovigilance",
+   "cas": "",
+   "question": "Quels critères rendent un effet indésirable « grave » ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "RD Congo, Lignes directrices sur la pharmacovigilance, 2018",
+     "url": "https://extranet.who.int/cpcd/sites/default/files/public_file_repository/COD_Democratic-Republic-of-the-Congo_Lignes-directrices-sur-la-pharmacovigilance-en-Republique-Democratique-du-Congo_2018.pdf",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "propositions": [
+    "Il entraîne le décès ou menace la vie",
+    "Il impose ou prolonge une hospitalisation",
+    "Il cause une malformation congénitale",
+    "Il figure déjà sur la notice"
+   ]
+  },
+  {
+   "id": "t1862",
+   "type": "qcm",
+   "theme": "Pharmacovigilance",
+   "cas": "",
+   "question": "Qu’est-ce qu’un effet indésirable inattendu ?",
+   "options": [
+    "Un effet qui survient toujours après une dose trop forte, même déjà décrite sur la notice",
+    "Un effet qui guérit seul",
+    "Un effet qui ne correspond pas à l’information autorisée du médicament",
+    "Un effet vu seulement chez l’enfant",
+    "Un effet favorable au patient"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "RD Congo, Lignes directrices sur la pharmacovigilance, 2018",
+     "url": "https://extranet.who.int/cpcd/sites/default/files/public_file_repository/COD_Democratic-Republic-of-the-Congo_Lignes-directrices-sur-la-pharmacovigilance-en-Republique-Democratique-du-Congo_2018.pdf",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1863",
+   "type": "qcm",
+   "theme": "Pharmacovigilance",
+   "cas": "",
+   "question": "Un patient utilise exprès un médicament d’une façon non conforme à la notice. De quoi s’agit-il ?",
+   "options": [
+    "D’une erreur médicamenteuse",
+    "D’un signal",
+    "D’un effet inattendu",
+    "D’un défaut de qualité",
+    "D’un mésusage"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "RD Congo, Lignes directrices sur la pharmacovigilance, 2018",
+     "url": "https://extranet.who.int/cpcd/sites/default/files/public_file_repository/COD_Democratic-Republic-of-the-Congo_Lignes-directrices-sur-la-pharmacovigilance-en-Republique-Democratique-du-Congo_2018.pdf",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1864",
+   "type": "qcm",
+   "theme": "Pharmacovigilance",
+   "cas": "",
+   "question": "Qu’est-ce qui distingue l’erreur médicamenteuse du mésusage ?",
+   "options": [
+    "L’erreur n’est pas intentionnelle",
+    "L’erreur est toujours mortelle",
+    "L’erreur ne concerne que le pharmacien",
+    "L’erreur ne se déclare jamais",
+    "L’erreur ne touche que les injections"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "RD Congo, Lignes directrices sur la pharmacovigilance, 2018",
+     "url": "https://extranet.who.int/cpcd/sites/default/files/public_file_repository/COD_Democratic-Republic-of-the-Congo_Lignes-directrices-sur-la-pharmacovigilance-en-Republique-Democratique-du-Congo_2018.pdf",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1865",
+   "type": "qcm",
+   "theme": "Pharmacovigilance",
+   "cas": "",
+   "question": "En pharmacovigilance, qu’est-ce qu’un « signal » ?",
+   "options": [
+    "Une preuve définitive de la toxicité d’un médicament ancien",
+    "Un rappel de lot déjà décidé",
+    "Une alarme du logiciel de caisse",
+    "Une information qui suggère un lien nouveau à vérifier",
+    "Une publicité du fabricant"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "RD Congo, Lignes directrices sur la pharmacovigilance, 2018",
+     "url": "https://extranet.who.int/cpcd/sites/default/files/public_file_repository/COD_Democratic-Republic-of-the-Congo_Lignes-directrices-sur-la-pharmacovigilance-en-Republique-Democratique-du-Congo_2018.pdf",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1866",
+   "type": "qcm",
+   "theme": "Pharmacovigilance",
+   "cas": "",
+   "question": "Quel élément ne fait pas partie du minimum exigé pour notifier un effet indésirable ?",
+   "options": [
+    "Un patient identifiable",
+    "Un médicament identifiable",
+    "Un notificateur identifiable",
+    "Un effet indésirable identifiable",
+    "Une preuve de laboratoire"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "RD Congo, Lignes directrices sur la pharmacovigilance, 2018",
+     "url": "https://extranet.who.int/cpcd/sites/default/files/public_file_repository/COD_Democratic-Republic-of-the-Congo_Lignes-directrices-sur-la-pharmacovigilance-en-Republique-Democratique-du-Congo_2018.pdf",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "genre": "censure"
+  },
+  {
+   "id": "t1867",
+   "type": "qcm",
+   "theme": "Pharmacovigilance",
+   "cas": "",
+   "question": "Quel document le titulaire d’une AMM remet-il à intervalles réguliers sur la sécurité de son produit ?",
+   "options": [
+    "Le certificat d’analyse",
+    "Le bon de livraison",
+    "La DCI",
+    "Le registre des ventes",
+    "Le PSUR"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "RD Congo, Lignes directrices sur la pharmacovigilance, 2018",
+     "url": "https://extranet.who.int/cpcd/sites/default/files/public_file_repository/COD_Democratic-Republic-of-the-Congo_Lignes-directrices-sur-la-pharmacovigilance-en-Republique-Democratique-du-Congo_2018.pdf",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1868",
+   "type": "qcm",
+   "theme": "Pharmacovigilance",
+   "cas": "",
+   "question": "Que faut-il aussi notifier, en plus des effets indésirables, selon les lignes directrices de Guinée ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Guinée, Lignes directrices de la pharmacovigilance, 2023",
+     "url": "https://clinregs.niaid.nih.gov/sites/default/files/documents/guinea/G-PV-GIN_2023_French.pdf",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "propositions": [
+    "Un échec thérapeutique",
+    "Une interaction médicamenteuse",
+    "Une exposition pendant la grossesse",
+    "Une rupture de stock"
+   ]
+  },
+  {
+   "id": "t1869",
+   "type": "qcm",
+   "theme": "Pharmacovigilance",
+   "cas": "",
+   "question": "Qu’évalue l’imputabilité ?",
+   "options": [
+    "Le lien possible entre un médicament et un événement",
+    "Le prix d’un médicament",
+    "La qualité d’un lot",
+    "Le nombre de boîtes vendues",
+    "La gravité de la maladie traitée par le médicament prescrit"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Vidal, l’imputabilité médicamenteuse, de quoi parle-t-on ?",
+     "url": "https://www.vidal.fr/actualites/30427-l-imputabilite-medicamenteuse-de-quoi-parle-t-on.html",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "Guinée, Lignes directrices de la pharmacovigilance, 2023",
+     "url": "https://clinregs.niaid.nih.gov/sites/default/files/documents/guinea/G-PV-GIN_2023_French.pdf",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1870",
+   "type": "qcm",
+   "theme": "Pharmacovigilance",
+   "cas": "",
+   "question": "Avec la méthode OMS, un événement peut s’expliquer par le médicament mais aussi par une autre maladie. Comment le classer ?",
+   "options": [
+    "Possible",
+    "Certain",
+    "Probable",
+    "Non relié",
+    "Inclassable"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Guinée, Lignes directrices de la pharmacovigilance, 2023",
+     "url": "https://clinregs.niaid.nih.gov/sites/default/files/documents/guinea/G-PV-GIN_2023_French.pdf",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1871",
+   "type": "qcm",
+   "theme": "Pharmacovigilance",
+   "cas": "",
+   "question": "Avec la méthode OMS, comment classer un cas sans informations suffisantes ?",
+   "options": [
+    "Peu probable",
+    "Inclassable",
+    "Possible",
+    "Probable",
+    "Non relié"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Guinée, Lignes directrices de la pharmacovigilance, 2023",
+     "url": "https://clinregs.niaid.nih.gov/sites/default/files/documents/guinea/G-PV-GIN_2023_French.pdf",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1872",
+   "type": "qcm",
+   "theme": "Pharmacovigilance",
+   "cas": "",
+   "question": "Avec l’échelle de Naranjo, que signifie un score de 9 ou plus ?",
+   "options": [
+    "Un lien probable",
+    "Un lien certain",
+    "Un lien possible",
+    "Un lien douteux",
+    "Un calcul impossible"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Vidal, l’imputabilité médicamenteuse, de quoi parle-t-on ?",
+     "url": "https://www.vidal.fr/actualites/30427-l-imputabilite-medicamenteuse-de-quoi-parle-t-on.html",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1873",
+   "type": "qcm",
+   "theme": "Pharmacovigilance",
+   "cas": "",
+   "question": "Dans la méthode française, sur quoi repose l’imputabilité extrinsèque ?",
+   "options": [
+    "Les données de la littérature",
+    "Le délai d’apparition de l’effet",
+    "L’évolution à l’arrêt",
+    "Les signes cliniques",
+    "La réadministration"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Vidal, l’imputabilité médicamenteuse, de quoi parle-t-on ?",
+     "url": "https://www.vidal.fr/actualites/30427-l-imputabilite-medicamenteuse-de-quoi-parle-t-on.html",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1874",
+   "type": "qcm",
+   "theme": "Pharmacovigilance",
+   "cas": "",
+   "question": "En imputabilité, que veut dire un « rechallenge positif » ?",
+   "options": [
+    "L’effet disparaît quand on redonne le produit",
+    "Le produit n’a jamais été redonné",
+    "Le malade refuse le traitement",
+    "L’effet revient quand on redonne le produit",
+    "Le dosage sanguin est normal"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Vidal, l’imputabilité médicamenteuse, de quoi parle-t-on ?",
+     "url": "https://www.vidal.fr/actualites/30427-l-imputabilite-medicamenteuse-de-quoi-parle-t-on.html",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1875",
+   "type": "qcm",
+   "theme": "Pharmacovigilance",
+   "cas": "",
+   "question": "Au Sénégal, qui coordonne le Système national de Vigilances ?",
+   "options": [
+    "L’Ordre des pharmaciens du Sénégal, par ses sections régionales élues",
+    "Le syndicat des pharmaciens privés",
+    "La douane",
+    "Chaque laboratoire pour ses produits",
+    "La structure chargée de la réglementation pharmaceutique"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 144",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1876",
+   "type": "qcm",
+   "theme": "Pharmacovigilance",
+   "cas": "",
+   "question": "Où se trouvent les centres régionaux de vigilances prévus par la loi sénégalaise ?",
+   "options": [
+    "Dans chaque officine de garde",
+    "Dans chaque région médicale",
+    "Dans chaque faculté",
+    "Dans chaque commune",
+    "Seulement à Dakar"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 144",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1877",
+   "type": "qcm",
+   "theme": "Pharmacovigilance",
+   "cas": "",
+   "question": "Comment nomme-t-on la vigilance sur les vaccins ?",
+   "options": [
+    "La matériovigilance",
+    "La réactovigilance",
+    "La vaccinovigilance",
+    "La cosmétovigilance",
+    "La phytovigilance"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 2",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1878",
+   "type": "qcm",
+   "theme": "Pharmacovigilance",
+   "cas": "",
+   "question": "Selon l’OMS, quelle part des préjudices évitables liés aux soins vient des médicaments ?",
+   "options": [
+    "Un centième",
+    "Un vingtième",
+    "La moitié",
+    "Un dixième",
+    "La totalité"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : sécurité des patients",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/patient-safety",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
   }
  ]
 }
