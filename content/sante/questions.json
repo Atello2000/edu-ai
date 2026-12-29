@@ -64031,6 +64031,723 @@
    "explication": "Les propositions exactes sont : 1, 2, 4. "
   },
   {
+   "id": "t1569",
+   "type": "qcm",
+   "theme": "HTA et cœur",
+   "cas": "",
+   "question": "À quelle classe d’antiarythmiques les bloqueurs des canaux sodiques appartiennent-ils ?",
+   "options": [
+    "La classe II",
+    "La classe III",
+    "La classe I",
+    "La classe IV",
+    "La classe V"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 17.2",
+     "url": "https://openstax.org/books/pharmacology/pages/17-2-class-i-sodium-channel-blockers",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1570",
+   "type": "qcm",
+   "theme": "HTA et cœur",
+   "cas": "",
+   "question": "Quel trouble grave du rythme un allongement du QT peut-il provoquer ?",
+   "options": [
+    "Une bradycardie sinusale",
+    "Un flutter auriculaire",
+    "Une torsade de pointes",
+    "Un bloc de branche",
+    "Une extrasystole isolée"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 17.2",
+     "url": "https://openstax.org/books/pharmacology/pages/17-2-class-i-sodium-channel-blockers",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 17.4",
+     "url": "https://openstax.org/books/pharmacology/pages/17-4-class-iii-potassium-channel-blockers",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1571",
+   "type": "qcm",
+   "theme": "HTA et cœur",
+   "cas": "",
+   "question": "Pourquoi l’amiodarone agit-elle encore des semaines après l’arrêt ?",
+   "options": [
+    "Elle est injectée dans le muscle",
+    "Elle bloque son propre récepteur",
+    "Sa demi-vie dépasse un mois",
+    "Elle est prise à jeun",
+    "Elle est éliminée par la sueur"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 17.4",
+     "url": "https://openstax.org/books/pharmacology/pages/17-4-class-iii-potassium-channel-blockers",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1572",
+   "type": "qcm",
+   "theme": "HTA et cœur",
+   "cas": "",
+   "question": "Que faut-il faire de la dose de digoxine quand on ajoute de l’amiodarone ?",
+   "options": [
+    "La doubler",
+    "La diminuer",
+    "La garder",
+    "La donner la nuit",
+    "La donner en injection"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 17.4",
+     "url": "https://openstax.org/books/pharmacology/pages/17-4-class-iii-potassium-channel-blockers",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1573",
+   "type": "qcm",
+   "theme": "HTA et cœur",
+   "cas": "",
+   "question": "Pourquoi l’adénosine s’injecte-t-elle très vite dans la veine ?",
+   "options": [
+    "Elle est très douloureuse",
+    "Elle est instable à la lumière",
+    "Elle bouche la seringue",
+    "Elle est donnée en grande quantité",
+    "Sa demi-vie est de moins de 10 secondes"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 17.6",
+     "url": "https://openstax.org/books/pharmacology/pages/17-6-unclassified-antidysrhythmics",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1574",
+   "type": "qcm",
+   "theme": "HTA et cœur",
+   "cas": "",
+   "question": "Quel organe élimine la digoxine et doit donc être surveillé ?",
+   "options": [
+    "Le foie",
+    "Le poumon",
+    "La peau",
+    "La rate",
+    "Le rein"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 17.6",
+     "url": "https://openstax.org/books/pharmacology/pages/17-6-unclassified-antidysrhythmics",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1575",
+   "type": "qcm",
+   "theme": "HTA et cœur",
+   "cas": "",
+   "question": "Quel médicament est contre-indiqué avec un dérivé nitré ?",
+   "options": [
+    "Le sildénafil",
+    "Le paracétamol",
+    "L’oméprazole",
+    "L’amoxicilline",
+    "La vitamine C"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 18.7",
+     "url": "https://openstax.org/books/pharmacology/pages/18-7-nitrates",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1576",
+   "type": "qcm",
+   "theme": "HTA et cœur",
+   "cas": "",
+   "question": "À quel moment conseiller la prise d’un diurétique ?",
+   "options": [
+    "Au coucher",
+    "À minuit",
+    "En fin d’après-midi",
+    "Pendant la sieste",
+    "Le matin"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 18.6",
+     "url": "https://openstax.org/books/pharmacology/pages/18-6-diuretics",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1577",
+   "type": "qcm",
+   "theme": "HTA et cœur",
+   "cas": "",
+   "question": "Quel est l’effet des diurétiques sur le potassium ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 18.6",
+     "url": "https://openstax.org/books/pharmacology/pages/18-6-diuretics",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "Un thiazidique le fait baisser",
+    "La spironolactone le fait baisser",
+    "La spironolactone peut le faire monter",
+    "Un thiazidique le fait monter"
+   ]
+  },
+  {
+   "id": "t1578",
+   "type": "qcm",
+   "theme": "HTA et cœur",
+   "cas": "",
+   "question": "Quels effets indésirables les gliflozines peuvent-elles donner ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 19.4",
+     "url": "https://openstax.org/books/pharmacology/pages/19-4-sodium-glucose-cotransporter-2-inhibitors-sglt2is",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "Une infection génitale",
+    "Une acidocétose",
+    "Une baisse de la tension",
+    "Une surdité"
+   ]
+  },
+  {
+   "id": "t1579",
+   "type": "qcm",
+   "theme": "HTA et cœur",
+   "cas": "",
+   "question": "En dehors du diabète, dans quelle maladie les gliflozines réduisent-elles la mortalité ?",
+   "options": [
+    "L’insuffisance cardiaque",
+    "L’asthme",
+    "L’épilepsie",
+    "La cirrhose due à l’alcool",
+    "La goutte"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 19.4",
+     "url": "https://openstax.org/books/pharmacology/pages/19-4-sodium-glucose-cotransporter-2-inhibitors-sglt2is",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1604",
+   "type": "qcm",
+   "theme": "HTA et cœur",
+   "cas": "",
+   "question": "À partir de quels chiffres l’OMS parle-t-elle d’hypertension artérielle ?",
+   "options": [
+    "110/70 mmHg",
+    "140/90 mmHg",
+    "120/80 mmHg",
+    "160/110 mmHg",
+    "180/120 mmHg"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : hypertension",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/hypertension",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1605",
+   "type": "qcm",
+   "theme": "HTA et cœur",
+   "cas": "",
+   "question": "Quel symptôme la plupart des personnes hypertendues ressentent-elles ?",
+   "options": [
+    "Des maux de tête",
+    "Des vertiges",
+    "Des palpitations",
+    "Des saignements de nez",
+    "Aucun"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : hypertension",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/hypertension",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1606",
+   "type": "qcm",
+   "theme": "HTA et cœur",
+   "cas": "",
+   "question": "Selon l’OMS, quel objectif de tension viser chez un hypertendu diabétique ?",
+   "options": [
+    "Moins de 100/60 mmHg",
+    "Moins de 150/95 mmHg",
+    "Moins de 160/90 mmHg",
+    "Moins de 90/50 mmHg",
+    "Moins de 130/80 mmHg"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : hypertension",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/hypertension",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1607",
+   "type": "qcm",
+   "theme": "HTA et cœur",
+   "cas": "",
+   "question": "Que doit-on trouver, en plus des chiffres élevés, pour parler d’urgence hypertensive ?",
+   "options": [
+    "Une atteinte d’organe",
+    "Un mal de tête",
+    "Un pouls lent",
+    "Un âge de plus de 65 ans",
+    "Une prise de poids"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Urgences hypertensives",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-cardiovasculaires/hypertension-art%C3%A9rielle/urgences-hypertensives",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1608",
+   "type": "qcm",
+   "theme": "HTA et cœur",
+   "cas": "",
+   "question": "Quelles atteintes signent une urgence hypertensive ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Urgences hypertensives",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-cardiovasculaires/hypertension-art%C3%A9rielle/urgences-hypertensives",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "Une encéphalopathie",
+    "Un œdème pulmonaire",
+    "Une dissection aortique",
+    "Une carie"
+   ]
+  },
+  {
+   "id": "t1609",
+   "type": "qcm",
+   "theme": "HTA et cœur",
+   "cas": "",
+   "question": "Qu’est-ce qui déclenche le plus souvent une crise d’angor stable ?",
+   "options": [
+    "Le repos",
+    "Le repas froid",
+    "La lecture",
+    "La position allongée",
+    "L’effort"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Angor",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-cardiovasculaires/coronaropathie/angor",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1610",
+   "type": "qcm",
+   "theme": "HTA et cœur",
+   "cas": "",
+   "question": "Quel médicament soulage tout de suite une crise d’angor ?",
+   "options": [
+    "La trinitrine sous la langue",
+    "L’aspirine à croquer",
+    "Le bisoprolol",
+    "L’atorvastatine",
+    "Le ramipril pris au coucher"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Angor",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-cardiovasculaires/coronaropathie/angor",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1611",
+   "type": "qcm",
+   "theme": "HTA et cœur",
+   "cas": "",
+   "question": "Quelle est la cause habituelle du rétrécissement des artères coronaires ?",
+   "options": [
+    "Une infection",
+    "Une allergie",
+    "Une anémie",
+    "L’athérosclérose",
+    "Un manque de calcium"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Angor",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-cardiovasculaires/coronaropathie/angor",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1612",
+   "type": "qcm",
+   "theme": "HTA et cœur",
+   "cas": "",
+   "question": "Quelles causes de douleur thoracique menacent la vie tout de suite ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Douleur thoracique",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-cardiovasculaires/sympt%C3%B4mes-des-maladies-cardiovasculaires/douleur-thoracique",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "L’embolie pulmonaire",
+    "Le reflux gastro-œsophagien",
+    "La dissection aortique",
+    "La fracture d’une côte"
+   ]
+  },
+  {
+   "id": "t1613",
+   "type": "qcm",
+   "theme": "HTA et cœur",
+   "cas": "",
+   "question": "Comment nomme-t-on un essoufflement qui apparaît en position allongée ?",
+   "options": [
+    "L’orthopnée",
+    "L’apnée",
+    "La polypnée",
+    "La toux",
+    "L’hémoptysie"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Insuffisance cardiaque chronique",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-cardiovasculaires/insuffisance-cardiaque/insuffisance-cardiaque-chronique",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1614",
+   "type": "qcm",
+   "theme": "HTA et cœur",
+   "cas": "",
+   "question": "Quels médicaments peuvent aggraver une insuffisance cardiaque ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Insuffisance cardiaque chronique",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-cardiovasculaires/insuffisance-cardiaque/insuffisance-cardiaque-chronique",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "Les anti-inflammatoires non stéroïdiens",
+    "Les gliflozines",
+    "La pioglitazone et les autres glitazones",
+    "Les antagonistes des récepteurs des minéralocorticoïdes"
+   ]
+  },
+  {
    "id": "t1624",
    "type": "qcm",
    "theme": "Hématologie",
