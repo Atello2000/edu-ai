@@ -76788,6 +76788,362 @@
     "Le ministre peut suspendre l’autorisation de 1 à 12 mois",
     "Aucune plaque ne doit signaler le laboratoire"
    ]
+  },
+  {
+   "id": "t1969",
+   "type": "qcm",
+   "theme": "Pharmacocinétique",
+   "cas": "",
+   "question": "Au bout de combien de demi-vies environ atteint-on l’état d’équilibre lors de prises répétées ?",
+   "options": [
+    "Environ 1",
+    "Environ 2",
+    "Environ 5",
+    "Environ 20",
+    "Environ 50"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "An ABC of PK/PD (université de l’Alberta, manuel libre) : concentration à l’état d’équilibre",
+     "url": "https://pressbooks.openeducationalberta.ca/abcofpkpd/chapter/css/",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "An ABC of PK/PD (université de l’Alberta, manuel libre) : dose de charge",
+     "url": "https://pressbooks.openeducationalberta.ca/abcofpkpd/chapter/loading-dose/",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1970",
+   "type": "qcm",
+   "theme": "Pharmacocinétique",
+   "cas": "",
+   "question": "À l’état d’équilibre, que peut-on dire des vitesses d’administration et d’élimination ?",
+   "options": [
+    "L’administration est deux fois plus rapide",
+    "L’élimination est nulle",
+    "Elles sont égales",
+    "L’administration est nulle",
+    "L’élimination est deux fois plus rapide"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "An ABC of PK/PD (université de l’Alberta, manuel libre) : dose de charge",
+     "url": "https://pressbooks.openeducationalberta.ca/abcofpkpd/chapter/loading-dose/",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1971",
+   "type": "qcm",
+   "theme": "Pharmacocinétique",
+   "cas": "",
+   "question": "Un médicament a une demi-vie de 8 heures. Vers quel moment son état d’équilibre est-il atteint avec des prises régulières ?",
+   "options": [
+    "Vers 4 heures",
+    "Vers 8 heures",
+    "Vers 16 heures",
+    "Vers 400 heures",
+    "Vers 40 heures"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "An ABC of PK/PD (université de l’Alberta, manuel libre) : concentration à l’état d’équilibre",
+     "url": "https://pressbooks.openeducationalberta.ca/abcofpkpd/chapter/css/",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "explication": "5 demi-vies × 8 heures = 40 heures."
+  },
+  {
+   "id": "t1972",
+   "type": "qcm",
+   "theme": "Pharmacocinétique",
+   "cas": "",
+   "question": "À quoi sert une dose de charge ?",
+   "options": [
+    "À allonger la demi-vie du médicament",
+    "À supprimer toutes les doses suivantes",
+    "À bloquer l’élimination par le rein",
+    "À diminuer le volume de distribution",
+    "À atteindre plus vite la concentration voulue"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "An ABC of PK/PD (université de l’Alberta, manuel libre) : dose de charge",
+     "url": "https://pressbooks.openeducationalberta.ca/abcofpkpd/chapter/loading-dose/",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1973",
+   "type": "qcm",
+   "theme": "Pharmacocinétique",
+   "cas": "",
+   "question": "Un médicament a un volume de distribution de 40 L. On vise 2 mg/L à l’équilibre. Quelle dose de charge IV calcule-t-on ?",
+   "options": [
+    "20 mg",
+    "38 mg",
+    "42 mg",
+    "80 mg",
+    "800 mg"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "An ABC of PK/PD (université de l’Alberta, manuel libre) : dose de charge",
+     "url": "https://pressbooks.openeducationalberta.ca/abcofpkpd/chapter/loading-dose/",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "explication": "Dose de charge = volume de distribution × concentration visée = 40 × 2 = 80 mg."
+  },
+  {
+   "id": "t1974",
+   "type": "qcm",
+   "theme": "Pharmacocinétique",
+   "cas": "",
+   "question": "Pour quel médicament une dose de charge est-elle surtout utile ?",
+   "options": [
+    "Un médicament à demi-vie très courte, sans aucune urgence",
+    "Un médicament à longue demi-vie, à effet attendu vite",
+    "Un médicament appliqué sur la peau en une seule fois",
+    "Un médicament qui n’est jamais éliminé par l’organisme"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "An ABC of PK/PD (université de l’Alberta, manuel libre) : dose de charge",
+     "url": "https://pressbooks.openeducationalberta.ca/abcofpkpd/chapter/loading-dose/",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1975",
+   "type": "qcm",
+   "theme": "Pharmacocinétique",
+   "cas": "",
+   "question": "On garde la même dose par jour, mais on la répartit en prises plus petites et plus rapprochées. Que se passe-t-il ?",
+   "options": [
+    "L’écart entre pic et creux augmente",
+    "La demi-vie du médicament double",
+    "La concentration moyenne devient nulle",
+    "L’écart entre pic et creux diminue",
+    "Le volume de distribution augmente"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "An ABC of PK/PD (université de l’Alberta, manuel libre) : débit de dose",
+     "url": "https://pressbooks.openeducationalberta.ca/abcofpkpd/chapter/dosing-rate/",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "An ABC of PK/PD (université de l’Alberta, manuel libre) : concentration à l’état d’équilibre",
+     "url": "https://pressbooks.openeducationalberta.ca/abcofpkpd/chapter/css/",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1976",
+   "type": "qcm",
+   "theme": "Pharmacocinétique",
+   "cas": "",
+   "question": "Avec une cinétique linéaire, on double le débit de dose. Que devient la concentration à l’équilibre ?",
+   "options": [
+    "Elle ne change pas",
+    "Elle diminue de moitié",
+    "Elle double",
+    "Elle est multipliée par dix",
+    "Elle devient nulle"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "An ABC of PK/PD (université de l’Alberta, manuel libre) : concentration à l’état d’équilibre",
+     "url": "https://pressbooks.openeducationalberta.ca/abcofpkpd/chapter/css/",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1977",
+   "type": "qcm",
+   "theme": "Pharmacocinétique",
+   "cas": "",
+   "question": "À propos d’un médicament dont l’élimination est saturée (ordre zéro), quelles propositions sont exactes ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "An ABC of PK/PD (université de l’Alberta, manuel libre) : élimination d’ordre zéro",
+     "url": "https://pressbooks.openeducationalberta.ca/abcofpkpd/chapter/zero-order/",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "propositions": [
+    "Une quantité constante est éliminée par unité de temps",
+    "Une proportion constante est éliminée par unité de temps",
+    "L’éthanol en est un exemple",
+    "La concentration baisse alors selon une courbe exponentielle"
+   ]
+  },
+  {
+   "id": "t1978",
+   "type": "qcm",
+   "theme": "Pharmacocinétique",
+   "cas": "",
+   "question": "L’élimination d’un médicament se sature quand on augmente la dose. Quel est le risque si on double la dose ?",
+   "options": [
+    "Une concentration exactement doublée",
+    "Une concentration bien plus que doublée",
+    "Une concentration divisée par deux",
+    "Une concentration qui ne bouge pas du tout"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "An ABC of PK/PD (université de l’Alberta, manuel libre) : cinétique dose-dépendante",
+     "url": "https://pressbooks.openeducationalberta.ca/abcofpkpd/chapter/dose-dep/",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1979",
+   "type": "qcm",
+   "theme": "Pharmacocinétique",
+   "cas": "",
+   "question": "Entre quelles limites se situe la fenêtre thérapeutique ?",
+   "options": [
+    "Entre la concentration nulle et la concentration minimale efficace",
+    "Entre la dose de charge et la dose d’entretien du médicament prescrit",
+    "Entre la concentration minimale efficace et la concentration maximale tolérée",
+    "Entre la concentration maximale tolérée et la concentration mortelle"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "An ABC of PK/PD (université de l’Alberta, manuel libre) : fenêtre thérapeutique",
+     "url": "https://pressbooks.openeducationalberta.ca/abcofpkpd/chapter/window/",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
   }
  ]
 }
