@@ -64773,6 +64773,130 @@
    "niveau": "M1"
   },
   {
+   "id": "t1592",
+   "type": "qcm",
+   "theme": "Estomac",
+   "cas": "",
+   "question": "Comment le sucralfate protège-t-il un ulcère ?",
+   "options": [
+    "Il bloque la pompe à protons",
+    "Il bloque le récepteur H2",
+    "Il tue Helicobacter pylori",
+    "Il forme une couche collée sur la lésion",
+    "Il accélère beaucoup la vidange de l’estomac"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 31.3",
+     "url": "https://openstax.org/books/pharmacology/pages/31-3-pepsin-inhibitors-and-prostaglandin-analogues",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1593",
+   "type": "qcm",
+   "theme": "Estomac",
+   "cas": "",
+   "question": "Combien de temps séparer le sucralfate d’une fluoroquinolone ?",
+   "options": [
+    "5 minutes",
+    "15 minutes",
+    "24 heures",
+    "Au moins 2 heures",
+    "Aucun délai"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 31.3",
+     "url": "https://openstax.org/books/pharmacology/pages/31-3-pepsin-inhibitors-and-prostaglandin-analogues",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1594",
+   "type": "qcm",
+   "theme": "Estomac",
+   "cas": "",
+   "question": "Pour quel patient le bicarbonate de sodium pose-t-il problème ?",
+   "options": [
+    "Le patient enrhumé",
+    "Le patient allergique au pollen",
+    "Le patient myope",
+    "L’insuffisant cardiaque",
+    "Le patient jeune et sportif"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 31.1",
+     "url": "https://openstax.org/books/pharmacology/pages/31-1-antacids",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1595",
+   "type": "qcm",
+   "theme": "Estomac",
+   "cas": "",
+   "question": "Quel gaz le bicarbonate libère-t-il au contact de l’acide de l’estomac ?",
+   "options": [
+    "L’oxygène",
+    "L’azote",
+    "L’hydrogène",
+    "Le méthane",
+    "Le dioxyde de carbone"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 31.1",
+     "url": "https://openstax.org/books/pharmacology/pages/31-1-antacids",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
    "id": "t1604",
    "type": "qcm",
    "theme": "HTA et cœur",
