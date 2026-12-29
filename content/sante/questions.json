@@ -39813,6 +39813,1489 @@
    "mediqal": "",
    "modifiee": false,
    "niveau": "L1"
+  },
+  {
+   "id": "t803",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Au Sénégal, comment la loi définit-elle une spécialité pharmaceutique ?",
+   "options": [
+    "Un médicament préparé pour un seul malade, selon une ordonnance",
+    "Une plante séchée vendue en l’état par un herboriste diplômé",
+    "Un médicament dont la composition est tenue secrète",
+    "Un médicament préparé à l’hôpital faute de produit adapté",
+    "Un médicament préparé à l’avance, vendu sous un nom spécial"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t804",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Qu’est-ce qu’un médicament princeps ?",
+   "options": [
+    "Le premier générique mis sur le marché",
+    "Le médicament d’origine d’un générique",
+    "Le médicament le moins cher de sa classe",
+    "Un médicament réservé à l’hôpital",
+    "Un médicament à base de plantes uniquement"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t805",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Qu’est-ce qu’un phytomédicament selon la loi sénégalaise ?",
+   "options": [
+    "Tout produit de beauté qui contient une plante",
+    "Un médicament de synthèse copié sur une molécule végétale",
+    "Un médicament dont l’actif est uniquement végétal",
+    "Un mélange de plantes et d’une substance chimique active",
+    "Un aliment enrichi en vitamines"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t806",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Au Sénégal, quand peut-on fabriquer le générique d’une spécialité ?",
+   "options": [
+    "Dès le premier jour de vente de la spécialité",
+    "Après l’échéance du brevet de la spécialité de référence",
+    "Après cinq ans de vente, même si le brevet est en cours",
+    "Seulement si le princeps est retiré du marché",
+    "À tout moment avec l’accord d’un médecin"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t807",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Que désigne la dispensation dans la loi sénégalaise ?",
+   "options": [
+    "Le seul encaissement du prix du médicament",
+    "La fabrication industrielle d’un lot",
+    "Le transport des médicaments vers les officines",
+    "La publicité faite auprès du public",
+    "La délivrance, l’analyse de l’ordonnance et les informations de bon usage"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t808",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Qui distribue les médicaments en gros aux officines ?",
+   "options": [
+    "Le dépôt privé",
+    "La pharmacie à usage intérieur",
+    "L’herboriste",
+    "Le préparateur en pharmacie",
+    "Le grossiste répartiteur"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t809",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Quelle préparation est faite par un pharmacien dans le lieu d’hospitalisation, faute de spécialité disponible ou adaptée ?",
+   "options": [
+    "La préparation hospitalière",
+    "La préparation officinale",
+    "Le produit officinal divisé",
+    "Le médicament princeps",
+    "Le remède secret"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t810",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "À quoi s’intéresse la pharmacovigilance ?",
+   "options": [
+    "Aux prix des médicaments dans les officines",
+    "Aux horaires de garde des officines",
+    "À la publicité des laboratoires",
+    "Aux stocks des grossistes répartiteurs",
+    "Aux effets indésirables des médicaments"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t811",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "À propos des plantes médicinales et de la loi sénégalaise, quelle proposition est fausse ?",
+   "options": [
+    "La vente au public de plantes médicinales est permise en officine",
+    "La vente au public de plantes médicinales est permise en herboristerie",
+    "La vente au public de plantes médicinales est interdite dans les lieux publics",
+    "L’herboriste diplômé peut délivrer des mélanges de plantes préparés à l’avance",
+    "La liste des plantes que l’herboriste peut détenir est fixée par arrêté"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1",
+   "genre": "censure",
+   "explication": "La loi interdit de délivrer ces plantes au public sous forme de mélange préparé à l’avance."
+  },
+  {
+   "id": "t812",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Quelles associations entre une substance et sa source sont exactes ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology (manuel universitaire, en anglais), 1.2",
+     "url": "https://openstax.org/books/pharmacology/pages/1-2-drug-sources-forms-and-names",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1",
+   "propositions": [
+    "Digitaline – digitale",
+    "Vincristine – pavot",
+    "Héparine – intestin de porc",
+    "Morphine – pervenche"
+   ],
+   "explication": "La vincristine vient de la pervenche et la morphine du pavot."
+  },
+  {
+   "id": "t813",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Que doit démontrer le fabricant d’un générique par rapport au médicament de marque ?",
+   "options": [
+    "Sa bioéquivalence",
+    "Un goût identique",
+    "Une couleur identique",
+    "Une efficacité supérieure",
+    "Une absence totale d’effet indésirable"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology (manuel universitaire, en anglais), 1.2",
+     "url": "https://openstax.org/books/pharmacology/pages/1-2-drug-sources-forms-and-names",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t814",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Quel nom d’un médicament est propre à la firme qui le vend ?",
+   "options": [
+    "Le nom chimique",
+    "Le nom générique",
+    "Le nom de marque",
+    "La dénomination commune",
+    "La formule développée"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology (manuel universitaire, en anglais), 1.2",
+     "url": "https://openstax.org/books/pharmacology/pages/1-2-drug-sources-forms-and-names",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t815",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Quelle voie d’administration est entérale ?",
+   "options": [
+    "La voie intraveineuse",
+    "La voie rectale",
+    "La voie sous-cutanée",
+    "La voie intramusculaire",
+    "La voie transdermique"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology (manuel universitaire, en anglais), 2.3",
+     "url": "https://openstax.org/books/pharmacology/pages/2-3-drug-administration-routes-preparation-and-administration",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t816",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Où place-t-on un comprimé sublingual ?",
+   "options": [
+    "Entre la joue et la gencive",
+    "Au fond de la gorge",
+    "Sous la langue",
+    "Sur la langue, puis on avale",
+    "Dans la narine"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology (manuel universitaire, en anglais), 2.3",
+     "url": "https://openstax.org/books/pharmacology/pages/2-3-drug-administration-routes-preparation-and-administration",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t817",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Pourquoi la voie sublinguale agit-elle vite ?",
+   "options": [
+    "Le médicament passe d’abord par l’estomac",
+    "La muqueuse est très vascularisée",
+    "Le médicament est détruit puis reformé par le foie",
+    "La salive transforme tout médicament en gaz",
+    "Le médicament agit seulement sur la langue"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology (manuel universitaire, en anglais), 2.3",
+     "url": "https://openstax.org/books/pharmacology/pages/2-3-drug-administration-routes-preparation-and-administration",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t818",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Dans quel tissu une injection sous-cutanée dépose-t-elle le médicament ?",
+   "options": [
+    "L’épiderme",
+    "La lumière d’une veine",
+    "L’épaisseur du muscle",
+    "La cavité articulaire",
+    "Le tissu graisseux"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology (manuel universitaire, en anglais), 2.3",
+     "url": "https://openstax.org/books/pharmacology/pages/2-3-drug-administration-routes-preparation-and-administration",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t819",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Pourquoi l’absorption sous-cutanée est-elle souvent lente ?",
+   "options": [
+    "Le médicament y est détruit par l’acidité",
+    "Le médicament passe d’abord par le foie",
+    "La peau bloque toute diffusion",
+    "Ce tissu contient peu de vaisseaux sanguins",
+    "L’aiguille refroidit le médicament"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology (manuel universitaire, en anglais), 2.3",
+     "url": "https://openstax.org/books/pharmacology/pages/2-3-drug-administration-routes-preparation-and-administration",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t820",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Quel est l’intérêt d’un dispositif transdermique ?",
+   "options": [
+    "Une action immédiate, en quelques secondes",
+    "Une libération lente et contrôlée",
+    "Une action limitée à la surface de la peau",
+    "Une absorption par l’intestin",
+    "Un arrêt immédiat de l’absorption dès le retrait"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology (manuel universitaire, en anglais), 2.3",
+     "url": "https://openstax.org/books/pharmacology/pages/2-3-drug-administration-routes-preparation-and-administration",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t821",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "À propos de la voie rectale, quelle proposition est fausse ?",
+   "options": [
+    "Elle est utile chez une personne qui vomit",
+    "Elle échappe en partie à l’effet de premier passage",
+    "Elle permet un effet général",
+    "Elle permet un effet local",
+    "Son absorption est régulière et facile à prévoir"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology (manuel universitaire, en anglais), 2.3",
+     "url": "https://openstax.org/books/pharmacology/pages/2-3-drug-administration-routes-preparation-and-administration",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "Pharmacopée internationale (OMS), 13e édition, 2025 (en anglais), préparations rectales",
+     "url": "https://digicollections.net/phint/202502/index.html#d/b.6.2.1.7",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1",
+   "genre": "censure"
+  },
+  {
+   "id": "t822",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Quel comprimé ne faut-il jamais écraser ?",
+   "options": [
+    "Un comprimé à croquer",
+    "Un comprimé dispersible",
+    "Un comprimé soluble",
+    "Un comprimé effervescent",
+    "Un comprimé gastro-résistant"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology (manuel universitaire, en anglais), 2.3",
+     "url": "https://openstax.org/books/pharmacology/pages/2-3-drug-administration-routes-preparation-and-administration",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t823",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Comment obtient-on le plus souvent un comprimé ?",
+   "options": [
+    "Par évaporation d’un sirop",
+    "Par moulage d’une graisse fondue",
+    "Par compression d’une poudre ou de granulés",
+    "Par filtration d’une suspension",
+    "Par remplissage d’une enveloppe de gélatine"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Pharmacopée internationale (OMS), 13e édition, 2025 (en anglais), comprimés",
+     "url": "https://digicollections.net/phint/202502/index.html#d/b.6.2.1.8",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t824",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Quel est l’intérêt de la granulation humide avant la compression ?",
+   "options": [
+    "Stériliser le mélange",
+    "Réduire le risque de ségrégation du mélange",
+    "Colorer le comprimé",
+    "Rendre le comprimé gastro-résistant",
+    "Supprimer le besoin de lubrifiant"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Pharmacopée internationale (OMS), 13e édition, 2025 (en anglais), comprimés",
+     "url": "https://digicollections.net/phint/202502/index.html#d/b.6.2.1.8",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t825",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "À quoi sert un lubrifiant dans un mélange à comprimer ?",
+   "options": [
+    "À accélérer l’absorption intestinale",
+    "À masquer le goût amer",
+    "À réduire l’adhésion aux parois et aux poinçons",
+    "À conserver la stérilité",
+    "À augmenter la dose de substance active"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Pharmacopée internationale (OMS), 13e édition, 2025 (en anglais), comprimés",
+     "url": "https://digicollections.net/phint/202502/index.html#d/b.6.2.1.8",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t826",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Que risque-t-on avec trop de stéarate de magnésium dans un comprimé ?",
+   "options": [
+    "Un comprimé effervescent",
+    "Un comprimé stérile mais trop dur",
+    "Un comprimé moins solide",
+    "Une désagrégation immédiate dans la boîte",
+    "Une perte complète de la substance active"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Pharmacopée internationale (OMS), 13e édition, 2025 (en anglais), comprimés",
+     "url": "https://digicollections.net/phint/202502/index.html#d/b.6.2.1.8",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t827",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Quel gaz un comprimé effervescent libère-t-il dans l’eau ?",
+   "options": [
+    "Le dioxygène",
+    "Le diazote",
+    "Le dioxyde de carbone",
+    "Le dihydrogène",
+    "L’ammoniac"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Pharmacopée internationale (OMS), 13e édition, 2025 (en anglais), comprimés",
+     "url": "https://digicollections.net/phint/202502/index.html#d/b.6.2.1.8",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t828",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Pourquoi conserve-t-on les comprimés effervescents dans un tube bien fermé ?",
+   "options": [
+    "Ils craignent l’humidité",
+    "Ils craignent le froid",
+    "Ils doivent rester stériles",
+    "Ils s’évaporent à l’air",
+    "Ils dégagent une odeur toxique"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Pharmacopée internationale (OMS), 13e édition, 2025 (en anglais), comprimés",
+     "url": "https://digicollections.net/phint/202502/index.html#d/b.6.2.1.8",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t829",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Pour quelles raisons peut-on enrober un comprimé ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Pharmacopée internationale (OMS), 13e édition, 2025 (en anglais), comprimés",
+     "url": "https://digicollections.net/phint/202502/index.html#d/b.6.2.1.8",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1",
+   "propositions": [
+    "Protéger la substance active de l’humidité",
+    "Masquer un goût désagréable",
+    "Protéger la substance active de la lumière",
+    "Augmenter la dose de substance active"
+   ]
+  },
+  {
+   "id": "t830",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Quand un comprimé contient une substance à marge thérapeutique étroite, que recommande la Pharmacopée internationale ?",
+   "options": [
+    "D’éviter la barre de cassure",
+    "De prévoir deux barres de cassure",
+    "De le rendre toujours effervescent",
+    "De l’écraser avant toute prise",
+    "De supprimer tous les excipients"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Pharmacopée internationale (OMS), 13e édition, 2025 (en anglais), comprimés",
+     "url": "https://digicollections.net/phint/202502/index.html#d/b.6.2.1.8",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t831",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Que signifie la désagrégation d’un comprimé dans l’essai de la pharmacopée ?",
+   "options": [
+    "Toute la substance active est dissoute",
+    "Il se défait, dissous ou non",
+    "Il est absorbé par l’intestin",
+    "Il perd sa couleur",
+    "Il se casse en deux parts égales"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Pharmacopée internationale (OMS), 13e édition, 2025 (en anglais), essai de désagrégation",
+     "url": "https://digicollections.net/phint/202502/index.html#d/b.7.5.4",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t832",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Selon la Pharmacopée internationale, en combien de temps un comprimé dispersible doit-il se désagréger ?",
+   "options": [
+    "3 minutes",
+    "15 minutes",
+    "30 minutes",
+    "60 minutes",
+    "2 heures"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Pharmacopée internationale (OMS), 13e édition, 2025 (en anglais), comprimés",
+     "url": "https://digicollections.net/phint/202502/index.html#d/b.6.2.1.8",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t833",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Comment la pharmacopée caractérise-t-elle la finesse d’une poudre ?",
+   "options": [
+    "Par sa couleur",
+    "Par son point de fusion",
+    "Par sa solubilité dans l’eau",
+    "Par son pH en solution",
+    "Par le tamis qu’elle traverse"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Pharmacopée internationale (OMS), 13e édition, 2025 (en anglais), finesse des poudres et tamis",
+     "url": "https://digicollections.net/phint/202502/index.html#d/b.7.1.12",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t834",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Que dose la méthode de Karl Fischer ?",
+   "options": [
+    "Le sucre",
+    "L’eau",
+    "Le chlorure de sodium",
+    "L’amidon",
+    "L’alcool"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Pharmacopée internationale (OMS), 13e édition, 2025 (en anglais), dosage de l’eau, méthode de Karl Fischer",
+     "url": "https://digicollections.net/phint/202502/index.html#d/b.7.2.8",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t835",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Comment prend-on une poudre pour inhalation ?",
+   "options": [
+    "Par la bouche, avec un inhalateur",
+    "Par la bouche, dissoute dans un verre d’eau",
+    "Par injection après dissolution",
+    "Par application sur la peau",
+    "Par instillation dans l’œil"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Pharmacopée internationale (OMS), 13e édition, 2025 (en anglais), poudres pour inhalation",
+     "url": "https://digicollections.net/phint/202502/index.html#d/b.6.2.1.6",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t836",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Quelle préparation orale peut former un dépôt qui se redisperse en agitant ?",
+   "options": [
+    "La solution",
+    "Le sirop limpide",
+    "L’eau purifiée",
+    "La suspension",
+    "Le comprimé enrobé"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Pharmacopée internationale (OMS), 13e édition, 2025 (en anglais), préparations liquides orales",
+     "url": "https://digicollections.net/phint/202502/index.html#d/b.6.2.1.2",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t837",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Quelle mention l’étiquette d’une suspension orale doit-elle porter ?",
+   "options": [
+    "Ne jamais agiter",
+    "Faire bouillir avant emploi",
+    "Filtrer avant emploi",
+    "Réserver à la voie injectable",
+    "Agiter avant emploi"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Pharmacopée internationale (OMS), 13e édition, 2025 (en anglais), préparations liquides orales",
+     "url": "https://digicollections.net/phint/202502/index.html#d/b.6.2.1.2",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t838",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "De quoi une émulsion orale est-elle faite, selon la Pharmacopée internationale ?",
+   "options": [
+    "D’huile dispersée dans l’eau",
+    "D’eau dispersée dans l’huile",
+    "De solide dispersé dans un gaz",
+    "De gaz dissous dans l’eau",
+    "De sucre fondu sans eau"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Pharmacopée internationale (OMS), 13e édition, 2025 (en anglais), préparations liquides orales",
+     "url": "https://digicollections.net/phint/202502/index.html#d/b.6.2.1.2",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t839",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Quel sucre un sirop contient-il en forte proportion ?",
+   "options": [
+    "Le lactose",
+    "L’amidon",
+    "Le saccharose",
+    "La cellulose",
+    "Le galactose"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Pharmacopée internationale (OMS), 13e édition, 2025 (en anglais), préparations liquides orales",
+     "url": "https://digicollections.net/phint/202502/index.html#d/b.6.2.1.2",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t840",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Quel contaminant du glycérol ou du propylène glycol a causé des centaines de morts par des préparations liquides orales ?",
+   "options": [
+    "Le saccharose",
+    "Le diéthylène glycol",
+    "Le chlorure de sodium",
+    "L’acide citrique",
+    "Le sorbitol"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Pharmacopée internationale (OMS), 13e édition, 2025 (en anglais), préparations liquides orales",
+     "url": "https://digicollections.net/phint/202502/index.html#d/b.6.2.1.2",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1",
+   "explication": "L’ingestion mène souvent à la mort par insuffisance rénale."
+  },
+  {
+   "id": "t841",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Quelle exigence s’applique à tout collyre ?",
+   "options": [
+    "Être coloré",
+    "Être huileux",
+    "Être sucré",
+    "Être stérile",
+    "Être sans aucun excipient"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Pharmacopée internationale (OMS), 13e édition, 2025 (en anglais), préparations ophtalmiques",
+     "url": "https://digicollections.net/phint/202502/index.html#d/b.6.2.1.3",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t842",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Pourquoi un collyre en flacon multidose peut-il contenir un conservateur ?",
+   "options": [
+    "Pour limiter les microbes",
+    "Pour colorer la solution",
+    "Pour rendre le collyre plus sucré",
+    "Pour accélérer l’évaporation",
+    "Pour remplacer la substance active"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Pharmacopée internationale (OMS), 13e édition, 2025 (en anglais), préparations ophtalmiques",
+     "url": "https://digicollections.net/phint/202502/index.html#d/b.6.2.1.3",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t843",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Qu’est-ce qu’une crème ?",
+   "options": [
+    "Une poudre dispersée à plus de 20 %",
+    "Un liquide emprisonné dans un réseau de polymère",
+    "Une solution limpide",
+    "Une émulsion semi-solide",
+    "Un mélange de cires sans eau ni émulsifiant"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Pharmacopée internationale (OMS), 13e édition, 2025 (en anglais), formes semi-solides topiques",
+     "url": "https://digicollections.net/phint/202502/index.html#d/b.6.2.1.9",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t844",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Quelle forme cutanée contient une forte proportion de poudres insolubles, au moins 20 % en général ?",
+   "options": [
+    "Le gel",
+    "La crème",
+    "La solution",
+    "La lotion limpide",
+    "La pâte"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Pharmacopée internationale (OMS), 13e édition, 2025 (en anglais), formes semi-solides topiques",
+     "url": "https://digicollections.net/phint/202502/index.html#d/b.6.2.1.9",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t845",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Quel excipient convient à une pommade hydrophile, miscible à l’eau ?",
+   "options": [
+    "La paraffine solide",
+    "La vaseline",
+    "Les macrogols",
+    "L’huile végétale",
+    "La cire"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Pharmacopée internationale (OMS), 13e édition, 2025 (en anglais), formes semi-solides topiques",
+     "url": "https://digicollections.net/phint/202502/index.html#d/b.6.2.1.9",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t846",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Dans quelle base une substance qui s’hydrolyse vite est-elle plus stable ?",
+   "options": [
+    "Une base riche en eau",
+    "Un gel aqueux",
+    "Une crème huile dans eau",
+    "Une base hydrophobe",
+    "Une solution aqueuse"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Pharmacopée internationale (OMS), 13e édition, 2025 (en anglais), formes semi-solides topiques",
+     "url": "https://digicollections.net/phint/202502/index.html#d/b.6.2.1.9",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t847",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Quelles propositions sur les suppositoires sont exactes ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Pharmacopée internationale (OMS), 13e édition, 2025 (en anglais), préparations rectales",
+     "url": "https://digicollections.net/phint/202502/index.html#d/b.6.2.1.7",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1",
+   "propositions": [
+    "Ils sont solides",
+    "Ils contiennent plusieurs doses",
+    "Le beurre de cacao peut servir d’excipient",
+    "Ils doivent toujours être insolubles dans l’eau"
+   ]
+  },
+  {
+   "id": "t848",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Quels signes montrent qu’une forme semi-solide s’est dégradée ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Pharmacopée internationale (OMS), 13e édition, 2025 (en anglais), formes semi-solides topiques",
+     "url": "https://digicollections.net/phint/202502/index.html#d/b.6.2.1.9",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1",
+   "propositions": [
+    "Une séparation de l’émulsion",
+    "Une croissance de cristaux",
+    "Un changement d’odeur",
+    "Une consistance uniforme"
+   ]
+  },
+  {
+   "id": "t849",
+   "type": "ouverte",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Expliquez la différence entre une solution et une suspension orales. Quelle précaution la suspension demande-t-elle avant la prise ?",
+   "options": [],
+   "reponse": "Dans une solution, la substance active est dissoute et le liquide est limpide. Dans une suspension, elle est dispersée sous forme solide et peut former un dépôt. Il faut agiter le flacon avant la prise pour redisperser le dépôt et prélever la bonne dose.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Pharmacopée internationale (OMS), 13e édition, 2025 (en anglais), préparations liquides orales",
+     "url": "https://digicollections.net/phint/202502/index.html#d/b.6.2.1.2",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
   }
  ]
 }
