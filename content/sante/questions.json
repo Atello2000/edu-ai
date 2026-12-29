@@ -74828,6 +74828,378 @@
    "mediqal": "",
    "modifiee": false,
    "niveau": "M2"
+  },
+  {
+   "id": "t1907",
+   "type": "qcm",
+   "theme": "Gestion de l'officine",
+   "cas": "",
+   "question": "En gestion, quel est le but de base de la gestion des stocks ?",
+   "options": [
+    "Garder le plus de produits possible, même sans vente prévue",
+    "Avoir la bonne quantité, au bon endroit, au bon moment",
+    "Ne jamais rien commander",
+    "Vendre toujours à perte",
+    "Supprimer tous les contrôles"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Principles of Finance 2e (manuel universitaire, en anglais), 19.5",
+     "url": "https://openstax.org/books/principles-finance-2e/pages/19-5-inventory-management",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1908",
+   "type": "qcm",
+   "theme": "Gestion de l'officine",
+   "cas": "",
+   "question": "Quel risque court un produit périssable stocké trop longtemps ?",
+   "options": [
+    "Il prend de la valeur chaque mois",
+    "Il devient une dette",
+    "Il passe en capital",
+    "Il se périme et devient une perte",
+    "Il augmente les ventes"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Principles of Finance 2e (manuel universitaire, en anglais), 19.5",
+     "url": "https://openstax.org/books/principles-finance-2e/pages/19-5-inventory-management",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1909",
+   "type": "qcm",
+   "theme": "Gestion de l'officine",
+   "cas": "",
+   "question": "Que cherche-t-on avec la « quantité économique de commande » (EOQ) ?",
+   "options": [
+    "Un stock réduit mais suffisant",
+    "Un stock toujours vide",
+    "Le plus gros stock possible en réserve",
+    "Un prix de vente imposé",
+    "Une hausse des impôts"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Principles of Finance 2e (manuel universitaire, en anglais), 19.5",
+     "url": "https://openstax.org/books/principles-finance-2e/pages/19-5-inventory-management",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1910",
+   "type": "qcm",
+   "theme": "Gestion de l'officine",
+   "cas": "",
+   "question": "Que suppose la méthode « premier entré, premier sorti » (FIFO) ?",
+   "options": [
+    "Les articles les plus chers sont vendus en premier",
+    "Les tout derniers articles achetés sont vendus en premier",
+    "Les articles sont vendus au hasard",
+    "Aucun article n’est vendu",
+    "Les articles achetés en premier sont vendus en premier"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Principles of Accounting 1 (manuel universitaire, en anglais), 10.1",
+     "url": "https://openstax.org/books/principles-financial-accounting/pages/10-1-describe-and-demonstrate-the-basic-inventory-valuation-methods-and-their-cost-flow-assumptions",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1911",
+   "type": "qcm",
+   "theme": "Gestion de l'officine",
+   "cas": "",
+   "question": "Les prix d’achat montent. Avec la méthode FIFO, que devient la valeur du stock final ?",
+   "options": [
+    "Elle diminue",
+    "Elle devient nulle",
+    "Elle ne change jamais",
+    "Elle augmente",
+    "Elle devient une dette"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Principles of Accounting 1 (manuel universitaire, en anglais), 10.1",
+     "url": "https://openstax.org/books/principles-financial-accounting/pages/10-1-describe-and-demonstrate-the-basic-inventory-valuation-methods-and-their-cost-flow-assumptions",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1912",
+   "type": "qcm",
+   "theme": "Gestion de l'officine",
+   "cas": "",
+   "question": "Où le stock de fin de période apparaît-il au bilan ?",
+   "options": [
+    "Dans l’actif courant",
+    "Dans les dettes",
+    "Dans les capitaux propres",
+    "Dans les charges de personnel",
+    "Il n’y figure pas"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Principles of Accounting 1 (manuel universitaire, en anglais), 10.1",
+     "url": "https://openstax.org/books/principles-financial-accounting/pages/10-1-describe-and-demonstrate-the-basic-inventory-valuation-methods-and-their-cost-flow-assumptions",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1913",
+   "type": "qcm",
+   "theme": "Gestion de l'officine",
+   "cas": "",
+   "question": "Comment calcule-t-on le résultat net dans sa forme la plus simple ?",
+   "options": [
+    "Actif plus dettes",
+    "Stock moins capital",
+    "Ventes plus achats",
+    "Produits moins charges",
+    "Argent en caisse moins banque"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Principles of Accounting 1 (manuel universitaire, en anglais), 2.1",
+     "url": "https://openstax.org/books/principles-financial-accounting/pages/2-1-describe-the-income-statement-statement-of-owners-equity-balance-sheet-and-statement-of-cash-flows-and-how-they-interrelate",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1914",
+   "type": "qcm",
+   "theme": "Gestion de l'officine",
+   "cas": "",
+   "question": "Une officine a 1 400 000 F de produits et 1 150 000 F de charges sur un mois. Quel est son résultat ?",
+   "options": [
+    "250 000 F de perte",
+    "2 550 000 F de bénéfice",
+    "1 150 000 F de perte",
+    "1 400 000 F de bénéfice",
+    "250 000 F de bénéfice"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Principles of Accounting 1 (manuel universitaire, en anglais), 2.1",
+     "url": "https://openstax.org/books/principles-financial-accounting/pages/2-1-describe-the-income-statement-statement-of-owners-equity-balance-sheet-and-statement-of-cash-flows-and-how-they-interrelate",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1915",
+   "type": "qcm",
+   "theme": "Gestion de l'officine",
+   "cas": "",
+   "question": "Quand classe-t-on un bien dans l’actif courant ?",
+   "options": [
+    "S’il est utilisé pendant plus de cinq ans au moins",
+    "S’il est loué à un tiers",
+    "S’il est utilisé ou consommé en un an ou moins",
+    "S’il a été offert",
+    "S’il n’a aucune valeur"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Principles of Accounting 1 (manuel universitaire, en anglais), 2.2",
+     "url": "https://openstax.org/books/principles-financial-accounting/pages/2-2-define-explain-and-provide-examples-of-current-and-noncurrent-assets-current-and-noncurrent-liabilities-equity-revenues-and-expenses",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1916",
+   "type": "qcm",
+   "theme": "Gestion de l'officine",
+   "cas": "",
+   "question": "Où classe-t-on une facture fournisseur à payer dans deux mois ?",
+   "options": [
+    "Dans les actifs incorporels",
+    "Dans les produits",
+    "Dans les dettes à long terme",
+    "Dans les capitaux propres",
+    "Dans les dettes à court terme"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Principles of Accounting 1 (manuel universitaire, en anglais), 2.2",
+     "url": "https://openstax.org/books/principles-financial-accounting/pages/2-2-define-explain-and-provide-examples-of-current-and-noncurrent-assets-current-and-noncurrent-liabilities-equity-revenues-and-expenses",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1917",
+   "type": "qcm",
+   "theme": "Gestion de l'officine",
+   "cas": "",
+   "question": "Quel élément est un actif non courant ?",
+   "options": [
+    "Le stock de médicaments et de laits",
+    "La créance d’un client",
+    "L’argent de la caisse",
+    "Le véhicule de livraison",
+    "Le stock de pansements"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Principles of Accounting 1 (manuel universitaire, en anglais), 2.2",
+     "url": "https://openstax.org/books/principles-financial-accounting/pages/2-2-define-explain-and-provide-examples-of-current-and-noncurrent-assets-current-and-noncurrent-liabilities-equity-revenues-and-expenses",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1918",
+   "type": "qcm",
+   "theme": "Gestion de l'officine",
+   "cas": "",
+   "question": "Qu’est-ce qu’un actif incorporel ?",
+   "options": [
+    "Un bien trop lourd à déplacer, comme un bâtiment",
+    "Un bien perdu",
+    "Un bien sans forme physique, comme une marque",
+    "Une dette ancienne",
+    "Un salaire non versé"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Principles of Accounting 1 (manuel universitaire, en anglais), 2.2",
+     "url": "https://openstax.org/books/principles-financial-accounting/pages/2-2-define-explain-and-provide-examples-of-current-and-noncurrent-assets-current-and-noncurrent-liabilities-equity-revenues-and-expenses",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
   }
  ]
 }
