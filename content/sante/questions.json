@@ -69640,6 +69640,234 @@
     "De la tétracycline",
     "De la gentamicine"
    ]
+  },
+  {
+   "id": "t1743",
+   "type": "qcm",
+   "theme": "Diarrhée",
+   "cas": "",
+   "question": "Quel est le mécanisme de la diarrhée due au lactulose ?",
+   "options": [
+    "Hormonal",
+    "Allergique",
+    "Infectieux",
+    "Osmotique",
+    "Moteur seulement"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Diarrhée",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-gastro-intestinaux/sympt%C3%B4mes-des-troubles-gastro-intestinaux/diarrh%C3%A9e",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1744",
+   "type": "qcm",
+   "theme": "Diarrhée",
+   "cas": "",
+   "question": "Quel trouble du sang peut suivre une diarrhée sévère ?",
+   "options": [
+    "Une hyperglycémie",
+    "Une hypokaliémie",
+    "Une hypercalcémie",
+    "Une polyglobulie",
+    "Une hyperlipidémie"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Diarrhée",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-gastro-intestinaux/sympt%C3%B4mes-des-troubles-gastro-intestinaux/diarrh%C3%A9e",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1745",
+   "type": "qcm",
+   "theme": "Diarrhée",
+   "cas": "",
+   "question": "Dans quels cas faut-il éviter le lopéramide ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Diarrhée",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-gastro-intestinaux/sympt%C3%B4mes-des-troubles-gastro-intestinaux/diarrh%C3%A9e",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "Manuel MSD, Diarrhée chez l’enfant",
+     "url": "https://www.msdmanuals.com/fr/professional/p%C3%A9diatrie/sympt%C3%B4mes-chez-le-nourrisson-et-l-enfant/diarrh%C3%A9e-chez-l-enfant",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "propositions": [
+    "Une suspicion de colite à Clostridioides difficile",
+    "Une shigellose suspectée",
+    "Un nourrisson",
+    "Une diarrhée simple, sans sang, chez un adulte"
+   ]
+  },
+  {
+   "id": "t1746",
+   "type": "qcm",
+   "theme": "Diarrhée",
+   "cas": "",
+   "question": "Pourquoi une solution de réhydratation orale associe-t-elle du glucose et du sodium ?",
+   "options": [
+    "Le glucose masque le goût amer du sodium",
+    "Le glucose aide à absorber le sodium",
+    "Le sodium empêche le glucose de fermenter",
+    "Le mélange détruit les bactéries de l’intestin",
+    "Le mélange arrête aussitôt les selles"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Thérapie de réhydratation orale",
+     "url": "https://www.msdmanuals.com/fr/professional/p%C3%A9diatrie/d%C3%A9shydratation-et-r%C3%A9hydratation-chez-l-enfant/th%C3%A9rapie-de-r%C3%A9hydratation-orale",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1747",
+   "type": "qcm",
+   "theme": "Diarrhée",
+   "cas": "",
+   "question": "Quelle est l’osmolarité de la solution de réhydratation orale recommandée par l’OMS ?",
+   "options": [
+    "24 mOsm/kg",
+    "100 mOsm/kg",
+    "245 mOsm/kg",
+    "600 mOsm/kg",
+    "1 200 mOsm/kg"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Thérapie de réhydratation orale",
+     "url": "https://www.msdmanuals.com/fr/professional/p%C3%A9diatrie/d%C3%A9shydratation-et-r%C3%A9hydratation-chez-l-enfant/th%C3%A9rapie-de-r%C3%A9hydratation-orale",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1748",
+   "type": "qcm",
+   "theme": "Diarrhée",
+   "cas": "",
+   "question": "Un parent veut réhydrater son enfant avec un soda. Que lui répondre ?",
+   "options": [
+    "Oui, s’il est servi bien frais à l’enfant malade",
+    "Oui, car le gaz calme les vomissements de l’enfant",
+    "Non, car il contient beaucoup trop de sodium pour lui",
+    "Oui, mais seulement la nuit, entre deux tétées",
+    "Non, il contient trop de sucre et trop peu de sodium"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Thérapie de réhydratation orale",
+     "url": "https://www.msdmanuals.com/fr/professional/p%C3%A9diatrie/d%C3%A9shydratation-et-r%C3%A9hydratation-chez-l-enfant/th%C3%A9rapie-de-r%C3%A9hydratation-orale",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1749",
+   "type": "qcm",
+   "theme": "Diarrhée",
+   "cas": "",
+   "question": "Un enfant diarrhéique vomit. Que faire en général de la réhydratation orale ?",
+   "options": [
+    "L’arrêter jusqu’au lendemain",
+    "La remplacer par du lait sucré",
+    "La poursuivre",
+    "La remplacer par du jus de fruits",
+    "La donner une fois par jour"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Thérapie de réhydratation orale",
+     "url": "https://www.msdmanuals.com/fr/professional/p%C3%A9diatrie/d%C3%A9shydratation-et-r%C3%A9hydratation-chez-l-enfant/th%C3%A9rapie-de-r%C3%A9hydratation-orale",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
   }
  ]
 }
