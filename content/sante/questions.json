@@ -68071,6 +68071,705 @@
    "mediqal": "",
    "modifiee": false,
    "niveau": "M1"
+  },
+  {
+   "id": "t1695",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Quelle loi porte le Code du travail au Sénégal depuis septembre 2026 ?",
+   "options": [
+    "La loi n° 97-17",
+    "La loi n° 2023-06",
+    "La loi n° 2026-18",
+    "La loi n° 73-62",
+    "La loi n° 2016-11"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2026-18 du 3 septembre 2026 portant Code du travail (Sénégal), JO n° 7931, art. 462",
+     "url": "https://www.vie-publique.sn/docs/56984d14-34a4-459e-8820-dbca07d9393c/JO-7931-du-17-septembre-2026.pdf",
+     "date": "03/09/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "explication": "La loi n° 97-17 de 1997 a été abrogée par ce nouveau Code."
+  },
+  {
+   "id": "t1696",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Que se passe-t-il si un contrat d’engagement à l’essai n’est pas écrit au Sénégal ?",
+   "options": [
+    "Il vaut un contrat à durée indéterminée",
+    "Il est nul et le salarié n’est pas payé",
+    "Il devient un contrat de stage",
+    "Il vaut un contrat à durée déterminée d’un an",
+    "Il est valable un mois seulement"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2026-18 du 3 septembre 2026 portant Code du travail (Sénégal), JO n° 7931, art. 93",
+     "url": "https://www.vie-publique.sn/docs/56984d14-34a4-459e-8820-dbca07d9393c/JO-7931-du-17-septembre-2026.pdf",
+     "date": "03/09/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1697",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Quelle est la durée maximale de l’essai au Sénégal, renouvellement compris ?",
+   "options": [
+    "1 mois",
+    "3 mois",
+    "12 mois",
+    "6 mois",
+    "24 mois"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2026-18 du 3 septembre 2026 portant Code du travail (Sénégal), JO n° 7931, art. 94",
+     "url": "https://www.vie-publique.sn/docs/56984d14-34a4-459e-8820-dbca07d9393c/JO-7931-du-17-septembre-2026.pdf",
+     "date": "03/09/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1698",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Quelles propositions sont exactes pour le contrat à durée déterminée au Sénégal ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2026-18 du 3 septembre 2026 portant Code du travail (Sénégal), JO n° 7931, art. 99",
+     "url": "https://www.vie-publique.sn/docs/56984d14-34a4-459e-8820-dbca07d9393c/JO-7931-du-17-septembre-2026.pdf",
+     "date": "03/09/2026"
+    },
+    {
+     "nom": "Loi n° 2026-18 du 3 septembre 2026 portant Code du travail (Sénégal), JO n° 7931, art. 100",
+     "url": "https://www.vie-publique.sn/docs/56984d14-34a4-459e-8820-dbca07d9393c/JO-7931-du-17-septembre-2026.pdf",
+     "date": "03/09/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "propositions": [
+    "Il doit être écrit",
+    "Il peut être renouvelé sans limite",
+    "Il est déposé à l’inspection du travail avant le début du travail",
+    "Sa durée initiale peut atteindre cinq ans dans tous les cas"
+   ],
+   "explication": "Il dure deux ans au plus et ne se renouvelle qu’une fois."
+  },
+  {
+   "id": "t1699",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Combien de fois un contrat à durée déterminée peut-il être renouvelé au Sénégal ?",
+   "options": [
+    "Jamais",
+    "Une seule fois",
+    "Deux fois",
+    "Quatre fois",
+    "Autant que les parties le veulent"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2026-18 du 3 septembre 2026 portant Code du travail (Sénégal), JO n° 7931, art. 100",
+     "url": "https://www.vie-publique.sn/docs/56984d14-34a4-459e-8820-dbca07d9393c/JO-7931-du-17-septembre-2026.pdf",
+     "date": "03/09/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1700",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Un employeur emploie un vendeur en contrat à durée déterminée pour occuper durablement un poste normal de l’officine. Quelle est la conséquence ?",
+   "options": [
+    "Le contrat vaut un contrat à durée indéterminée",
+    "Le contrat est annulé sans autre effet pour le vendeur",
+    "Le contrat devient un contrat de stage de six mois",
+    "L’officine doit fermer pendant la régularisation",
+    "Le vendeur perd son droit au congé payé"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2026-18 du 3 septembre 2026 portant Code du travail (Sénégal), JO n° 7931, art. 97",
+     "url": "https://www.vie-publique.sn/docs/56984d14-34a4-459e-8820-dbca07d9393c/JO-7931-du-17-septembre-2026.pdf",
+     "date": "03/09/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1701",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Le titulaire vend son officine. Que deviennent les contrats de travail en cours au Sénégal ?",
+   "options": [
+    "Ils continuent avec le nouvel employeur",
+    "Ils prennent fin le jour de la vente de l’officine",
+    "Ils deviennent des contrats d’essai de six mois",
+    "Ils sont suspendus jusqu’à l’accord du maire",
+    "Ils sont remplacés par des contrats de stage"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2026-18 du 3 septembre 2026 portant Code du travail (Sénégal), JO n° 7931, art. 111",
+     "url": "https://www.vie-publique.sn/docs/56984d14-34a4-459e-8820-dbca07d9393c/JO-7931-du-17-septembre-2026.pdf",
+     "date": "03/09/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1702",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Quand peut-on mettre fin à un contrat à durée déterminée avant son terme au Sénégal ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2026-18 du 3 septembre 2026 portant Code du travail (Sénégal), JO n° 7931, art. 166",
+     "url": "https://www.vie-publique.sn/docs/56984d14-34a4-459e-8820-dbca07d9393c/JO-7931-du-17-septembre-2026.pdf",
+     "date": "03/09/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "propositions": [
+    "En cas de faute lourde",
+    "Quand le chiffre d’affaires baisse un peu",
+    "En cas de force majeure",
+    "Quand un autre candidat se présente"
+   ],
+   "explication": "L’accord écrit des deux parties le permet aussi."
+  },
+  {
+   "id": "t1703",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "À quelle indemnité de fin de contrat un salarié en contrat à durée déterminée a-t-il droit en principe au Sénégal ?",
+   "options": [
+    "1 % de la rémunération brute",
+    "7 % de la rémunération brute",
+    "15 % de la rémunération brute",
+    "25 % de la rémunération brute",
+    "50 % de la rémunération brute"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2026-18 du 3 septembre 2026 portant Code du travail (Sénégal), JO n° 7931, art. 167",
+     "url": "https://www.vie-publique.sn/docs/56984d14-34a4-459e-8820-dbca07d9393c/JO-7931-du-17-septembre-2026.pdf",
+     "date": "03/09/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1704",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Que doit contenir la lettre de licenciement au Sénégal ?",
+   "options": [
+    "L’avis des autres salariés de l’officine",
+    "Le nom du futur remplaçant",
+    "Le ou les motifs de la rupture",
+    "Le chiffre d’affaires de l’officine",
+    "La signature du maire de la commune"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2026-18 du 3 septembre 2026 portant Code du travail (Sénégal), JO n° 7931, art. 149",
+     "url": "https://www.vie-publique.sn/docs/56984d14-34a4-459e-8820-dbca07d9393c/JO-7931-du-17-septembre-2026.pdf",
+     "date": "03/09/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1705",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Qui doit prouver la cause réelle et sérieuse d’un licenciement contesté au Sénégal ?",
+   "options": [
+    "L’employeur",
+    "Le salarié licencié",
+    "L’inspecteur du travail",
+    "Le délégué du personnel",
+    "Le tribunal"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2026-18 du 3 septembre 2026 portant Code du travail (Sénégal), JO n° 7931, art. 137",
+     "url": "https://www.vie-publique.sn/docs/56984d14-34a4-459e-8820-dbca07d9393c/JO-7931-du-17-septembre-2026.pdf",
+     "date": "03/09/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1706",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Dans quel cas un contrat à durée indéterminée peut-il être rompu sans préavis au Sénégal ?",
+   "options": [
+    "En cas de faute lourde",
+    "En cas de retard unique",
+    "En cas de maladie courte",
+    "En cas de grossesse de la salariée",
+    "En cas de désaccord sur les horaires"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2026-18 du 3 septembre 2026 portant Code du travail (Sénégal), JO n° 7931, art. 143",
+     "url": "https://www.vie-publique.sn/docs/56984d14-34a4-459e-8820-dbca07d9393c/JO-7931-du-17-septembre-2026.pdf",
+     "date": "03/09/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1707",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "De quel temps libre payé dispose un salarié pendant son préavis pour chercher un emploi au Sénégal ?",
+   "options": [
+    "1 heure par jour",
+    "1 jour par mois",
+    "4 jours par semaine",
+    "2 jours par semaine",
+    "Aucun"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2026-18 du 3 septembre 2026 portant Code du travail (Sénégal), JO n° 7931, art. 145",
+     "url": "https://www.vie-publique.sn/docs/56984d14-34a4-459e-8820-dbca07d9393c/JO-7931-du-17-septembre-2026.pdf",
+     "date": "03/09/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1708",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Quel document l’employeur remet-il au salarié à la fin du contrat au Sénégal ?",
+   "options": [
+    "Un certificat médical",
+    "Une lettre de recommandation",
+    "Un certificat de travail",
+    "Un extrait du bilan",
+    "Un certificat de bonne conduite"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2026-18 du 3 septembre 2026 portant Code du travail (Sénégal), JO n° 7931, art. 140",
+     "url": "https://www.vie-publique.sn/docs/56984d14-34a4-459e-8820-dbca07d9393c/JO-7931-du-17-septembre-2026.pdf",
+     "date": "03/09/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1709",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Quelle est, en règle générale, la durée légale du travail par semaine au Sénégal ?",
+   "options": [
+    "35 heures",
+    "40 heures",
+    "45 heures",
+    "48 heures",
+    "56 heures"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2026-18 du 3 septembre 2026 portant Code du travail (Sénégal), JO n° 7931, art. 241",
+     "url": "https://www.vie-publique.sn/docs/56984d14-34a4-459e-8820-dbca07d9393c/JO-7931-du-17-septembre-2026.pdf",
+     "date": "03/09/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1710",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Entre quelles heures le travail est-il considéré comme un travail de nuit au Sénégal ?",
+   "options": [
+    "18 heures et 6 heures",
+    "20 heures et 8 heures",
+    "22 heures et 5 heures",
+    "23 heures et 7 heures",
+    "Minuit et 4 heures"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2026-18 du 3 septembre 2026 portant Code du travail (Sénégal), JO n° 7931, art. 245",
+     "url": "https://www.vie-publique.sn/docs/56984d14-34a4-459e-8820-dbca07d9393c/JO-7931-du-17-septembre-2026.pdf",
+     "date": "03/09/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1711",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Quelle est la durée minimale du repos hebdomadaire au Sénégal ?",
+   "options": [
+    "12 heures de suite",
+    "24 heures de suite",
+    "6 heures de suite",
+    "72 heures de suite",
+    "8 heures de suite"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2026-18 du 3 septembre 2026 portant Code du travail (Sénégal), JO n° 7931, art. 246",
+     "url": "https://www.vie-publique.sn/docs/56984d14-34a4-459e-8820-dbca07d9393c/JO-7931-du-17-septembre-2026.pdf",
+     "date": "03/09/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1712",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Combien de jours ouvrables de congé un salarié acquiert-il par mois de service au Sénégal ?",
+   "options": [
+    "1 jour",
+    "4 jours",
+    "5 jours",
+    "7 jours",
+    "2 jours"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2026-18 du 3 septembre 2026 portant Code du travail (Sénégal), JO n° 7931, art. 249",
+     "url": "https://www.vie-publique.sn/docs/56984d14-34a4-459e-8820-dbca07d9393c/JO-7931-du-17-septembre-2026.pdf",
+     "date": "03/09/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1713",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Quelle est la durée du congé de maternité au Sénégal selon le Code de 2026 ?",
+   "options": [
+    "8 semaines",
+    "10 semaines",
+    "14 semaines",
+    "26 semaines",
+    "18 semaines"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2026-18 du 3 septembre 2026 portant Code du travail (Sénégal), JO n° 7931, art. 277",
+     "url": "https://www.vie-publique.sn/docs/56984d14-34a4-459e-8820-dbca07d9393c/JO-7931-du-17-septembre-2026.pdf",
+     "date": "03/09/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "explication": "Douze de ces semaines suivent l’accouchement."
+  },
+  {
+   "id": "t1714",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "À propos du salaire au Sénégal, quelle proposition est fausse ?",
+   "options": [
+    "Le salaire peut être payé en boissons alcoolisées",
+    "Le salaire peut être payé par virement bancaire",
+    "Le salaire peut être payé en espèces",
+    "Le salaire mensuel est payé au plus tard 8 jours après la fin du mois",
+    "Le salaire est payé directement au travailleur"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2026-18 du 3 septembre 2026 portant Code du travail (Sénégal), JO n° 7931, art. 198",
+     "url": "https://www.vie-publique.sn/docs/56984d14-34a4-459e-8820-dbca07d9393c/JO-7931-du-17-septembre-2026.pdf",
+     "date": "03/09/2026"
+    },
+    {
+     "nom": "Loi n° 2026-18 du 3 septembre 2026 portant Code du travail (Sénégal), JO n° 7931, art. 199",
+     "url": "https://www.vie-publique.sn/docs/56984d14-34a4-459e-8820-dbca07d9393c/JO-7931-du-17-septembre-2026.pdf",
+     "date": "03/09/2026"
+    },
+    {
+     "nom": "Loi n° 2026-18 du 3 septembre 2026 portant Code du travail (Sénégal), JO n° 7931, art. 201",
+     "url": "https://www.vie-publique.sn/docs/56984d14-34a4-459e-8820-dbca07d9393c/JO-7931-du-17-septembre-2026.pdf",
+     "date": "03/09/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "genre": "censure"
+  },
+  {
+   "id": "t1715",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Que dit le Code du travail sénégalais de la salariée enceinte ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2026-18 du 3 septembre 2026 portant Code du travail (Sénégal), JO n° 7931, art. 275",
+     "url": "https://www.vie-publique.sn/docs/56984d14-34a4-459e-8820-dbca07d9393c/JO-7931-du-17-septembre-2026.pdf",
+     "date": "03/09/2026"
+    },
+    {
+     "nom": "Loi n° 2026-18 du 3 septembre 2026 portant Code du travail (Sénégal), JO n° 7931, art. 276",
+     "url": "https://www.vie-publique.sn/docs/56984d14-34a4-459e-8820-dbca07d9393c/JO-7931-du-17-septembre-2026.pdf",
+     "date": "03/09/2026"
+    },
+    {
+     "nom": "Loi n° 2026-18 du 3 septembre 2026 portant Code du travail (Sénégal), JO n° 7931, art. 278",
+     "url": "https://www.vie-publique.sn/docs/56984d14-34a4-459e-8820-dbca07d9393c/JO-7931-du-17-septembre-2026.pdf",
+     "date": "03/09/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "propositions": [
+    "L’employeur ne peut pas refuser de l’embaucher à cause de sa grossesse",
+    "Ses absences pour les examens médicaux obligatoires ne sont pas payées",
+    "Elle peut démissionner sans préavis",
+    "Son contrat prend fin à l’accouchement"
+   ]
   }
  ]
 }
