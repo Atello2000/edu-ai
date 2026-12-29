@@ -4,14 +4,14 @@ const jwt      = require('jsonwebtoken');
 const crypto   = require('crypto');
 const router   = express.Router();
 const db       = require('../db');
-const { JWT_SECRET, REFRESH_SECRET, ACCESS_COOKIE_OPTS } = require('../middleware/auth');
+const { JWT_SECRET, REFRESH_SECRET } = require('../middleware/auth');
 const { generateAndSetCsrfToken } = require('../middleware/csrf');
 const { sendVerifyEmail, sendResetEmail } = require('../services/email');
 const { doubleCsrfProtection } = require('../middleware/csrf');
 const { MONTHLY_JETONS } = require('../services/jetons');
 const logger   = require('../services/logger');
 
-const { REFRESH_COOKIE_OPTS, issueRefreshToken, consumeRefreshToken, revokeAllForUser, issuedAtAfterRevocation } = require('../services/refreshTokens');
+const { refreshCookieOpts, accessCookieOpts, issueRefreshToken, consumeRefreshToken, revokeAllForUser, issuedAtAfterRevocation } = require('../services/refreshTokens');
 
 const EMAIL_RE   = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const BETA_LIMIT = parseInt(process.env.BETA_USER_LIMIT || '100', 10);
@@ -31,17 +31,17 @@ function getAppUrl(req) {
   return raw.trim().replace(/\/+$/, ''); // retire juste les slashes finaux, pas de patch protocole
 }
 
-async function setToken(res, userId, req) {
+async function setToken(res, userId, req, remember) {
   const row = await db.prepare('SELECT session_invalidated_at FROM users WHERE id = ?').get(userId);
   const issuedAt = issuedAtAfterRevocation(row?.session_invalidated_at);
   const token = jwt.sign({ userId, iat: issuedAt }, JWT_SECRET, { expiresIn: '1h' });
-  res.cookie('jangalai.token',   token, ACCESS_COOKIE_OPTS);
-  res.cookie('jangalai.refresh', await issueRefreshToken(userId, issuedAt), REFRESH_COOKIE_OPTS);
+  res.cookie('jangalai.token',   token, accessCookieOpts(remember));
+  res.cookie('jangalai.refresh', await issueRefreshToken(userId, issuedAt, remember), refreshCookieOpts(remember));
   if (req) generateAndSetCsrfToken(req, res);
 }
 
 // Le token doit avoir été émis APRÈS session_invalidated_at (logout / reset),
-// sinon un cookie volé resterait utilisable jusqu'à 7 jours sur ces routes.
+// sinon un cookie volé resterait utilisable jusqu'à son expiration sur ces routes.
 async function rejectIfRevoked(decoded) {
   if (!decoded?.userId) return null;
   const row = await db.prepare('SELECT session_invalidated_at FROM users WHERE id = ?').get(decoded.userId);
@@ -65,8 +65,8 @@ async function getTokenUser(req, res) {
     if (!result) return null;
     if (!(await rejectIfRevoked({ userId: result.userId, iat: result.iat }))) return null;
     const newToken = jwt.sign({ userId: result.userId }, JWT_SECRET, { expiresIn: '1h' });
-    res.cookie('jangalai.token', newToken, ACCESS_COOKIE_OPTS);
-    if (result.newRefreshToken) res.cookie('jangalai.refresh', result.newRefreshToken, REFRESH_COOKIE_OPTS);
+    res.cookie('jangalai.token', newToken, accessCookieOpts(result.remember));
+    if (result.newRefreshToken) res.cookie('jangalai.refresh', result.newRefreshToken, refreshCookieOpts(result.remember));
     return { userId: result.userId };
   }
   return null;
@@ -175,7 +175,7 @@ router.post('/register', async (req, res) => {
 
 // ── POST /api/auth/login ──────────────────────────────────────────────────────
 router.post('/login', async (req, res) => {
-  const { email, password } = req.body || {};
+  const { email, password, remember } = req.body || {};
   if (!email || !password)
     return res.status(400).json({ error: 'Email et mot de passe requis.' });
 
@@ -190,7 +190,7 @@ router.post('/login', async (req, res) => {
   if (!row || !row.password || !match)
     return res.status(401).json({ error: 'Email ou mot de passe incorrect.' });
 
-  await setToken(res, row.id, req);
+  await setToken(res, row.id, req, typeof remember === 'boolean' ? remember : undefined);
   res.json({ user: withAdminFlag({ id: row.id, email: row.email, name: row.name, plan: row.plan, email_verified: row.email_verified, created_at: row.created_at }) });
 });
 

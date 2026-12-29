@@ -1,16 +1,9 @@
 const jwt = require('jsonwebtoken');
 const { prepare } = require('../db');
-const { REFRESH_SECRET, REFRESH_COOKIE_OPTS, consumeRefreshToken } = require('../services/refreshTokens');
+const { REFRESH_SECRET, refreshCookieOpts, accessCookieOpts, consumeRefreshToken } = require('../services/refreshTokens');
 
 const JWT_SECRET = process.env.SESSION_SECRET;
 if (!JWT_SECRET) throw new Error('SESSION_SECRET non configuré');
-
-const ACCESS_COOKIE_OPTS = {
-  httpOnly: true,
-  secure:   process.env.NODE_ENV === 'production',
-  sameSite: 'lax',
-  maxAge:   60 * 60 * 1000, // 1h
-};
 
 // Retourne { userId, iat } ou null — iat sert à vérifier la révocation de session.
 // Le refresh token est tourné à chaque usage (services/refreshTokens.js).
@@ -18,9 +11,9 @@ async function tryRefreshAccess(req, res) {
   const result = await consumeRefreshToken(req.cookies?.['jangalai.refresh']);
   if (!result) return null;
   const newToken = jwt.sign({ userId: result.userId }, JWT_SECRET, { expiresIn: '1h' });
-  res.cookie('jangalai.token', newToken, ACCESS_COOKIE_OPTS);
+  res.cookie('jangalai.token', newToken, accessCookieOpts(result.remember));
   if (result.newRefreshToken) {
-    res.cookie('jangalai.refresh', result.newRefreshToken, REFRESH_COOKIE_OPTS);
+    res.cookie('jangalai.refresh', result.newRefreshToken, refreshCookieOpts(result.remember));
   }
   return { userId: result.userId, iat: result.iat };
 }
@@ -71,4 +64,4 @@ async function requireAuth(req, res, next) {
   next();
 }
 
-module.exports = { requireAuth, JWT_SECRET, REFRESH_SECRET, ACCESS_COOKIE_OPTS };
+module.exports = { requireAuth, JWT_SECRET, REFRESH_SECRET };

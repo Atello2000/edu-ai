@@ -117,3 +117,20 @@ test('reconnexion immédiate : iat est strictement postérieur à la révocation
 
   expect(issuedAt * 1000).toBeGreaterThan(new Date(invalidatedAt).getTime());
 });
+
+describe('se souvenir de moi', () => {
+  const jours = token => { const d = require('jsonwebtoken').decode(token); return (d.exp - d.iat) / 86400; };
+
+  test.each([[true, 30], [false, 1], [undefined, 7]])('choix %s : %i jour(s), gardé après rotation', async (choix, duree) => {
+    const token = await issueRefreshToken(42, null, choix);
+    expect(jours(token)).toBe(duree);
+    const expire = new Date([...db.__tokens.values()][0].expires_at).getTime();
+    expect(Math.round((expire - Date.now()) / 86400000)).toBe(duree);
+
+    const result = await consumeRefreshToken(token);
+    expect(result.remember).toBe(choix);
+    expect(jours(result.newRefreshToken)).toBe(duree);
+    // Fenêtre de grâce : le choix reste connu même sans nouveau token
+    expect((await consumeRefreshToken(token)).remember).toBe(choix);
+  });
+});

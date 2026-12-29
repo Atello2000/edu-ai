@@ -77,3 +77,17 @@ test('both signup paths use the same 80-credit allocation', async () => {
   expect(mockInserts).toHaveLength(2);
   expect(mockInserts.every(sql => /, 80,/.test(sql))).toBe(true);
 });
+test.each([
+  [true,   'Max-Age=2592000', true],
+  [false,  null,              false],
+  [undefined, 'Max-Age=604800', true],
+  ['oui',  'Max-Age=604800',  true],
+])('login avec remember=%s : durée des cookies', async (remember, refreshAge, accessPersistant) => {
+  const res = await request(app).post('/auth/login').send({ email: 'audit@example.com', password: 'old-password', remember });
+  expect(res.status).toBe(200);
+  const cookie = nom => res.headers['set-cookie'].find(c => c.startsWith(nom + '='));
+  if (refreshAge) expect(cookie('jangalai.refresh')).toContain(refreshAge);
+  else expect(cookie('jangalai.refresh')).not.toMatch(/Max-Age|Expires/i);
+  expect(/Max-Age|Expires/i.test(cookie('jangalai.token'))).toBe(accessPersistant);
+  expect(cookie('jangalai.refresh')).toContain('HttpOnly');
+});

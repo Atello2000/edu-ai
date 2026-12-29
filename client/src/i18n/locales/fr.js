@@ -16,6 +16,7 @@ export default {
     passwordMinPlaceholder: '8 caractères minimum',
     login: 'Se connecter',
     loginLoading: 'Connexion…',
+    remember: 'Se souvenir de moi',
     forgot: 'Mot de passe oublié ?',
     register: 'Créer mon compte',
     registerLoading: 'Création…',
