@@ -306,3 +306,6 @@ body .header-logo .jlogo { font-size:1.45rem; background:#10245c; border-radius:
 .app-header .streak-badge { white-space:nowrap; }
 /* Petit écran avec une série affichée : le thème se change dans Paramètres. */
 @media (max-width:430px) { .app-header .header-right:has(.streak-badge) .theme-toggle-btn { display:none; } }
+.daily-autre { order:3; min-height:54px; margin:14px 0 4px; padding:12px 20px; border:2px solid rgba(255,255,255,.55); border-radius:14px; background:none; color:#fff; font:700 1.05rem 'Outfit',sans-serif; cursor:pointer; }
+.daily-autre:hover { background:#1742a8; }
+@media (max-width:760px) { .daily-autre { width:100%; margin-top:0; } }

@@ -81,8 +81,8 @@ export default {
     hero: {
       title1: 'La pharmacie,',
       title2: 'ça se retient.',
-      subtitle: 'En études ou en exercice, transformez vos documents en fiches, en quiz et en cartes à réviser.',
-      cta: 'Ajouter mon premier document',
+      subtitle: 'En études ou en exercice, choisissez un sujet ou ajoutez vos documents, puis révisez en quiz et en cartes.',
+      cta: 'Commencer à réviser',
       noteLabel: 'votre cours',
       noteTitle: 'Le paludisme',
       noteText: "CTA = dérivé de l'artémisinine, action rapide + 2e antipaludique, action longue",
@@ -133,8 +133,8 @@ export default {
       audioHead: 'Pharmacologie S5',
     },
     how: {
-      s1: 'Ajoutez votre cours',
-      s1Text: 'PDF, PowerPoint ou Word. Dites si vous voulez comprendre, mémoriser ou préparer un examen proche.',
+      s1: 'Choisissez un sujet ou un document',
+      s1Text: 'Tapez un sujet, ou ajoutez un PDF, un PowerPoint ou un Word. Dites si vous voulez comprendre, mémoriser ou préparer un examen proche.',
       s2: 'Révisez un peu chaque jour',
       s2Text: "Vos cartes à revoir passent en premier, puis les notions que vous maîtrisez le moins.",
       s2Card: 'Votre révision du jour',
@@ -243,7 +243,7 @@ export default {
       a11: "Oui. La recharge ponctuelle vous permet d'ajouter 50 jetons pour 1 000 F CFA, sans modifier votre plan en cours. C'est idéal si vous avez épuisé vos jetons en milieu de mois ou si vous souhaitez tester l'application avant de vous abonner. La recharge est disponible depuis la section Tarifs de l'application.",
     },
     cta: {
-      title: "Votre prochain cours vous attend",
+      title: "Que révisez-vous aujourd'hui ?",
       note: "80 jetons offerts à l'inscription, sans carte bancaire",
     },
     footer: {

@@ -80,8 +80,8 @@ export default {
     hero: {
       title1: 'Pharmacy,',
       title2: 'made to stick.',
-      subtitle: 'Studying or practising, turn your documents into study sheets, quizzes and cards to review.',
-      cta: 'Add my first document',
+      subtitle: 'Studying or practising, pick a topic or add your documents, then review with quizzes and cards.',
+      cta: 'Start reviewing',
       noteLabel: 'your course',
       noteTitle: 'Malaria',
       noteText: 'ACT = artemisinin derivative, fast action + 2nd antimalarial, long action',
@@ -132,8 +132,8 @@ export default {
       audioHead: 'Pharmacology S5',
     },
     how: {
-      s1: 'Add your course',
-      s1Text: 'PDF, PowerPoint or Word. Say whether you want to understand, memorise or prepare for an upcoming exam.',
+      s1: 'Pick a topic or a document',
+      s1Text: 'Type a topic, or add a PDF, PowerPoint or Word file. Say whether you want to understand, memorise or prepare for an upcoming exam.',
       s2: 'Revise a little every day',
       s2Text: 'Your due cards come first, then the topics you know least.',
       s2Card: "Today's revision",
@@ -242,7 +242,7 @@ export default {
       a11: 'Yes. The one-time top-up lets you add 50 tokens for 1,000 F CFA, without changing your current plan. Ideal if you run out of tokens mid-month or want to try the app before subscribing. The top-up is available from the Pricing section of the app.',
     },
     cta: {
-      title: "Your next course is waiting",
+      title: "What will you review today?",
       note: "80 tokens free when you sign up, no bank card",
     },
     footer: {

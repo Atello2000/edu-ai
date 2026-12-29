@@ -4,7 +4,7 @@ import { getLang } from '../utils/lang';
 import toast from '../utils/toast';
 import { useAuth } from '../hooks/useAuth';
 import { sm2Update, cardHash } from '../hooks/useFlashcards.js';
-import Dessin, { Bravo, Vide } from './Dessin.jsx';
+import Dessin, { Bravo } from './Dessin.jsx';
 import './ForYouSection.css';
 
 const IconCards  = () => <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round"><rect x="2" y="6" width="20" height="14" rx="2"/><path d="M16 2H8a2 2 0 0 0-2 2v2h12V4a2 2 0 0 0-2-2z"/></svg>;
@@ -14,6 +14,12 @@ const IconSearch = () => <svg width="14" height="14" viewBox="0 0 24 24" fill="n
 const HISTORY_KEY   = 'jangalai-sessions';
 const SRS_KEY       = 'jangalai-srs';
 const EXAM_DATE_KEY = 'jangalai-exam-date';
+
+// Proposés tant que la personne n'a encore ajouté aucun document.
+const SUJETS_DEPART = [
+  'Paludisme et antipaludiques', 'Antibiotiques et résistances', 'Hypertension artérielle',
+  'Insulines et antidiabétiques oraux', 'Antalgiques et douleur', "Conseils à l'officine",
+];
 
 /** Supprime les marqueurs Markdown courants (gras, italique, code) du texte affiché. */
 function stripMd(text = '') {
@@ -62,6 +68,7 @@ export default function ForYouSection({ onActivity, onUpload, onSRSReview }) {
   const [fcIdx, setFcIdx]             = useState(0);
   const [flipped, setFlipped]         = useState(false);
   const touchStartX = useRef(null);
+  const rechercheRef = useRef(null);
   const [activityData, setActivityData] = useState(null);
   const [examDate, setExamDate] = useState(() => localStorage.getItem(EXAM_DATE_KEY) || '');
   const activitySummaryUrl = `/api/activity/summary${examDate ? `?examDate=${encodeURIComponent(examDate)}` : ''}`;
@@ -204,11 +211,12 @@ export default function ForYouSection({ onActivity, onUpload, onSRSReview }) {
             run: () => generate(untestedTopic.name, 'quiz'),
           }
         : {
-            eyebrow: 'Commencer une session',
-            title: 'Ajoutez votre prochain cours',
-            detail: 'Jangpharma pourra ensuite identifier les notions à réviser en priorité.',
-            action: 'Charger un cours',
-            run: onUpload,
+            eyebrow: 'Sans document, ça marche aussi',
+            title: 'Que voulez-vous réviser ?',
+            detail: 'Tapez un sujet ou choisissez-en un plus bas. Vos propres documents peuvent venir plus tard.',
+            action: 'Choisir un sujet',
+            run: () => rechercheRef.current?.focus(),
+            autre: 'Ajouter un document',
           };
 
   function updateExamDate(value) {
@@ -216,6 +224,43 @@ export default function ForYouSection({ onActivity, onUpload, onSRSReview }) {
     if (value) localStorage.setItem(EXAM_DATE_KEY, value);
     else localStorage.removeItem(EXAM_DATE_KEY);
   }
+
+  // Recherche libre : en haut quand il n'y a encore aucun cours.
+  const recherche = (
+    <div className="foryou-search">
+      <div className="fy-search-wrap">
+        <span className="fy-search-icon"><IconSearch /></span>
+        <input
+          className="fy-search-input"
+          ref={rechercheRef}
+          aria-label="Sujet de pharmacie à réviser"
+          type="text"
+          placeholder="Réviser un sujet de pharmacie…"
+          value={custom}
+          onChange={e => setCustom(e.target.value)}
+          onKeyDown={e => { if (e.key === 'Enter' && custom.trim()) generate(custom.trim(), 'quiz'); }}
+        />
+      </div>
+      {custom.trim() && (
+        <div className="fy-action-bar">
+          <button
+            className="fy-action-btn fy-flash"
+            disabled={isLoading}
+            onClick={() => generate(custom.trim(), 'flashcards')}
+          >
+            {loadingKey === `${custom.trim()}|flashcards` ? <span className="fy-btn-spinner" /> : <IconCards />} Flashcards
+          </button>
+          <button
+            className="fy-action-btn fy-quiz"
+            disabled={isLoading}
+            onClick={() => generate(custom.trim(), 'quiz')}
+          >
+            {loadingKey === `${custom.trim()}|quiz` ? <span className="fy-btn-spinner" /> : <IconQuiz />} Quiz
+          </button>
+        </div>
+      )}
+    </div>
+  );
 
   return (
     <div className="foryou-section">
@@ -230,12 +275,13 @@ export default function ForYouSection({ onActivity, onUpload, onSRSReview }) {
         <button className="daily-primary-action" onClick={priority.run} disabled={!priority.run || isLoading}>
           {isLoading ? 'Préparation…' : priority.action}
         </button>
+        {priority.autre && <button className="daily-autre" onClick={onUpload}>{priority.autre}</button>}
         <svg className="daily-dessin" aria-hidden="true" viewBox="0 0 250 210" width="230" height="193" fill="none" strokeLinecap="round" strokeLinejoin="round"><rect x="60" y="34" width="120" height="156" rx="16" fill="#F1CF7A" transform="rotate(-14 125 120)" /><rect x="70" y="30" width="120" height="156" rx="16" fill="#A78BFA" transform="rotate(10 125 120)" /><g transform="rotate(-2 125 120)"><rect x="64" y="34" width="124" height="160" rx="16" fill="#1742A8" /><rect x="64" y="27" width="124" height="160" rx="16" fill="#fff" /><path d="M84 52h52M84 68h36" stroke="#D3DFFB" strokeWidth="8" /><path d="M100 118l18 18 32-40" stroke="#0D9488" strokeWidth="13" /></g></svg>
       </section>
 
       <div className="daily-exam-row scotch">
         <div>
-          <span className="daily-exam-label">Prochain examen</span>
+          <span className="daily-exam-label">Prochain examen ou formation</span>
           <span className="daily-exam-status">
             {examDays === null ? 'Ajoutez une date pour rythmer votre préparation' : examDays === 0 ? "Aujourd’hui" : `J-${examDays}`}
           </span>
@@ -245,7 +291,7 @@ export default function ForYouSection({ onActivity, onUpload, onSRSReview }) {
           value={examDate}
           min={new Date().toISOString().slice(0, 10)}
           onChange={event => updateExamDate(event.target.value)}
-          aria-label="Date du prochain examen"
+          aria-label="Date du prochain examen ou de la prochaine formation"
         />
       </div>
 
@@ -278,9 +324,11 @@ export default function ForYouSection({ onActivity, onUpload, onSRSReview }) {
         </div>
       )}
 
+      {recentTopics.length === 0 && recherche}
+
       {/* Révisions secondaires */}
       <div className="foryou-header">
-        <span className="foryou-title">Mes cours à réviser</span>
+        <span className="foryou-title">{recentTopics.length > 0 ? 'Mes cours à réviser' : 'Des sujets pour commencer'}</span>
         {recentTopics.length > 0 && (
           <button className="fy-clear-btn" onClick={clearHistory} title="Effacer l'historique">
             <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -335,41 +383,25 @@ export default function ForYouSection({ onActivity, onUpload, onSRSReview }) {
           })}
         </div>
       ) : (
-        <Vide type="mortier">Vos cours apparaîtront ici, chacun avec son quiz et ses cartes.</Vide>
+        <div className="fy-courses-list">
+          {SUJETS_DEPART.map(nom => (
+            <div key={nom} className="fy-course-card">
+              <Dessin nom={nom} fond className="fy-image" />
+              <div className="fy-course-left"><span className="fy-course-name">{nom}</span></div>
+              <div className="fy-course-actions">
+                <button className="fy-card-btn fy-flash" disabled={isLoading} onClick={() => generate(nom, 'flashcards')}>
+                  {loadingKey === `${nom}|flashcards` ? <span className="fy-btn-spinner" /> : <IconCards />} Flash
+                </button>
+                <button className="fy-card-btn fy-quiz" disabled={isLoading} onClick={() => generate(nom, 'quiz')}>
+                  {loadingKey === `${nom}|quiz` ? <span className="fy-btn-spinner" /> : <IconQuiz />} Quiz
+                </button>
+              </div>
+            </div>
+          ))}
+        </div>
       )}
 
-      {/* Recherche libre */}
-      <div className="foryou-search">
-        <div className="fy-search-wrap">
-          <span className="fy-search-icon"><IconSearch /></span>
-          <input
-            className="fy-search-input"
-            type="text"
-            placeholder="Réviser un sujet de pharmacie…"
-            value={custom}
-            onChange={e => setCustom(e.target.value)}
-            onKeyDown={e => { if (e.key === 'Enter' && custom.trim()) generate(custom.trim(), 'quiz'); }}
-          />
-        </div>
-        {custom.trim() && (
-          <div className="fy-action-bar">
-            <button
-              className="fy-action-btn fy-flash"
-              disabled={isLoading}
-              onClick={() => generate(custom.trim(), 'flashcards')}
-            >
-              {loadingKey === `${custom.trim()}|flashcards` ? <span className="fy-btn-spinner" /> : <IconCards />} Flashcards
-            </button>
-            <button
-              className="fy-action-btn fy-quiz"
-              disabled={isLoading}
-              onClick={() => generate(custom.trim(), 'quiz')}
-            >
-              {loadingKey === `${custom.trim()}|quiz` ? <span className="fy-btn-spinner" /> : <IconQuiz />} Quiz
-            </button>
-          </div>
-        )}
-      </div>
+      {recentTopics.length > 0 && recherche}
 
       {/* Modal résultat */}
       {result && (
