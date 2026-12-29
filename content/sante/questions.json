@@ -63245,6 +63245,130 @@
    "niveau": "M1"
   },
   {
+   "id": "t1544",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Comment le mébendazole agit-il sur les vers ?",
+   "options": [
+    "Il bloque l’acétylcholinestérase du ver",
+    "Il bloque la formation des microtubules",
+    "Il détruit l’ergostérol",
+    "Il bloque le ribosome 30S",
+    "Il chélate le fer"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 7.6",
+     "url": "https://openstax.org/books/pharmacology/pages/7-6-antiparasitic-and-anthelminthic-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1545",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Que faut-il éviter pendant un traitement par tinidazole ?",
+   "options": [
+    "Le lait",
+    "Le soleil",
+    "Le café",
+    "L’alcool",
+    "Le sel"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 7.6",
+     "url": "https://openstax.org/books/pharmacology/pages/7-6-antiparasitic-and-anthelminthic-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1546",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Pourquoi passer un peigne fin après un traitement contre les poux ?",
+   "options": [
+    "Le produit colle aux cheveux",
+    "Les poux adultes sont résistants",
+    "Le peigne active le produit",
+    "Les lentes résistent au produit",
+    "Le cuir chevelu doit respirer"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 7.6",
+     "url": "https://openstax.org/books/pharmacology/pages/7-6-antiparasitic-and-anthelminthic-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1547",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Quel produit contre les poux est un organophosphoré ?",
+   "options": [
+    "La perméthrine",
+    "Le lindane",
+    "Le spinosad",
+    "Le malathion",
+    "L’ivermectine"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 7.6",
+     "url": "https://openstax.org/books/pharmacology/pages/7-6-antiparasitic-and-anthelminthic-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
    "id": "t1624",
    "type": "qcm",
    "theme": "Hématologie",
