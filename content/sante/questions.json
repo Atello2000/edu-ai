@@ -63615,6 +63615,198 @@
    "niveau": "M1"
   },
   {
+   "id": "t1556",
+   "type": "qcm",
+   "theme": "Système nerveux",
+   "cas": "",
+   "question": "Quel effet sur la bouche une prise longue de phénytoïne peut-elle provoquer ?",
+   "options": [
+    "Une perte du goût",
+    "Une langue noire",
+    "Un gonflement des gencives",
+    "Une chute des dents",
+    "Une bouche brûlante"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 12.1",
+     "url": "https://openstax.org/books/pharmacology/pages/12-1-epilepsy-and-anticonvulsant-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1557",
+   "type": "qcm",
+   "theme": "Système nerveux",
+   "cas": "",
+   "question": "Quel type de crise se manifeste par quelques secondes de regard fixe ?",
+   "options": [
+    "L’absence",
+    "La crise tonico-clonique",
+    "La crise focale motrice",
+    "L’état de mal",
+    "Le spasme de sanglot"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 12.1",
+     "url": "https://openstax.org/books/pharmacology/pages/12-1-epilepsy-and-anticonvulsant-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1558",
+   "type": "qcm",
+   "theme": "Système nerveux",
+   "cas": "",
+   "question": "Quel examen enregistre l’activité électrique du cerveau dans l’épilepsie ?",
+   "options": [
+    "L’électrocardiogramme",
+    "L’électromyogramme",
+    "Le scanner",
+    "L’électroencéphalogramme",
+    "La ponction lombaire"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 12.1",
+     "url": "https://openstax.org/books/pharmacology/pages/12-1-epilepsy-and-anticonvulsant-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1559",
+   "type": "qcm",
+   "theme": "Système nerveux",
+   "cas": "",
+   "question": "À quel moment prélève-t-on le sang pour une concentration résiduelle de phénytoïne ?",
+   "options": [
+    "Une heure après la prise",
+    "Au milieu de la nuit",
+    "Juste avant la prise suivante",
+    "Pendant la crise",
+    "Deux jours après la prise"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 12.1",
+     "url": "https://openstax.org/books/pharmacology/pages/12-1-epilepsy-and-anticonvulsant-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1560",
+   "type": "qcm",
+   "theme": "Système nerveux",
+   "cas": "",
+   "question": "Pourquoi ne donne-t-on pas la dopamine elle-même dans la maladie de Parkinson ?",
+   "options": [
+    "Elle est trop chère",
+    "Elle bloque elle-même tous ses récepteurs",
+    "Elle détruit la lévodopa",
+    "Elle provoque un diabète",
+    "Elle passe mal la barrière du cerveau"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 11.2",
+     "url": "https://openstax.org/books/pharmacology/pages/11-2-anti-parkinsonian-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1561",
+   "type": "qcm",
+   "theme": "Système nerveux",
+   "cas": "",
+   "question": "Quels effets indésirables un antiparkinsonien anticholinergique peut-il donner ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 11.2",
+     "url": "https://openstax.org/books/pharmacology/pages/11-2-anti-parkinsonian-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "Une bouche sèche",
+    "Une rétention d’urine",
+    "Une mydriase",
+    "Une salivation abondante"
+   ]
+  },
+  {
    "id": "t1624",
    "type": "qcm",
    "theme": "Hématologie",
