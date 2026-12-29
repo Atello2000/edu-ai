@@ -1,6 +1,6 @@
 {
  "credit": {
-  "texte": "Questions adaptées de MediQAl (Bazoge, 2026), licence CC BY 4.0. Certains énoncés et certaines réponses ont été modifiés.",
+  "texte": "Une partie des questions est adaptée de MediQAl (Bazoge, 2026, CC BY 4.0) et de FrenchMedMCQA (Labrak et coll., 2022, dépôt publié sous Apache 2.0). Certains énoncés et certaines réponses ont été modifiés. Les autres questions et les articles sont rédigés à partir des sources citées.",
   "licence": "https://creativecommons.org/licenses/by/4.0/deed.fr"
  },
  "questions": [
@@ -10000,6 +10000,4069 @@
    "noteRelecteur": "Vaccin inactivé et rappel confirmés. La durée de 10 ans est à relire.",
    "verification": "Confirmée en partie",
    "mediqal": "2286",
+   "modifiee": false
+  },
+  {
+   "id": "r1",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Au Sénégal, où la vente au détail de médicaments est-elle autorisée ?",
+   "options": [
+    "Officine de pharmacie",
+    "Marché, si le vendeur est pharmacien",
+    "Dépôt privé de produits pharmaceutiques",
+    "Foire, avec un étalage surveillé",
+    "Voie publique, pour les médicaments sans ordonnance"
+   ],
+   "reponse": [
+    "A",
+    "C"
+   ],
+   "senegal": "conforme",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 6",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "r2",
+   "type": "ouverte",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Dépôt privé de médicaments au Sénégal : dans quelle localité peut-il être autorisé, et quel pharmacien peut le créer ?",
+   "options": [],
+   "reponse": "Dans une localité dépourvue d'officine. Il est créé par un pharmacien titulaire d'officine autorisé à le faire, dans le département où il est installé.",
+   "senegal": "conforme",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 2 et 8",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "r3",
+   "type": "ouverte",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Peut-on créer une officine à l'intérieur d'une clinique ou d'un hôpital au Sénégal ?",
+   "options": [],
+   "reponse": "Non. La création d'une officine est interdite à l'intérieur d'une structure sanitaire, privée ou publique.",
+   "senegal": "conforme",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 17",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "r4",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Au-delà de quelle durée de fermeture l'autorisation d'une officine devient-elle caduque au Sénégal ?",
+   "options": [
+    "3 mois",
+    "6 mois",
+    "1 an",
+    "2 ans",
+    "5 ans"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "conforme",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 17",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "r5",
+   "type": "ouverte",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Le titulaire s'absente. À quelle condition son officine peut-elle rester ouverte, et quelle est la durée maximale du remplacement ?",
+   "options": [],
+   "reponse": "Il doit être régulièrement remplacé par un autre pharmacien. Le remplacement ne peut excéder un an, sauf cas de force majeure.",
+   "senegal": "conforme",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 26",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "r6",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Après le décès du titulaire, pendant combien de temps au maximum les héritiers peuvent-ils maintenir l'officine ouverte avec un pharmacien gérant ?",
+   "options": [
+    "6 mois",
+    "1 an",
+    "2 ans",
+    "3 ans",
+    "5 ans"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "conforme",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 26",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "r7",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Quelles affirmations sur le préparateur en pharmacie sont exactes au Sénégal ?",
+   "options": [
+    "Il travaille sous la responsabilité et le contrôle effectif du pharmacien",
+    "Il peut seconder le titulaire dans la délivrance",
+    "Il peut se substituer au pharmacien absent",
+    "Il peut être propriétaire de l'officine à ce titre",
+    "Il peut seconder le titulaire dans la préparation"
+   ],
+   "reponse": [
+    "A",
+    "B",
+    "E"
+   ],
+   "senegal": "conforme",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 23 à 25",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "r8",
+   "type": "ouverte",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Le service de garde est-il facultatif pour une officine au Sénégal ?",
+   "options": [],
+   "reponse": "Non. C'est une obligation de santé publique : toutes les officines doivent y participer, sauf dérogation du Ministre chargé de la Santé après avis de l'Ordre.",
+   "senegal": "conforme",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 27",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "r9",
+   "type": "ouverte",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Quand le pharmacien peut-il substituer un médicament prescrit, et comment le prescripteur peut-il s'y opposer ?",
+   "options": [],
+   "reponse": "Il peut le remplacer par un médicament équivalent, sauf si le prescripteur a écrit « ne pas substituer » au regard du médicament concerné. Un répertoire des génériques fixe la liste des médicaments substituables.",
+   "senegal": "conforme",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 29",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "r10",
+   "type": "ouverte",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Un pharmacien peut-il fixer librement le prix d'un médicament homologué au Sénégal ?",
+   "options": [],
+   "reponse": "Non. Il respecte les prix homologués par l'État, fixés par arrêté interministériel (Finances, Santé et Commerce).",
+   "senegal": "conforme",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 28 et 48",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "r11",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Quelle condition un médicament doit-il remplir pour faire l'objet d'une publicité au Sénégal ?",
+   "options": [
+    "Être vendu sans ordonnance depuis 5 ans",
+    "Avoir obtenu l'autorisation de mise sur le marché",
+    "Être fabriqué au Sénégal",
+    "Être inscrit sur la liste des médicaments essentiels",
+    "Être un générique"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "conforme",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 49",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "r12",
+   "type": "ouverte",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Quelles sont les trois listes qui classent les médicaments contenant des substances vénéneuses au Sénégal ?",
+   "options": [],
+   "reponse": "Liste I : substances toxiques. Liste II : substances dangereuses. Liste des stupéfiants.",
+   "senegal": "conforme",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 76",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "r13",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Une préparation contient une substance de liste I et une substance de liste II. Quel régime s'applique ?",
+   "options": [
+    "Celui de la liste I",
+    "Celui de la liste II",
+    "Celui de la substance présente en plus grande quantité",
+    "Aucun, car c'est un mélange",
+    "Celui des stupéfiants"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "conforme",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 78",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "r14",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Quelles mentions l'ordonnance d'un médicament contenant des substances vénéneuses doit-elle porter au Sénégal ?",
+   "options": [
+    "Nom et adresse du prescripteur",
+    "Date, cachet et signature du prescripteur",
+    "Sexe, âge et poids du patient",
+    "Posologie",
+    "Prix du médicament"
+   ],
+   "reponse": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "senegal": "conforme",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 81",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "r15",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Combien de temps l'ordonnancier doit-il être conservé au Sénégal ?",
+   "options": [
+    "1 an après la dernière inscription",
+    "3 ans après la dernière inscription",
+    "5 ans après la dernière inscription",
+    "Au moins 10 ans après la dernière inscription",
+    "30 ans après la dernière inscription"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "conforme",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 87",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "r16",
+   "type": "ouverte",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Comment se font les inscriptions sur l'ordonnancier, et qui en assure la tenue ?",
+   "options": [],
+   "reponse": "Sans blanc ni rature, avec notamment la date, le numéro d'ordre, le médicament, la forme, la quantité, le prescripteur, le nom et l'adresse du malade et le prix. Le pharmacien d'officine en assure la tenue et la mise à jour.",
+   "senegal": "conforme",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 87",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "r17",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Registre des stupéfiants au Sénégal : quelles affirmations sont exactes ?",
+   "options": [
+    "Il est coté et paraphé par la structure en charge de la réglementation pharmaceutique",
+    "Il est gardé au moins 10 ans après la dernière inscription",
+    "Un inventaire est fait au moins une fois par an",
+    "Les sorties n'y sont pas inscrites",
+    "Les entrées y sont portées aussitôt après réception"
+   ],
+   "reponse": [
+    "A",
+    "B",
+    "C",
+    "E"
+   ],
+   "senegal": "conforme",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 90 et 92",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "r18",
+   "type": "ouverte",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Comment ranger les listes I et II, et comment ranger les stupéfiants, dans une officine au Sénégal ?",
+   "options": [],
+   "reponse": "Listes I et II : séparées des produits sans substances vénéneuses ; les spécialités peuvent être sur des rayonnages à accès limité. Stupéfiants : dans des armoires ou des locaux fermés à clef.",
+   "senegal": "conforme",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 95 et 96",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "r19",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Sur le conditionnement d'une spécialité destinée au public, quel filet signale la liste II ?",
+   "options": [
+    "Vert",
+    "Rouge orangé",
+    "Double filet rouge orangé",
+    "Bleu",
+    "Noir"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "conforme",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 100",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "r20",
+   "type": "ouverte",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Une ordonnance ne précise rien sur le renouvellement. Est-elle renouvelable en liste I ? En liste II ?",
+   "options": [],
+   "reponse": "Liste I : non, sauf indication contraire du prescripteur et sauf médicaments à appliquer sur la peau. Liste II : oui, sauf indication contraire du prescripteur.",
+   "senegal": "conforme",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 103 et 104",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "r21",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Au-delà de combien de jours après sa rédaction une ordonnance de stupéfiants ne peut-elle plus être exécutée au Sénégal ?",
+   "options": [
+    "3 jours",
+    "7 jours",
+    "14 jours",
+    "28 jours",
+    "60 jours"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "conforme",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 109",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "r22",
+   "type": "ouverte",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Pour quelle durée des stupéfiants peuvent-ils être prescrits au Sénégal ? Existe-t-il une dérogation ?",
+   "options": [],
+   "reponse": "En principe 7 jours au plus. Par dérogation, pour des raisons de santé publique, la durée peut dépasser 7 jours sans excéder 60 jours.",
+   "senegal": "conforme",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 109 et 110",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "L'article 110 renvoie à « l'article 111 », mais la limite de 7 jours figure à l'article 109 : probable erreur de renvoi dans le texte publié.",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "r23",
+   "type": "ouverte",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Sur quel support une ordonnance de stupéfiants est-elle rédigée, et comment les quantités y sont-elles écrites ?",
+   "options": [],
+   "reponse": "Sur une feuille extraite d'un carnet à souche. Le nombre d'unités thérapeutiques, ou les doses pour une préparation magistrale, est écrit en toutes lettres.",
+   "senegal": "conforme",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 108",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "r24",
+   "type": "ouverte",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Ordonnances de stupéfiants : comment et combien de temps le pharmacien les conserve-t-il ?",
+   "options": [],
+   "reponse": "Elles sont classées chronologiquement et conservées pendant 10 ans. Une copie barrée de deux traits transversaux, avec la mention « copie », peut être remise au client qui la demande.",
+   "senegal": "conforme",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 111",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "r25",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "À quelle fréquence l'état récapitulatif des ordonnances de stupéfiants et de psychotropes est-il adressé à la structure de réglementation pharmaceutique ?",
+   "options": [
+    "Chaque semaine",
+    "Chaque mois",
+    "Chaque trimestre",
+    "Chaque semestre",
+    "Chaque année"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "conforme",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 112",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "r26",
+   "type": "ouverte",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Vaccins au Sénégal : le pharmacien les délivre-t-il sans ordonnance ? Peut-il les administrer ?",
+   "options": [],
+   "reponse": "Ils sont délivrés sur présentation d'une ordonnance. Par dérogation, les pharmaciens peuvent être autorisés à administrer certains vaccins fixés par arrêté.",
+   "senegal": "conforme",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 119 et 120",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "r27",
+   "type": "ouverte",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Un médicament sans AMM au Sénégal peut-il être remis gratuitement à un patient ?",
+   "options": [],
+   "reponse": "Non : aucune délivrance, gratuite ou payante, sans AMM préalable. Des autorisations spéciales exceptionnelles existent (ATU, RTU).",
+   "senegal": "conforme",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 133 et 134",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "r28",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Dans quelle section de l'Ordre des pharmaciens du Sénégal un pharmacien titulaire d'officine est-il inscrit ?",
+   "options": [
+    "Section A",
+    "Section B",
+    "Section C",
+    "Section D",
+    "Il choisit sa section"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "conforme",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 153",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "r29",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Quelle peine d'emprisonnement la loi sénégalaise prévoit-elle pour l'exercice illégal de la pharmacie ?",
+   "options": [
+    "1 à 6 mois",
+    "6 mois à 2 ans",
+    "2 à 5 ans",
+    "5 à 10 ans",
+    "Aucune, seulement une amende"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "conforme",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 203",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "r30",
+   "type": "ouverte",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Que doit devenir un médicament impropre à la consommation dans une officine au Sénégal ?",
+   "options": [],
+   "reponse": "Il n'est ni vendu ni dispensé. Il est retourné au fabricant en vue de sa destruction, directement ou par le grossiste répartiteur.",
+   "senegal": "conforme",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 58 et 59",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "g1",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Une préparation est faite en pharmacie, selon une prescription, pour un malade déterminé. De quel type s'agit-il ?",
+   "options": [
+    "Préparation magistrale",
+    "Préparation officinale",
+    "Préparation hospitalière",
+    "Spécialité pharmaceutique",
+    "Produit officinal divisé"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "conforme",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 2",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "g2",
+   "type": "ouverte",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Qu'est-ce qui distingue une préparation officinale d'une préparation magistrale ?",
+   "options": [],
+   "reponse": "L'officinale suit les indications de la pharmacopée et est dispensée directement aux patients de la pharmacie. La magistrale suit une prescription destinée à un malade déterminé.",
+   "senegal": "conforme",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 2",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "g3",
+   "type": "ouverte",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Comment la loi sénégalaise définit-elle un excipient ?",
+   "options": [],
+   "reponse": "Une substance qui n'est ni une substance active ni un produit médical fini, mais qui entre dans la composition d'un produit médical et est essentielle à l'intégrité du produit fini.",
+   "senegal": "conforme",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 2",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "g4",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Qu'est-ce qu'un liniment ?",
+   "options": [
+    "Un topique onctueux pour enduire et frictionner la peau",
+    "Une poudre à reconstituer",
+    "Une solution pour usage ophtalmique",
+    "Un sirop concentré",
+    "Une forme rectale solide"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "conforme",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 2",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "g5",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Préparation liquide non stérile contenant de l'eau, sans donnée de stabilité, conservée entre 2 et 8 °C : quelle date de péremption maximale est proposée à titre indicatif ?",
+   "options": [
+    "24 heures",
+    "7 jours",
+    "14 jours",
+    "30 jours",
+    "6 mois"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "ANSM, Bonnes pratiques de préparation, § 6.85, note",
+     "url": "https://ansm.sante.fr/uploads/2023/08/02/20230802-bonnes-pratiques-de-preparation-08-2023.pdf",
+     "date": "08/2023"
+    }
+   ],
+   "noteRelecteur": "Référence française. Vérifier aussi le décret sénégalais sur les établissements pharmaceutiques.",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "g6",
+   "type": "ouverte",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Gélules préparées à partir d'une spécialité qui périme dans 12 mois, sans donnée de stabilité. Quelle date de péremption maximale est proposée à titre indicatif ?",
+   "options": [],
+   "reponse": "3 mois : 25 % du temps restant (12 × 0,25), car c'est plus court que la limite de 6 mois.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "ANSM, Bonnes pratiques de préparation, § 6.85, note",
+     "url": "https://ansm.sante.fr/uploads/2023/08/02/20230802-bonnes-pratiques-de-preparation-08-2023.pdf",
+     "date": "08/2023"
+    }
+   ],
+   "noteRelecteur": "Référence française. Vérifier aussi le décret sénégalais sur les établissements pharmaceutiques.",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "g7",
+   "type": "ouverte",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Même situation, mais la spécialité périme dans 36 mois. Quelle date de péremption maximale retenir pour les gélules ?",
+   "options": [],
+   "reponse": "6 mois : 25 % de 36 mois donne 9 mois, mais on retient la date la plus proche, limitée à 6 mois.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "ANSM, Bonnes pratiques de préparation, § 6.85, note",
+     "url": "https://ansm.sante.fr/uploads/2023/08/02/20230802-bonnes-pratiques-de-preparation-08-2023.pdf",
+     "date": "08/2023"
+    }
+   ],
+   "noteRelecteur": "Référence française. Vérifier aussi le décret sénégalais sur les établissements pharmaceutiques.",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "g8",
+   "type": "ouverte",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Peut-on recopier la date de péremption de la spécialité sur la préparation qui la contient ?",
+   "options": [],
+   "reponse": "Non. La date fixée par le fabricant ne peut pas être utilisée directement. Celle de la préparation se détermine à partir de sa date de réalisation.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "ANSM, Bonnes pratiques de préparation, § 6.79 et 6.81",
+     "url": "https://ansm.sante.fr/uploads/2023/08/02/20230802-bonnes-pratiques-de-preparation-08-2023.pdf",
+     "date": "08/2023"
+    }
+   ],
+   "noteRelecteur": "Référence française. Vérifier aussi le décret sénégalais sur les établissements pharmaceutiques.",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "g9",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Quels éléments prendre en compte pour fixer la péremption d'une préparation ?",
+   "options": [
+    "Propriétés physico-chimiques des matières premières",
+    "Forme pharmaceutique",
+    "Type de conditionnement",
+    "Présence ou absence de conservateur",
+    "Prix de vente de la préparation"
+   ],
+   "reponse": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "ANSM, Bonnes pratiques de préparation, § 6.80",
+     "url": "https://ansm.sante.fr/uploads/2023/08/02/20230802-bonnes-pratiques-de-preparation-08-2023.pdf",
+     "date": "08/2023"
+    }
+   ],
+   "noteRelecteur": "Référence française. Vérifier aussi le décret sénégalais sur les établissements pharmaceutiques.",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "g10",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Quels excipients font craindre une interaction entre la préparation et son contenant ?",
+   "options": [
+    "Agents de surface",
+    "Solutions hydroalcooliques",
+    "Excipients lipidiques ou lipophiles",
+    "Aucun excipient n'est concerné"
+   ],
+   "reponse": [
+    "A",
+    "B",
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "ANSM, Bonnes pratiques de préparation, § 6.85",
+     "url": "https://ansm.sante.fr/uploads/2023/08/02/20230802-bonnes-pratiques-de-preparation-08-2023.pdf",
+     "date": "08/2023"
+    }
+   ],
+   "noteRelecteur": "Référence française. Vérifier aussi le décret sénégalais sur les établissements pharmaceutiques.",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "g11",
+   "type": "ouverte",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Pesée d'une matière première : que faut-il vérifier et tracer ?",
+   "options": [],
+   "reponse": "Une balance adaptée à la masse, l'identité et la masse de chaque matière première, puis l'enregistrement dans le dossier de lot. Un ticket de pesée est recommandé.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "ANSM, Bonnes pratiques de préparation, § 5.42 à 5.44",
+     "url": "https://ansm.sante.fr/uploads/2023/08/02/20230802-bonnes-pratiques-de-preparation-08-2023.pdf",
+     "date": "08/2023"
+    }
+   ],
+   "noteRelecteur": "Référence française. Vérifier aussi le décret sénégalais sur les établissements pharmaceutiques.",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "g12",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Quel contrôle est demandé pour des formes unitaires comme les gélules ?",
+   "options": [
+    "Uniformité de masse",
+    "Mesure du pH",
+    "Essai de stérilité",
+    "Mesure de viscosité",
+    "Point de fusion"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "ANSM, Bonnes pratiques de préparation, § 6.61",
+     "url": "https://ansm.sante.fr/uploads/2023/08/02/20230802-bonnes-pratiques-de-preparation-08-2023.pdf",
+     "date": "08/2023"
+    }
+   ],
+   "noteRelecteur": "Référence française. Vérifier aussi le décret sénégalais sur les établissements pharmaceutiques.",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "g13",
+   "type": "ouverte",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "À partir de quand l'uniformité de teneur est-elle réalisée pour un lot de préparations ?",
+   "options": [],
+   "reponse": "Quand les préparations sont destinées à être stockées, ou quand le lot est destiné à plus de 10 patients.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "ANSM, Bonnes pratiques de préparation, § 6.62",
+     "url": "https://ansm.sante.fr/uploads/2023/08/02/20230802-bonnes-pratiques-de-preparation-08-2023.pdf",
+     "date": "08/2023"
+    }
+   ],
+   "noteRelecteur": "Référence française. Vérifier aussi le décret sénégalais sur les établissements pharmaceutiques.",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "g14",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Un lot de 900 gélules est fait avec un gélulier dont les plaques ont 300 alvéoles. Combien de sous-lots faut-il échantillonner ?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "6",
+    "9"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "ANSM, Bonnes pratiques de préparation, § 6.74, note",
+     "url": "https://ansm.sante.fr/uploads/2023/08/02/20230802-bonnes-pratiques-de-preparation-08-2023.pdf",
+     "date": "08/2023"
+    }
+   ],
+   "noteRelecteur": "Référence française. Vérifier aussi le décret sénégalais sur les établissements pharmaceutiques.",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "g15",
+   "type": "ouverte",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Pour diluer une spécialité écrasée en poudre orale, quel excipient est privilégié ?",
+   "options": [],
+   "reponse": "L'excipient majoritaire de la formule de la spécialité, s'il correspond au diluant.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "ANSM, Bonnes pratiques de préparation, § 5.48",
+     "url": "https://ansm.sante.fr/uploads/2023/08/02/20230802-bonnes-pratiques-de-preparation-08-2023.pdf",
+     "date": "08/2023"
+    }
+   ],
+   "noteRelecteur": "Référence française. Vérifier aussi le décret sénégalais sur les établissements pharmaceutiques.",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "g16",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "À quoi le numéro d'ordre inscrit au livre-registre des préparations peut-il aussi servir ?",
+   "options": [
+    "De numéro de lot",
+    "De prix",
+    "De code patient",
+    "De date de péremption"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "ANSM, Bonnes pratiques de préparation, § 4.44",
+     "url": "https://ansm.sante.fr/uploads/2023/08/02/20230802-bonnes-pratiques-de-preparation-08-2023.pdf",
+     "date": "08/2023"
+    }
+   ],
+   "noteRelecteur": "Référence française. Vérifier aussi le décret sénégalais sur les établissements pharmaceutiques.",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "o1",
+   "type": "ouverte",
+   "theme": "Conseils à l'officine",
+   "cas": "",
+   "question": "Dans quel volume d'eau dilue-t-on un sachet standard de SRO, et combien de temps garde-t-on la solution ?",
+   "options": [],
+   "reponse": "Dans un litre d'eau propre. La solution s'utilise dans les 24 heures.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "MSF, Médicaments essentiels : Sels de réhydratation orale",
+     "url": "https://medicalguidelines.msf.org/fr/viewport/EssDr/francais/sels-de-rehydratation-orale-sro-ors-16686381.html",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "o2",
+   "type": "qcm",
+   "theme": "Conseils à l'officine",
+   "cas": "",
+   "question": "Un enfant vomit la solution de SRO. Que conseiller ?",
+   "options": [
+    "Arrêter définitivement la SRO",
+    "Attendre 10 minutes puis reprendre par très petites quantités, très souvent",
+    "Doubler la quantité donnée en une fois",
+    "Remplacer la SRO par de l'eau seule",
+    "Attendre le lendemain"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "MSF, Médicaments essentiels : Sels de réhydratation orale",
+     "url": "https://medicalguidelines.msf.org/fr/viewport/EssDr/francais/sels-de-rehydratation-orale-sro-ors-16686381.html",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "o3",
+   "type": "qcm",
+   "theme": "Conseils à l'officine",
+   "cas": "",
+   "question": "Enfant de moins de 24 mois avec diarrhée, sans déshydratation : quelle quantité de SRO donner après chaque selle liquide ?",
+   "options": [
+    "5 à 10 ml",
+    "50 à 100 ml",
+    "200 à 400 ml",
+    "500 à 600 ml",
+    "1 litre"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "MSF, Médicaments essentiels : Sels de réhydratation orale",
+     "url": "https://medicalguidelines.msf.org/fr/viewport/EssDr/francais/sels-de-rehydratation-orale-sro-ors-16686381.html",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "o4",
+   "type": "ouverte",
+   "theme": "Conseils à l'officine",
+   "cas": "",
+   "question": "La poudre d'un sachet de SRO est pâteuse et jaune brun. Peut-on l'utiliser ?",
+   "options": [],
+   "reponse": "Non, il ne faut pas l'utiliser.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "MSF, Médicaments essentiels : Sels de réhydratation orale",
+     "url": "https://medicalguidelines.msf.org/fr/viewport/EssDr/francais/sels-de-rehydratation-orale-sro-ors-16686381.html",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "o5",
+   "type": "ouverte",
+   "theme": "Conseils à l'officine",
+   "cas": "",
+   "question": "Diarrhée aiguë de l'enfant : quelle dose de zinc avant 6 mois, puis de 6 mois à 5 ans, et pendant combien de temps ?",
+   "options": [],
+   "reponse": "Avant 6 mois : 10 mg par jour. De 6 mois à 5 ans : 20 mg par jour. Une prise par jour pendant 10 jours.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "MSF, Médicaments essentiels : Sulfate de zinc oral",
+     "url": "https://medicalguidelines.msf.org/fr/viewport/EssDr/francais/sulfate-de-zinc-oral-16686581.html",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "o6",
+   "type": "ouverte",
+   "theme": "Conseils à l'officine",
+   "cas": "",
+   "question": "L'enfant vomit 20 minutes après son comprimé de zinc. Que conseiller ?",
+   "options": [],
+   "reponse": "Redonner le comprimé, car le vomissement survient dans les 30 minutes après la prise.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "MSF, Médicaments essentiels : Sulfate de zinc oral",
+     "url": "https://medicalguidelines.msf.org/fr/viewport/EssDr/francais/sulfate-de-zinc-oral-16686581.html",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "o7",
+   "type": "ouverte",
+   "theme": "Conseils à l'officine",
+   "cas": "",
+   "question": "Le zinc peut-il remplacer la réhydratation orale en cas de diarrhée ?",
+   "options": [],
+   "reponse": "Non. Il la complète : la réhydratation orale reste indispensable.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "MSF, Médicaments essentiels : Sulfate de zinc oral",
+     "url": "https://medicalguidelines.msf.org/fr/viewport/EssDr/francais/sulfate-de-zinc-oral-16686581.html",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "o8",
+   "type": "qcm",
+   "theme": "Conseils à l'officine",
+   "cas": "",
+   "question": "Un enfant doit prendre du zinc et du fer. Quel intervalle minimal conseiller entre les deux ?",
+   "options": [
+    "Aucun",
+    "30 minutes",
+    "2 heures",
+    "12 heures",
+    "24 heures"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "MSF, Médicaments essentiels : Sulfate de zinc oral",
+     "url": "https://medicalguidelines.msf.org/fr/viewport/EssDr/francais/sulfate-de-zinc-oral-16686581.html",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "o9",
+   "type": "ouverte",
+   "theme": "Conseils à l'officine",
+   "cas": "",
+   "question": "Quel est le délai maximal après le rapport pour chaque contraception d'urgence orale ?",
+   "options": [],
+   "reponse": "Lévonorgestrel : 72 heures. Ulipristal : 120 heures. Dans tous les cas, la prendre le plus tôt possible.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "HAS, Contraception d'urgence : dispensation en officine",
+     "url": "https://has-sante.fr/jcms/c_1759990/fr/contraception-d-urgence-dispensation-en-officine",
+     "date": "10/07/2019"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "o10",
+   "type": "qcm",
+   "theme": "Conseils à l'officine",
+   "cas": "",
+   "question": "Une femme vomit 2 heures après sa contraception d'urgence orale. Que faire ?",
+   "options": [
+    "Rien, le comprimé est absorbé",
+    "Reprendre immédiatement un comprimé",
+    "Attendre les prochaines règles",
+    "Prendre un antiémétique seulement",
+    "Reprendre un comprimé après 24 heures"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "HAS, Contraception d'urgence : dispensation en officine",
+     "url": "https://has-sante.fr/jcms/c_1759990/fr/contraception-d-urgence-dispensation-en-officine",
+     "date": "10/07/2019"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "o11",
+   "type": "qcm",
+   "theme": "Conseils à l'officine",
+   "cas": "",
+   "question": "Quels produits, inducteurs enzymatiques, faut-il rechercher avant de délivrer une contraception d'urgence orale ?",
+   "options": [
+    "Millepertuis",
+    "Rifampicine",
+    "Carbamazépine",
+    "Paracétamol",
+    "Phénobarbital"
+   ],
+   "reponse": [
+    "A",
+    "B",
+    "C",
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "HAS, Contraception d'urgence : dispensation en officine",
+     "url": "https://has-sante.fr/jcms/c_1759990/fr/contraception-d-urgence-dispensation-en-officine",
+     "date": "10/07/2019"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "o12",
+   "type": "ouverte",
+   "theme": "Conseils à l'officine",
+   "cas": "",
+   "question": "Après une contraception d'urgence, à partir de quel retard de règles conseiller un test de grossesse ?",
+   "options": [],
+   "reponse": "Au-delà de 5 à 7 jours de retard, ou si les saignements sont anormaux.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "HAS, Contraception d'urgence : dispensation en officine",
+     "url": "https://has-sante.fr/jcms/c_1759990/fr/contraception-d-urgence-dispensation-en-officine",
+     "date": "10/07/2019"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "o13",
+   "type": "qcm",
+   "theme": "Conseils à l'officine",
+   "cas": "",
+   "question": "Dans quelles situations faut-il refuser l'ibuprofène et orienter ?",
+   "options": [
+    "Grossesse à partir du début du 6e mois",
+    "Nourrisson de moins de 3 mois",
+    "Ulcère gastroduodénal",
+    "Traitement par anticoagulant",
+    "Douleur dentaire simple chez un adulte sans antécédent"
+   ],
+   "reponse": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "MSF, Médicaments essentiels : Ibuprofène oral",
+     "url": "https://medicalguidelines.msf.org/fr/viewport/EssDr/francais/ibuprofene-oral-16685699.html",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "o14",
+   "type": "ouverte",
+   "theme": "Conseils à l'officine",
+   "cas": "",
+   "question": "Quel antalgique proposer à une femme enceinte plutôt que l'ibuprofène ?",
+   "options": [],
+   "reponse": "Le paracétamol, à la dose usuelle. L'ibuprofène est à éviter pendant la grossesse et contre-indiqué à partir du début du 6e mois.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "MSF, Médicaments essentiels : Ibuprofène oral",
+     "url": "https://medicalguidelines.msf.org/fr/viewport/EssDr/francais/ibuprofene-oral-16685699.html",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "o15",
+   "type": "qcm",
+   "theme": "Conseils à l'officine",
+   "cas": "",
+   "question": "Quel organe est surtout menacé par un surdosage en paracétamol ?",
+   "options": [
+    "Le foie",
+    "Le poumon",
+    "La peau",
+    "La thyroïde",
+    "La rate"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "MSF, Médicaments essentiels : Paracétamol oral",
+     "url": "https://medicalguidelines.msf.org/fr/viewport/EssDr/francais/paracetamol-acetaminophene-oral-16686016.html",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "o16",
+   "type": "ouverte",
+   "theme": "Conseils à l'officine",
+   "cas": "",
+   "question": "Comment conseiller la prise de doxycycline pour éviter une œsophagite ?",
+   "options": [],
+   "reponse": "Au cours d'un repas, avec un verre d'eau, en position assise et au moins 1 heure avant le coucher.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "MSF, Médicaments essentiels : Doxycycline orale",
+     "url": "https://medicalguidelines.msf.org/fr/viewport/EssDr/francais/doxycycline-oral-16684863.html",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "o17",
+   "type": "qcm",
+   "theme": "Conseils à l'officine",
+   "cas": "",
+   "question": "Quels produits faut-il espacer de 2 heures de la doxycycline ?",
+   "options": [
+    "Sels ferreux",
+    "Sulfate de zinc",
+    "Antiacides à base d'aluminium ou de magnésium",
+    "Carbonate de calcium",
+    "Paracétamol"
+   ],
+   "reponse": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "MSF, Médicaments essentiels : Doxycycline orale",
+     "url": "https://medicalguidelines.msf.org/fr/viewport/EssDr/francais/doxycycline-oral-16684863.html",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "o18",
+   "type": "ouverte",
+   "theme": "Conseils à l'officine",
+   "cas": "",
+   "question": "Quel conseil donner sur l'alcool pendant un traitement par métronidazole ?",
+   "options": [],
+   "reponse": "Éviter l'alcool : risque d'effet antabuse.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "MSF, Médicaments essentiels : Métronidazole oral",
+     "url": "https://medicalguidelines.msf.org/fr/viewport/EssDr/francais/metronidazole-oral-16684156.html",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "o19",
+   "type": "ouverte",
+   "theme": "Conseils à l'officine",
+   "cas": "",
+   "question": "Une patiente est traitée par métronidazole pour une trichomonase. Que faire pour son partenaire ?",
+   "options": [],
+   "reponse": "Le traiter également.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "MSF, Médicaments essentiels : Métronidazole oral",
+     "url": "https://medicalguidelines.msf.org/fr/viewport/EssDr/francais/metronidazole-oral-16684156.html",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "o20",
+   "type": "qcm",
+   "theme": "Conseils à l'officine",
+   "cas": "",
+   "question": "Quels conseils donner avec un sirop de fer ?",
+   "options": [
+    "Prendre au cours des repas",
+    "Se rincer la bouche ou boire de l'eau après la prise",
+    "Le prendre en même temps qu'un antiacide",
+    "Tenir le flacon hors de portée des enfants, car le surdosage est dangereux",
+    "Le prendre en même temps que la doxycycline"
+   ],
+   "reponse": [
+    "A",
+    "B",
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "MSF, Médicaments essentiels : Sels ferreux oraux",
+     "url": "https://medicalguidelines.msf.org/fr/viewport/EssDr/francais/sels-ferreux-16685004.html",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "o21",
+   "type": "qcm",
+   "theme": "Conseils à l'officine",
+   "cas": "",
+   "question": "Aérosol-doseur de salbutamol : combien de temps retenir sa respiration après l'inhalation ?",
+   "options": [
+    "1 seconde",
+    "3 secondes",
+    "10 secondes",
+    "30 secondes",
+    "1 minute"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "MSF, Médicaments essentiels : Salbutamol aérosol-doseur",
+     "url": "https://medicalguidelines.msf.org/fr/viewport/EssDr/francais/salbutamol-albuterol-aerosol-doseur-16686359.html",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "o22",
+   "type": "ouverte",
+   "theme": "Conseils à l'officine",
+   "cas": "",
+   "question": "À qui conseiller une chambre d'inhalation avec le salbutamol ?",
+   "options": [],
+   "reponse": "À ceux qui coordonnent mal le geste et l'inspiration : enfants de moins de 6 ans, patients âgés ou souffrant de dyspnée sévère.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "MSF, Médicaments essentiels : Salbutamol aérosol-doseur",
+     "url": "https://medicalguidelines.msf.org/fr/viewport/EssDr/francais/salbutamol-albuterol-aerosol-doseur-16686359.html",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "o23",
+   "type": "qcm",
+   "theme": "Conseils à l'officine",
+   "cas": "",
+   "question": "Avant de délivrer de l'amoxicilline, quelle allergie faut-il rechercher en priorité ?",
+   "options": [
+    "Aux pénicillines",
+    "À l'iode",
+    "Au latex",
+    "À l'arachide",
+    "Aux sulfamides"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "MSF, Médicaments essentiels : Amoxicilline orale",
+     "url": "https://medicalguidelines.msf.org/fr/viewport/EssDr/francais/amoxicilline-oral-16685080.html",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "c1",
+   "type": "qcm",
+   "theme": "Calculs de dose",
+   "cas": "",
+   "question": "Enfant de 12 kg, paracétamol 15 mg/kg par prise. Suspension à 120 mg/5 ml. Quel volume par prise ?",
+   "options": [
+    "3,75 ml",
+    "5 ml",
+    "7,5 ml",
+    "10 ml",
+    "15 ml"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "MSF, Médicaments essentiels : Paracétamol oral",
+     "url": "https://medicalguidelines.msf.org/fr/viewport/EssDr/francais/paracetamol-acetaminophene-oral-16686016.html",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "12 × 15 = 180 mg ; 180 × 5 / 120 = 7,5 ml. La table simplifiée de MSF arrondit à 6 ml pour 10 à 15 kg.",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "c2",
+   "type": "ouverte",
+   "theme": "Calculs de dose",
+   "cas": "",
+   "question": "Enfant de 12 kg : dose maximale de paracétamol par jour, en mg puis en ml de suspension à 120 mg/5 ml ?",
+   "options": [],
+   "reponse": "60 mg/kg par jour, soit 12 × 60 = 720 mg, donc 720 × 5 / 120 = 30 ml par jour.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "MSF, Médicaments essentiels : Paracétamol oral",
+     "url": "https://medicalguidelines.msf.org/fr/viewport/EssDr/francais/paracetamol-acetaminophene-oral-16686016.html",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "c3",
+   "type": "ouverte",
+   "theme": "Calculs de dose",
+   "cas": "",
+   "question": "Un adulte prend 2 comprimés de paracétamol 500 mg 4 fois par jour, plus un antirhume contenant 500 mg de paracétamol 3 fois par jour. Dépasse-t-il la dose maximale ?",
+   "options": [],
+   "reponse": "Oui. 2 × 500 × 4 = 4 g, plus 500 × 3 = 1,5 g, soit 5,5 g. Le maximum est de 4 g par jour.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "MSF, Médicaments essentiels : Paracétamol oral",
+     "url": "https://medicalguidelines.msf.org/fr/viewport/EssDr/francais/paracetamol-acetaminophene-oral-16686016.html",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "c4",
+   "type": "qcm",
+   "theme": "Calculs de dose",
+   "cas": "",
+   "question": "Enfant de 10 kg, ibuprofène 10 mg/kg par prise, suspension à 100 mg/5 ml. Quel volume par prise ?",
+   "options": [
+    "1 ml",
+    "2,5 ml",
+    "5 ml",
+    "7,5 ml",
+    "10 ml"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "MSF, Médicaments essentiels : Ibuprofène oral",
+     "url": "https://medicalguidelines.msf.org/fr/viewport/EssDr/francais/ibuprofene-oral-16685699.html",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "10 × 10 = 100 mg, soit 5 ml.",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "c5",
+   "type": "ouverte",
+   "theme": "Calculs de dose",
+   "cas": "",
+   "question": "Enfant de 14 kg : dose maximale d'ibuprofène par jour contre la douleur ou la fièvre, en mg puis en ml de suspension à 100 mg/5 ml ?",
+   "options": [],
+   "reponse": "30 mg/kg par jour, soit 14 × 30 = 420 mg, donc 420 × 5 / 100 = 21 ml par jour.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "MSF, Médicaments essentiels : Ibuprofène oral",
+     "url": "https://medicalguidelines.msf.org/fr/viewport/EssDr/francais/ibuprofene-oral-16685699.html",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "c6",
+   "type": "qcm",
+   "theme": "Calculs de dose",
+   "cas": "",
+   "question": "Enfant de 10 kg, amoxicilline 25 mg/kg 2 fois par jour, suspension à 125 mg/5 ml. Quel volume par prise ?",
+   "options": [
+    "2 ml",
+    "5 ml",
+    "10 ml",
+    "12,5 ml",
+    "20 ml"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "MSF, Médicaments essentiels : Amoxicilline orale",
+     "url": "https://medicalguidelines.msf.org/fr/viewport/EssDr/francais/amoxicilline-oral-16685080.html",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "10 × 25 = 250 mg, soit 10 ml. Même valeur dans la table MSF.",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "c7",
+   "type": "ouverte",
+   "theme": "Calculs de dose",
+   "cas": "",
+   "question": "Même enfant, 10 ml 2 fois par jour pendant 5 jours. Combien de flacons de 60 ml délivrer ?",
+   "options": [],
+   "reponse": "10 × 2 × 5 = 100 ml, soit 2 flacons de 60 ml.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "MSF, Médicaments essentiels : Amoxicilline orale",
+     "url": "https://medicalguidelines.msf.org/fr/viewport/EssDr/francais/amoxicilline-oral-16685080.html",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "c8",
+   "type": "ouverte",
+   "theme": "Calculs de dose",
+   "cas": "",
+   "question": "Enfant de 44 kg, amoxicilline 25 mg/kg 2 fois par jour, maximum 1 g par prise. Quelle dose par prise ?",
+   "options": [],
+   "reponse": "44 × 25 = 1100 mg, donc la dose est plafonnée à 1 g par prise.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "MSF, Médicaments essentiels : Amoxicilline orale",
+     "url": "https://medicalguidelines.msf.org/fr/viewport/EssDr/francais/amoxicilline-oral-16685080.html",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "c9",
+   "type": "qcm",
+   "theme": "Calculs de dose",
+   "cas": "",
+   "question": "Amibiase intestinale, enfant de 16 kg : métronidazole 15 mg/kg 3 fois par jour, suspension à 200 mg/5 ml. Quel volume par prise ?",
+   "options": [
+    "3 ml",
+    "4 ml",
+    "6 ml",
+    "8 ml",
+    "12 ml"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "MSF, Médicaments essentiels : Métronidazole oral",
+     "url": "https://medicalguidelines.msf.org/fr/viewport/EssDr/francais/metronidazole-oral-16684156.html",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "16 × 15 = 240 mg ; 240 × 5 / 200 = 6 ml.",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "c10",
+   "type": "ouverte",
+   "theme": "Calculs de dose",
+   "cas": "",
+   "question": "Même enfant : 6 ml de métronidazole 3 fois par jour pendant 5 jours. Quel volume total prévoir ?",
+   "options": [],
+   "reponse": "6 × 3 × 5 = 90 ml.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "MSF, Médicaments essentiels : Métronidazole oral",
+     "url": "https://medicalguidelines.msf.org/fr/viewport/EssDr/francais/metronidazole-oral-16684156.html",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "c11",
+   "type": "qcm",
+   "theme": "Calculs de dose",
+   "cas": "",
+   "question": "Enfant de 15 kg avec anémie par carence en fer : 1,5 mg/kg de fer élément 2 fois par jour, sirop à 45 mg/5 ml de fer élément. Quel volume par prise ?",
+   "options": [
+    "0,5 ml",
+    "1,5 ml",
+    "2,5 ml",
+    "5 ml",
+    "7,5 ml"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "MSF, Médicaments essentiels : Sels ferreux oraux",
+     "url": "https://medicalguidelines.msf.org/fr/viewport/EssDr/francais/sels-ferreux-16685004.html",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "15 × 1,5 = 22,5 mg, soit 2,5 ml. Même valeur dans la table MSF.",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "c12",
+   "type": "ouverte",
+   "theme": "Calculs de dose",
+   "cas": "",
+   "question": "Un enfant de 13 kg a avalé 4 comprimés contenant chacun 65 mg de fer élément. La dose toxique de 20 mg/kg est-elle atteinte ?",
+   "options": [],
+   "reponse": "Oui. 4 × 65 = 260 mg, soit 260 / 13 = 20 mg/kg. C'est une urgence.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "MSF, Médicaments essentiels : Sels ferreux oraux",
+     "url": "https://medicalguidelines.msf.org/fr/viewport/EssDr/francais/sels-ferreux-16685004.html",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "c13",
+   "type": "qcm",
+   "theme": "Calculs de dose",
+   "cas": "",
+   "question": "Nourrisson de 4 mois : zinc 10 mg par jour pendant 10 jours, comprimés sécables à 20 mg. Combien de comprimés délivrer ?",
+   "options": [
+    "2",
+    "5",
+    "10",
+    "15",
+    "20"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "MSF, Médicaments essentiels : Sulfate de zinc oral",
+     "url": "https://medicalguidelines.msf.org/fr/viewport/EssDr/francais/sulfate-de-zinc-oral-16686581.html",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "½ × 10 = 5 comprimés. En pratique, délivrer selon le conditionnement disponible.",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "c14",
+   "type": "qcm",
+   "theme": "Calculs de dose",
+   "cas": "",
+   "question": "Un aérosol délivre 100 microgrammes de salbutamol par bouffée. Combien de microgrammes représentent 4 bouffées ?",
+   "options": [
+    "40",
+    "100",
+    "200",
+    "400",
+    "4000"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "MSF, Médicaments essentiels : Salbutamol aérosol-doseur",
+     "url": "https://medicalguidelines.msf.org/fr/viewport/EssDr/francais/salbutamol-albuterol-aerosol-doseur-16686359.html",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "c15",
+   "type": "qcm",
+   "theme": "Calculs de dose",
+   "cas": "",
+   "question": "Perfusion de 1500 ml en 24 heures, perfuseur standard (1 ml = 20 gouttes). Quel débit en gouttes par minute ?",
+   "options": [
+    "7",
+    "16",
+    "21",
+    "42",
+    "63"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "MSF, Apport hydrique de base par voie IV chez l’enfant",
+     "url": "https://medicalguidelines.msf.org/fr/node/335",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "1500 × 20 / 1440 = 20,8, arrondi à 21.",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "c16",
+   "type": "ouverte",
+   "theme": "Calculs de dose",
+   "cas": "",
+   "question": "Perfusion de 500 ml en 4 heures, perfuseur standard (1 ml = 20 gouttes). Quel débit en gouttes par minute ?",
+   "options": [],
+   "reponse": "500 × 20 / 240 = 41,7, soit environ 42 gouttes par minute.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "MSF, Apport hydrique de base par voie IV chez l’enfant",
+     "url": "https://medicalguidelines.msf.org/fr/node/335",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "c17",
+   "type": "qcm",
+   "theme": "Calculs de dose",
+   "cas": "",
+   "question": "Avec un perfuseur pédiatrique (1 ml = 60 gouttes), quel débit en gouttes par minute correspond à 40 ml par heure ?",
+   "options": [
+    "10",
+    "20",
+    "40",
+    "60",
+    "120"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "MSF, Apport hydrique de base par voie IV chez l’enfant",
+     "url": "https://medicalguidelines.msf.org/fr/node/335",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "c18",
+   "type": "ouverte",
+   "theme": "Calculs de dose",
+   "cas": "",
+   "question": "Besoin hydrique de base d'un enfant de 8 kg à 100 ml/kg par jour : quel volume par jour et quel débit en ml par heure ?",
+   "options": [],
+   "reponse": "8 × 100 = 800 ml par jour, soit 800 / 24 = 33 ml par heure environ.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "MSF, Apport hydrique de base par voie IV chez l’enfant",
+     "url": "https://medicalguidelines.msf.org/fr/node/335",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "La table MSF arrondit par tranche de poids : 850 ml/24 h pour 8 à moins de 9 kg.",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "f1",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Parmi les techniques suivantes, la(les)quelle(s) concerne(nt) la stérilisation des médicaments ?",
+   "options": [
+    "L'autoclavage",
+    "La cryodessication",
+    "La nébulisation",
+    "L'irradiation par rayon X",
+    "La filtration"
+   ],
+   "reponse": [
+    "A",
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, Pharmacopée internationale, 13e éd., Methods of sterilization (en anglais)",
+     "url": "https://digicollections.net/phint/202502/index.html#d/b.7.5.9",
+     "date": "2025"
+    }
+   ],
+   "noteRelecteur": "QCM repris de FrenchMedMCQA. La Pharmacopée cite les rayons gamma et les électrons, pas les rayons X.",
+   "verification": "Réponse retrouvée dans la source",
+   "mediqal": "",
+   "fmq": "d1e375801221a3b64d3ed87fda9fe6dcfe7d81c104c2e5c89fcfd6c379f83878",
+   "modifiee": false
+  },
+  {
+   "id": "f2",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "La stérilisation d'une solution aqueuse d'un principe actif thermostable peut s'effectuer:",
+   "options": [
+    "Par filtration sur filtre écran 0,22 micromètre",
+    "Par chauffage à 180°C pendant 10 minutes après conditionnement en ampoules",
+    "Par chauffage sous pression de vapeur d'eau à 121°C après mise en ampoules",
+    "Par chauffage à 120°C à basse pression après conditionnement en poches",
+    "Par passage de la solution en flacons à l'autoclave à 121°C pendant 15 minutes"
+   ],
+   "reponse": [
+    "A",
+    "C",
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, Pharmacopée internationale, 13e éd., Methods of sterilization (en anglais)",
+     "url": "https://digicollections.net/phint/202502/index.html#d/b.7.5.9",
+     "date": "2025"
+    }
+   ],
+   "noteRelecteur": "QCM repris de FrenchMedMCQA. À 180 °C la durée minimale est de 30 minutes, pas 10.",
+   "verification": "Réponse retrouvée dans la source",
+   "mediqal": "",
+   "fmq": "3e4224a32d29be06c115c9121b53eb6591e69b9ca659c78fa7e8e7369b4d9c72",
+   "modifiee": false
+  },
+  {
+   "id": "f3",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Concernant la méthode de stérilisation par la vapeur d'eau, quelle(s) est(sont) la(les) proposition(s) qui est(sont) fausse(s) ?",
+   "options": [
+    "Elle constitue la méthode de choix pour la stérilisation des préparations thermolabiles",
+    "Réalisée en autoclave, elle constitue la méthode la plus répandue",
+    "Les conditions opératoires de référence appliquées aux préparations aqueuses sont de 121°C au minimum durant 15 minutes",
+    "Les paramètres \"pression\" et \"température\" sont relevés tout au long d'un cycle de stérilisation",
+    "Les préparations solides ne sont jamais stérilisées par ce procédé"
+   ],
+   "reponse": [
+    "A",
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, Pharmacopée internationale, 13e éd., Methods of sterilization (en anglais)",
+     "url": "https://digicollections.net/phint/202502/index.html#d/b.7.5.9",
+     "date": "2025"
+    }
+   ],
+   "noteRelecteur": "QCM repris de FrenchMedMCQA.",
+   "verification": "Réponse retrouvée dans la source",
+   "mediqal": "",
+   "fmq": "3ee93d2471972a6d4a113a311c5d1910aed02a2c8fb6b94bd2e903c103a78f21",
+   "modifiee": false
+  },
+  {
+   "id": "f4",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Parmi les propositions suivantes concernant les excipients, quel(s) est (sont) celui(ceux) qui est(sont) habituellement utilisé(s) lors de la fabrication des comprimés nus ?",
+   "options": [
+    "Isotonisant",
+    "Plastifiant",
+    "Lubrifiant",
+    "Agent de désagrégation",
+    "Conservateur"
+   ],
+   "reponse": [
+    "C",
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, Pharmacopée internationale, 13e éd., Tablets (en anglais)",
+     "url": "https://digicollections.net/phint/202502/index.html#d/b.6.2.1.8",
+     "date": "2025"
+    }
+   ],
+   "noteRelecteur": "QCM repris de FrenchMedMCQA.",
+   "verification": "Réponse retrouvée dans la source",
+   "mediqal": "",
+   "fmq": "0d7ec25b917547a0040a45c4b08550fed4ad67e67cd0739b60ce3a60162fab44",
+   "modifiee": false
+  },
+  {
+   "id": "f5",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Parmi les méthodes suivantes, indiquer celle(s) utilisable(s) pour la stérilisation d'une solution d'un principe actif thermolabile :",
+   "options": [
+    "Lyophilisation",
+    "Autoclavage à 121°C pendant 2 min",
+    "Rayonnement UV",
+    "Filtration stérilisante",
+    "Stérilisation par l'oxyde d'éthylène"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, Pharmacopée internationale, 13e éd., Methods of sterilization (en anglais)",
+     "url": "https://digicollections.net/phint/202502/index.html#d/b.7.5.9",
+     "date": "2025"
+    }
+   ],
+   "noteRelecteur": "QCM repris de FrenchMedMCQA.",
+   "verification": "Réponse retrouvée dans la source",
+   "mediqal": "",
+   "fmq": "c73239b9dba9534cbc1579e3d4ee5f05fee37f7927e77a55a345d3740fd041db",
+   "modifiee": false
+  },
+  {
+   "id": "f6",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Parmi les propositions suivantes, la(les)quelle(s) est (sont) exacte(s)? Les propriétés obligatoires exigées par la pharmacopée pour les solutions pour perfusion sont :",
+   "options": [
+    "L'isotonie",
+    "L'absence de pyrogènes",
+    "La mesure de résistivité",
+    "La limpidité",
+    "La stérilité"
+   ],
+   "reponse": [
+    "B",
+    "D",
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, Pharmacopée internationale, 13e éd., Parenteral preparations (en anglais)",
+     "url": "https://digicollections.net/phint/202502/index.html#d/b.6.2.1.5",
+     "date": "2025"
+    }
+   ],
+   "noteRelecteur": "QCM repris de FrenchMedMCQA.",
+   "verification": "Réponse retrouvée dans la source",
+   "mediqal": "",
+   "fmq": "0d0a2cd97b2d981441204097ff8dbc13e5aaf80a1206878661653d7481e766b5",
+   "modifiee": false
+  },
+  {
+   "id": "f7",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Parmi les propositions suivantes concernant les comprimés gastro-résistants, la(les)quelle(s) est(sont) exacte(s)?Ce sont des comprimés...",
+   "options": [
+    "A libération prolongée",
+    "A libération retardée",
+    "A libération différée",
+    "A action prolongée",
+    "Lyocs"
+   ],
+   "reponse": [
+    "B",
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, Pharmacopée internationale, 13e éd., Tablets (en anglais)",
+     "url": "https://digicollections.net/phint/202502/index.html#d/b.6.2.1.8",
+     "date": "2025"
+    }
+   ],
+   "noteRelecteur": "QCM repris de FrenchMedMCQA.",
+   "verification": "Réponse retrouvée dans la source",
+   "mediqal": "",
+   "fmq": "1b74fb190dfab289b45d46af7f372c0a217cf3ae2a905911c7fe30669e858dc2",
+   "modifiee": false
+  },
+  {
+   "id": "f8",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Quelles sont les réponses exactes ? Les gélules...",
+   "options": [
+    "Sont une catégorie de capsules",
+    "Peuvent être gastrorésistantes",
+    "Leur enveloppe est composée principalement de gélatine",
+    "Le principe actif qu'elle contient doit obligatoirement être sous forme de poudre",
+    "Ont une enveloppe continue"
+   ],
+   "reponse": [
+    "A",
+    "B",
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, Pharmacopée internationale, 13e éd., Capsules (en anglais)",
+     "url": "https://digicollections.net/phint/202502/index.html#d/b.6.2.1.1",
+     "date": "02/2025"
+    }
+   ],
+   "noteRelecteur": "QCM repris de FrenchMedMCQA.",
+   "verification": "Réponse retrouvée dans la source",
+   "mediqal": "",
+   "fmq": "599116899e8c749531bf32b19ed359252f6676bfcc400456ce7c03af9d6bfe2e",
+   "modifiee": false
+  },
+  {
+   "id": "f9",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Parmi les affirmations suivantes, laquelle ne s’applique pas à la stérilisation par chaleur humide ?",
+   "options": [
+    "C’est une méthode de stérilisation peu coûteuse et non toxique",
+    "La stérilisation se fait sous une pression inférieure ou égale à la pression atmosphérique",
+    "La température de la vapeur d’eau doit être supérieure à 100°C",
+    "Le test de Bowie-Dick permet de vérifier la pénétration de la vapeur",
+    "Un autoclave doit être alimenté en air filtré"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, Pharmacopée internationale, 13e éd., Methods of sterilization (en anglais)",
+     "url": "https://digicollections.net/phint/202502/index.html#d/b.7.5.9",
+     "date": "2025"
+    }
+   ],
+   "noteRelecteur": "QCM repris de FrenchMedMCQA. Le test de Bowie-Dick n'est pas cité dans la source ; la réponse (pression) l'est.",
+   "verification": "Réponse retrouvée dans la source",
+   "mediqal": "",
+   "fmq": "28e471a11467cb67dc08765137682046c3dd4836b8c324d0028634a4042d14c5",
+   "modifiee": false
+  },
+  {
+   "id": "f10",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Parmi les propositions suivantes concernant la stérilisation, indiquer celle qui est une méthode chimique.",
+   "options": [
+    "La stérilisation par les gaz",
+    "La stérilisation par la chaleur sèche",
+    "La filtration stérilisante",
+    "La stérilisation par les rayonnements",
+    "La stérilisation à basse pression"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, Pharmacopée internationale, 13e éd., Methods of sterilization (en anglais)",
+     "url": "https://digicollections.net/phint/202502/index.html#d/b.7.5.9",
+     "date": "2025"
+    }
+   ],
+   "noteRelecteur": "QCM repris de FrenchMedMCQA.",
+   "verification": "Réponse retrouvée dans la source",
+   "mediqal": "",
+   "fmq": "2422d3d8ff74c5b63c04766e0667a730f32da9a053ff5798e95cdecb6c7823fb",
+   "modifiee": false
+  },
+  {
+   "id": "f11",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Parmi les propositions suivantes concernant les comprimés, une seule est fausse, laquelle?",
+   "options": [
+    "Les comprimés peuvent être obtenus par compression directe ou granulation",
+    "Les comprimés enrobés au sucre s'appellent dragées",
+    "Les comprimés matriciels sont des formes orales à libération prolongée",
+    "La libération du principe actif à partir d'un comprimé nécessite obligatoirement la désagrégation préalable du comprimé",
+    "Les comprimés pelliculés avec l'acétophtalate de cellulose sont gastro-résistants"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, Pharmacopée internationale, 13e éd., Tablets (en anglais)",
+     "url": "https://digicollections.net/phint/202502/index.html#d/b.6.2.1.8",
+     "date": "2025"
+    }
+   ],
+   "noteRelecteur": "QCM repris de FrenchMedMCQA. La source confirme les quatre affirmations vraies. Que la libération puisse se faire sans désagrégation se déduit des comprimés matriciels.",
+   "verification": "Réponse retrouvée dans la source",
+   "mediqal": "",
+   "fmq": "36a370e7740b2fb85245ee37b1f5b3923d52b426e68b1a3bd8b6cb79e3e033ac",
+   "modifiee": false
+  },
+  {
+   "id": "f12",
+   "type": "qcm",
+   "theme": "Pharmacocinétique",
+   "cas": "",
+   "question": "Parmi les propositions suivantes, indiquer celle(s) qui est (sont) exacte(s) Dans un modèle pharmacocinétique linéaire, la demi-vie d'élimination plasmatique d'un médicament est:",
+   "options": [
+    "Le temps au cours duquel la concentration plasmatique diminue de moitié",
+    "Dépendante de la dose administrée",
+    "Inversement proportionnelle à la constante de vitesse d'élimination (Ke)",
+    "D'autant plus grande que le volume de distribution plasmatique du médicament est grand",
+    "Toujours proportionnelle au taux de fixation aux protéines circulantes"
+   ],
+   "reponse": [
+    "A",
+    "C",
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Revue générale de la pharmacocinétique",
+     "url": "https://www.msdmanuals.com/fr/professional/pharmacologie-clinique/pharmacocin%C3%A9tique/revue-g%C3%A9n%C3%A9rale-de-la-pharmacocin%C3%A9tique",
+     "date": "11/2024"
+    }
+   ],
+   "noteRelecteur": "QCM repris de FrenchMedMCQA.",
+   "verification": "Réponse retrouvée dans la source",
+   "mediqal": "",
+   "fmq": "59998a46ba37885276d4a835f804966f16eaf62af90762b6eae8991a2d92b61c",
+   "modifiee": false
+  },
+  {
+   "id": "f13",
+   "type": "qcm",
+   "theme": "Pharmacocinétique",
+   "cas": "",
+   "question": "Vous devez évaluer la biodisponibilité d'un principe actif par voie orale en gélule et en comprimé. Quel(s) paramètre (s) pouvez vous comparer ?",
+   "options": [
+    "Les aires sous les courbes d'évolution des concentrations plasmatiques en fonction du temps",
+    "Les 1/2 vies d'élimination",
+    "Les temps d'apparition des pics plasmatiques",
+    "Les quantités totales de PA non métabolisé excrété dans les urines",
+    "Les 1/2 vies de distribution"
+   ],
+   "reponse": [
+    "A",
+    "C",
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Biodisponibilité des médicaments",
+     "url": "https://www.msdmanuals.com/fr/professional/pharmacologie-clinique/pharmacocin%C3%A9tique/biodisponibilit%C3%A9-des-m%C3%A9dicaments",
+     "date": "11/2024"
+    }
+   ],
+   "noteRelecteur": "QCM repris de FrenchMedMCQA.",
+   "verification": "Réponse retrouvée dans la source",
+   "mediqal": "",
+   "fmq": "5e2757034aea847b21ea23c57cbe8fcdefc78cfa0ffffac3629c5c83b29fa4b8",
+   "modifiee": false
+  },
+  {
+   "id": "f14",
+   "type": "qcm",
+   "theme": "Pharmacocinétique",
+   "cas": "",
+   "question": "Parmi les propositions suivantes, laquelle (lesquelles) est (sont) exacte(s)? La biodisponibilité des médicaments:",
+   "options": [
+    "Renseigne sur la résorption du médicament",
+    "Dépend de la liaison du médicament aux protéines plasmatiques",
+    "Dépend de l'effet du premier passage hépatique",
+    "Dépend des propriétés physico-chimiques du médicament",
+    "Dépend de la clairance totale du médicament"
+   ],
+   "reponse": [
+    "A",
+    "C",
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Biodisponibilité des médicaments",
+     "url": "https://www.msdmanuals.com/fr/professional/pharmacologie-clinique/pharmacocin%C3%A9tique/biodisponibilit%C3%A9-des-m%C3%A9dicaments",
+     "date": "11/2024"
+    },
+    {
+     "nom": "Manuel MSD, Absorption des médicaments",
+     "url": "https://www.msdmanuals.com/fr/professional/pharmacologie-clinique/pharmacocin%C3%A9tique/absorption-des-m%C3%A9dicaments",
+     "date": "11/2024"
+    }
+   ],
+   "noteRelecteur": "QCM repris de FrenchMedMCQA.",
+   "verification": "Réponse retrouvée dans la source",
+   "mediqal": "",
+   "fmq": "8b34c8eff46a7a9158486a053e958b94d6eb9485decd3e0696fc904b346f968d",
+   "modifiee": false
+  },
+  {
+   "id": "f15",
+   "type": "qcm",
+   "theme": "Pharmacocinétique",
+   "cas": "",
+   "question": "Quelles sont les propositions exactes à propos de l’effet de premier passage en pharmacocinétique ?",
+   "options": [
+    "Il entraîne toujours une perte d’activité",
+    "Il influence la biodisponibilité",
+    "L’effet de premier passage hépatique est le plus important",
+    "La cinétique qui en résulte est linéaire",
+    "Son importance varie en fonction de l’âge et des circonstances pathologiques"
+   ],
+   "reponse": [
+    "B",
+    "C",
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Biodisponibilité des médicaments",
+     "url": "https://www.msdmanuals.com/fr/professional/pharmacologie-clinique/pharmacocin%C3%A9tique/biodisponibilit%C3%A9-des-m%C3%A9dicaments",
+     "date": "11/2024"
+    },
+    {
+     "nom": "Manuel MSD, Métabolisme des médicaments",
+     "url": "https://www.msdmanuals.com/fr/professional/pharmacologie-clinique/pharmacocin%C3%A9tique/m%C3%A9tabolisme-des-m%C3%A9dicaments",
+     "date": "11/2024"
+    }
+   ],
+   "noteRelecteur": "QCM repris de FrenchMedMCQA.",
+   "verification": "Réponse retrouvée dans la source",
+   "mediqal": "",
+   "fmq": "5f56ee6db4fe94692724c6b32858d1e50d90b2d6ed67c5042e05306d532bb05d",
+   "modifiee": false
+  },
+  {
+   "id": "f16",
+   "type": "qcm",
+   "theme": "Pharmacocinétique",
+   "cas": "",
+   "question": "Parmi les propositions suivantes concernant la biodisponibilité d'un médicament, une seule est exacte. Laquelle?",
+   "options": [
+    "Elle est strictement dépendante de la dose",
+    "Elle dépend de la voie d'administration",
+    "Elle est augmentée par l'effet de premier passage hépatique",
+    "Elle reste la même après un changement d'excipient dans la composition du médicament",
+    "Elle est maximale par voie orale"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Absorption des médicaments",
+     "url": "https://www.msdmanuals.com/fr/professional/pharmacologie-clinique/pharmacocin%C3%A9tique/absorption-des-m%C3%A9dicaments",
+     "date": "11/2024"
+    },
+    {
+     "nom": "Manuel MSD, Biodisponibilité des médicaments",
+     "url": "https://www.msdmanuals.com/fr/professional/pharmacologie-clinique/pharmacocin%C3%A9tique/biodisponibilit%C3%A9-des-m%C3%A9dicaments",
+     "date": "11/2024"
+    }
+   ],
+   "noteRelecteur": "QCM repris de FrenchMedMCQA.",
+   "verification": "Réponse retrouvée dans la source",
+   "mediqal": "",
+   "fmq": "87bc7576ac739abe46e9e6c330022594762fd87bcb14219487fe666460da21ec",
+   "modifiee": false
+  },
+  {
+   "id": "f17",
+   "type": "qcm",
+   "theme": "Pharmacocinétique",
+   "cas": "",
+   "question": "Parmi les caractéristiques pharmacocinétiques suivantes, quelle est celle qui renseigne sur la vitesse d'absorption (résorption) d'un médicament?",
+   "options": [
+    "Volume apparent de distribution",
+    "Demi-vie d'élimination plasmatique",
+    "Clairance plasmatique",
+    "Temps de résidence moyen",
+    "Délai d'obtention du pic"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Biodisponibilité des médicaments",
+     "url": "https://www.msdmanuals.com/fr/professional/pharmacologie-clinique/pharmacocin%C3%A9tique/biodisponibilit%C3%A9-des-m%C3%A9dicaments",
+     "date": "11/2024"
+    }
+   ],
+   "noteRelecteur": "QCM repris de FrenchMedMCQA.",
+   "verification": "Réponse retrouvée dans la source",
+   "mediqal": "",
+   "fmq": "3ffadf9215f09bc13ed7d0a502edf38194191d78ee89615e3329595343e63f94",
+   "modifiee": false
+  },
+  {
+   "id": "f18",
+   "type": "qcm",
+   "theme": "Pharmacocinétique",
+   "cas": "",
+   "question": "Parmi les propositions suivantes, concernant la pharmacocinétique des médicaments, une seule est exacte : laquelle ?",
+   "options": [
+    "La biotransformation des médicaments à fort coefficient d'extraction hépatique est indépendante du débit sanguin hépatique",
+    "La clairance totale relie la concentration plasmatique à la vitesse d'élimination du médicament",
+    "Un médicament ayant une clairance égale à 250ml/min est strictement éliminé par filtration glomérulaire",
+    "le facteur de biodisponibilité (F) d'un médicament administré per os dépend uniquement de la résorption gastro-intestinale",
+    "Un important taux de fixation du médicament aux protéines circulantes (>90%) est toujours à l'origine d'interactions médicamenteuses"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Revue générale de la pharmacocinétique",
+     "url": "https://www.msdmanuals.com/fr/professional/pharmacologie-clinique/pharmacocin%C3%A9tique/revue-g%C3%A9n%C3%A9rale-de-la-pharmacocin%C3%A9tique",
+     "date": "11/2024"
+    }
+   ],
+   "noteRelecteur": "QCM repris de FrenchMedMCQA.",
+   "verification": "Réponse retrouvée dans la source",
+   "mediqal": "",
+   "fmq": "fc28bdc6427bf440db57a89257c5ce71e00e86c8530292b51743979351527903",
+   "modifiee": false
+  },
+  {
+   "id": "f19",
+   "type": "qcm",
+   "theme": "Pharmacocinétique",
+   "cas": "",
+   "question": "Un médicament a une demi-vie d’élimination de 5,3 h et une clairance totale de 180 mL/min. Il doit être perfusé à la vitesse de 3 mg/h à un homme de 70 kg. Quelle doit être la dose de charge à administrer pour atteindre la concentration à l’équilibre ?",
+   "options": [
+    "382 mg",
+    "32mg",
+    "102 mg",
+    "23mg",
+    "1,4 mg"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Revue générale de la pharmacocinétique",
+     "url": "https://www.msdmanuals.com/fr/professional/pharmacologie-clinique/pharmacocin%C3%A9tique/revue-g%C3%A9n%C3%A9rale-de-la-pharmacocin%C3%A9tique",
+     "date": "11/2024"
+    }
+   ],
+   "noteRelecteur": "QCM repris de FrenchMedMCQA. Calcul : 180 ml/min = 10,8 L/h. Css = 3 / 10,8 = 0,278 mg/L. Vd = 10,8 × 5,3 / 0,693 = 82,6 L. Dose = 0,278 × 82,6 = 23 mg.",
+   "verification": "Réponse retrouvée dans la source",
+   "mediqal": "",
+   "fmq": "0eb2c252b0ea909b53dfbe290350ae0083c4940239b1b926cbfa62777dac9795",
+   "modifiee": false
+  },
+  {
+   "id": "f20",
+   "type": "qcm",
+   "theme": "Pharmacocinétique",
+   "cas": "",
+   "question": "Parmi les propositions suivantes relatives à la biodisponibilité des principes actifs administrés par voie orale, laquelle (lesquelles) est (sont) exacte(s)?",
+   "options": [
+    "La biodisponibilité absolue d'un principe actif peut être supérieure à 100%",
+    "La biodisponibilité relative d'un principe actif est toujours inférieure à 100 %",
+    "L'absorption intestinale d'un principe actif peut être un facteur limitant sa biodisponibilité",
+    "L'élimination par effet de premier passage d'un principe actif est un facteur limitant de sa biodisponibilité",
+    "Un principe actif subissant un faible effet de premier passage possède une biodisponibilité élevée"
+   ],
+   "reponse": [
+    "C",
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Biodisponibilité des médicaments",
+     "url": "https://www.msdmanuals.com/fr/professional/pharmacologie-clinique/pharmacocin%C3%A9tique/biodisponibilit%C3%A9-des-m%C3%A9dicaments",
+     "date": "11/2024"
+    }
+   ],
+   "noteRelecteur": "QCM repris de FrenchMedMCQA.",
+   "verification": "Réponse retrouvée dans la source",
+   "mediqal": "",
+   "fmq": "e909f47f00dafe6ce8b2a89cb97a1ad2c2b587732f02778d5cc1a7490ae6d155",
+   "modifiee": false
+  },
+  {
+   "id": "f21",
+   "type": "qcm",
+   "theme": "Pharmacocinétique",
+   "cas": "",
+   "question": "Quelle est la proposition inexacte concernant la biodisponibilité d'un principe actif très peu hydrosoluble, éliminé uniquement par excrétion urinaire du principe inchangé et conditionné en gélule? Elle est influencée par:",
+   "options": [
+    "Le mode de remplissage de la gélule",
+    "Le type de diluant ajouté dans la gélule",
+    "L'effet de premier passage hépatique du principe actif",
+    "L'ingestion de la gélule à jeûn ou pendant un repas",
+    "le volume d'eau ingurgité avec la gélule"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Biodisponibilité des médicaments",
+     "url": "https://www.msdmanuals.com/fr/professional/pharmacologie-clinique/pharmacocin%C3%A9tique/biodisponibilit%C3%A9-des-m%C3%A9dicaments",
+     "date": "11/2024"
+    }
+   ],
+   "noteRelecteur": "QCM repris de FrenchMedMCQA.",
+   "verification": "Réponse retrouvée dans la source",
+   "mediqal": "",
+   "fmq": "5129ff3725a4cdc212514eea24c8aaa0ae14ce65351736a62d535a29cfc7dc81",
+   "modifiee": false
+  },
+  {
+   "id": "f22",
+   "type": "qcm",
+   "theme": "Pharmacocinétique",
+   "cas": "",
+   "question": "Parmi les molécules suivantes, lesquelles sont fortement inductrices du cytochrome P450 ?",
+   "options": [
+    "Rifampicine",
+    "Ketoconazole",
+    "Phenobarbital",
+    "Cimétidine",
+    "Ciclosporine"
+   ],
+   "reponse": [
+    "A",
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "HAS, Contraception d'urgence : dispensation en officine",
+     "url": "https://has-sante.fr/jcms/c_1759990/fr/contraception-d-urgence-dispensation-en-officine",
+     "date": "10/07/2019"
+    }
+   ],
+   "noteRelecteur": "QCM repris de FrenchMedMCQA. La source liste les inducteurs à rechercher avant une contraception d’urgence.",
+   "verification": "Réponse retrouvée dans la source",
+   "mediqal": "",
+   "fmq": "2ddf521bf1d53d966786f62d64f784e2a91adba30811aac43577cfc6b8ffe59e",
+   "modifiee": false
+  },
+  {
+   "id": "f23",
+   "type": "qcm",
+   "theme": "Pharmacocinétique",
+   "cas": "",
+   "question": "Parmi les médicaments suivants, quels est celui qui est inducteur enzymatique ?",
+   "options": [
+    "Le sabril",
+    "Le verapamil",
+    "Le voriconazole",
+    "La rifabutine",
+    "Aucune de ces réponses n'est exacte"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "HAS, Contraception d'urgence : dispensation en officine",
+     "url": "https://has-sante.fr/jcms/c_1759990/fr/contraception-d-urgence-dispensation-en-officine",
+     "date": "10/07/2019"
+    }
+   ],
+   "noteRelecteur": "QCM repris de FrenchMedMCQA.",
+   "verification": "Réponse retrouvée dans la source",
+   "mediqal": "",
+   "fmq": "fdb6abe7116f25d163f24c2d0e580fb48c0b1b5f65e2903131e282890797458f",
+   "modifiee": false
+  },
+  {
+   "id": "f24",
+   "type": "qcm",
+   "theme": "Intoxications",
+   "cas": "",
+   "question": "Quel est le nom du métabolite réactif et toxique du paracétamol ?",
+   "options": [
+    "Glutathion",
+    "N-hydroxyparacétamol",
+    "Acide mercapturique",
+    "Acide gentisique",
+    "N-acétylparabenzoquinone-imine"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Intoxication par le paracétamol",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/intoxications-empoisonnements/intoxication-par-le-parac%C3%A9tamol",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "QCM repris de FrenchMedMCQA.",
+   "verification": "Réponse retrouvée dans la source",
+   "mediqal": "",
+   "fmq": "fbe660e213b1b02899a26cfe345e76395bcae118ef9ea0468505675b0ebd408f",
+   "modifiee": false
+  },
+  {
+   "id": "f25",
+   "type": "qcm",
+   "theme": "Intoxications",
+   "cas": "",
+   "question": "Parmi les propositions suivantes, une seule est exacte, laquelle? le principal risque d'une intoxication aiguë par le paracétamol est:",
+   "options": [
+    "Hépatique",
+    "Hématologique",
+    "Cardiaque",
+    "Cérébral",
+    "Pulmonaire"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Intoxication par le paracétamol",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/intoxications-empoisonnements/intoxication-par-le-parac%C3%A9tamol",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "QCM repris de FrenchMedMCQA.",
+   "verification": "Réponse retrouvée dans la source",
+   "mediqal": "",
+   "fmq": "fb9bbde1c0b37dec46f0ffa88e4205b95ef5a082242c34342e27b8781689429f",
+   "modifiee": false
+  },
+  {
+   "id": "f26",
+   "type": "qcm",
+   "theme": "Intoxications",
+   "cas": "",
+   "question": "Parmi les facteurs suivants, lequel n'est pas aggravant en cas d'intoxication par le paracétamol ?",
+   "options": [
+    "Alcoolisme chronique",
+    "Malnutrition",
+    "Prise d'inducteur du cytochrome P450",
+    "Ingestion simultanée d'acide acétylsalicylique",
+    "Déficit en glutathion"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Intoxication par le paracétamol",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/intoxications-empoisonnements/intoxication-par-le-parac%C3%A9tamol",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "QCM repris de FrenchMedMCQA.",
+   "verification": "Réponse retrouvée dans la source",
+   "mediqal": "",
+   "fmq": "f33cb4d62d2647e6ea005a2043e4d691d8265a0fa355f8f5dc303dd715d2bbc8",
+   "modifiee": false
+  },
+  {
+   "id": "f27",
+   "type": "qcm",
+   "theme": "Intoxications",
+   "cas": "",
+   "question": "Parmi les propositions suivantes sur le mécanisme d'action toxique du monoxyde de carbone, laquelle est exacte ?",
+   "options": [
+    "inhibition de la gamma aminolévulinate synthétase",
+    "fixation sur l'hémoglobine à la place de l'O2",
+    "inhibition de la ferrochélatase",
+    "inhibition de l'érythropoïétine",
+    "oxydation du fer divalent en fer trivalent"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Intoxication par le monoxyde de carbone",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/intoxications-empoisonnements/intoxication-par-le-monoxyde-de-carbone",
+     "date": "04/2025"
+    }
+   ],
+   "noteRelecteur": "QCM repris de FrenchMedMCQA.",
+   "verification": "Réponse retrouvée dans la source",
+   "mediqal": "",
+   "fmq": "36a4f9665a54c362942bf2fa3b42e9c64a064c798910ca3f7a8f317066289d24",
+   "modifiee": false
+  },
+  {
+   "id": "f28",
+   "type": "qcm",
+   "theme": "Intoxications",
+   "cas": "",
+   "question": "A propos des insecticides organophosphorés, quelle(s) est(sont) la(les) proposition(s) exacte(s) ?",
+   "options": [
+    "Ce sont des substances antifongiques",
+    "Ils sont très hydrophiles",
+    "Ils ont un effet anticholinestérasique",
+    "L'intoxication aiguë peut être traitée par flumazénil",
+    "L'intoxication aiguë peut entraîner des signes muscariniques"
+   ],
+   "reponse": [
+    "C",
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Intoxication par les organophosphorés et les carbamates",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/intoxications-empoisonnements/intoxication-par-les-organophosphor%C3%A9s-et-les-carbamates",
+     "date": "04/2025"
+    }
+   ],
+   "noteRelecteur": "QCM repris de FrenchMedMCQA.",
+   "verification": "Réponse retrouvée dans la source",
+   "mediqal": "",
+   "fmq": "fd77b39ec2d87f83ad94cbfc78889b03a9d1f7d5f4425347b893a9b28a1b67f8",
+   "modifiee": false
+  },
+  {
+   "id": "f29",
+   "type": "qcm",
+   "theme": "Intoxications",
+   "cas": "",
+   "question": "Avec lequel des stupéfiants suivants un myosis serré peut-il être observé en cas d'intoxication aiguë ?",
+   "options": [
+    "La cocaïne",
+    "L'héroïne",
+    "L'amphétamine",
+    "L'ecstasy",
+    "LSD"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Symptomatologie et traitement de toxiques spécifiques",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/intoxications-empoisonnements/symptomatologie-et-traitement-de-toxiques-sp%C3%A9cifiques",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "QCM repris de FrenchMedMCQA.",
+   "verification": "Réponse retrouvée dans la source",
+   "mediqal": "",
+   "fmq": "9beedc966970bfb09b59138b9079e1b7503bda74f7ba2f2010e885b68885e1e3",
+   "modifiee": false
+  },
+  {
+   "id": "f30",
+   "type": "qcm",
+   "theme": "Intoxications",
+   "cas": "",
+   "question": "Parmi les affirmations suivantes concernant les antidotes, laquelle(lesquelles) est(sont) exacte(s) ?",
+   "options": [
+    "l'anticorps antidigoxine est l'antidote d'une intoxication par les digitaliques",
+    "le seul antidote d'une intoxication par l'éthylène glycol est l'éthanol",
+    "la naloxone est l'antidote d'une intoxication aux opiacés",
+    "le flumazénil (Anexate®) est l'antidote d'une intoxication par le méprobamate",
+    "la N-acétylcystéine est l'antidote d'une intoxication aux salicylés"
+   ],
+   "reponse": [
+    "A",
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Principes généraux sur les intoxications",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/intoxications-empoisonnements/principes-g%C3%A9n%C3%A9raux-sur-les-intoxications",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "QCM repris de FrenchMedMCQA.",
+   "verification": "Réponse retrouvée dans la source",
+   "mediqal": "",
+   "fmq": "6698df00f3e7dfe90cb5c0975cba69620af908fe8a19b9f2425e46d1dfc29eca",
+   "modifiee": false
+  },
+  {
+   "id": "f31",
+   "type": "qcm",
+   "theme": "Intoxications",
+   "cas": "",
+   "question": "Parmi les propositions suivantes concernant les antidotes et les antagonistes, une seule est fausse. Laquelle?",
+   "options": [
+    "La vitamine B6 est utilisée lors de l'intoxication par l'isoniazide",
+    "Le bleu de méthylène réduit le fer ferrique de la méthémoglobine",
+    "L'atropine corrige les effets des parasympathomimétiques",
+    "Le méthylsulfate de pralidoxime est un réactiveur des cholinestérases",
+    "Les folates sont utilisés lors de l'intoxication par l'éthylène glycol"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Principes généraux sur les intoxications",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/intoxications-empoisonnements/principes-g%C3%A9n%C3%A9raux-sur-les-intoxications",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "QCM repris de FrenchMedMCQA.",
+   "verification": "Réponse retrouvée dans la source",
+   "mediqal": "",
+   "fmq": "a4f4302a10b611254de8d30e7c77cf208331c6de2570f4dda45b04bd48139278",
+   "modifiee": false
+  },
+  {
+   "id": "f32",
+   "type": "qcm",
+   "theme": "Intoxications",
+   "cas": "",
+   "question": "Parmi ces couples toxiques/antidote, lesquels sont inexactes :",
+   "options": [
+    "Methémoglobinisant/Bleu de méthylène",
+    "Benzodiazepine/Flumazenil",
+    "Contrathion/Pyridoxine",
+    "Méthanol/Fomépizole",
+    "Morphinomimétiques/Buprénorphine"
+   ],
+   "reponse": [
+    "C",
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Principes généraux sur les intoxications",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/intoxications-empoisonnements/principes-g%C3%A9n%C3%A9raux-sur-les-intoxications",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "QCM repris de FrenchMedMCQA. Contrathion est le nom commercial de la pralidoxime.",
+   "verification": "Réponse retrouvée dans la source",
+   "mediqal": "",
+   "fmq": "cdc0d79ec407d5d3e749dbbba713b6c19d7ba3067737ad082a591754dcdd1397",
+   "modifiee": false
+  },
+  {
+   "id": "f33",
+   "type": "qcm",
+   "theme": "Intoxications",
+   "cas": "",
+   "question": "Parmi les propositions suivantes, une seule est exacte. Laquelle? Le traitement d'une intoxication aiguë par le méthanol consiste à administrer:",
+   "options": [
+    "Du butanol",
+    "De l'éthylène glycol",
+    "Du dimercaprol",
+    "De l'éthanol",
+    "Du pralidoxime"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Principes généraux sur les intoxications",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/intoxications-empoisonnements/principes-g%C3%A9n%C3%A9raux-sur-les-intoxications",
+     "date": "consulté le 29/12/2026"
+    },
+    {
+     "nom": "Manuel MSD, Symptomatologie et traitement de toxiques spécifiques",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/intoxications-empoisonnements/symptomatologie-et-traitement-de-toxiques-sp%C3%A9cifiques",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "QCM repris de FrenchMedMCQA. L'éthanol est le seul juste parmi les choix, mais la source place le fomépizole en premier.",
+   "verification": "Réponse retrouvée dans la source",
+   "mediqal": "",
+   "fmq": "6a8cc70c9e63fbec7e4713f18c39d8b7317420698debfed778bd6d00d5608b19",
+   "modifiee": false
+  },
+  {
+   "id": "f34",
+   "type": "qcm",
+   "theme": "Intoxications",
+   "cas": "",
+   "question": "Quel(s) est (sont) le(s) trouble(s) rencontré(s) en cas d'intoxication aux salicylés ?",
+   "options": [
+    "Hyperthermie",
+    "Hypothermie",
+    "Alcalose métabolique, acidose respiratoire avec trou anionique augmenté",
+    "Alcalose respiratoire, acidose métabolique avec trou anionique augmenté",
+    "Troubles de la conscience"
+   ],
+   "reponse": [
+    "A",
+    "D",
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Intoxication par l'aspirine et d'autres salicylates",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/intoxications-empoisonnements/intoxication-par-l-aspirine-et-d-autres-salicylates",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "QCM repris de FrenchMedMCQA.",
+   "verification": "Réponse retrouvée dans la source",
+   "mediqal": "",
+   "fmq": "a6d46d374c08d273744141b563f3ecc24d5fd09227a33a8610aabca9bedd0b8a",
+   "modifiee": false
+  },
+  {
+   "id": "f35",
+   "type": "qcm",
+   "theme": "Intoxications",
+   "cas": "",
+   "question": "Parmi les affirmations suivantes concernant le traitement d'une intoxication salicylée aiguë, laquelle(lesquelles) est(sont) exacte(s) ?",
+   "options": [
+    "le charbon activé adsorbe bien les dérivés salicylés",
+    "la diurèse alcaline est efficace",
+    "l'administration précoce de N-acétylcystéine est capitale",
+    "une perfusion bicarbonatée permet de contrôler l'acidose métabolique",
+    "un réchauffage progressif doit être entrepris sans tarder pour éviter les complications neurologiques"
+   ],
+   "reponse": [
+    "A",
+    "B",
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Intoxication par l'aspirine et d'autres salicylates",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/intoxications-empoisonnements/intoxication-par-l-aspirine-et-d-autres-salicylates",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "QCM repris de FrenchMedMCQA.",
+   "verification": "Réponse retrouvée dans la source",
+   "mediqal": "",
+   "fmq": "c9d70fa299b7f1dee1e91197f8bb84d70108bbe97600de30a2e3792fa9ff955f",
+   "modifiee": false
+  },
+  {
+   "id": "f36",
+   "type": "qcm",
+   "theme": "Intoxications",
+   "cas": "",
+   "question": "La présence de méthémoglobine dans le sang peut résulter d'une intoxication par ingestion du ou des produits suivants :",
+   "options": [
+    "Nitrite de sodium",
+    "Benzène",
+    "Aniline",
+    "Tétrachlorure de carbone",
+    "Chlorate de potassium"
+   ],
+   "reponse": [
+    "A",
+    "C",
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Principes généraux sur les intoxications",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/intoxications-empoisonnements/principes-g%C3%A9n%C3%A9raux-sur-les-intoxications",
+     "date": "consulté le 29/12/2026"
+    },
+    {
+     "nom": "Manuel MSD, Symptomatologie et traitement de toxiques spécifiques",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/intoxications-empoisonnements/symptomatologie-et-traitement-de-toxiques-sp%C3%A9cifiques",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "QCM repris de FrenchMedMCQA.",
+   "verification": "Réponse retrouvée dans la source",
+   "mediqal": "",
+   "fmq": "5752fb719511b28dedce1ff28252e94c927d34b651b6d40620f3e2524da29d6f",
+   "modifiee": false
+  },
+  {
+   "id": "f37",
+   "type": "qcm",
+   "theme": "Paludisme",
+   "cas": "",
+   "question": "Parmi les propositions suivantes concernant Plasmodium falciparum, lesquelles sont exactes ?",
+   "options": [
+    "Il est responsable de la fièvre quarte",
+    "Il produit des hypnozoïtes hépatiques",
+    "Il est transmis par le Culex femelle",
+    "Il est sensible à la quinine",
+    "Il est responsable d'accès graves"
+   ],
+   "reponse": [
+    "D",
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Paludisme",
+     "url": "https://www.msdmanuals.com/fr/professional/maladies-infectieuses/protozoaires-extra-intestinaux/paludisme",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "QCM repris de FrenchMedMCQA. Question sur l'espèce, pas sur le traitement actuel du paludisme grave.",
+   "verification": "Réponse retrouvée dans la source",
+   "mediqal": "",
+   "fmq": "ca7f9668d2495a3f0d5362081ca913e92ee5631c322a1425c8cd028406c9c331",
+   "modifiee": false
+  },
+  {
+   "id": "f38",
+   "type": "qcm",
+   "theme": "Paludisme",
+   "cas": "",
+   "question": "Parmi les propositions suivantes, laquelle (lesquelles) est (sont) exactes ? Plasmodium falciparum :",
+   "options": [
+    "Peut provoquer des accès mortels",
+    "Peut provoquer des accès simples",
+    "Est transmis sous forme de sporozoïtes par l'anophèle femelle",
+    "Est responsable d'une fièvre quarte",
+    "Forme des hypnozoïtes hépatiques"
+   ],
+   "reponse": [
+    "A",
+    "B",
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Paludisme",
+     "url": "https://www.msdmanuals.com/fr/professional/maladies-infectieuses/protozoaires-extra-intestinaux/paludisme",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "QCM repris de FrenchMedMCQA.",
+   "verification": "Réponse retrouvée dans la source",
+   "mediqal": "",
+   "fmq": "043952256271ed4fbb18e10429815cba53b793e6110d41d3a752e4e564f2a885",
+   "modifiee": false
+  },
+  {
+   "id": "f39",
+   "type": "qcm",
+   "theme": "Paludisme",
+   "cas": "",
+   "question": "Quel(s) est (sont) le(s) différent(s) stade(s) de développement des plasmodium qui peut (peuvent) être observé(s) sur un frottis sanguin?",
+   "options": [
+    "Schizonte mûr",
+    "Trophozoïte",
+    "Sporozoïte",
+    "Oocyste",
+    "Gamétocyte"
+   ],
+   "reponse": [
+    "A",
+    "B",
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Paludisme",
+     "url": "https://www.msdmanuals.com/fr/professional/maladies-infectieuses/protozoaires-extra-intestinaux/paludisme",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "QCM repris de FrenchMedMCQA.",
+   "verification": "Réponse retrouvée dans la source",
+   "mediqal": "",
+   "fmq": "eabb7eaafd308d4aefe50a3d8b0e9a2ee2388736e84bbd4a20f3eb497a0ce98f",
+   "modifiee": false
+  },
+  {
+   "id": "f40",
+   "type": "qcm",
+   "theme": "Paludisme",
+   "cas": "",
+   "question": "Concernant le paludisme, quelle(s) est (sont) la (les) proposition(s) inexacte(s) :",
+   "options": [
+    "Plasmodium malariae provoque une fièvre quarte",
+    "L'homme est contaminé par la piqûre de l'anophèle mâle à la tombée de la nuit",
+    "Plasmodium falciparum est responsable de formes graves appelées neuropaludisme",
+    "Toutes les espèces de Plasmodium peuvent faire des phénomènes de reviviscence via les hypnozoïtes",
+    "Plasmodium vivax se transmet principalement en Afrique alors que Plasmodium ovale n'est presque pas retrouvé en Afrique."
+   ],
+   "reponse": [
+    "B",
+    "D",
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Paludisme",
+     "url": "https://www.msdmanuals.com/fr/professional/maladies-infectieuses/protozoaires-extra-intestinaux/paludisme",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "QCM repris de FrenchMedMCQA.",
+   "verification": "Réponse retrouvée dans la source",
+   "mediqal": "",
+   "fmq": "239a652c661159b086e2ac05172fe208ac6aa99bb3f0243b6872cf75b54b1dea",
+   "modifiee": false
+  },
+  {
+   "id": "f41",
+   "type": "qcm",
+   "theme": "Paludisme",
+   "cas": "",
+   "question": "Quelle est la proposition exacte concernant le paludisme à Plasmodium falciparum?",
+   "options": [
+    "Il n'est présent qu'en Afrique sub-saharienne",
+    "Les rechutes sont provoquées par les hypnozoites",
+    "Il peut être mortel",
+    "Il se déclare habituellement 3 ans après le retour de zone d'endémie",
+    "Il se traite par le fluconazole"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Paludisme",
+     "url": "https://www.msdmanuals.com/fr/professional/maladies-infectieuses/protozoaires-extra-intestinaux/paludisme",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "QCM repris de FrenchMedMCQA.",
+   "verification": "Réponse retrouvée dans la source",
+   "mediqal": "",
+   "fmq": "43fa58321477b018073849319a4dbc96ed90925d39e622ee49ed8d17eef708b7",
+   "modifiee": false
+  },
+  {
+   "id": "f42",
+   "type": "qcm",
+   "theme": "Paludisme",
+   "cas": "",
+   "question": "Parmi les propositions suivantes concernant les caractéristiques d’une hématie parasitée par Plasmodium Falciparum, laquelle est inexacte :",
+   "options": [
+    "Présence de granulations de Schuffner",
+    "Présence quasi-exclusive de trophozoites",
+    "Présence de tache de Maurer",
+    "Présence de gamétocytes possibles",
+    "Absence de schizontes"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Paludisme",
+     "url": "https://www.msdmanuals.com/fr/professional/maladies-infectieuses/protozoaires-extra-intestinaux/paludisme",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "QCM repris de FrenchMedMCQA. La source écrit « rares » pour les schizontes dans le sang, pas « absents ».",
+   "verification": "Réponse retrouvée dans la source",
+   "mediqal": "",
+   "fmq": "c43481d85cb4799aed6ee31052e2ef84df0d8a4e69174b109eadf822f9210402",
+   "modifiee": false
+  },
+  {
+   "id": "f43",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Parmi les propositions suivantes concernant l'amibiase, une seule est fausse. Laquelle?",
+   "options": [
+    "Elle est due à Entamoeba dispar",
+    "Elle se contracte par ingestion de kystes",
+    "Elle se manifeste souvent par des troubles intestinaux",
+    "Elle peut présenter des complications hépatiques",
+    "Elle peut présenter des complications pulmonaires"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Amibiase",
+     "url": "https://www.msdmanuals.com/fr/professional/maladies-infectieuses/protozoaires-intestinaux-et-microsporidies/amibiase",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "QCM repris de FrenchMedMCQA.",
+   "verification": "Réponse retrouvée dans la source",
+   "mediqal": "",
+   "fmq": "6b420aa8e5f66f65505d7d0d135084b5beb4f007c4935f98e519b2d5776fa181",
+   "modifiee": false
+  },
+  {
+   "id": "f44",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Parmi les propositions suivantes concernant l'amibiase intestinale aiguë, laquelle (lesquelles) est(sont) exacte(s) ?",
+   "options": [
+    "Elle est due à Entamoeba histolytica",
+    "Elle se contracte par ingestion de kystes",
+    "Elle se manifeste par un prurit anal",
+    "Elle se traite par le métronidazole (FLAGYL®)",
+    "Elle s'accompagne d'une altération rapide de l'état général"
+   ],
+   "reponse": [
+    "A",
+    "B",
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Amibiase",
+     "url": "https://www.msdmanuals.com/fr/professional/maladies-infectieuses/protozoaires-intestinaux-et-microsporidies/amibiase",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "QCM repris de FrenchMedMCQA. La source ajoute un second médicament pour éliminer les kystes.",
+   "verification": "Réponse retrouvée dans la source",
+   "mediqal": "",
+   "fmq": "905460fd01f5e993ddb98ce3133ab2f27ccde8c9cb12506d85911fa9f66164c2",
+   "modifiee": false
+  },
+  {
+   "id": "f45",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Parmi les médicaments suivants, lequel peut-on utiliser pour traiter une amibiase intestinale aiguë ?",
+   "options": [
+    "Chloroquine (NIVAQUINE®)",
+    "Tinidazole (FASIGYNE®)",
+    "Isoconazole (FAZOL®)",
+    "Chlorhydrate de quinine (QUINIMAX®)",
+    "Halofantrine (HALFAN®)"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Amibiase",
+     "url": "https://www.msdmanuals.com/fr/professional/maladies-infectieuses/protozoaires-intestinaux-et-microsporidies/amibiase",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "QCM repris de FrenchMedMCQA.",
+   "verification": "Réponse retrouvée dans la source",
+   "mediqal": "",
+   "fmq": "8f2d2337f460d44a37e6a7c59a561420cbc4190bd3a8c9c2a64d1f6c7440d9a0",
+   "modifiee": false
+  },
+  {
+   "id": "f46",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Quelle(s) molécule(s) utilise-t-on pour traiter une amibiase tissulaire ?",
+   "options": [
+    "Le praziquantel",
+    "L'halofantrine",
+    "Le flubendazole",
+    "Le secnidazole",
+    "L'itraconazole"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Amibiase",
+     "url": "https://www.msdmanuals.com/fr/professional/maladies-infectieuses/protozoaires-intestinaux-et-microsporidies/amibiase",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "QCM repris de FrenchMedMCQA.",
+   "verification": "Réponse retrouvée dans la source",
+   "mediqal": "",
+   "fmq": "121756d1c5699004bc36deccda390d551e6da30284a689cb34538d03b331287d",
+   "modifiee": false
+  },
+  {
+   "id": "f47",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Parmi ces cinq propositions, indiquer le mode habituel de contamination de l'homme dans la bilharziose urinaire:",
+   "options": [
+    "Transmission vénérienne",
+    "Piqûre d'insecte hématophage",
+    "Ingestion de larves avec l'eau de boisson",
+    "Pénétration trans-cutanée",
+    "Morsure par un animal infecté"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Schistosomiase (bilharziose)",
+     "url": "https://www.msdmanuals.com/fr/professional/maladies-infectieuses/tr%C3%A9matodes-douves/schistosomiase-bilharziose",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "QCM repris de FrenchMedMCQA.",
+   "verification": "Réponse retrouvée dans la source",
+   "mediqal": "",
+   "fmq": "019b8a59e4a9cbbfc6f5d65fdaab90d8c5c9eda58a745fce0ea191f72962e3b1",
+   "modifiee": false
+  },
+  {
+   "id": "f48",
+   "type": "qcm",
+   "theme": "Parasites",
+   "cas": "",
+   "question": "Parmi les propositions suivantes, donner laquelle (lesquelles) est (sont) exacte(s). Schistosoma mansoni :",
+   "options": [
+    "Est un trématode",
+    "Est présent aux Caraïbes",
+    "Est responsable d'une bilharziose intestinale",
+    "Provoque une hématurie",
+    "Est traité par praziquantel (BILTRICIDE®)"
+   ],
+   "reponse": [
+    "A",
+    "B",
+    "C",
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Schistosomiase (bilharziose)",
+     "url": "https://www.msdmanuals.com/fr/professional/maladies-infectieuses/tr%C3%A9matodes-douves/schistosomiase-bilharziose",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "QCM repris de FrenchMedMCQA.",
+   "verification": "Réponse retrouvée dans la source",
+   "mediqal": "",
+   "fmq": "a6dead265a5cadaf5b495bc77a980d6da774c160a3c6a98033739b151d459072",
+   "modifiee": false
+  },
+  {
+   "id": "f49",
+   "type": "qcm",
+   "theme": "Infections et antibiotiques",
+   "cas": "",
+   "question": "Parmi les propositions suivantes concernant le métronidazole (FLAGYL®), une seule est exacte. Laquelle?",
+   "options": [
+    "C'est un anti-amibien uniquement intestinal",
+    "Il est toujours inactif sur les germes anaérobies",
+    "Il est très peu résorbé après administration par voie orale",
+    "Il possède un effet antabuse",
+    "Il est très néphrotoxique"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "MSF, Médicaments essentiels : Métronidazole oral",
+     "url": "https://medicalguidelines.msf.org/fr/viewport/EssDr/francais/metronidazole-oral-16684156.html",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "QCM repris de FrenchMedMCQA.",
+   "verification": "Réponse retrouvée dans la source",
+   "mediqal": "",
+   "fmq": "78073195b1ac51a96879d9fcaee98c3608a41e153bbe9cdd6b10219004e86b0e",
+   "modifiee": false
+  },
+  {
+   "id": "f50",
+   "type": "qcm",
+   "theme": "Douleur et inflammation",
+   "cas": "",
+   "question": "Parmi les propositions suivantes, laquelle (lesquelles) est (sont) exacte(s) ? Le paracétamol est:",
+   "options": [
+    "Anti-inflammatoire",
+    "Utilisé chez l'enfant à raison de 200 mg/kg/jour",
+    "Une prodrogue",
+    "Un agent kératolytique",
+    "Un antipyrétique"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "MSF, Médicaments essentiels : Paracétamol oral",
+     "url": "https://medicalguidelines.msf.org/fr/viewport/EssDr/francais/paracetamol-acetaminophene-oral-16686016.html",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "QCM repris de FrenchMedMCQA.",
+   "verification": "Réponse retrouvée dans la source",
+   "mediqal": "",
+   "fmq": "71d0afb87971beebdf06e39b843330233dcacd8eaea6029512bbeee4d14a1d5b",
+   "modifiee": false
+  },
+  {
+   "id": "l1",
+   "type": "article",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "L'ordonnance de stupéfiants au Sénégal",
+   "options": [],
+   "reponse": "La loi du 13 juin 2023 fixe des règles propres aux stupéfiants. Les voici dans l'ordre où elles servent au comptoir.\n\n## Vérifier l'ordonnance\n- Elle est rédigée sur une feuille extraite d'un carnet à souche (art. 108).\n- Les quantités sont écrites en toutes lettres (art. 108).\n- Elle date de 7 jours au plus : au-delà, il est interdit de l'exécuter (art. 109).\n- La durée prescrite est en principe de 7 jours au plus. Une dérogation de santé publique peut aller jusqu'à 60 jours (art. 109 et 110).\n\n## Après la délivrance\n- Inscrire la sortie au registre des stupéfiants, coté et paraphé, à garder au moins 10 ans après la dernière inscription (art. 90 et 92).\n- Classer les ordonnances par date et les conserver 10 ans (art. 111).\n- Adresser chaque trimestre l'état récapitulatif à la structure de réglementation pharmaceutique (art. 112).\n\n## Ranger et compter\n- Les stupéfiants restent dans une armoire ou un local fermé à clef (art. 95 et 96).\n- Un inventaire est fait au moins une fois par an (art. 92).",
+   "senegal": "conforme",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "Écrit d'après les mêmes articles que les questions de réglementation. À vérifier : l'article 110 renvoie à « l'article 111 », alors que la limite de 7 jours est à l'article 109. Les arrêtés d'application n'ont pas été consultés.",
+   "verification": "Rédigé à partir des sources",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "l2",
+   "type": "article",
+   "theme": "Conseils à l'officine",
+   "cas": "",
+   "question": "Diarrhée de l'enfant : SRO et zinc",
+   "options": [],
+   "reponse": "Deux produits vont ensemble : la solution de réhydratation remplace l'eau et les sels perdus, le zinc la complète. Le zinc ne remplace jamais la réhydratation.\n\n## Préparer et donner la SRO\n- Diluer un sachet standard dans un litre d'eau propre, et utiliser la solution dans les 24 heures.\n- Avant 24 mois, sans déshydratation : 50 à 100 ml après chaque selle liquide.\n- Si l'enfant vomit : attendre 10 minutes, puis reprendre par très petites quantités, très souvent.\n- Ne pas utiliser une poudre pâteuse et jaune brun.\n\n## Donner le zinc\n- Avant 6 mois : 10 mg par jour, soit un demi-comprimé à 20 mg.\n- De 6 mois à 5 ans : 20 mg par jour.\n- Une prise par jour pendant 10 jours.\n- Si l'enfant vomit dans les 30 minutes, redonner le comprimé.\n- Laisser au moins 2 heures entre le zinc et le fer.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "MSF, Médicaments essentiels : Sels de réhydratation orale",
+     "url": "https://medicalguidelines.msf.org/fr/viewport/EssDr/francais/sels-de-rehydratation-orale-sro-ors-16686381.html",
+     "date": "consulté le 29/12/2026"
+    },
+    {
+     "nom": "MSF, Médicaments essentiels : Sulfate de zinc oral",
+     "url": "https://medicalguidelines.msf.org/fr/viewport/EssDr/francais/sulfate-de-zinc-oral-16686581.html",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "Vérifier que ces quantités correspondent au protocole national.",
+   "verification": "Rédigé à partir des sources",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "l3",
+   "type": "article",
+   "theme": "Conseils à l'officine",
+   "cas": "",
+   "question": "Contraception d'urgence : ce qu'il faut dire au comptoir",
+   "options": [],
+   "reponse": "Plus elle est prise tôt, mieux c'est. Le premier travail est donc de situer le rapport dans le temps.\n\n## Trois méthodes, trois délais\n- Lévonorgestrel 1,5 mg : jusqu'à 72 heures après le rapport.\n- Ulipristal acétate 30 mg : jusqu'à 120 heures.\n- DIU au cuivre : jusqu'à 120 heures. C'est de loin la méthode la plus efficace, mais elle demande un médecin ou une sage-femme.\n\n## Questions à poser\n- Quand a eu lieu le rapport ?\n- Y a-t-il un inducteur enzymatique : millepertuis, rifampicine, rifabutine, carbamazépine, phénobarbital, phénytoïne ? Si oui, évoquer la pose d'un DIU.\n\n## Conseils à donner\n- En cas de vomissement dans les 3 heures, reprendre un comprimé.\n- Faire un test de grossesse si les règles ont plus de 5 à 7 jours de retard ou si elles sont anormales.\n- Ce n'est pas une contraception régulière : le risque d'échec est plus élevé.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "HAS, Contraception d'urgence : dispensation en officine",
+     "url": "https://has-sante.fr/jcms/c_1759990/fr/contraception-d-urgence-dispensation-en-officine",
+     "date": "10/07/2019"
+    }
+   ],
+   "noteRelecteur": "Référence française. Les règles d'accès et de remboursement ne sont pas reprises, car elles sont propres à la France. À compléter avec la règle sénégalaise.",
+   "verification": "Rédigé à partir des sources",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "l4",
+   "type": "article",
+   "theme": "Intoxications",
+   "cas": "",
+   "question": "Surdosage en paracétamol : pourquoi le foie est menacé",
+   "options": [],
+   "reponse": "Le paracétamol est présent dans plus de 100 produits en vente libre. Le surdosage est donc fréquent, souvent sans que la personne s'en rende compte.\n\n## Le mécanisme\nLes cytochromes P450 du foie transforment une partie du paracétamol en NAPQI, un métabolite toxique. Le glutathion du foie le neutralise. En cas de surdosage, les réserves de glutathion s'épuisent, le NAPQI s'accumule et les cellules du foie meurent.\n\n## Les repères\n- Maximum usuel de l'adulte : 4 g par jour.\n- Une intoxication aiguë est possible à partir de 150 mg/kg en 24 heures, soit environ 7,5 à 10 g chez l'adulte.\n- Le dosage sanguin s'interprète à partir de 4 heures après la prise.\n\n## Le piège\nLes signes sont souvent discrets pendant 48 heures ou plus. Une personne qui se sent bien doit quand même être orientée en urgence.\n\n## L'antidote\nLa N-acétylcystéine reconstitue le glutathion. Le charbon activé peut aider s'il reste du produit dans le tube digestif.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Intoxication par le paracétamol",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/intoxications-empoisonnements/intoxication-par-le-parac%C3%A9tamol",
+     "date": "consulté le 29/12/2026"
+    },
+    {
+     "nom": "MSF, Médicaments essentiels : Paracétamol oral",
+     "url": "https://medicalguidelines.msf.org/fr/viewport/EssDr/francais/paracetamol-acetaminophene-oral-16686016.html",
+     "date": "consulté le 29/12/2026"
+    }
+   ],
+   "noteRelecteur": "« Orienter en urgence même sans signe » est une déduction de la latence de 48 heures, pas une citation.",
+   "verification": "Rédigé à partir des sources",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "l5",
+   "type": "article",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Stériliser une préparation : choisir la bonne méthode",
+   "options": [],
+   "reponse": "Le choix dépend d'abord de deux questions : le produit supporte-t-il la chaleur, et contient-il de l'eau ?\n\n## La vapeur d'eau, à privilégier\nC'est la méthode de choix pour les préparations aqueuses. Le repère est de 15 minutes à 121-124 °C, sous 200 kPa.\n\n## La chaleur sèche\nElle convient aux produits sans eau qui résistent à la chaleur, comme la verrerie, les poudres et les huiles. Elle demande plus de temps et une température plus élevée : au moins 180 minutes à 160 °C, 60 minutes à 170 °C ou 30 minutes à 180 °C.\n\n## La filtration\nElle sert surtout aux solutions qui ne supportent pas la chaleur. Les pores ne dépassent pas 0,22 µm. Le remplissage qui suit se fait en conditions aseptiques.\n\n## Les autres méthodes\n- Les rayonnements ionisants, gamma ou électrons, à une dose habituelle de 25 kGy.\n- Les gaz, comme l'oxyde d'éthylène, réservés aux cas où rien d'autre ne convient.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, Pharmacopée internationale, 13e éd., Methods of sterilization (en anglais)",
+     "url": "https://digicollections.net/phint/202502/index.html#d/b.7.5.9",
+     "date": "2025"
+    },
+    {
+     "nom": "ANSM, Bonnes pratiques de préparation (référence française)",
+     "url": "https://ansm.sante.fr/uploads/2023/08/02/20230802-bonnes-pratiques-de-preparation-08-2023.pdf",
+     "date": "08/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigé à partir des sources",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "l6",
+   "type": "article",
+   "theme": "Pharmacocinétique",
+   "cas": "",
+   "question": "Biodisponibilité et effet de premier passage",
+   "options": [],
+   "reponse": "La biodisponibilité dit quelle part du médicament atteint la circulation générale, et à quelle vitesse.\n\n## Ce qui la fait baisser par voie orale\n- Le premier passage : le médicament traverse la paroi de l'intestin puis le foie, qui peuvent le transformer avant qu'il n'atteigne la circulation générale.\n- Une dissolution trop lente, surtout pour un produit peu soluble dans l'eau.\n- Une réaction dans le tube digestif, par exemple une tétracycline avec des ions métalliques.\n- L'âge, une maladie digestive ou une chirurgie du tube digestif.\n\n## Comment on la mesure\n- L'aire sous la courbe des concentrations reflète la quantité absorbée.\n- Le délai du pic renseigne sur la vitesse d'absorption : plus l'absorption est lente, plus le pic est tardif.\n\n## Pourquoi cela compte au comptoir\nPour un médicament à marge étroite, un petit écart de biodisponibilité entre deux produits peut changer l'effet ou la tolérance.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Biodisponibilité des médicaments",
+     "url": "https://www.msdmanuals.com/fr/professional/pharmacologie-clinique/pharmacocin%C3%A9tique/biodisponibilit%C3%A9-des-m%C3%A9dicaments",
+     "date": "11/2024"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigé à partir des sources",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "l7",
+   "type": "article",
+   "theme": "Calculs de dose",
+   "cas": "",
+   "question": "Du poids au volume : calculer une dose sans se tromper",
+   "options": [],
+   "reponse": "Toujours dans le même ordre : la dose en milligrammes, puis le volume, puis la vérification du maximum.\n\n## Un sirop\nEnfant de 12 kg, paracétamol 15 mg/kg par prise, suspension à 120 mg pour 5 ml.\n- Dose : 12 × 15 = 180 mg.\n- Volume : 180 × 5 / 120 = 7,5 ml par prise.\n- Maximum du jour : 60 mg/kg, soit 720 mg ou 30 ml.\n\n## Une perfusion\nAvec un perfuseur standard, 1 ml fait 20 gouttes. Avec un perfuseur pédiatrique, 1 ml en fait 60.\n- 500 ml en 4 heures, perfuseur standard : 500 × 20 / 240 = environ 42 gouttes par minute.\n- En pédiatrique, le nombre de gouttes par minute est égal au nombre de ml par heure.\n\n## Les trois vérifications\n- L'unité : mg, µg ou ml.\n- La concentration écrite sur le flacon, qui change d'un produit à l'autre.\n- Le maximum par prise et par jour.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "MSF, Médicaments essentiels : Paracétamol oral",
+     "url": "https://medicalguidelines.msf.org/fr/viewport/EssDr/francais/paracetamol-acetaminophene-oral-16686016.html",
+     "date": "consulté le 29/12/2026"
+    },
+    {
+     "nom": "MSF, Apport hydrique de base par voie IV chez l'enfant",
+     "url": "https://medicalguidelines.msf.org/fr/node/335",
+     "date": "01/2021"
+    }
+   ],
+   "noteRelecteur": "La table simplifiée de MSF arrondit à 6 ml pour 10 à 15 kg. Les trois vérifications sont un rappel de méthode, pas une citation.",
+   "verification": "Rédigé à partir des sources",
+   "mediqal": "",
    "modifiee": false
   }
  ]
