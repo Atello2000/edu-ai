@@ -77144,6 +77144,343 @@
    "mediqal": "",
    "modifiee": false,
    "niveau": "M2"
+  },
+  {
+   "id": "t1980",
+   "type": "qcm",
+   "theme": "Toxicologie",
+   "cas": "",
+   "question": "Quel signe de l’ECG fait craindre une atteinte cardiaque grave après une intoxication par un antidépresseur tricyclique ?",
+   "options": [
+    "Un intervalle PR raccourci",
+    "Une onde P plus haute",
+    "Un tracé parfaitement normal",
+    "Une onde U isolée",
+    "Un QRS élargi"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Tox Info Suisse, bicarbonate de sodium dans les intoxications aux antidépresseurs tricycliques",
+     "url": "https://www.toxinfo.ch/customer/files/930/Bikarbonat-A-Blut_2015_f.pdf",
+     "date": "03/2015"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1981",
+   "type": "qcm",
+   "theme": "Toxicologie",
+   "cas": "",
+   "question": "Quel antidote utilise-t-on en cas de toxicité cardiaque d’un antidépresseur tricyclique ?",
+   "options": [
+    "La vitamine K",
+    "La naloxone",
+    "Le bicarbonate de sodium",
+    "La déféroxamine",
+    "Le bleu de méthylène"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Tox Info Suisse, bicarbonate de sodium dans les intoxications aux antidépresseurs tricycliques",
+     "url": "https://www.toxinfo.ch/customer/files/930/Bikarbonat-A-Blut_2015_f.pdf",
+     "date": "03/2015"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1982",
+   "type": "qcm",
+   "theme": "Toxicologie",
+   "cas": "",
+   "question": "Selon Tox Info Suisse, à partir de quelle durée du QRS l’alcalinisation est-elle indiquée dans l’intoxication aux tricycliques ?",
+   "options": [
+    "Plus de 100 ms",
+    "Plus de 20 ms",
+    "Plus de 50 ms",
+    "Plus de 400 ms"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Tox Info Suisse, bicarbonate de sodium dans les intoxications aux antidépresseurs tricycliques",
+     "url": "https://www.toxinfo.ch/customer/files/930/Bikarbonat-A-Blut_2015_f.pdf",
+     "date": "03/2015"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1983",
+   "type": "qcm",
+   "theme": "Toxicologie",
+   "cas": "",
+   "question": "Quel trouble du potassium faut-il surveiller quand on donne du bicarbonate de sodium ?",
+   "options": [
+    "Une hypokaliémie",
+    "Une hyperkaliémie",
+    "Aucun trouble possible",
+    "Un excès de potassium dans l’estomac"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Tox Info Suisse, bicarbonate de sodium dans les intoxications aux antidépresseurs tricycliques",
+     "url": "https://www.toxinfo.ch/customer/files/930/Bikarbonat-A-Blut_2015_f.pdf",
+     "date": "03/2015"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "explication": "Le potassium passe dans les cellules."
+  },
+  {
+   "id": "t1984",
+   "type": "qcm",
+   "theme": "Toxicologie",
+   "cas": "",
+   "question": "Quelle variation du pH sanguin aggrave la toxicité cardiaque des tricycliques ?",
+   "options": [
+    "Un pH trop haut",
+    "Un pH stable à 7,4",
+    "Un pH trop bas",
+    "Le pH ne joue aucun rôle"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Tox Info Suisse, bicarbonate de sodium dans les intoxications aux antidépresseurs tricycliques",
+     "url": "https://www.toxinfo.ch/customer/files/930/Bikarbonat-A-Blut_2015_f.pdf",
+     "date": "03/2015"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1985",
+   "type": "qcm",
+   "theme": "Toxicologie",
+   "cas": "",
+   "question": "À l’ECG, quel effet des antipsychotiques comme la chlorpromazine ou la thioridazine expose à des arythmies graves ?",
+   "options": [
+    "Le raccourcissement du PR",
+    "La disparition de l’onde T",
+    "L’élargissement de l’onde P",
+    "L’allongement du QT"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD professionnel : Médicaments antipsychotiques",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-psychiatriques/schizophr%C3%A9nie-et-troubles-apparent%C3%A9s/m%C3%A9dicaments-antipsychotiques",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1986",
+   "type": "qcm",
+   "theme": "Toxicologie",
+   "cas": "",
+   "question": "Un patient sous antipsychotique a une crise oculogyre et un torticolis. De quel effet indésirable s’agit-il ?",
+   "options": [
+    "Une allergie immédiate au médicament",
+    "Une hypoglycémie sévère",
+    "Une dyskinésie tardive débutante",
+    "Une infection de la gorge",
+    "Une réaction dystonique aiguë"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD professionnel : Médicaments antipsychotiques",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-psychiatriques/schizophr%C3%A9nie-et-troubles-apparent%C3%A9s/m%C3%A9dicaments-antipsychotiques",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1987",
+   "type": "qcm",
+   "theme": "Toxicologie",
+   "cas": "",
+   "question": "Quels récepteurs les antipsychotiques de première génération bloquent-ils surtout ?",
+   "options": [
+    "Les récepteurs D2 de la dopamine",
+    "Les récepteurs bêta-2 des bronches",
+    "Les récepteurs de l’insuline",
+    "Les récepteurs H2 de l’estomac",
+    "Les récepteurs opioïdes mu"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD professionnel : Médicaments antipsychotiques",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-psychiatriques/schizophr%C3%A9nie-et-troubles-apparent%C3%A9s/m%C3%A9dicaments-antipsychotiques",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1988",
+   "type": "qcm",
+   "theme": "Toxicologie",
+   "cas": "",
+   "question": "Quels signes nerveux sont typiques d’un pyréthrinoïde de type I comme la perméthrine chez l’animal ?",
+   "options": [
+    "Somnolence et myosis serré",
+    "Jaunisse et démangeaisons",
+    "Tremblements et hyperactivité",
+    "Perte de cheveux et diarrhée"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS/IPCS, guide santé et sécurité n° 33 : perméthrine",
+     "url": "https://inchem.org/documents/hsg/hsg/hsg033.htm",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1989",
+   "type": "qcm",
+   "theme": "Toxicologie",
+   "cas": "",
+   "question": "Pourquoi ne faut-il pas verser de la perméthrine dans une mare ?",
+   "options": [
+    "Elle fait bouillir l’eau aussitôt",
+    "Elle nourrit trop les poissons",
+    "Elle rend l’eau très acide",
+    "Elle devient radioactive au contact de l’eau",
+    "Elle est très toxique pour les poissons"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS/IPCS, guide santé et sécurité n° 33 : perméthrine",
+     "url": "https://inchem.org/documents/hsg/hsg/hsg033.htm",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1990",
+   "type": "qcm",
+   "theme": "Toxicologie",
+   "cas": "",
+   "question": "Une formulation liquide de perméthrine est avalée. Selon le guide OMS/IPCS, quel est le principal danger de ce liquide ?",
+   "options": [
+    "Une carie dentaire",
+    "Son passage dans les poumons",
+    "Une perte de la vue immédiate",
+    "Une fracture spontanée"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS/IPCS, guide santé et sécurité n° 33 : perméthrine",
+     "url": "https://inchem.org/documents/hsg/hsg/hsg033.htm",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "explication": "Le guide indique de ne pas faire vomir."
   }
  ]
 }
