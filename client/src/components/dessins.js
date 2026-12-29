@@ -23,12 +23,12 @@ const MOTS = [
   ['adn', /g[eé]n[eé]ti|adn|chromosom|mol[eé]culaire/],
   ['cellule', /cellul|histo|embryo|cytolog|cancer/],
   ['microbe', /microb|bact[eé]r|infect|tubercul|vih|virus|virol|h[eé]patit|antibio|immun|mycolog|champign/],
-  ['mortier', /gal[eé]n|forme|pr[eé]parat|officin|formul/],
-  ['plante', /botan|v[eé]g[eé]tal|plante|phyto|pharmacogn|nature/],
+  ['mortier', /gal[eé]n|forme|pr[eé]parat|officin|formul|dermo|cosm[eé]t/],
+  ['plante', /botan|v[eé]g[eé]tal|plante|phyto|pharmacogn|nature|nutri|aliment/],
   ['seringue', /diab|insul|endocri|vaccin|inject|h[oô]pital|sant[eé] publique/],
   ['fiole', /chim|analy|biophys|toxic|intox|dosage|calcul|labo|\beau\b/],
-  ['plaquette', /nerv|neuro|douleur|inflam|psych|respir|digest|estomac|migrain|patholog/],
-  ['gelule', /pharmac|m[eé]dic/],
+  ['plaquette', /nerv|neuro|douleur|inflam|psych|respir|digest|estomac|migrain|patholog|femme|contracep/],
+  ['gelule', /pharmac|m[eé]dic|thyro|diarrh|sujet [aâ]g[eé]/],
 ];
 
 /** Choisit le dessin d'après le nom du cours ; toujours le même pour un même nom. */
