@@ -27,6 +27,7 @@ const NIVEAUX = [
 const PRO = new Set([
   "Conseils à l'officine", 'Réglementation sénégalaise', 'Calculs de dose', 'Intoxications', 'Coagulation',
   'Diabète', 'HTA et cœur', 'Respiratoire', 'Allergie', 'Migraine', 'Estomac', 'Paludisme', 'Infections et antibiotiques',
+  'Pharmacovigilance', "Gestion de l'officine",
 ]);
 
 const PAR_THEME = {

@@ -11,20 +11,24 @@ export const DESSINS = {
   plante: ['#d9ecc9', '<path d="M60 84V38" stroke="#3f6212" stroke-width="5"/><path d="M60 62C36 64 22 52 20 32c22-2 38 8 40 30z" fill="#65a30d"/><path d="M60 50c0-24 14-38 38-40 2 24-12 40-38 40z" fill="#4d7c0f"/><path d="M28 39c12 4 22 11 30 21M91 17C80 24 70 34 62 47" stroke="#d9ecc9" stroke-width="3"/><circle cx="60" cy="24" r="7" fill="#f1cf7a"/>'],
   plaquette: ['#d3dffb', '<g transform="rotate(-10 60 45)"><rect x="18" y="19" width="84" height="58" rx="9" fill="#1742a8"/><rect x="18" y="14" width="84" height="58" rx="9" fill="#a9c0f7"/><g fill="#fff"><circle cx="37" cy="31" r="9"/><circle cx="60" cy="31" r="9"/><circle cx="37" cy="55" r="9"/><circle cx="83" cy="55" r="9"/></g><circle cx="83" cy="31" r="9" fill="#d4a94c"/><circle cx="60" cy="55" r="9" fill="none" stroke="#1742a8" stroke-width="2.500" stroke-dasharray="4 5"/></g>'],
   seringue: ['#cfeae6', '<g transform="rotate(-38 60 45)"><path d="M100 45h18" stroke="#0a4f49" stroke-width="3"/><rect x="28" y="33" width="64" height="26" rx="6" fill="#0a4f49"/><rect x="28" y="30" width="64" height="26" rx="6" fill="#fff"/><path d="M56 30h30a6 6 0 0 1 6 6v14a6 6 0 0 1-6 6H56z" fill="#0d9488"/><path d="M42 30v8M52 30v8M64 30v8M76 30v8" stroke="#0a4f49" stroke-width="2.500"/><rect x="92" y="38" width="9" height="10" fill="#d4a94c"/><path d="M28 43H8M8 32v22" stroke="#0a4f49" stroke-width="6"/></g>'],
+  cellule: ['#cfeae6', '<path d="M22 50c-4-22 14-38 38-38s46 12 42 38c-3 22-20 32-44 32S25 70 22 50z" fill="#0a4f49"/><path d="M22 46c-4-22 14-38 38-38s46 12 42 38c-3 22-20 32-44 32S25 66 22 46z" fill="#fff"/><circle cx="56" cy="42" r="17" fill="#0d9488"/><circle cx="61" cy="38" r="6" fill="#0a4f49"/><rect x="77" y="26" width="17" height="10" rx="5" fill="#d4a94c"/><rect x="34" y="64" width="19" height="9" rx="4" fill="#d4a94c"/><path d="M80 48q8 3 12-1M77 56q8 3 12-1" stroke="#0d9488" stroke-width="4"/>'],
+  adn: ['#e4dafc', '<path d="M32 24h30M38 33h44M56 57h28M38 66h44" stroke="#d4a94c" stroke-width="5"/><path d="M88 8C88 34 32 56 32 82" stroke="#7c3aed" stroke-width="8"/><path d="M32 8c0 26 56 48 56 74" stroke="#5b21b6" stroke-width="8"/>'],
 };
 for (const k of Object.keys(DESSINS)) DESSINS[k][1] = DESSINS[k][1].replaceAll('.500', '.5');
 
 const MOTS = [
-  ['moustique', /palud|parasit|malaria|moustiqu|dengue|vecteur|tropical/],
+  ['moustique', /palud|parasit|malaria|moustiqu|dengue|vecteur|tropical|animale|zoolog/],
   ['sang', /h[eé]mato|sang|dr[eé]pano|thalass|coagul|an[eé]mi/],
-  ['coeur', /cardi|c[oœ]e?ur|hta|hypertens|tension/],
-  ['microbe', /microb|bact[eé]r|infect|tubercul|vih|virus|virol|h[eé]patit|antibio|immun/],
-  ['mortier', /gal[eé]n|forme|pr[eé]parat|officin|formul/],
-  ['plante', /botan|plante|phyto|pharmacogn|nature/],
-  ['seringue', /diab|insul|endocri|vaccin|inject|h[oô]pital/],
-  ['fiole', /chim|analy|toxic|intox|dosage|calcul|labo/],
-  ['plaquette', /nerv|neuro|douleur|inflam|psych|respir|digest|estomac|migrain/],
-  ['gelule', /pharmac|m[eé]dic/],
+  ['coeur', /cardi|secour|c[oœ]e?ur|hta|hypertens|tension|anatom|physiolog/],
+  ['adn', /g[eé]n[eé]ti|adn|chromosom|mol[eé]culaire/],
+  ['cellule', /cellul|histo|embryo|cytolog|cancer/],
+  ['microbe', /microb|bact[eé]r|infect|tubercul|vih|virus|virol|h[eé]patit|antibio|immun|mycolog|champign/],
+  ['mortier', /gal[eé]n|forme|pr[eé]parat|officin|formul|dermo|cosm[eé]t/],
+  ['plante', /botan|v[eé]g[eé]tal|plante|phyto|pharmacogn|nature|nutri|aliment/],
+  ['seringue', /diab|insul|endocri|vaccin|inject|h[oô]pital|sant[eé] publique/],
+  ['fiole', /chim|analy|biophys|toxic|intox|dosage|calcul|labo|statisti|\beau\b/],
+  ['plaquette', /nerv|neuro|douleur|inflam|psych|respir|digest|estomac|migrain|patholog|femme|contracep/],
+  ['gelule', /pharmac|m[eé]dic|thyro|diarrh|sujet [aâ]g[eé]/],
 ];
 
 /** Choisit le dessin d'après le nom du cours ; toujours le même pour un même nom. */
@@ -32,7 +36,7 @@ export function dessinPour(nom = '') {
   const n = nom.toLowerCase();
   const trouve = MOTS.find(([, r]) => r.test(n));
   if (trouve) return trouve[0];
-  const cles = Object.keys(DESSINS);
+  const cles = Object.keys(DESSINS).slice(0, 10); // les dix premiers : les noms déjà tirés gardent leur dessin
   let h = 0;
   for (const c of n) h = (h * 31 + c.charCodeAt(0)) >>> 0;
   return cles[h % cles.length];
