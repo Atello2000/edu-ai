@@ -62040,6 +62040,190 @@
    "niveau": "M1"
   },
   {
+   "id": "t1506",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Que doit d’abord faire un comprimé avant que le principe actif soit absorbé ?",
+   "options": [
+    "Se lier à l’albumine",
+    "Passer dans le foie",
+    "S’ioniser totalement",
+    "Se dissoudre",
+    "Cristalliser"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Absorption des médicaments",
+     "url": "https://www.msdmanuals.com/fr/professional/pharmacologie-clinique/pharmacocin%C3%A9tique/absorption-des-m%C3%A9dicaments",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1507",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Quelle mesure évalue le mieux la biodisponibilité ?",
+   "options": [
+    "L’aire sous la courbe",
+    "Le poids du comprimé",
+    "La demi-vie d’élimination",
+    "Le pH de l’urine",
+    "La couleur du plasma"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Biodisponibilité des médicaments",
+     "url": "https://www.msdmanuals.com/fr/professional/pharmacologie-clinique/pharmacocin%C3%A9tique/biodisponibilit%C3%A9-des-m%C3%A9dicaments",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1508",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Comment appelle-t-on la perte de médicament dans l’intestin et le foie avant la circulation générale ?",
+   "options": [
+    "Le cycle entéro-hépatique",
+    "La clairance rénale",
+    "L’effet de premier passage",
+    "La distribution",
+    "La tolérance"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Biodisponibilité des médicaments",
+     "url": "https://www.msdmanuals.com/fr/professional/pharmacologie-clinique/pharmacocin%C3%A9tique/biodisponibilit%C3%A9-des-m%C3%A9dicaments",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1509",
+   "type": "ouverte",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Un patient veut écraser son comprimé à libération prolongée. Que lui répondre ?",
+   "options": [],
+   "reponse": "Il ne faut pas l’écraser : c’est souvent dangereux avec une forme à libération prolongée.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Absorption des médicaments",
+     "url": "https://www.msdmanuals.com/fr/professional/pharmacologie-clinique/pharmacocin%C3%A9tique/absorption-des-m%C3%A9dicaments",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1510",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Quels procédés ralentissent la libération d’un médicament ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Absorption des médicaments",
+     "url": "https://www.msdmanuals.com/fr/professional/pharmacologie-clinique/pharmacocin%C3%A9tique/absorption-des-m%C3%A9dicaments",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "Un enrobage de cire",
+    "Une matrice",
+    "Une résine échangeuse d’ions",
+    "Un broyage fin"
+   ]
+  },
+  {
+   "id": "t1511",
+   "type": "qcm",
+   "theme": "Galénique",
+   "cas": "",
+   "question": "Quel antibiotique injecté dans le muscle agit longtemps car il est peu soluble ?",
+   "options": [
+    "La gentamicine",
+    "La benzathine benzylpénicilline",
+    "La ceftriaxone",
+    "L’ampicilline sodique",
+    "L’amikacine"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Absorption des médicaments",
+     "url": "https://www.msdmanuals.com/fr/professional/pharmacologie-clinique/pharmacocin%C3%A9tique/absorption-des-m%C3%A9dicaments",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
    "id": "t1624",
    "type": "qcm",
    "theme": "Hématologie",
