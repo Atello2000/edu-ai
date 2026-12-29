@@ -76204,6 +76204,590 @@
    "mediqal": "",
    "modifiee": false,
    "niveau": "M2"
+  },
+  {
+   "id": "t1951",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Au Sénégal, quelle distance minimale faut-il entre deux officines dans la commune de Dakar-Plateau ?",
+   "options": [
+    "100 mètres",
+    "300 mètres",
+    "400 mètres",
+    "200 mètres",
+    "500 mètres"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Arrêté ministériel n° 006229 du 29 mars 2024 (Sénégal), JO n° 7754, art. 2",
+     "url": "https://www.vie-publique.sn/documents/596/JO-7754-du-10-aout-2024",
+     "date": "29/03/2024"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "explication": "La distance se mesure à vol d’oiseau."
+  },
+  {
+   "id": "t1952",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Quelle distance minimale faut-il entre deux officines dans les communes de la région de Dakar autres que Dakar-Plateau ?",
+   "options": [
+    "150 mètres",
+    "200 mètres",
+    "400 mètres",
+    "1 000 mètres",
+    "300 mètres"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Arrêté ministériel n° 006229 du 29 mars 2024 (Sénégal), JO n° 7754, art. 2",
+     "url": "https://www.vie-publique.sn/documents/596/JO-7754-du-10-aout-2024",
+     "date": "29/03/2024"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1953",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Une officine veut s’installer à Thiès. Quelle distance minimale est fixée en règle générale avec l’officine voisine ?",
+   "options": [
+    "400 mètres",
+    "200 mètres",
+    "250 mètres",
+    "300 mètres",
+    "800 mètres"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Arrêté ministériel n° 006229 du 29 mars 2024 (Sénégal), JO n° 7754, art. 2",
+     "url": "https://www.vie-publique.sn/documents/596/JO-7754-du-10-aout-2024",
+     "date": "29/03/2024"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "explication": "C’est la règle des régions autres que Dakar. Elle peut être réduite dans certaines communes selon la densité de population, sans descendre sous 250 mètres."
+  },
+  {
+   "id": "t1954",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "À propos de la distance minimale entre deux officines au Sénégal, quelles propositions sont exactes ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Arrêté ministériel n° 006229 du 29 mars 2024 (Sénégal), JO n° 7754, art. 2",
+     "url": "https://www.vie-publique.sn/documents/596/JO-7754-du-10-aout-2024",
+     "date": "29/03/2024"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "propositions": [
+    "Elle se mesure à vol d’oiseau",
+    "Elle se mesure en suivant la rue",
+    "Elle vaut aussi pour un transfert",
+    "Elle est la même dans tout le pays"
+   ]
+  },
+  {
+   "id": "t1955",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Où dépose-t-on un dossier de demande de création d’officine au Sénégal ?",
+   "options": [
+    "À la mairie de la commune",
+    "Au siège de l’ARP",
+    "Au tribunal de commerce",
+    "À la préfecture du département",
+    "À la faculté de pharmacie"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Arrêté ministériel n° 006228 du 29 mars 2024 (Sénégal), JO n° 7754, art. 3",
+     "url": "https://www.vie-publique.sn/documents/596/JO-7754-du-10-aout-2024",
+     "date": "29/03/2024"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "explication": "ARP : Agence sénégalaise de Réglementation pharmaceutique."
+  },
+  {
+   "id": "t1956",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Qui préside la commission qui étudie les demandes de création d’officine au Sénégal ?",
+   "options": [
+    "Le président de l’Ordre des pharmaciens ou son adjoint",
+    "Le ministre du Commerce ou son représentant",
+    "Le gouverneur de la région concernée",
+    "Le directeur général de l’ARP ou son représentant",
+    "Le doyen de la faculté de pharmacie"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Arrêté ministériel n° 006227 du 29 mars 2024 (Sénégal), JO n° 7754, art. 2",
+     "url": "https://www.vie-publique.sn/documents/596/JO-7754-du-10-aout-2024",
+     "date": "29/03/2024"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1957",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Laquelle de ces pièces ne figure PAS dans la liste du dossier initial de demande de création d’officine ?",
+   "options": [
+    "La copie certifiée conforme du diplôme de pharmacien",
+    "L’attestation d’inscription délivrée par l’Ordre",
+    "Le contrat de travail d’un préparateur",
+    "La copie légalisée de la carte d’identité",
+    "L’attestation d’expérience professionnelle"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Arrêté ministériel n° 006228 du 29 mars 2024 (Sénégal), JO n° 7754, art. 2",
+     "url": "https://www.vie-publique.sn/documents/596/JO-7754-du-10-aout-2024",
+     "date": "29/03/2024"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "genre": "censure"
+  },
+  {
+   "id": "t1958",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Un pharmacien est retenu pour un site. De quel délai dispose-t-il pour compléter son dossier ?",
+   "options": [
+    "15 jours, sans aucune prolongation possible",
+    "1 mois, prorogeable d’1 mois sur demande motivée",
+    "6 mois, prorogeables de 6 mois sur demande motivée",
+    "1 an, sans aucune prolongation possible"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Arrêté ministériel n° 006228 du 29 mars 2024 (Sénégal), JO n° 7754, art. 5",
+     "url": "https://www.vie-publique.sn/documents/596/JO-7754-du-10-aout-2024",
+     "date": "29/03/2024"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "explication": "La demande de prolongation se fait avant la fin du premier délai."
+  },
+  {
+   "id": "t1959",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Pour compléter le dossier de création d’officine, de quand l’extrait de casier judiciaire doit-il dater ?",
+   "options": [
+    "De moins de 3 mois",
+    "De moins de 6 mois",
+    "De moins de 1 an",
+    "De moins de 2 ans"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Arrêté ministériel n° 006228 du 29 mars 2024 (Sénégal), JO n° 7754, art. 6",
+     "url": "https://www.vie-publique.sn/documents/596/JO-7754-du-10-aout-2024",
+     "date": "29/03/2024"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1960",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "La commission constate une fraude dans un dossier de création d’officine. Que peut-elle proposer après avoir entendu la personne ?",
+   "options": [
+    "La fermeture de toutes les officines voisines",
+    "Le retrait de l’attribution du site",
+    "La suppression du diplôme de pharmacien",
+    "Une baisse de la distance minimale",
+    "La vente du site aux enchères publiques"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Arrêté ministériel n° 006227 du 29 mars 2024 (Sénégal), JO n° 7754, art. 3",
+     "url": "https://www.vie-publique.sn/documents/596/JO-7754-du-10-aout-2024",
+     "date": "29/03/2024"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1961",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Selon le décret sénégalais de 2009, qui autorise l’ouverture d’un laboratoire de biologie médicale ?",
+   "options": [
+    "Le maire de la commune",
+    "Le ministre chargé de la Santé",
+    "Le ministre chargé du Commerce",
+    "Le président du tribunal",
+    "Le recteur de l’université"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Décret n° 2009-364 du 20 avril 2009 (Sénégal), laboratoires de biologie médicale, art. 1",
+     "url": "https://faolex.fao.org/docs/pdf/sen199840.pdf",
+     "date": "20/04/2009"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "explication": "Il décide par arrêté, après avis de la Commission nationale de biologie médicale."
+  },
+  {
+   "id": "t1962",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Selon le décret de 2009, combien de certificats d’études spéciales (CES) le biologiste gérant doit-il avoir, à défaut d’un diplôme équivalent ?",
+   "options": [
+    "Au moins 4 sur 5",
+    "Au moins 1 sur 5",
+    "Au moins 2 sur 5",
+    "Les 5 sans exception"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Décret n° 2009-364 du 20 avril 2009 (Sénégal), laboratoires de biologie médicale, art. 3",
+     "url": "https://faolex.fao.org/docs/pdf/sen199840.pdf",
+     "date": "20/04/2009"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "explication": "Un diplôme de biologie médicale ou un diplôme admis en équivalence convient aussi. Le décret prévoit des dispenses."
+  },
+  {
+   "id": "t1963",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Laquelle de ces disciplines ne fait PAS partie des cinq CES cités par le décret de 2009 pour diriger un laboratoire ?",
+   "options": [
+    "La biochimie clinique",
+    "La pharmacognosie",
+    "L’hématologie",
+    "L’immunologie générale",
+    "La bactériologie et virologie clinique"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Décret n° 2009-364 du 20 avril 2009 (Sénégal), laboratoires de biologie médicale, art. 3",
+     "url": "https://faolex.fao.org/docs/pdf/sen199840.pdf",
+     "date": "20/04/2009"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "genre": "censure"
+  },
+  {
+   "id": "t1964",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Qui doit signer le compte rendu d’analyses d’un laboratoire de biologie médicale au Sénégal ?",
+   "options": [
+    "Le technicien qui a fait le prélèvement",
+    "Le biologiste gérant ou son adjoint",
+    "Le médecin qui a prescrit l’analyse",
+    "Le comptable du laboratoire",
+    "Le patient ou sa famille"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Décret n° 2009-364 du 20 avril 2009 (Sénégal), laboratoires de biologie médicale, art. 8",
+     "url": "https://faolex.fao.org/docs/pdf/sen199840.pdf",
+     "date": "20/04/2009"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1965",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Un laboratoire transmet un prélèvement à un autre laboratoire. Que doit indiquer le compte rendu ?",
+   "options": [
+    "Le prix payé à l’autre laboratoire pour l’analyse",
+    "Le laboratoire et la personne qui ont fait l’analyse",
+    "Seulement le nom du laboratoire qui a prélevé",
+    "Le nom du transporteur du prélèvement"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Décret n° 2009-364 du 20 avril 2009 (Sénégal), laboratoires de biologie médicale, art. 8",
+     "url": "https://faolex.fao.org/docs/pdf/sen199840.pdf",
+     "date": "20/04/2009"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1966",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Un biologiste s’absente trois semaines. Selon le décret de 2009, qui peut le remplacer sans formalité préalable ?",
+   "options": [
+    "Un technicien d’un autre laboratoire",
+    "Le secrétaire du laboratoire",
+    "Un biologiste du même laboratoire",
+    "Un étudiant en fin de deuxième année",
+    "N’importe quel pharmacien d’officine"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Décret n° 2009-364 du 20 avril 2009 (Sénégal), laboratoires de biologie médicale, art. 9",
+     "url": "https://faolex.fao.org/docs/pdf/sen199840.pdf",
+     "date": "20/04/2009"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "explication": "Cette règle vaut pour une absence d’un mois au plus."
+  },
+  {
+   "id": "t1967",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Le gérant d’un laboratoire individuel décède. Combien de temps les héritiers peuvent-ils le mettre en gérance ?",
+   "options": [
+    "2 ans, renouvelables une fois",
+    "3 mois, non renouvelables",
+    "1 an, non renouvelable",
+    "10 ans, renouvelables une fois"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Décret n° 2009-364 du 20 avril 2009 (Sénégal), laboratoires de biologie médicale, art. 10",
+     "url": "https://faolex.fao.org/docs/pdf/sen199840.pdf",
+     "date": "20/04/2009"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1968",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Selon le décret de 2009 sur les laboratoires, quelles propositions sont exactes ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Décret n° 2009-364 du 20 avril 2009 (Sénégal), laboratoires de biologie médicale, art. 11",
+     "url": "https://faolex.fao.org/docs/pdf/sen199840.pdf",
+     "date": "20/04/2009"
+    },
+    {
+     "nom": "Décret n° 2009-364 du 20 avril 2009 (Sénégal), laboratoires de biologie médicale, art. 12",
+     "url": "https://faolex.fao.org/docs/pdf/sen199840.pdf",
+     "date": "20/04/2009"
+    },
+    {
+     "nom": "Décret n° 2009-364 du 20 avril 2009 (Sénégal), laboratoires de biologie médicale, art. 7",
+     "url": "https://faolex.fao.org/docs/pdf/sen199840.pdf",
+     "date": "20/04/2009"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "propositions": [
+    "Le contrôle de qualité interne est exigé dans chaque laboratoire",
+    "Le ministère peut organiser des inspections",
+    "Le ministre peut suspendre l’autorisation de 1 à 12 mois",
+    "Aucune plaque ne doit signaler le laboratoire"
+   ]
   }
  ]
 }
