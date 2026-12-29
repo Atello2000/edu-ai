@@ -36,7 +36,7 @@ router.post('/topic', async (req, res, next) => {
 
   async function refuserHorsPharma() {
     await refundJetons(req.user?.id, jAction, jeton.cost || 0);
-    return res.status(422).json({ error: 'Jangpharma est réservé à la pharmacie. Essayez un sujet de vos études de pharmacie.' });
+    return res.status(422).json({ error: 'Jangpharma est réservé à la pharmacie. Essayez un sujet de pharmacie.' });
   }
 
   const aiCfg = await getAiConfigForAction(jAction); // flashcards ou quiz → provider cheap

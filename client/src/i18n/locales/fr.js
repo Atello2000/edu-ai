@@ -4,7 +4,7 @@
  */
 export default {
   auth: {
-    tagline: 'L\'app de révision des études de pharmacie',
+    tagline: 'L\'app de révision des étudiants et professionnels de la pharmacie',
     tabs: { login: 'Connexion', register: 'Inscription' },
     google: 'Continuer avec Google',
     dividerLogin: 'ou se connecter par e-mail',
@@ -81,8 +81,8 @@ export default {
     hero: {
       title1: 'La pharmacie,',
       title2: 'ça se retient.',
-      subtitle: 'Importez un PDF, un PowerPoint ou un Word de pharmacie. Vous repartez avec une fiche, un quiz et vos cartes à revoir.',
-      cta: 'Ajouter mon premier cours',
+      subtitle: 'En études ou en exercice, transformez vos documents en fiches, en quiz et en cartes à réviser.',
+      cta: 'Ajouter mon premier document',
       noteLabel: 'votre cours',
       noteTitle: 'Le paludisme',
       noteText: "CTA = dérivé de l'artémisinine, action rapide + 2e antipaludique, action longue",
@@ -141,8 +141,8 @@ export default {
       s2a: 'Cartes à revoir',
       s2b: 'Notion à retravailler',
       s2c: 'Cours jamais testé',
-      s3: "Arrivez prêt à l'examen",
-      s3Text: 'Donnez la date. Jangpharma répartit les chapitres et vous voyez où vous en êtes.',
+      s3: "Arrivez prêt le jour J",
+      s3Text: 'Donnez la date de votre examen ou de votre formation. Jangpharma répartit les chapitres et vous voyez où vous en êtes.',
       s3a: 'Galénique',
       s3b: 'Parasites',
       s3c: 'Paludisme',

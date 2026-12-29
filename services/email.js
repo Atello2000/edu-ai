@@ -62,7 +62,7 @@ function emailTemplate(body) {
   </div>
   <div style="padding:32px;">${body}</div>
   <div style="padding:16px 32px;border-top:1px solid #e5e5e5;font-size:.78rem;color:#999;text-align:center;">
-    &copy; ${new Date().getFullYear()} Jangpharma - Révision des études de pharmacie
+    &copy; ${new Date().getFullYear()} Jangpharma - Révision pour étudiants et professionnels de la pharmacie
   </div>
 </div></body></html>`;
 }

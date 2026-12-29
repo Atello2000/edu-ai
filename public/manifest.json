@@ -1,7 +1,7 @@
 {
   "name": "Jangpharma",
   "short_name": "Jangpharma",
-  "description": "Révision des études de pharmacie : résumés, quiz et flashcards",
+  "description": "Révision pour étudiants et professionnels de la pharmacie : résumés, quiz et flashcards",
   "start_url": "/app",
   "display": "standalone",
   "background_color": "#e9effd",

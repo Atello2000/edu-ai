@@ -3,7 +3,7 @@
  */
 export default {
   auth: {
-    tagline: 'The revision app for pharmacy studies',
+    tagline: 'The revision app for pharmacy students and professionals',
     tabs: { login: 'Log in', register: 'Sign up' },
     google: 'Continue with Google',
     dividerLogin: 'or log in with email',
@@ -80,8 +80,8 @@ export default {
     hero: {
       title1: 'Pharmacy,',
       title2: 'made to stick.',
-      subtitle: 'Upload a pharmacy PDF, PowerPoint or Word file. You leave with a study sheet, a quiz and your cards to review.',
-      cta: 'Add my first course',
+      subtitle: 'Studying or practising, turn your documents into study sheets, quizzes and cards to review.',
+      cta: 'Add my first document',
       noteLabel: 'your course',
       noteTitle: 'Malaria',
       noteText: 'ACT = artemisinin derivative, fast action + 2nd antimalarial, long action',
@@ -140,8 +140,8 @@ export default {
       s2a: 'Cards to review',
       s2b: 'Topic to rework',
       s2c: 'Course never tested',
-      s3: 'Arrive ready for the exam',
-      s3Text: 'Give the date. Jangpharma spreads out the chapters and you see where you stand.',
+      s3: 'Arrive ready on the day',
+      s3Text: 'Give the date of your exam or training. Jangpharma spreads out the chapters and you see where you stand.',
       s3a: 'Galenics',
       s3b: 'Parasites',
       s3c: 'Malaria',
