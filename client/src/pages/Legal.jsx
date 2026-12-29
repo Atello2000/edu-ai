@@ -69,7 +69,7 @@ export function CGU() {
         <h2>1. Objet</h2>
         <p>
           Jangpharma (« le Service ») est une plateforme en ligne accessible sur{' '}
-          <a href="https://jangalai.online">jangalai.online</a> qui permet aux étudiants de
+          <a href="https://jangalai.online">jangalai.online</a> qui permet aux étudiants et aux professionnels de la pharmacie de
           transformer leurs supports de cours (PDF, PowerPoint, texte, images) en outils de
           révision générés par intelligence artificielle : résumés, quiz, flashcards, cartes
           mentales, fiches d'examen, plans de révision et tutorat conversationnel.
@@ -86,7 +86,7 @@ export function CGU() {
           <li>La création d'un compte nécessite une adresse e-mail valide, vérifiée par un lien de confirmation, ou une connexion via Google.</li>
           <li>Vous êtes responsable de la confidentialité de vos identifiants et de toute activité effectuée depuis votre compte.</li>
           <li>Le Service est en phase de lancement : le nombre d'inscriptions peut être temporairement limité.</li>
-          <li>Le Service s'adresse aux étudiants et apprenants. Si vous avez moins de 16 ans, l'accord d'un parent ou tuteur légal est requis.</li>
+          <li>Le Service s'adresse aux étudiants et aux professionnels de la pharmacie. Si vous avez moins de 16 ans, l'accord d'un parent ou tuteur légal est requis.</li>
         </ul>
       </section>
 

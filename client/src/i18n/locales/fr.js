@@ -4,7 +4,7 @@
  */
 export default {
   auth: {
-    tagline: 'L\'app de révision des études de pharmacie',
+    tagline: 'L\'app de révision des étudiants et professionnels de la pharmacie',
     tabs: { login: 'Connexion', register: 'Inscription' },
     google: 'Continuer avec Google',
     dividerLogin: 'ou se connecter par e-mail',
@@ -81,8 +81,8 @@ export default {
     hero: {
       title1: 'La pharmacie,',
       title2: 'ça se retient.',
-      subtitle: 'Importez un PDF, un PowerPoint ou un Word de pharmacie. Vous repartez avec une fiche, un quiz et vos cartes à revoir.',
-      cta: 'Ajouter mon premier cours',
+      subtitle: 'En études ou en exercice, révisez des questions sourcées ou vos propres documents, en quiz et en cartes.',
+      cta: 'Commencer à réviser',
       noteLabel: 'votre cours',
       noteTitle: 'Le paludisme',
       noteText: "CTA = dérivé de l'artémisinine, action rapide + 2e antipaludique, action longue",
@@ -133,16 +133,16 @@ export default {
       audioHead: 'Pharmacologie S5',
     },
     how: {
-      s1: 'Ajoutez votre cours',
-      s1Text: 'PDF, PowerPoint ou Word. Dites si vous voulez comprendre, mémoriser ou préparer un examen proche.',
+      s1: 'Choisissez un thème ou un document',
+      s1Text: 'Des questions relues par un pharmacien, ou votre PDF, PowerPoint ou Word. Dites si vous voulez comprendre, mémoriser ou préparer un examen proche.',
       s2: 'Révisez un peu chaque jour',
       s2Text: "Vos cartes à revoir passent en premier, puis les notions que vous maîtrisez le moins.",
       s2Card: 'Votre révision du jour',
       s2a: 'Cartes à revoir',
       s2b: 'Notion à retravailler',
       s2c: 'Cours jamais testé',
-      s3: "Arrivez prêt à l'examen",
-      s3Text: 'Donnez la date. Jangpharma répartit les chapitres et vous voyez où vous en êtes.',
+      s3: "Arrivez prêt le jour J",
+      s3Text: 'Donnez la date de votre examen ou de votre formation. Jangpharma répartit les chapitres et vous voyez où vous en êtes.',
       s3a: 'Galénique',
       s3b: 'Parasites',
       s3c: 'Paludisme',
@@ -243,7 +243,7 @@ export default {
       a11: "Oui. La recharge ponctuelle vous permet d'ajouter 50 jetons pour 1 000 F CFA, sans modifier votre plan en cours. C'est idéal si vous avez épuisé vos jetons en milieu de mois ou si vous souhaitez tester l'application avant de vous abonner. La recharge est disponible depuis la section Tarifs de l'application.",
     },
     cta: {
-      title: "Votre prochain cours vous attend",
+      title: "Que révisez-vous aujourd'hui ?",
       note: "80 jetons offerts à l'inscription, sans carte bancaire",
     },
     footer: {

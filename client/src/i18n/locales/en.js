@@ -3,7 +3,7 @@
  */
 export default {
   auth: {
-    tagline: 'The revision app for pharmacy studies',
+    tagline: 'The revision app for pharmacy students and professionals',
     tabs: { login: 'Log in', register: 'Sign up' },
     google: 'Continue with Google',
     dividerLogin: 'or log in with email',
@@ -80,8 +80,8 @@ export default {
     hero: {
       title1: 'Pharmacy,',
       title2: 'made to stick.',
-      subtitle: 'Upload a pharmacy PDF, PowerPoint or Word file. You leave with a study sheet, a quiz and your cards to review.',
-      cta: 'Add my first course',
+      subtitle: 'Studying or practising, review sourced questions or your own documents, with quizzes and cards.',
+      cta: 'Start reviewing',
       noteLabel: 'your course',
       noteTitle: 'Malaria',
       noteText: 'ACT = artemisinin derivative, fast action + 2nd antimalarial, long action',
@@ -132,16 +132,16 @@ export default {
       audioHead: 'Pharmacology S5',
     },
     how: {
-      s1: 'Add your course',
-      s1Text: 'PDF, PowerPoint or Word. Say whether you want to understand, memorise or prepare for an upcoming exam.',
+      s1: 'Pick a theme or a document',
+      s1Text: 'Questions checked by a pharmacist, or your own PDF, PowerPoint or Word file. Say whether you want to understand, memorise or prepare for an upcoming exam.',
       s2: 'Revise a little every day',
       s2Text: 'Your due cards come first, then the topics you know least.',
       s2Card: "Today's revision",
       s2a: 'Cards to review',
       s2b: 'Topic to rework',
       s2c: 'Course never tested',
-      s3: 'Arrive ready for the exam',
-      s3Text: 'Give the date. Jangpharma spreads out the chapters and you see where you stand.',
+      s3: 'Arrive ready on the day',
+      s3Text: 'Give the date of your exam or training. Jangpharma spreads out the chapters and you see where you stand.',
       s3a: 'Galenics',
       s3b: 'Parasites',
       s3c: 'Malaria',
@@ -242,7 +242,7 @@ export default {
       a11: 'Yes. The one-time top-up lets you add 50 tokens for 1,000 F CFA, without changing your current plan. Ideal if you run out of tokens mid-month or want to try the app before subscribing. The top-up is available from the Pricing section of the app.',
     },
     cta: {
-      title: "Your next course is waiting",
+      title: "What will you review today?",
       note: "80 tokens free when you sign up, no bank card",
     },
     footer: {

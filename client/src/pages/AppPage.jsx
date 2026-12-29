@@ -11,7 +11,7 @@ import SettingsDrawer from '../components/SettingsDrawer.jsx';
 import UploadZone from '../components/UploadZone.jsx';
 import NavApp from '../components/NavApp.jsx';
 import OngletsCours from '../components/OngletsCours.jsx';
-import { useSanteOuvert } from '../hooks/useSanteOuvert';
+import { useSanteThemes } from '../hooks/useSanteThemes';
 import SaveFolderModal from '../components/SaveFolderModal.jsx';
 import LibraryPanel from '../components/LibraryPanel.jsx';
 const MindmapModal = lazy(() => import('../components/MindmapModal.jsx'));
@@ -52,6 +52,7 @@ export default function AppPage() {
   const [showOnboarding, setShowOnboarding] = useState(false);
   const [showSettings,   setShowSettings]   = useState(false);
   const [activityKey,    setActivityKey]    = useState(0);
+  useEffect(() => eventBus.on('dashboard:refresh', () => setActivityKey(k => k + 1)), []);
   const [showPomodoro,   setShowPomodoro]   = useState(false);
 
   const {
@@ -95,7 +96,8 @@ export default function AppPage() {
 
   // ── Panel navigation ──────────────────────────────────────────────────────
   const [activePanel, setActivePanel] = useState('dashboard-panel');
-  const santeVisible = useSanteOuvert(user);
+  const { themes: santeThemes, visible: santeVisible } = useSanteThemes(user);
+  const [santeDemande, setSanteDemande] = useState(null); // série demandée depuis l'accueil
 
   // Mount-once : les sections lazy ne sont montées qu'à leur première visite,
   // puis restent dans le DOM (CSS hidden) pour préserver leur état.
@@ -187,6 +189,10 @@ export default function AppPage() {
     if (lastSession) restoreSession(lastSession);
   }, [lastSession, restoreSession]);
   const handleDashSante    = useCallback(() => setActivePanel('sante-panel'), []);
+  const handleSanteSerie   = useCallback(demande => {
+    setSanteDemande({ ...demande });
+    setActivePanel('sante-panel');
+  }, []);
 
   // ── Révision SRS depuis le dashboard ──────────────────────────────────────
   const handleSRSReview = useCallback(() => {
@@ -693,8 +699,10 @@ export default function AppPage() {
             onContinue={handleDashContinue}
             santeVisible={santeVisible}
             onSante={handleDashSante}
+            santeThemes={santeThemes}
+            onSanteSerie={handleSanteSerie}
             onLastSession={setLastSession}
-            onActivity={() => setActivityKey(k => k + 1)}
+            onOpenSession={restoreSession}
             onSRSReview={handleSRSReview}
           />
         </div>
@@ -703,7 +711,7 @@ export default function AppPage() {
         {mountedPanels.has('sante-panel') && <div className={`panel${activePanel !== 'sante-panel' ? ' hidden' : ''}`} id="sante-panel">
           <ErrorBoundary>
             <Suspense fallback={<div className="loader-inline"><div className="spinner" style={{width:20,height:20}}/></div>}>
-              <EspaceSante isAdmin={!!user?.is_admin} />
+              <EspaceSante isAdmin={!!user?.is_admin} demande={santeDemande} />
             </Suspense>
           </ErrorBoundary>
         </div>}

@@ -35,7 +35,7 @@
 
 .acc-hero { padding-top:44px; padding-bottom:84px; text-align:center; }
 .acc-hero h1 { font-size:clamp(2.4rem,6.4vw,5.2rem); line-height:1; }
-.acc-chapo { margin:22px auto 28px; max-width:34em; font-size:1.25rem; }
+.acc-chapo { margin:22px auto 28px; max-width:34em; font-size:1.25rem; text-wrap:balance; }
 .acc-scene { display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:36px 44px; padding-top:56px; text-align:left; }
 .acc-cote { flex:0 1 280px; }
 .acc-papier { position:relative; background:#fff; border-radius:6px; box-shadow:0 10px 0 -4px #c9d7f8,0 18px 40px rgba(23,66,168,.18); padding:34px 22px 22px; transform:rotate(-5deg); }

@@ -16,6 +16,12 @@ function versionOf(q) {
 }
 
 const QUESTIONS = data.questions.map(q => ({ ...q, version: versionOf(q) }));
+// Recherche : sans accents ni majuscules, tous les mots doivent être présents.
+const simple = t => String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/œ/g, 'oe').toLowerCase();
+const TEXTES = new Map(QUESTIONS.map(q => [q.id, simple([q.theme, q.cas, q.question, ...(q.options || [])].join(' '))]));
+const motsDe = q => simple(typeof q === 'string' ? q.slice(0, 100) : '').split(/[^a-z0-9]+/).filter(m => m.length > 1);
+const contient = (q, mots) => mots.every(m => TEXTES.get(q.id).includes(m));
+
 const BY_ID     = new Map(QUESTIONS.map(q => [q.id, q]));
 
 // « a, c » → ['A','C'] ; null si une lettre n'existe pas dans la question
@@ -54,4 +60,4 @@ function shuffle(list) {
   return a;
 }
 
-module.exports = { QUESTIONS, BY_ID, CREDIT: data.credit, parseLettres, etatOf, visible, present, shuffle };
+module.exports = { QUESTIONS, BY_ID, CREDIT: data.credit, motsDe, contient, parseLettres, etatOf, visible, present, shuffle };

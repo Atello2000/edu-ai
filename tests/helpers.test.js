@@ -54,7 +54,7 @@ describe('langLabel', () => {
 describe('userContext', () => {
   it('rappelle le cadre pharmacie même sans profil', () => {
     for (const u of [null, {}]) {
-      expect(userContext(u)).toContain('réservé aux études de pharmacie');
+      expect(userContext(u)).toContain('réservé aux étudiants et aux professionnels de la pharmacie');
       expect(userContext(u)).not.toContain('[Profil :');
     }
   });
