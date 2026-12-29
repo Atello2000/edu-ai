@@ -39398,6 +39398,421 @@
    "mediqal": "",
    "modifiee": false,
    "niveau": "L1"
+  },
+  {
+   "id": "t790",
+   "type": "qcm",
+   "theme": "Chimie organique",
+   "cas": "",
+   "question": "Quelle est la formule générale d’un alcane non cyclique ?",
+   "options": [
+    "CₙH₂ₙ",
+    "CₙH₂ₙ₋₂",
+    "CₙHₙ",
+    "CₙH₂ₙ₊₁",
+    "CₙH₂ₙ₊₂"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 20.1",
+     "url": "https://openstax.org/books/chemistry-2e/pages/20-1-hydrocarbons",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t791",
+   "type": "qcm",
+   "theme": "Chimie organique",
+   "cas": "",
+   "question": "Quelle liaison caractérise un alcène ?",
+   "options": [
+    "Une triple liaison carbone-carbone",
+    "Une double liaison carbone-carbone",
+    "Une liaison carbone-azote",
+    "Une liaison carbone-oxygène",
+    "Seulement des liaisons simples"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 20.1",
+     "url": "https://openstax.org/books/chemistry-2e/pages/20-1-hydrocarbons",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t792",
+   "type": "qcm",
+   "theme": "Chimie organique",
+   "cas": "",
+   "question": "Quelle liaison caractérise un alcyne ?",
+   "options": [
+    "Une double liaison carbone-carbone",
+    "Une liaison oxygène-hydrogène",
+    "Une triple liaison carbone-carbone",
+    "Une liaison carbone-halogène",
+    "Une liaison azote-azote"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 20.1",
+     "url": "https://openstax.org/books/chemistry-2e/pages/20-1-hydrocarbons",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t793",
+   "type": "qcm",
+   "theme": "Chimie organique",
+   "cas": "",
+   "question": "Quel groupe fonctionnel caractérise un alcool ?",
+   "options": [
+    "−COOH",
+    "−CHO",
+    "−OH",
+    "−NH₂",
+    "−C≡N"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 20.2",
+     "url": "https://openstax.org/books/chemistry-2e/pages/20-2-alcohols-and-ethers",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t794",
+   "type": "qcm",
+   "theme": "Chimie organique",
+   "cas": "",
+   "question": "Quelle est la différence entre un aldéhyde et une cétone ?",
+   "options": [
+    "La cétone porte un hydrogène sur le carbone du C=O",
+    "L’aldéhyde n’a pas de groupe C=O",
+    "La cétone contient de l’azote",
+    "L’aldéhyde contient un groupe −OH",
+    "L’aldéhyde porte un hydrogène sur le carbone du C=O"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 20.3",
+     "url": "https://openstax.org/books/chemistry-2e/pages/20-3-aldehydes-ketones-carboxylic-acids-and-esters",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t795",
+   "type": "qcm",
+   "theme": "Chimie organique",
+   "cas": "",
+   "question": "Que forme un acide carboxylique quand il réagit avec un alcool ?",
+   "options": [
+    "Un éther et du dioxygène",
+    "Une amine et de l’eau",
+    "Un alcane et du dioxyde de carbone",
+    "Une cétone et du dihydrogène",
+    "Un ester et de l’eau"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 20.3",
+     "url": "https://openstax.org/books/chemistry-2e/pages/20-3-aldehydes-ketones-carboxylic-acids-and-esters",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t796",
+   "type": "qcm",
+   "theme": "Chimie organique",
+   "cas": "",
+   "question": "Quel atome caractérise une amine ?",
+   "options": [
+    "Le soufre",
+    "L’azote",
+    "Le phosphore",
+    "Le chlore",
+    "Le fluor"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 20.4",
+     "url": "https://openstax.org/books/chemistry-2e/pages/20-4-amines-and-amides",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t797",
+   "type": "qcm",
+   "theme": "Chimie organique",
+   "cas": "",
+   "question": "Quelle fonction résulte de la réaction d’un acide carboxylique avec une amine ?",
+   "options": [
+    "Un ester",
+    "Un éther",
+    "Un amide",
+    "Un aldéhyde",
+    "Un alcyne"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 20.4",
+     "url": "https://openstax.org/books/chemistry-2e/pages/20-4-amines-and-amides",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t798",
+   "type": "qcm",
+   "theme": "Chimie organique",
+   "cas": "",
+   "question": "Qu’est-ce que des isomères de constitution ?",
+   "options": [
+    "Même enchaînement, formule brute différente",
+    "Même formule brute, enchaînement d’atomes différent",
+    "Même élément, nombre de neutrons différent",
+    "Même molécule, température différente",
+    "Même masse, éléments différents"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 2.3",
+     "url": "https://openstax.org/books/biology-2e/pages/2-3-carbon",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 2.4",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-4-chemical-formulas",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 20.1",
+     "url": "https://openstax.org/books/chemistry-2e/pages/20-1-hydrocarbons",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t799",
+   "type": "qcm",
+   "theme": "Chimie organique",
+   "cas": "",
+   "question": "Que sont deux énantiomères ?",
+   "options": [
+    "Deux molécules identiques dans des solvants différents",
+    "Deux molécules de formules brutes différentes",
+    "Deux images miroir non superposables",
+    "Deux formes d’un même cristal",
+    "Deux atomes de masses différentes"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 2.3",
+     "url": "https://openstax.org/books/biology-2e/pages/2-3-carbon",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t800",
+   "type": "qcm",
+   "theme": "Chimie organique",
+   "cas": "",
+   "question": "Pourquoi y a-t-il des isomères cis et trans autour d’une double liaison ?",
+   "options": [
+    "La double liaison change de place",
+    "Les atomes d’hydrogène disparaissent",
+    "La double liaison ne tourne pas",
+    "La liaison devient ionique",
+    "Le carbone perd un proton"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 2.3",
+     "url": "https://openstax.org/books/biology-2e/pages/2-3-carbon",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 20.1",
+     "url": "https://openstax.org/books/chemistry-2e/pages/20-1-hydrocarbons",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t801",
+   "type": "qcm",
+   "theme": "Chimie organique",
+   "cas": "",
+   "question": "Quelle molécule a le butane pour isomère ?",
+   "options": [
+    "Le propane",
+    "Le 2-méthylpropane",
+    "Le pentane",
+    "Le but-1-ène",
+    "Le cyclobutane"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 20.1",
+     "url": "https://openstax.org/books/chemistry-2e/pages/20-1-hydrocarbons",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t802",
+   "type": "ouverte",
+   "theme": "Chimie organique",
+   "cas": "",
+   "question": "Pourquoi le benzène est-il plus stable qu’un simple cycle à trois doubles liaisons ?",
+   "options": [],
+   "reponse": "Ses électrons π sont délocalisés sur tout le cycle. Les six liaisons carbone-carbone sont identiques : la molécule réelle est un hybride de résonance.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 20.1",
+     "url": "https://openstax.org/books/chemistry-2e/pages/20-1-hydrocarbons",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 8.3",
+     "url": "https://openstax.org/books/chemistry-2e/pages/8-3-multiple-bonds",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
   }
  ]
 }
