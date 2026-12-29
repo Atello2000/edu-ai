@@ -55520,6 +55520,836 @@
    "mediqal": "",
    "modifiee": false,
    "niveau": "M1"
+  },
+  {
+   "id": "t1301",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Comment la loi sénégalaise nomme-t-elle l’étude systématique d’un produit pharmaceutique sur des sujets humains ?",
+   "options": [
+    "Une pharmacovigilance",
+    "Une homologation",
+    "Une inspection",
+    "Un essai clinique",
+    "Une bioanalyse"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 2",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1302",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Qu’est-ce que la dispensation, selon la loi sénégalaise de 2023 ?",
+   "options": [
+    "Vendre un médicament au prix fixé par l’État",
+    "Préparer un médicament selon la pharmacopée",
+    "Délivrer, analyser l’ordonnance et informer",
+    "Stocker des médicaments pour un fabricant",
+    "Transporter des médicaments vers une officine"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 2",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1303",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Comment appelle-t-on un remède vendu sans le nom du fabricant ou la dose des substances ?",
+   "options": [
+    "Un médicament générique",
+    "Un produit officinal divisé",
+    "Un remède secret",
+    "Une préparation officinale",
+    "Un médicament essentiel"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 2 et 16",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1304",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Qu’est-ce qu’un médicament essentiel au Sénégal ?",
+   "options": [
+    "Il est gratuit pour toute la population du pays",
+    "Il n’existe que sous forme injectable",
+    "Il répond aux besoins de santé prioritaires",
+    "Il est fabriqué seulement au Sénégal",
+    "Il se vend sans ordonnance"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 2",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1305",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Qu’est-ce qui distingue un dispositif médical d’un médicament ?",
+   "options": [
+    "Il est toujours stérile et implanté dans le corps",
+    "Il se vend sans notice",
+    "Il ne concerne que le diagnostic",
+    "Son action n’est pas pharmacologique",
+    "Il est réservé à l’hôpital"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 2",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1306",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Quels produits sont des produits de santé selon la loi sénégalaise ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 2",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "Les médicaments",
+    "Les dispositifs médicaux",
+    "Les compléments alimentaires",
+    "Les céréales de base"
+   ]
+  },
+  {
+   "id": "t1307",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Que contient un phytomédicament comme substances actives ?",
+   "options": [
+    "Une plante et un antibiotique de synthèse",
+    "Un minéral et une vitamine",
+    "Des dilutions homéopathiques",
+    "Seulement des drogues végétales",
+    "Des hormones animales"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 2",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1308",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Laquelle de ces conditions n’est pas exigée pour exercer comme pharmacien au Sénégal ?",
+   "options": [
+    "Être titulaire du diplôme de docteur en pharmacie",
+    "Offrir des garanties de moralité professionnelle",
+    "Avoir exercé sept ans dans une officine",
+    "Avoir la nationalité prévue par la loi"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 13",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "genre": "censure"
+  },
+  {
+   "id": "t1309",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Un pharmacien diplômé peut-il vendre des médicaments sur un marché au Sénégal ?",
+   "options": [
+    "Oui, avec son diplôme sur lui",
+    "Non, la loi l’interdit à toute personne",
+    "Oui, pour les produits sans ordonnance",
+    "Oui, les jours de foire",
+    "Oui, si une officine est fermée"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 6",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1310",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Qui peut gérer une pharmacie à usage intérieur au Sénégal ?",
+   "options": [
+    "Un médecin de l’hôpital",
+    "Un pharmacien autorisé",
+    "Un préparateur expérimenté",
+    "Le directeur de l’hôpital",
+    "Un infirmier-chef"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 30 et 31",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1311",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "À qui les médicaments d’une pharmacie à usage intérieur sont-ils réservés ?",
+   "options": [
+    "À tous les habitants du quartier voisin",
+    "Au personnel seulement",
+    "Aux malades hospitalisés ou en urgence",
+    "Aux officines voisines",
+    "Aux dépôts privés"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 32",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1312",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Où les établissements privés de santé s’approvisionnent-ils en médicaments au Sénégal ?",
+   "options": [
+    "Chez les herboristes",
+    "Au marché",
+    "Dans les dépôts privés",
+    "Dans les officines de pharmacie",
+    "À la pharmacie de l’hôpital public"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 32",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1313",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Combien d’établissements une même société de pharmaciens peut-elle posséder au Sénégal ?",
+   "options": [
+    "Deux",
+    "Trois",
+    "Un seul",
+    "Cinq",
+    "Autant qu’elle veut"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 38",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1314",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Qui autorise l’ouverture d’un établissement pharmaceutique au Sénégal ?",
+   "options": [
+    "Le ministre chargé de la Santé",
+    "Le maire de la commune",
+    "Le ministre du Commerce",
+    "Le doyen de la faculté",
+    "Le président du tribunal de commerce"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 35",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1315",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Quelles associations entre une section de l’Ordre des pharmaciens du Sénégal et ses membres sont exactes ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 153",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "Section A – secteur public",
+    "Section B – officine",
+    "Section C – industrie et distribution",
+    "Section B – grossistes-répartiteurs"
+   ]
+  },
+  {
+   "id": "t1316",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Un pharmacien peut-il être inscrit dans deux sections de l’Ordre à la fois au Sénégal ?",
+   "options": [
+    "Oui, avec l’accord du ministre",
+    "Oui, après sept ans d’exercice",
+    "Oui, s’il a deux diplômes",
+    "Non, dans une seule section",
+    "Oui, pendant un an"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 159",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1317",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Dans quelle ville est le siège du Conseil national de l’Ordre des pharmaciens du Sénégal ?",
+   "options": [
+    "Thiès",
+    "Saint-Louis",
+    "Dakar",
+    "Kaolack",
+    "Diamniadio"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 151",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1318",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Le Conseil de section ne répond pas dans le délai prévu à une demande d’inscription. Que vaut ce silence au Sénégal ?",
+   "options": [
+    "Une acceptation",
+    "Un refus",
+    "Un report d’un an",
+    "Une sanction",
+    "Un renvoi au tribunal"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 158",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1319",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Que doivent faire les pharmaciens inspecteurs devant le tribunal avant d’exercer au Sénégal ?",
+   "options": [
+    "Déposer une caution",
+    "Vendre leur officine",
+    "Passer un concours",
+    "Prêter serment",
+    "Signer un bail"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 124",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1320",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Combien de temps après la fin de ses fonctions un pharmacien inspecteur ne peut-il pas avoir d’intérêt dans un établissement qu’il surveillait ?",
+   "options": [
+    "Un mois",
+    "Trois mois",
+    "Un an",
+    "Cinq ans",
+    "Six mois"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 131",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1321",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "À quelle autorisation l’enregistrement d’un médicament aboutit-il au Sénégal ?",
+   "options": [
+    "À l’autorisation temporaire d’utilisation",
+    "À l’autorisation d’exportation",
+    "À l’autorisation de publicité",
+    "À l’autorisation de mise sur le marché",
+    "À l’autorisation de création"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 132",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1322",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Que regroupe l’homologation d’un médicament au Sénégal ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 132",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "L’enregistrement",
+    "Le renouvellement",
+    "Les variations",
+    "La publicité"
+   ]
+  },
+  {
+   "id": "t1323",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Que doit faire le pharmacien d’un médicament périmé trouvé dans son officine au Sénégal ?",
+   "options": [
+    "Le vendre à moitié prix avant la fin du mois",
+    "L’isoler en zone de quarantaine",
+    "Le donner à un dispensaire",
+    "Le jeter à la poubelle",
+    "Le garder en rayon"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 57",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1324",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Qui détruit les médicaments impropres à la consommation au Sénégal ?",
+   "options": [
+    "Le pharmacien, dans son officine",
+    "La mairie",
+    "La structure chargée de la réglementation",
+    "Le patient",
+    "Le préparateur"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 59",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1325",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Comment la loi sénégalaise nomme-t-elle un produit autorisé qui ne répond pas aux normes de qualité ?",
+   "options": [
+    "De qualité inférieure",
+    "Falsifié",
+    "Générique",
+    "Secret",
+    "Magistral"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 197",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1326",
+   "type": "qcm",
+   "theme": "Réglementation sénégalaise",
+   "cas": "",
+   "question": "Quelles conditions une plante doit-elle remplir pour entrer dans la Pharmacopée sénégalaise ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Loi n° 2023-06 du 13 juin 2023, médicaments et pharmacie (Sénégal), JO n° 7642, art. 66",
+     "url": "https://www.vie-publique.sn/documents/695/JO-7642-du-15-juillet-2023",
+     "date": "13/06/2023"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "Être bien étudiée sur le plan chimique et pharmacologique",
+    "Être vendue en Europe",
+    "Être disponible au Sénégal ou dans la sous-région",
+    "Être comestible"
+   ]
   }
  ]
 }
