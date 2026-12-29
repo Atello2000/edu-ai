@@ -75200,6 +75200,259 @@
    "mediqal": "",
    "modifiee": false,
    "niveau": "M2"
+  },
+  {
+   "id": "t1919",
+   "type": "qcm",
+   "theme": "Statistiques",
+   "cas": "",
+   "question": "Une série contient quelques valeurs extrêmes. Quel indicateur du centre préférer ?",
+   "options": [
+    "La moyenne",
+    "La somme",
+    "L’étendue",
+    "La médiane",
+    "Le maximum"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Introductory Statistics 2e (manuel universitaire, en anglais), 2.5",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-5-measures-of-the-center-of-the-data",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1920",
+   "type": "qcm",
+   "theme": "Statistiques",
+   "cas": "",
+   "question": "Que mesure l’écart type ?",
+   "options": [
+    "Le nombre total de valeurs dans la série étudiée",
+    "La valeur la plus fréquente",
+    "Le lien entre deux variables",
+    "La taille de la population",
+    "L’éloignement des valeurs par rapport à la moyenne"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Introductory Statistics 2e (manuel universitaire, en anglais), 2.7",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-7-measures-of-the-spread-of-the-data",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1921",
+   "type": "qcm",
+   "theme": "Statistiques",
+   "cas": "",
+   "question": "Quelle valeur l’écart type ne peut-il jamais prendre ?",
+   "options": [
+    "La valeur zéro",
+    "La valeur 1",
+    "Une valeur décimale",
+    "Une valeur négative",
+    "Une valeur supérieure à 10"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Introductory Statistics 2e (manuel universitaire, en anglais), 2.7",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-7-measures-of-the-spread-of-the-data",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1922",
+   "type": "qcm",
+   "theme": "Statistiques",
+   "cas": "",
+   "question": "Qu’est-ce qu’une erreur de type I ?",
+   "options": [
+    "Garder l’hypothèse nulle alors qu’elle est fausse",
+    "Garder l’hypothèse nulle alors qu’elle est vraie",
+    "Rejeter l’hypothèse nulle alors qu’elle est fausse",
+    "Rejeter l’hypothèse nulle alors qu’elle est vraie",
+    "Choisir un échantillon trop grand"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Introductory Statistics 2e (manuel universitaire, en anglais), 9.2",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/9-2-outcomes-and-the-type-i-and-type-ii-errors",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1923",
+   "type": "qcm",
+   "theme": "Statistiques",
+   "cas": "",
+   "question": "Que représente le risque bêta d’un test ?",
+   "options": [
+    "La probabilité de faire une erreur de type I",
+    "La taille de l’échantillon",
+    "La valeur de la moyenne",
+    "La force de la corrélation",
+    "La probabilité d’une erreur de type II"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Introductory Statistics 2e (manuel universitaire, en anglais), 9.2",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/9-2-outcomes-and-the-type-i-and-type-ii-errors",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1924",
+   "type": "qcm",
+   "theme": "Statistiques",
+   "cas": "",
+   "question": "Que dit l’hypothèse nulle ?",
+   "options": [
+    "Il y a une grande différence",
+    "Le traitement guérit toujours",
+    "L’échantillon est vide",
+    "Il n’y a pas de différence",
+    "La moyenne est inconnue"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Introductory Statistics 2e (manuel universitaire, en anglais), 9.1",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/9-1-null-and-alternative-hypotheses",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1925",
+   "type": "qcm",
+   "theme": "Statistiques",
+   "cas": "",
+   "question": "Entre quelles valeurs le coefficient de corrélation r varie-t-il ?",
+   "options": [
+    "De 0 à 100",
+    "De −10 à +10",
+    "De 0 à 1",
+    "De −1 à +1",
+    "De 1 à l’infini"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Introductory Business Statistics 2e (manuel universitaire, en anglais), 13.1",
+     "url": "https://openstax.org/books/introductory-business-statistics-2e/pages/13-1-the-correlation-coefficient-r",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1926",
+   "type": "qcm",
+   "theme": "Statistiques",
+   "cas": "",
+   "question": "Une étude trouve une forte corrélation entre deux variables. Que peut-on en conclure ?",
+   "options": [
+    "La première est toujours la cause de la seconde",
+    "La seconde cause toujours la première",
+    "Elles n’ont aucun rapport",
+    "Elles varient ensemble, sans preuve de cause",
+    "L’étude est forcément fausse"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Introductory Business Statistics 2e (manuel universitaire, en anglais), 13.1",
+     "url": "https://openstax.org/books/introductory-business-statistics-2e/pages/13-1-the-correlation-coefficient-r",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Introductory Statistics 2e (manuel universitaire, en anglais), 1.2",
+     "url": "https://openstax.org/books/introductory-statistics-2e/pages/1-2-data-sampling-and-variation-in-data-and-sampling",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
   }
  ]
 }
