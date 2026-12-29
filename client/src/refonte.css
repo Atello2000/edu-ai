@@ -316,3 +316,4 @@ body .fy-course-left:has(.fy-origine) { display:block; }
 .fy-banque .fy-card-btn { flex:none; min-width:120px; }
 .passage { margin:12px 0 0; padding:10px 14px; border-left:4px solid #d4a94c; background:var(--border-sub); border-radius:0 10px 10px 0; font-size:.98rem; line-height:1.45; text-align:left; color:var(--text); }
 .passage cite { display:block; margin-top:4px; font-style:normal; color:var(--muted); font-size:.9rem; }
+body .parcours-matiere { background:var(--card); border:2px solid var(--border); border-bottom-width:5px; border-radius:18px; }

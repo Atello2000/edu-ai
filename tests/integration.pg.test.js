@@ -146,6 +146,28 @@ maybeDescribe('Intégration PostgreSQL (flux réels, sans mock DB)', () => {
     expect(res.body.content[0].summary).toContain('Contenu');
   });
 
+  it('parcours : score, déblocage et questions à revoir en base réelle', async () => {
+    const etape1 = require('../services/santeParcours').PARCOURS.get('L3').get('Immunologie')[0];
+    const reponses = n => Object.fromEntries(etape1.map((q, i) => [q.id, q.type === 'qcm' ? (i < n ? q.reponse : []) : i < n]));
+    const envoyer = body => request(app).post('/api/sante/parcours/resultat')
+      .set('Cookie', cookieHeader(jar)).set('X-CSRF-Token', csrfToken).send(body);
+    const lire = async () => (await request(app).get('/api/sante/parcours?niveau=L3').set('Cookie', cookieHeader(jar))).body;
+    const e1 = { niveau: 'L3', theme: 'Immunologie', etape: 1 };
+
+    expect((await envoyer({ ...e1, reponses: reponses(6) })).body).toMatchObject({ justes: 6, reussie: false });
+    expect((await envoyer({ ...e1, reponses: reponses(8) })).body).toMatchObject({ justes: 8, reussie: true, suivante: 2 });
+    expect((await envoyer({ ...e1, reponses: reponses(5) })).status).toBe(200);
+
+    const d = await lire();
+    const etapes = d.matieres.find(m => m.theme === 'Immunologie').etapes;
+    expect(etapes[0]).toMatchObject({ reussie: true, meilleur: 8, surTotal: 10 });
+    expect([etapes[1].ouverte, etapes[2].ouverte, d.aRevoir]).toEqual([true, false, 5]);
+
+    const rate = etape1[9];
+    await envoyer({ revision: true, reponses: { [rate.id]: rate.type === 'qcm' ? rate.reponse : true } });
+    expect((await lire()).aRevoir).toBe(4);
+  });
+
   it('logout : supprime tous les refresh tokens de l\'utilisateur', async () => {
     const res = await request(app).post('/api/auth/logout')
       .set('Cookie', cookieHeader(jar))
