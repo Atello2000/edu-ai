@@ -31450,6 +31450,1062 @@
    "mediqal": "",
    "modifiee": false,
    "niveau": "L1"
+  },
+  {
+   "id": "t540",
+   "type": "qcm",
+   "theme": "Génétique",
+   "cas": "",
+   "question": "Deux parents sains sont porteurs d’une maladie autosomique récessive. Quel est le risque pour chaque enfant d’être malade ?",
+   "options": [
+    "0 %",
+    "50 %",
+    "75 %",
+    "25 %",
+    "100 %"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 28.7",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-7-patterns-of-inheritance",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t541",
+   "type": "qcm",
+   "theme": "Génétique",
+   "cas": "",
+   "question": "Un parent est hétérozygote pour une maladie autosomique dominante, l’autre est sain. Quel est le risque pour chaque enfant ?",
+   "options": [
+    "0 %",
+    "50 %",
+    "25 %",
+    "75 %",
+    "100 %"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 28.7",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-7-patterns-of-inheritance",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t542",
+   "type": "qcm",
+   "theme": "Génétique",
+   "cas": "",
+   "question": "Pourquoi une maladie récessive liée à l’X touche-t-elle surtout les hommes ?",
+   "options": [
+    "Ils ont deux chromosomes Y",
+    "Ils n’ont qu’un seul chromosome X",
+    "Leur chromosome X est plus long",
+    "Leurs autosomes sont différents",
+    "Ils reçoivent l’X de leur père"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 28.7",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-7-patterns-of-inheritance",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 12.2",
+     "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t543",
+   "type": "qcm",
+   "theme": "Génétique",
+   "cas": "",
+   "question": "Quelle maladie est autosomique récessive ?",
+   "options": [
+    "La mucoviscidose",
+    "La neurofibromatose de type 1",
+    "L’hémophilie A",
+    "Le syndrome de Turner",
+    "La trisomie 21"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 28.7",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-7-patterns-of-inheritance",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t544",
+   "type": "qcm",
+   "theme": "Génétique",
+   "cas": "",
+   "question": "Comment appelle-t-on l’ensemble des caractères observables d’une personne ?",
+   "options": [
+    "Le génotype",
+    "Le caryotype",
+    "Le phénotype",
+    "Le locus",
+    "Le génome"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 28.7",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-7-patterns-of-inheritance",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t545",
+   "type": "qcm",
+   "theme": "Génétique",
+   "cas": "",
+   "question": "Combien de paires d’autosomes compte une cellule somatique humaine ?",
+   "options": [
+    "20",
+    "21",
+    "22",
+    "23",
+    "46"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 28.7",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-7-patterns-of-inheritance",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t546",
+   "type": "qcm",
+   "theme": "Génétique",
+   "cas": "",
+   "question": "Un homme malade a une maladie récessive liée à l’X. Sa compagne n’est ni malade ni porteuse. Quelles propositions sont exactes ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 28.7",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-7-patterns-of-inheritance",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 12.2",
+     "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1",
+   "propositions": [
+    "Aucun de ses fils ne reçoit son allèle muté",
+    "Tous ses fils sont malades",
+    "Toutes ses filles sont porteuses",
+    "Toutes ses filles sont malades"
+   ],
+   "explication": "Le père donne son Y à ses fils et son X à ses filles."
+  },
+  {
+   "id": "t547",
+   "type": "ouverte",
+   "theme": "Génétique",
+   "cas": "",
+   "question": "Que veut dire « porteur sain » dans une maladie récessive ?",
+   "options": [],
+   "reponse": "La personne a un allèle normal et un allèle muté. Elle n’est pas malade, mais peut transmettre l’allèle muté à ses enfants.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 28.7",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-7-patterns-of-inheritance",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t548",
+   "type": "qcm",
+   "theme": "Génétique",
+   "cas": "",
+   "question": "Pendant quelle phase l’ADN est-il répliqué ?",
+   "options": [
+    "La phase G1",
+    "La phase G2",
+    "La phase G0",
+    "La phase M",
+    "La phase S"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 3.5",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-5-cell-growth-and-division",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t549",
+   "type": "qcm",
+   "theme": "Génétique",
+   "cas": "",
+   "question": "Que se passe-t-il à l’anaphase de la mitose ?",
+   "options": [
+    "L’ADN se réplique",
+    "Les chromatides sœurs se séparent",
+    "L’enveloppe nucléaire se reforme",
+    "Les chromosomes s’alignent au centre",
+    "Le nucléole apparaît"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 3.5",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-5-cell-growth-and-division",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t550",
+   "type": "qcm",
+   "theme": "Génétique",
+   "cas": "",
+   "question": "Où sont les chromosomes à la métaphase ?",
+   "options": [
+    "Regroupés aux deux pôles",
+    "Dispersés dans le cytosol",
+    "Alignés au milieu de la cellule",
+    "Collés à la membrane",
+    "Enfermés dans le noyau"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 3.5",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-5-cell-growth-and-division",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t551",
+   "type": "qcm",
+   "theme": "Génétique",
+   "cas": "",
+   "question": "Comment appelle-t-on le partage du cytoplasme en deux cellules ?",
+   "options": [
+    "La caryocinèse",
+    "La cytocinèse",
+    "La réplication",
+    "La synapsis",
+    "La transcription"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 3.5",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-5-cell-growth-and-division",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t552",
+   "type": "qcm",
+   "theme": "Génétique",
+   "cas": "",
+   "question": "Quelles molécules pilotent la progression du cycle cellulaire ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 3.5",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-5-cell-growth-and-division",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1",
+   "propositions": [
+    "Les cyclines",
+    "Les kératines",
+    "Les kinases dépendantes des cyclines",
+    "Les collagènes"
+   ]
+  },
+  {
+   "id": "t553",
+   "type": "qcm",
+   "theme": "Génétique",
+   "cas": "",
+   "question": "Quand a lieu l’enjambement (crossing-over) ?",
+   "options": [
+    "En métaphase de mitose",
+    "En anaphase II de méiose",
+    "En télophase de mitose",
+    "En phase G1",
+    "En prophase I de méiose"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 11.1",
+     "url": "https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t554",
+   "type": "qcm",
+   "theme": "Génétique",
+   "cas": "",
+   "question": "Que se sépare-t-il à l’anaphase I de la méiose ?",
+   "options": [
+    "Les chromatides sœurs",
+    "Les brins d’ADN",
+    "Les chromosomes homologues",
+    "Les centrioles seulement",
+    "Les nucléosomes"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 11.1",
+     "url": "https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t555",
+   "type": "qcm",
+   "theme": "Génétique",
+   "cas": "",
+   "question": "Quel est le résultat d’une méiose complète ?",
+   "options": [
+    "Deux cellules diploïdes identiques",
+    "Quatre cellules diploïdes identiques",
+    "Deux cellules haploïdes identiques",
+    "Une seule cellule tétraploïde",
+    "Quatre cellules haploïdes différentes"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 11.1",
+     "url": "https://openstax.org/books/biology-2e/pages/11-1-the-process-of-meiosis",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t556",
+   "type": "ouverte",
+   "theme": "Génétique",
+   "cas": "",
+   "question": "Qu’est-ce que la phase G0 ?",
+   "options": [],
+   "reponse": "Une phase de repos : la cellule est sortie du cycle et ne se prépare pas à se diviser. Certaines cellules y restent un temps, d’autres définitivement.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 3.5",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-5-cell-growth-and-division",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t557",
+   "type": "qcm",
+   "theme": "Génétique",
+   "cas": "",
+   "question": "Quelle erreur de la division conduit le plus souvent à un nombre anormal de chromosomes ?",
+   "options": [
+    "La réplication",
+    "L’épissage",
+    "La transcription",
+    "La condensation",
+    "La non-disjonction"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 13.2",
+     "url": "https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t558",
+   "type": "qcm",
+   "theme": "Génétique",
+   "cas": "",
+   "question": "Quelle formule correspond au syndrome de Turner ?",
+   "options": [
+    "45,X",
+    "47,XXY",
+    "47,XYY",
+    "47,XXX",
+    "47,XX,+21"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 13.2",
+     "url": "https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1",
+   "explication": "La personne n’a qu’un seul chromosome sexuel, un X."
+  },
+  {
+   "id": "t559",
+   "type": "qcm",
+   "theme": "Génétique",
+   "cas": "",
+   "question": "Quelle formule correspond au syndrome de Klinefelter ?",
+   "options": [
+    "47,XXY",
+    "45,X",
+    "47,XYY",
+    "47,XXX",
+    "69,XXY"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 13.2",
+     "url": "https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t560",
+   "type": "qcm",
+   "theme": "Génétique",
+   "cas": "",
+   "question": "Quelle anomalie cause la trisomie 21 ?",
+   "options": [
+    "Un chromosome 21 en trop",
+    "La perte d’un chromosome 21",
+    "Une inversion du chromosome X",
+    "Un chromosome Y en trop",
+    "Un lot complet en trop"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 13.2",
+     "url": "https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t561",
+   "type": "qcm",
+   "theme": "Génétique",
+   "cas": "",
+   "question": "Quelle est la seule monosomie complète compatible avec la vie chez l’humain ?",
+   "options": [
+    "Celle du chromosome X",
+    "Celle du chromosome 21",
+    "Celle du chromosome 13",
+    "Celle du chromosome 18",
+    "Celle du chromosome 1"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 13.2",
+     "url": "https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t562",
+   "type": "qcm",
+   "theme": "Génétique",
+   "cas": "",
+   "question": "Comment appelle-t-on l’échange de segments entre deux chromosomes non homologues ?",
+   "options": [
+    "Une inversion",
+    "Une translocation",
+    "Une délétion",
+    "Une duplication",
+    "Une aneuploïdie"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 13.2",
+     "url": "https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t563",
+   "type": "qcm",
+   "theme": "Génétique",
+   "cas": "",
+   "question": "Qu’est-ce qu’une inversion péricentrique ?",
+   "options": [
+    "Une inversion qui comprend le centromère",
+    "Une inversion hors du centromère",
+    "La perte du centromère",
+    "La copie du centromère",
+    "La fusion de deux centromères"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 13.2",
+     "url": "https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t564",
+   "type": "qcm",
+   "theme": "Génétique",
+   "cas": "",
+   "question": "Que montre un caryotype ?",
+   "options": [
+    "La séquence complète de l’ADN",
+    "Le nombre et l’aspect des chromosomes",
+    "La liste des protéines produites",
+    "Le taux d’ARN messager",
+    "L’activité des enzymes"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 13.2",
+     "url": "https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t565",
+   "type": "ouverte",
+   "theme": "Génétique",
+   "cas": "",
+   "question": "Qu’est-ce que le corpuscule de Barr ?",
+   "options": [],
+   "reponse": "C’est un chromosome X inactivé et condensé. Chez la femme, un des deux X est inactivé dans chaque cellule, au début du développement.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 13.2",
+     "url": "https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t566",
+   "type": "qcm",
+   "theme": "Génétique",
+   "cas": "",
+   "question": "Mendel croise deux lignées pures qui diffèrent par un caractère. Quelle proportion observe-t-il en F2 ?",
+   "options": [
+    "1 dominant pour 1 récessif",
+    "3 dominants pour 1 récessif",
+    "9 dominants pour 7 récessifs",
+    "Seulement des dominants",
+    "1 dominant pour 3 récessifs"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 12.1",
+     "url": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 12.2",
+     "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t567",
+   "type": "qcm",
+   "theme": "Génétique",
+   "cas": "",
+   "question": "Quelle proportion de phénotypes attend-on en F2 pour deux caractères indépendants ?",
+   "options": [
+    "3:1",
+    "1:1:1:1",
+    "1:2:1",
+    "12:3:1",
+    "9:3:3:1"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 12.3",
+     "url": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t568",
+   "type": "qcm",
+   "theme": "Génétique",
+   "cas": "",
+   "question": "Que dit la loi de ségrégation ?",
+   "options": [
+    "Deux gènes voisins restent toujours ensemble",
+    "Les deux allèles d’un gène se séparent dans les gamètes",
+    "Tous les allèles sont dominants",
+    "Un gamète reçoit les deux allèles",
+    "Les chromosomes sexuels ne se séparent pas"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 12.3",
+     "url": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t569",
+   "type": "qcm",
+   "theme": "Génétique",
+   "cas": "",
+   "question": "À quoi sert un croisement-test (test cross) ?",
+   "options": [
+    "À créer une nouvelle mutation",
+    "À compter les chromosomes",
+    "À mesurer la distance entre deux espèces",
+    "À révéler un génotype inconnu",
+    "À rendre un caractère dominant"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 12.2",
+     "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t570",
+   "type": "qcm",
+   "theme": "Génétique",
+   "cas": "",
+   "question": "Un croisement entre une fleur rouge et une fleur blanche donne des fleurs roses. De quoi s’agit-il ?",
+   "options": [
+    "D’une dominance incomplète",
+    "D’une dominance complète",
+    "D’une hérédité liée à l’X",
+    "D’un allèle létal",
+    "D’une translocation"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 12.2",
+     "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t571",
+   "type": "qcm",
+   "theme": "Génétique",
+   "cas": "",
+   "question": "Comment deux allèles codominants s’expriment-ils chez l’hétérozygote ?",
+   "options": [
+    "Aucun des deux ne s’exprime",
+    "Un seul masque l’autre",
+    "Ils s’expriment un jour sur deux",
+    "Ils s’annulent",
+    "Les deux s’expriment en même temps"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 12.2",
+     "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t572",
+   "type": "qcm",
+   "theme": "Génétique",
+   "cas": "",
+   "question": "Pourquoi deux gènes proches sur un même chromosome sont-ils souvent transmis ensemble ?",
+   "options": [
+    "Ils sont liés et se recombinent rarement",
+    "Ils sont toujours dominants",
+    "Ils sont sur deux chromosomes différents",
+    "Ils ne sont pas répliqués",
+    "Ils ont la même séquence"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 12.3",
+     "url": "https://openstax.org/books/biology-2e/pages/12-3-laws-of-inheritance",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 13.1",
+     "url": "https://openstax.org/books/biology-2e/pages/13-1-chromosomal-theory-and-genetic-linkage",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t573",
+   "type": "ouverte",
+   "theme": "Génétique",
+   "cas": "",
+   "question": "Que veut dire « homozygote » pour un gène ?",
+   "options": [],
+   "reponse": "La personne a deux allèles identiques de ce gène, un sur chacun des deux chromosomes homologues.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 12.2",
+     "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
   }
  ]
 }
