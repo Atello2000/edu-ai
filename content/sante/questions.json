@@ -63121,6 +63121,130 @@
    "niveau": "M1"
   },
   {
+   "id": "t1540",
+   "type": "qcm",
+   "theme": "VIH et hépatites",
+   "cas": "",
+   "question": "Que bloque le maraviroc ?",
+   "options": [
+    "La protéase, une enzyme du VIH",
+    "L’intégrase du VIH",
+    "L’ARN polymérase",
+    "La neuraminidase",
+    "Le récepteur CCR5 de la cellule"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 7.3",
+     "url": "https://openstax.org/books/pharmacology/pages/7-3-introduction-to-hiv-aids-and-antiretrovirals",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1541",
+   "type": "qcm",
+   "theme": "VIH et hépatites",
+   "cas": "",
+   "question": "Comment l’enfuvirtide se donne-t-il ?",
+   "options": [
+    "En comprimé",
+    "En injection sous la peau",
+    "En collyre",
+    "En patch",
+    "En inhalation deux fois par jour"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 7.3",
+     "url": "https://openstax.org/books/pharmacology/pages/7-3-introduction-to-hiv-aids-and-antiretrovirals",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1542",
+   "type": "qcm",
+   "theme": "VIH et hépatites",
+   "cas": "",
+   "question": "Pourquoi associe-t-on souvent du ritonavir à faible dose à un autre antirétroviral ?",
+   "options": [
+    "Pour diminuer sa toxicité rénale",
+    "Pour masquer son goût",
+    "Pour accélérer son élimination par le rein",
+    "Pour augmenter son taux dans le sang",
+    "Pour empêcher une allergie"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 7.3",
+     "url": "https://openstax.org/books/pharmacology/pages/7-3-introduction-to-hiv-aids-and-antiretrovirals",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1543",
+   "type": "qcm",
+   "theme": "VIH et hépatites",
+   "cas": "",
+   "question": "Quelle est la conséquence d’un traitement antirétroviral pris de façon irrégulière ?",
+   "options": [
+    "Le virus devient résistant",
+    "Le virus disparaît plus vite",
+    "Les CD4 doublent",
+    "Le foie grossit",
+    "Le virus devient une bactérie"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 7.3",
+     "url": "https://openstax.org/books/pharmacology/pages/7-3-introduction-to-hiv-aids-and-antiretrovirals",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
    "id": "t1624",
    "type": "qcm",
    "theme": "Hématologie",
