@@ -58827,6 +58827,907 @@
    "mediqal": "",
    "modifiee": false,
    "niveau": "M1"
+  },
+  {
+   "id": "t1404",
+   "type": "qcm",
+   "theme": "Intoxications",
+   "cas": "",
+   "question": "D’où vient le monoxyde de carbone dans une maison ?",
+   "options": [
+    "D’une fuite d’eau",
+    "D’une moisissure",
+    "D’un tuyau en plomb",
+    "D’une combustion incomplète",
+    "D’un climatiseur bien réglé"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Intoxication par le monoxyde de carbone",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/intoxications-empoisonnements/intoxication-par-le-monoxyde-de-carbone",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1405",
+   "type": "qcm",
+   "theme": "Intoxications",
+   "cas": "",
+   "question": "Pourquoi ne sent-on pas le monoxyde de carbone ?",
+   "options": [
+    "C’est un gaz incolore et inodore",
+    "Il est plus lourd que l’eau",
+    "Il est toujours froid",
+    "Il se dissout dans les murs",
+    "Il endort l’odorat au bout d’une heure"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Intoxication par le monoxyde de carbone",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/intoxications-empoisonnements/intoxication-par-le-monoxyde-de-carbone",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1406",
+   "type": "qcm",
+   "theme": "Intoxications",
+   "cas": "",
+   "question": "Quel dosage confirme une intoxication au monoxyde de carbone ?",
+   "options": [
+    "La méthémoglobine",
+    "La ferritine",
+    "La carboxyhémoglobine",
+    "L’acétylcholinestérase",
+    "La glycémie"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Intoxication par le monoxyde de carbone",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/intoxications-empoisonnements/intoxication-par-le-monoxyde-de-carbone",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1407",
+   "type": "qcm",
+   "theme": "Intoxications",
+   "cas": "",
+   "question": "Quel est l’effet de l’oxygène pur sur la demi-vie du monoxyde de carbone ?",
+   "options": [
+    "Elle passe de 1,5 à 4,5 heures",
+    "Elle ne change pas",
+    "Elle passe de 24 à 12 heures",
+    "Elle passe de 4,5 à 1,5 heure",
+    "Elle passe de 20 à 4,5 minutes"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Intoxication par le monoxyde de carbone",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/intoxications-empoisonnements/intoxication-par-le-monoxyde-de-carbone",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1408",
+   "type": "ouverte",
+   "theme": "Intoxications",
+   "cas": "",
+   "question": "Toute une famille a mal à la tête et des nausées dans une maison chauffée au charbon. À quoi penser ?",
+   "options": [],
+   "reponse": "À une intoxication au monoxyde de carbone. C’est un gaz incolore et inodore. Des signes proches de la grippe chez plusieurs personnes du même logement doivent alerter.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Intoxication par le monoxyde de carbone",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/intoxications-empoisonnements/intoxication-par-le-monoxyde-de-carbone",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1409",
+   "type": "qcm",
+   "theme": "Intoxications",
+   "cas": "",
+   "question": "Quelle odeur de l’haleine peut faire penser au cyanure ?",
+   "options": [
+    "L’ail",
+    "La pomme verte",
+    "Le vinaigre",
+    "L’œuf pourri",
+    "L’amande amère"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Symptomatologie et traitement de toxiques spécifiques",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/intoxications-empoisonnements/symptomatologie-et-traitement-de-toxiques-sp%C3%A9cifiques",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1410",
+   "type": "qcm",
+   "theme": "Intoxications",
+   "cas": "",
+   "question": "Quel antidote du cyanure le Manuel MSD privilégie-t-il ?",
+   "options": [
+    "La naloxone",
+    "Le flumazénil",
+    "La vitamine K",
+    "La déféroxamine",
+    "L’hydroxocobalamine"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Symptomatologie et traitement de toxiques spécifiques",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/intoxications-empoisonnements/symptomatologie-et-traitement-de-toxiques-sp%C3%A9cifiques",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1411",
+   "type": "qcm",
+   "theme": "Intoxications",
+   "cas": "",
+   "question": "Quel organe des sens le méthanol lèse-t-il ?",
+   "options": [
+    "L’oreille",
+    "Le nez",
+    "La langue",
+    "La peau",
+    "L’œil"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Symptomatologie et traitement de toxiques spécifiques",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/intoxications-empoisonnements/symptomatologie-et-traitement-de-toxiques-sp%C3%A9cifiques",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1412",
+   "type": "qcm",
+   "theme": "Intoxications",
+   "cas": "",
+   "question": "Quel médicament donne-t-on en cas d’intoxication au méthanol ?",
+   "options": [
+    "Le fomépizole",
+    "La naloxone",
+    "L’atropine",
+    "Le glucagon",
+    "La pralidoxime"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Symptomatologie et traitement de toxiques spécifiques",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/intoxications-empoisonnements/symptomatologie-et-traitement-de-toxiques-sp%C3%A9cifiques",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1413",
+   "type": "qcm",
+   "theme": "Intoxications",
+   "cas": "",
+   "question": "Quels cristaux trouve-t-on dans l’urine après ingestion d’éthylène glycol ?",
+   "options": [
+    "Des cristaux d’urate",
+    "Des cristaux d’oxalate",
+    "Des cristaux de cystine",
+    "Des cristaux de cholestérol",
+    "Des cristaux de glucose"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Symptomatologie et traitement de toxiques spécifiques",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/intoxications-empoisonnements/symptomatologie-et-traitement-de-toxiques-sp%C3%A9cifiques",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1414",
+   "type": "qcm",
+   "theme": "Intoxications",
+   "cas": "",
+   "question": "Quel produit courant contient souvent de l’éthylène glycol ?",
+   "options": [
+    "L’eau de Javel",
+    "L’antigel",
+    "Le savon de Marseille",
+    "L’huile de table",
+    "Le vernis à ongles"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Symptomatologie et traitement de toxiques spécifiques",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/intoxications-empoisonnements/symptomatologie-et-traitement-de-toxiques-sp%C3%A9cifiques",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1415",
+   "type": "qcm",
+   "theme": "Intoxications",
+   "cas": "",
+   "question": "Quels effets une intoxication chronique au benzène peut-elle donner ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Symptomatologie et traitement de toxiques spécifiques",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/intoxications-empoisonnements/symptomatologie-et-traitement-de-toxiques-sp%C3%A9cifiques",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "Une aplasie médullaire",
+    "Une cataracte",
+    "Une leucémie",
+    "Une hypothyroïdie"
+   ]
+  },
+  {
+   "id": "t1416",
+   "type": "qcm",
+   "theme": "Intoxications",
+   "cas": "",
+   "question": "Que redoute-t-on surtout après ingestion de pétrole lampant ?",
+   "options": [
+    "Une hémorragie cérébrale massive",
+    "Une pneumopathie d’inhalation",
+    "Une anémie hémolytique",
+    "Une hypoglycémie",
+    "Une cécité"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Intoxication par les hydrocarbures",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/intoxications-empoisonnements/intoxication-par-les-hydrocarbures",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1417",
+   "type": "ouverte",
+   "theme": "Intoxications",
+   "cas": "",
+   "question": "Un enfant vient de boire du kérosène. Faut-il le faire vomir ?",
+   "options": [],
+   "reponse": "Non. La vidange de l’estomac est contre-indiquée, car le produit peut passer dans les poumons et donner une pneumopathie grave.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Intoxication par les hydrocarbures",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/intoxications-empoisonnements/intoxication-par-les-hydrocarbures",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1418",
+   "type": "qcm",
+   "theme": "Intoxications",
+   "cas": "",
+   "question": "Quelle lésion un produit alcalin comme la soude provoque-t-il dans l’œsophage ?",
+   "options": [
+    "Une nécrose de coagulation",
+    "Une nécrose caséeuse",
+    "Un simple œdème",
+    "Une nécrose de liquéfaction",
+    "Une fibrose sans nécrose"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Ingestion de caustiques",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/intoxications-empoisonnements/ingestion-de-caustiques",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1419",
+   "type": "qcm",
+   "theme": "Intoxications",
+   "cas": "",
+   "question": "Laquelle de ces mesures est contre-indiquée après ingestion d’un caustique ?",
+   "options": [
+    "Traiter les symptômes",
+    "Faire une endoscopie si besoin",
+    "Faire vomir",
+    "Opérer en cas de perforation"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Ingestion de caustiques",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/intoxications-empoisonnements/ingestion-de-caustiques",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "genre": "censure"
+  },
+  {
+   "id": "t1420",
+   "type": "qcm",
+   "theme": "Intoxications",
+   "cas": "",
+   "question": "À partir de quel taux de plomb dans le sang le danger commence-t-il ?",
+   "options": [
+    "1 000 µg/L",
+    "500 µg/L",
+    "100 mg/L",
+    "Aucun taux n’est sûr",
+    "10 g/L"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Intoxication par le plomb",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/intoxications-empoisonnements/intoxication-par-le-plomb",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1421",
+   "type": "qcm",
+   "theme": "Intoxications",
+   "cas": "",
+   "question": "Quels chélateurs peuvent traiter une intoxication au plomb ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Intoxication par le plomb",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/intoxications-empoisonnements/intoxication-par-le-plomb",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "Le succimer (DMSA)",
+    "La naloxone",
+    "L’EDTA calcique",
+    "Le flumazénil"
+   ]
+  },
+  {
+   "id": "t1422",
+   "type": "qcm",
+   "theme": "Intoxications",
+   "cas": "",
+   "question": "Dans quel produit cosmétique trouve-t-on parfois du mercure ?",
+   "options": [
+    "Un éclaircissant de la peau",
+    "Un baume à lèvres",
+    "Un dentifrice fluoré",
+    "Un savon neutre",
+    "Un déodorant"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : mercure et santé",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/mercury-and-health",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1423",
+   "type": "qcm",
+   "theme": "Intoxications",
+   "cas": "",
+   "question": "Quelle atteinte est typique d’une intoxication chronique à l’arsenic ?",
+   "options": [
+    "Des lésions de la rétine",
+    "Des lésions de la peau",
+    "Une surdité",
+    "Des calculs rénaux",
+    "Une chute des dents"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : arsenic",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/arsenic",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1424",
+   "type": "qcm",
+   "theme": "Intoxications",
+   "cas": "",
+   "question": "Quel chélateur est contre-indiqué en cas d’intoxication au cadmium ?",
+   "options": [
+    "Le succimer",
+    "L’EDTA calcique",
+    "Le dimercaprol",
+    "Le charbon activé",
+    "La vitamine C"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Symptomatologie et traitement de toxiques spécifiques",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/intoxications-empoisonnements/symptomatologie-et-traitement-de-toxiques-sp%C3%A9cifiques",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1425",
+   "type": "qcm",
+   "theme": "Intoxications",
+   "cas": "",
+   "question": "Que devient l’acétylcholine lors d’une intoxication par un organophosphoré ?",
+   "options": [
+    "Elle disparaît de toutes les synapses",
+    "Elle se change en dopamine",
+    "Elle passe dans l’urine",
+    "Elle s’accumule dans les synapses",
+    "Elle ne varie pas"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Intoxication par les organophosphorés et les carbamates",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/intoxications-empoisonnements/intoxication-par-les-organophosphor%C3%A9s-et-les-carbamates",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1426",
+   "type": "qcm",
+   "theme": "Intoxications",
+   "cas": "",
+   "question": "Quels médicaments traitent une intoxication par un organophosphoré ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Intoxication par les organophosphorés et les carbamates",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/intoxications-empoisonnements/intoxication-par-les-organophosphor%C3%A9s-et-les-carbamates",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "L’atropine",
+    "La néostigmine",
+    "La pralidoxime",
+    "La pilocarpine"
+   ]
+  },
+  {
+   "id": "t1427",
+   "type": "qcm",
+   "theme": "Intoxications",
+   "cas": "",
+   "question": "En quoi les carbamates diffèrent-ils des organophosphorés ?",
+   "options": [
+    "Ils n’agissent pas sur la cholinestérase",
+    "Ils ne traversent jamais la peau",
+    "Ils se fixent toujours de façon irréversible",
+    "Ils ne servent pas d’insecticides",
+    "Leur effet cesse seul en 48 heures environ"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Intoxication par les organophosphorés et les carbamates",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/intoxications-empoisonnements/intoxication-par-les-organophosphor%C3%A9s-et-les-carbamates",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1428",
+   "type": "qcm",
+   "theme": "Intoxications",
+   "cas": "",
+   "question": "Quel est le rôle du charbon activé dans une intoxication ?",
+   "options": [
+    "Accélérer son métabolisme",
+    "Neutraliser le toxique dans le sang",
+    "Faire vomir le patient",
+    "Protéger le foie",
+    "Empêcher l’absorption du toxique"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Principes généraux sur les intoxications",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/intoxications-empoisonnements/principes-g%C3%A9n%C3%A9raux-sur-les-intoxications",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1429",
+   "type": "qcm",
+   "theme": "Intoxications",
+   "cas": "",
+   "question": "Lequel de ces toxiques le charbon activé ne fixe-t-il pas ?",
+   "options": [
+    "La théophylline",
+    "Le fer",
+    "La digoxine",
+    "La carbamazépine",
+    "Le phénobarbital"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Intoxication par le fer",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/intoxications-empoisonnements/intoxication-par-le-fer",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1430",
+   "type": "qcm",
+   "theme": "Intoxications",
+   "cas": "",
+   "question": "Quel est le chélateur du fer donné par voie intraveineuse ?",
+   "options": [
+    "Le dimercaprol",
+    "Le succimer",
+    "La déféroxamine",
+    "La pénicillamine",
+    "L’acide folique"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Intoxication par le fer",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/intoxications-empoisonnements/intoxication-par-le-fer",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1431",
+   "type": "qcm",
+   "theme": "Intoxications",
+   "cas": "",
+   "question": "Lequel de ces groupes de signes évoque un syndrome opioïde ?",
+   "options": [
+    "Myosis, respiration lente, sédation",
+    "Mydriase, agitation, fièvre",
+    "Mydriase, peau sèche, tachycardie",
+    "Myosis, salivation, diarrhée",
+    "Mydriase, hypertension, convulsions"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Principes généraux sur les intoxications",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/intoxications-empoisonnements/principes-g%C3%A9n%C3%A9raux-sur-les-intoxications",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1432",
+   "type": "qcm",
+   "theme": "Intoxications",
+   "cas": "",
+   "question": "Un patient a les pupilles dilatées, la peau chaude et sèche et n’urine plus. Quel syndrome évoquer ?",
+   "options": [
+    "Anticholinergique",
+    "Cholinergique",
+    "Opioïde",
+    "Sérotoninergique",
+    "De sevrage opioïde"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Principes généraux sur les intoxications",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/intoxications-empoisonnements/principes-g%C3%A9n%C3%A9raux-sur-les-intoxications",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
   }
  ]
 }
