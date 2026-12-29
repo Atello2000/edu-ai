@@ -85,8 +85,7 @@ export default function GlossarySection({ terms = [], loading, progress, error, 
     <>
       <div className="panel-header">
         <div>
-          <div className="panel-label">Vocabulaire</div>
-          <h2 className="panel-title">Glossaire <em>automatique</em></h2>
+          <h2 className="panel-title">Glossaire automatique</h2>
         </div>
         <div style={{ display: 'flex', gap: '.5rem' }}>
           {terms.length > 0 && (

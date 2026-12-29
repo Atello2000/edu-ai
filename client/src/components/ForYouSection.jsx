@@ -184,7 +184,6 @@ export default function ForYouSection({ onActivity, onUpload, onSRSReview }) {
         title: `Réviser ${dueCards} carte${dueCards > 1 ? 's' : ''} due${dueCards > 1 ? 's' : ''}`,
         detail: 'Commencez par les notions que vous risquez d’oublier aujourd’hui.',
         action: 'Lancer la révision',
-        tone: 'teal',
         run: onSRSReview,
       }
     : weakestTopic
@@ -193,7 +192,6 @@ export default function ForYouSection({ onActivity, onUpload, onSRSReview }) {
           title: `Retravailler ${weakestTopic.topic}`,
           detail: `Votre maîtrise est estimée à ${weakestTopic.mastery} %. Un quiz ciblé est prioritaire.`,
           action: 'Faire un quiz ciblé',
-          tone: 'rose',
           run: () => generate(weakestTopic.topic, 'quiz'),
         }
       : untestedTopic
@@ -203,7 +201,6 @@ export default function ForYouSection({ onActivity, onUpload, onSRSReview }) {
             detail: 'Ce cours n’a pas encore été évalué. Mesurez votre maîtrise avant de le relire.',
             meta: '5 questions · environ 3 min',
             action: 'Lancer le diagnostic',
-            tone: 'blue',
             run: () => generate(untestedTopic.name, 'quiz'),
           }
         : {
@@ -211,7 +208,6 @@ export default function ForYouSection({ onActivity, onUpload, onSRSReview }) {
             title: 'Ajoutez votre prochain cours',
             detail: 'Jangpharma pourra ensuite identifier les notions à réviser en priorité.',
             action: 'Charger un cours',
-            tone: 'gold',
             run: onUpload,
           };
 
@@ -224,10 +220,7 @@ export default function ForYouSection({ onActivity, onUpload, onSRSReview }) {
   return (
     <div className="foryou-section">
 
-      <section className={`daily-priority daily-${priority.tone}`} aria-labelledby="daily-priority-title">
-        <div className="daily-priority-marker" aria-hidden="true">
-          <IconQuiz />
-        </div>
+      <section className="daily-priority" aria-labelledby="daily-priority-title">
         <div className="daily-priority-copy">
           <span className="daily-eyebrow">{priority.eyebrow}</span>
           <h2 id="daily-priority-title">{priority.title}</h2>
@@ -237,6 +230,7 @@ export default function ForYouSection({ onActivity, onUpload, onSRSReview }) {
         <button className="daily-primary-action" onClick={priority.run} disabled={!priority.run || isLoading}>
           {isLoading ? 'Préparation…' : priority.action}
         </button>
+        <svg className="daily-dessin" aria-hidden="true" viewBox="0 0 250 210" width="230" height="193" fill="none" strokeLinecap="round" strokeLinejoin="round"><rect x="60" y="34" width="120" height="156" rx="16" fill="#F1CF7A" transform="rotate(-14 125 120)" /><rect x="70" y="30" width="120" height="156" rx="16" fill="#A78BFA" transform="rotate(10 125 120)" /><g transform="rotate(-2 125 120)"><rect x="64" y="34" width="124" height="160" rx="16" fill="#1742A8" /><rect x="64" y="27" width="124" height="160" rx="16" fill="#fff" /><path d="M84 52h52M84 68h36" stroke="#D3DFFB" strokeWidth="8" /><path d="M100 118l18 18 32-40" stroke="#0D9488" strokeWidth="13" /></g></svg>
       </section>
 
       <div className="daily-exam-row">

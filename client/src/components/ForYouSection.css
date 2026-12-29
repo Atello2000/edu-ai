@@ -13,7 +13,7 @@
 }
 
 .foryou-title {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'Outfit',sans-serif;
   font-size: 1.25rem;
   font-weight: 400;
   color: var(--text);
@@ -25,7 +25,7 @@
   align-items: center;
   gap: .3rem;
   font-family: 'Outfit', sans-serif;
-  font-size: .72rem;
+  font-size: .8rem;
   font-weight: 500;
   color: var(--muted);
   background: none;
@@ -95,8 +95,8 @@
 }
 
 .fy-course-meta {
-  font-family: 'DM Mono', monospace;
-  font-size: .65rem;
+  font-family: 'Outfit',sans-serif;
+  font-size: .8rem;
   letter-spacing: .01em;
 }
 .fy-course-meta.neutral { color: var(--muted); }
@@ -128,7 +128,7 @@
   justify-content: center;
   gap: .25rem;
   font-family: 'Outfit', sans-serif;
-  font-size: .72rem;
+  font-size: .8rem;
   font-weight: 600;
   padding: .32rem .65rem;
   border-radius: 6px;
@@ -237,17 +237,17 @@
   align-items: center;
   gap: .3rem;
   font-family: 'Outfit', sans-serif;
-  font-size: .75rem;
+  font-size: .8rem;
   font-weight: 600;
   color: var(--muted);
-  text-transform: uppercase;
-  letter-spacing: .07em;
+  
+  
   margin-bottom: .2rem;
 }
 
 .fy-result-topic {
   display: block;
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'Outfit',sans-serif;
   font-size: 1.35rem;
   font-weight: 400;
   color: var(--text);
@@ -295,10 +295,10 @@
 
 .fy-fc-hint {
   font-family: 'Outfit', sans-serif;
-  font-size: .68rem;
+  font-size: .8rem;
   color: rgba(255,255,255,.32);
-  text-transform: uppercase;
-  letter-spacing: .08em;
+  
+  
   margin-bottom: .6rem;
 }
 .fy-fc-front p, .fy-fc-back p {
@@ -326,7 +326,7 @@
 /* Bouton SRS dans nav flashcards ForYou */
 .fy-srs-btn {
   display: flex; align-items: center; gap: .3rem;
-  font-size: .7rem; font-weight: 600;
+  font-size: .8rem; font-weight: 600;
   color: var(--teal);
   background: rgba(29,209,161,.08);
   border-color: rgba(29,209,161,.3) !important;
@@ -346,11 +346,11 @@
 .fy-quiz-area { display: flex; flex-direction: column; gap: 1.25rem; }
 
 .fy-quiz-progress {
-  font-family: 'DM Mono', monospace;
-  font-size: .72rem;
+  font-family: 'Outfit',sans-serif;
+  font-size: .8rem;
   color: var(--muted);
   text-align: right;
-  letter-spacing: .05em;
+  
 }
 
 .fy-quiz-next {
@@ -471,7 +471,7 @@
 .daily-priority-marker svg { width: 18px; height: 18px; }
 .daily-eyebrow {
   display: block; margin-bottom: .28rem; color: var(--daily-accent);
-  font: 600 .64rem 'DM Mono', monospace; letter-spacing: .06em; text-transform: uppercase;
+  font: 600 .8rem 'Outfit',sans-serif;  
 }
 .daily-priority h2 { margin: 0; color: var(--text); font: 650 1.16rem/1.25 'Outfit', sans-serif; }
 .daily-priority p {
@@ -480,7 +480,7 @@
 }
 .daily-priority-meta {
   display: block; margin-top: .42rem; color: var(--muted);
-  font: 500 .64rem 'DM Mono', monospace;
+  font: 500 .8rem 'Outfit',sans-serif;
 }
 .daily-primary-action {
   min-height: 44px; padding: .7rem 1.15rem; border: 1px solid transparent; border-radius: 9px;
@@ -500,12 +500,12 @@
   border: 1px solid var(--border-sub); border-radius: 8px; background: var(--surface);
 }
 .daily-exam-row > div { display: flex; flex-direction: column; gap: .08rem; }
-.daily-exam-label { color: var(--text); font: 600 .75rem 'Outfit', sans-serif; }
-.daily-exam-status { color: var(--muted); font: 400 .65rem 'DM Mono', monospace; }
+.daily-exam-label { color: var(--text); font: 600 .8rem 'Outfit', sans-serif; }
+.daily-exam-status { color: var(--muted); font: 400 .8rem 'Outfit',sans-serif; }
 .daily-exam-row input {
   min-height: 36px; padding: .35rem .5rem; border: 1px solid var(--border);
   border-radius: 7px; background: var(--card); color: var(--text); color-scheme: dark;
-  font: 500 .74rem 'Outfit', sans-serif;
+  font: 500 .8rem 'Outfit', sans-serif;
 }
 .daily-exam-row input:focus-visible { outline: 2px solid var(--gold-glow); border-color: var(--gold); }
 @media (max-width: 540px) {
@@ -526,10 +526,10 @@
 }
 .daily-plan-header > div { display: flex; flex-direction: column; gap: .1rem; }
 .daily-plan-title { color: var(--text); font: 650 .82rem 'Outfit', sans-serif; }
-.daily-plan-meta { color: var(--muted); font: 400 .64rem 'DM Mono', monospace; }
+.daily-plan-meta { color: var(--muted); font: 400 .8rem 'Outfit',sans-serif; }
 .daily-plan-countdown {
   padding: .22rem .48rem; border-radius: 6px; background: var(--gold-bg); color: var(--gold);
-  font: 650 .68rem 'DM Mono', monospace;
+  font: 650 .8rem 'Outfit',sans-serif;
 }
 .daily-plan-list { list-style: none; margin: 0; padding: .25rem .9rem; }
 .daily-plan-list li {
@@ -540,13 +540,13 @@
 .daily-plan-index {
   display: flex; align-items: center; justify-content: center; width: 22px; height: 22px;
   border-radius: 50%; background: var(--surface); color: var(--muted);
-  font: 600 .65rem 'DM Mono', monospace;
+  font: 600 .8rem 'Outfit',sans-serif;
 }
 .daily-plan-list button {
   display: flex; flex-direction: column; gap: .08rem; min-width: 0; padding: .45rem 0;
   border: 0; background: transparent; text-align: left; cursor: pointer;
 }
 .daily-plan-list button:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
-.daily-plan-task { overflow: hidden; color: var(--text); font: 600 .78rem 'Outfit', sans-serif; text-overflow: ellipsis; white-space: nowrap; }
-.daily-plan-reason { color: var(--muted); font: 400 .65rem 'Outfit', sans-serif; }
-.daily-plan-minutes { color: var(--muted); font: 500 .63rem 'DM Mono', monospace; white-space: nowrap; }
+.daily-plan-task { overflow: hidden; color: var(--text); font: 600 .8rem 'Outfit', sans-serif; text-overflow: ellipsis; white-space: nowrap; }
+.daily-plan-reason { color: var(--muted); font: 400 .8rem 'Outfit', sans-serif; }
+.daily-plan-minutes { color: var(--muted); font: 500 .8rem 'Outfit',sans-serif; white-space: nowrap; }

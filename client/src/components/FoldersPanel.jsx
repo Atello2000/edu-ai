@@ -242,8 +242,7 @@ export default function FoldersPanel({ onGoUpload, onUseFiles, userPlan }) {
     <>
       <div className="panel-header">
         <div>
-          <div className="panel-label">Organisation</div>
-          <h2 className="panel-title">Mes <em>matières</em></h2>
+          <h2 className="panel-title">Mes matières</h2>
         </div>
         {view === 'list' && (
           <button className="ghost-btn" onClick={openCreateModal}>+ Nouvelle matière</button>

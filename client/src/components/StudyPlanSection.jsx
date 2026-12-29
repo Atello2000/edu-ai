@@ -212,8 +212,7 @@ export default function StudyPlanSection({ plan, loading, progress, error, files
     <div className="study-plan-section">
       <div className="panel-header">
         <div>
-          <div className="panel-label">Planification</div>
-          <h2 className="panel-title">Plan de <em>révision</em></h2>
+          <h2 className="panel-title">Plan de révision</h2>
         </div>
         {plan && (
           <button className="ghost-btn" onClick={() => { onReset(); setDone({}); saveDone({}); }}>

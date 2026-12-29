@@ -32,7 +32,7 @@
   background: color-mix(in srgb, var(--card) 92%, transparent);
   color: var(--blue);
   font-family: 'Outfit', sans-serif;
-  font-size: .74rem;
+  font-size: .8rem;
   font-weight: 700;
   box-shadow: 0 12px 28px rgba(0,0,0,.16);
   cursor: pointer;
@@ -72,7 +72,7 @@
 
 .ob-header { text-align: center; margin-bottom: 2rem; }
 .ob-header h2 {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'Outfit',sans-serif;
   font-size: 1.8rem; font-weight: 300; margin-bottom: .4rem;
 }
 .ob-header h2 em { color: var(--blue); font-style: italic; }
@@ -99,7 +99,7 @@
 .ob-card.selected { border-color: var(--blue); background: var(--blue-bg); }
 .ob-card .ob-icon { font-size: 1.6rem; margin-bottom: .4rem; }
 .ob-card .ob-label { font-size: .85rem; font-weight: 600; color: var(--text); }
-.ob-card .ob-sub { font-size: .74rem; color: var(--muted); margin-top: .15rem; }
+.ob-card .ob-sub { font-size: .8rem; color: var(--muted); margin-top: .15rem; }
 
 .ob-actions { display: flex; align-items: center; justify-content: space-between; margin-top: 2rem; }
 .ob-btn-primary {
@@ -116,7 +116,7 @@
 .ob-btn-back { display: inline-flex; align-items: center; gap: .35rem; background: var(--surface); border: 1px solid var(--border); color: var(--text); border-radius: 8px; padding: .65rem 1.2rem; font-family: 'Outfit', sans-serif; font-size: .88rem; cursor: pointer; }
 .ob-btn-back:hover { border-color: var(--blue); }
 
-.ob-hint { font-size: .78rem; color: var(--muted); text-align: center; margin-top: 1rem; }
+.ob-hint { font-size: .8rem; color: var(--muted); text-align: center; margin-top: 1rem; }
 
 .ob-custom-input {
   width: 100%; margin-top: .85rem;
@@ -136,11 +136,11 @@
 
 .ob-spec-label {
   font-family: 'Outfit', sans-serif;
-  font-size: .72rem;
+  font-size: .8rem;
   font-weight: 700;
   color: var(--text);
-  text-transform: uppercase;
-  letter-spacing: .07em;
+  
+  
   margin-bottom: .55rem;
 }
 

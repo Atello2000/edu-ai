@@ -70,7 +70,7 @@ export default function UploadZone({ onUploaded, onError, userPlan }) {
 
   return (
     <>
-      <h2 className="panel-title">Charger vos <em>fichiers</em></h2>
+      <h2 className="panel-title">Charger vos fichiers</h2>
       <p className="panel-desc">
         Importez vos cours en PDF, PPT, PPTX ou DOCX - jusqu&apos;a <span>{maxMb} Mo</span> par fichier,
         {' '}<span>{maxFiles}</span> fichier{maxFiles > 1 ? 's' : ''} par import

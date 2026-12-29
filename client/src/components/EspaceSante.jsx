@@ -274,8 +274,7 @@ export default function EspaceSante({ isAdmin }) {
     <>
       <div className="panel-header">
         <div>
-          <div className="panel-label">Pharmacie</div>
-          <h2 className="panel-title">Espace <em>santé</em></h2>
+          <h2 className="panel-title">Espace santé</h2>
         </div>
         {isAdmin && !serie && (
           <div className="sante-onglets" role="group" aria-label="Affichage">

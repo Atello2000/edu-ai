@@ -38,22 +38,22 @@
   display: flex; align-items: center; justify-content: center;
   margin: 0 auto .9rem;
 }
-.profile-header h2 { font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; font-weight: 300; }
-.plan-badge { display: inline-block; padding: .2rem .7rem; border-radius: 99px; font-size: .78rem; font-weight: 600; margin-top: .5rem; }
+.profile-header h2 { font-family: 'Outfit',sans-serif; font-size: 1.5rem; font-weight: 300; }
+.plan-badge { display: inline-block; padding: .2rem .7rem; border-radius: 99px; font-size: .8rem; font-weight: 600; margin-top: .5rem; }
 .plan-free { background: var(--border); color: var(--muted); }
 .plan-pro  { background: var(--gold-bg); color: var(--gold); border: 1px solid var(--gold-dim); }
 .plan-max  { background: var(--purple-bg); color: var(--purple); border: 1px solid var(--purple); }
 
 .profile-section { margin-bottom: 1.75rem; }
 .profile-section h3 {
-  font-size: .78rem; font-weight: 600; text-transform: uppercase;
-  letter-spacing: .06em; color: var(--muted);
+  font-size: .8rem; font-weight: 600; 
+   color: var(--muted);
   margin-bottom: 1rem; padding-bottom: .5rem;
   border-bottom: 1px solid var(--border-sub);
 }
 
 .form-group { display: flex; flex-direction: column; gap: .4rem; margin-bottom: .85rem; }
-.form-group label { font-size: .78rem; font-weight: 500; color: var(--muted); }
+.form-group label { font-size: .8rem; font-weight: 500; color: var(--muted); }
 .form-group input {
   background: var(--surface); border: 1px solid var(--border);
   border-radius: var(--radius-xs); padding: .65rem .9rem;
@@ -82,7 +82,7 @@
   justify-content: space-between; gap: .5rem;
   font-size: .84rem;
 }
-.plan-info-label { color: var(--muted); font-size: .76rem; font-weight: 500; text-transform: uppercase; letter-spacing: .05em; flex-shrink: 0; }
+.plan-info-label { color: var(--muted); font-size: .8rem; font-weight: 500;   flex-shrink: 0; }
 .plan-info-value { color: var(--text); text-align: right; }
 .plan-info-features { margin-top: .4rem; display: flex; flex-direction: column; gap: .3rem; }
 .plan-info-feat { font-size: .83rem; }
@@ -116,10 +116,10 @@
   text-align: center;
 }
 .jsc-label {
-  font-size: .65rem;
+  font-size: .8rem;
   font-weight: 500;
-  text-transform: uppercase;
-  letter-spacing: .05em;
+  
+  
   color: var(--muted);
 }
 .jsc-value {
@@ -129,15 +129,15 @@
   margin: .25rem 0;
 }
 .jsc-sub {
-  font-size: .68rem;
+  font-size: .8rem;
 }
 .jeton-sub-title {
-  font-size: .78rem;
+  font-size: .8rem;
   font-weight: 600;
   color: var(--text);
   margin: .5rem 0 .25rem;
-  text-transform: uppercase;
-  letter-spacing: .04em;
+  
+  
 }
 .jeton-empty-state {
   text-align: center;
@@ -145,7 +145,7 @@
   background: var(--surface);
   border: 1px dashed var(--border);
   border-radius: var(--radius-xs);
-  font-size: .78rem;
+  font-size: .8rem;
   color: var(--muted);
 }
 /* Custom CSS progress bar chart */
@@ -166,7 +166,7 @@
 .jeton-chart-info {
   display: flex;
   justify-content: space-between;
-  font-size: .76rem;
+  font-size: .8rem;
 }
 .jeton-chart-name {
   font-weight: 500;
@@ -187,7 +187,7 @@
   border-radius: 99px;
 }
 .jeton-chart-total {
-  font-size: .76rem;
+  font-size: .8rem;
   color: var(--muted);
   text-align: right;
   margin-top: .4rem;
@@ -212,7 +212,7 @@
   background: var(--surface);
   border: 1px solid var(--border-sub);
   border-radius: var(--radius-xs);
-  font-size: .78rem;
+  font-size: .8rem;
   gap: .75rem;
 }
 .jtx-left {
@@ -221,8 +221,8 @@
   gap: .15rem;
 }
 .jtx-date {
-  font-size: .64rem;
-  font-family: 'DM Mono', monospace;
+  font-size: .8rem;
+  font-family: 'Outfit',sans-serif;
   color: var(--muted);
 }
 .jtx-desc {
@@ -230,7 +230,7 @@
   font-weight: 500;
 }
 .jtx-badge {
-  font-family: 'DM Mono', monospace;
+  font-family: 'Outfit',sans-serif;
   font-weight: 700;
   font-size: .82rem;
   padding: .15rem .4rem;
@@ -247,7 +247,7 @@
 
 /* ── Données & confidentialité ── */
 .privacy-hint {
-  font-size: .78rem;
+  font-size: .8rem;
   color: var(--muted);
   margin: .25rem 0 .6rem;
   line-height: 1.5;

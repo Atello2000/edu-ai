@@ -233,8 +233,7 @@ export default function ChatSection({ files = [], messages = [], loading, onSend
     <>
       <div className="panel-header">
         <div>
-          <div className="panel-label">IA conversationnelle</div>
-          <h2 className="panel-title">Chat <em>avec le cours</em></h2>
+          <h2 className="panel-title">Chat avec le cours</h2>
         </div>
         <button className="ghost-btn" id="chat-clear-btn" onClick={onClear}>Effacer</button>
       </div>

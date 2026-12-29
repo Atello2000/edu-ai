@@ -12,8 +12,7 @@ export default function ErrorAnalysisSection({ patterns, message, loading, error
     <div className="error-analysis-section">
       <div className="panel-header">
         <div>
-          <div className="panel-label">Analyse d&apos;apprentissage</div>
-          <h2 className="panel-title">Erreurs <em>récurrentes</em></h2>
+          <h2 className="panel-title">Erreurs récurrentes</h2>
         </div>
         <span className="mono-tag">{wrongCount} réponses analysées</span>
       </div>

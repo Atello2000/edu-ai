@@ -1,6 +1,6 @@
 .sante-intro  { color:var(--muted); font-size:.9rem; line-height:1.55; max-width:65ch; margin-bottom:1.2rem; }
 .sante-aide   { color:var(--muted); font-size:.82rem; margin-bottom:.6rem; }
-.sante-credit { color:var(--muted); font-size:.78rem; line-height:1.55; max-width:65ch; margin-top:1.6rem; }
+.sante-credit { color:var(--muted); font-size:.8rem; line-height:1.55; max-width:65ch; margin-top:1.6rem; }
 .sante-credit a, .sante-sources a { color:var(--blue); }
 
 .sante-onglets { display:flex; gap:.5rem; }
@@ -16,7 +16,7 @@
   padding:.8rem 1rem; margin-bottom:1rem; color:var(--text);
   font-size:.86rem; line-height:1.55; white-space:pre-line; overflow-wrap:anywhere;
 }
-.sante-cas strong { display:block; color:var(--muted); font-size:.74rem; margin-bottom:.35rem; }
+.sante-cas strong { display:block; color:var(--muted); font-size:.8rem; margin-bottom:.35rem; }
 
 .sante-option { width:100%; text-align:left; font-family:inherit; color:var(--text); }
 .sante-option:disabled { cursor:default; transform:none; }
@@ -27,7 +27,7 @@
 .sante-resultat.ok  { color:var(--teal); }
 .sante-resultat.non { color:var(--rose); }
 .sante-reponse { color:var(--text); font-size:.9rem; line-height:1.6; white-space:pre-line; overflow-wrap:anywhere; }
-.sante-sources { margin:.8rem 0 0; padding-left:1.1rem; color:var(--muted); font-size:.76rem; line-height:1.6; }
+.sante-sources { margin:.8rem 0 0; padding-left:1.1rem; color:var(--muted); font-size:.8rem; line-height:1.6; }
 .sante-note    { color:var(--muted); font-size:.82rem; line-height:1.55; margin-top:.8rem; }
 
 .sante-actions { display:flex; flex-wrap:wrap; justify-content:flex-end; gap:.6rem; margin-top:1.1rem; }

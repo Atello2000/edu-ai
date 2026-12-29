@@ -27,8 +27,7 @@ export default function SocraticSection({ files, history, streaming, loading, er
     <div className="socratic-section">
       <div className="panel-header">
         <div>
-          <div className="panel-label">Mode Socratique</div>
-          <h2 className="panel-title">Dialogue <em>guidé</em></h2>
+          <h2 className="panel-title">Dialogue guidé</h2>
         </div>
         {started && (
           <button className="ghost-btn" onClick={onReset}>Recommencer</button>

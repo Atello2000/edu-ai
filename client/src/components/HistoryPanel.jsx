@@ -64,8 +64,7 @@ export default function HistoryPanel({ onRestore, userPlan }) {
     <>
       <div className="panel-header">
         <div>
-          <div className="panel-label">Sessions récentes</div>
-          <h2 className="panel-title">Mes <em>cours</em></h2>
+          <h2 className="panel-title">Mes cours</h2>
         </div>
         <button className="ghost-btn" onClick={clearAll}>Tout effacer</button>
       </div>

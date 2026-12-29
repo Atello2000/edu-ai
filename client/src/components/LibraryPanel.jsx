@@ -111,8 +111,7 @@ export default function LibraryPanel({ onUseFiles, userPlan }) {
     <>
       <div className="panel-header">
         <div>
-          <div className="panel-label">Tous les cours</div>
-          <h2 className="panel-title">Ma <em>bibliothèque</em></h2>
+          <h2 className="panel-title">Ma bibliothèque</h2>
         </div>
         {filtered.length > 1 && (
           <button className="ghost-btn" style={{ fontSize: '.74rem' }} onClick={toggleSelectAll}>
