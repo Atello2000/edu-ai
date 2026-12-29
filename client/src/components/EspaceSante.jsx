@@ -1,6 +1,7 @@
 import { useState, useEffect, useCallback } from 'react';
 import { apiFetch } from '../utils/apiFetch';
 import toast from '../utils/toast';
+import Dessin, { Vide } from './Dessin.jsx';
 import './EspaceSante.css';
 
 const LETTRES = ['A', 'B', 'C', 'D', 'E'];
@@ -274,7 +275,7 @@ export default function EspaceSante({ isAdmin }) {
     <>
       <div className="panel-header">
         <div>
-          <h2 className="panel-title">Espace santé</h2>
+          <h2 className="panel-title">Questions de pharmacie</h2>
         </div>
         {isAdmin && !serie && (
           <div className="sante-onglets" role="group" aria-label="Affichage">
@@ -300,9 +301,11 @@ export default function EspaceSante({ isAdmin }) {
               ? 'Des questions relues par un pharmacien, avec leurs sources. Aucun jeton utilisé.'
               : 'Les questions sont en cours de relecture par un pharmacien. Elles arriveront ici thème par thème.'}
           </p>
+          {!infos.themes.length && <Vide type="fiole">Bientôt : des questions vérifiées, thème par thème.</Vide>}
           <div className="sante-themes">
             {infos.themes.map(t => (
               <div key={t.theme} className="sante-theme">
+                <Dessin nom={t.theme} fond />
                 <h3>{t.theme}</h3>
                 <div className="sante-theme-actions">
                   {t.qcm > 0 && <button className="ghost-btn" onClick={() => lancer(t.theme, 'qcm')}>{pluriel(t.qcm, 'QCM').replace('QCMs', 'QCM')}</button>}

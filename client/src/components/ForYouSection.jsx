@@ -4,12 +4,12 @@ import { getLang } from '../utils/lang';
 import toast from '../utils/toast';
 import { useAuth } from '../hooks/useAuth';
 import { sm2Update, cardHash } from '../hooks/useFlashcards.js';
+import Dessin, { Bravo, Vide } from './Dessin.jsx';
 import './ForYouSection.css';
 
 const IconCards  = () => <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round"><rect x="2" y="6" width="20" height="14" rx="2"/><path d="M16 2H8a2 2 0 0 0-2 2v2h12V4a2 2 0 0 0-2-2z"/></svg>;
 const IconQuiz   = () => <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.1" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><circle cx="12" cy="17" r=".5" fill="currentColor"/></svg>;
 const IconSearch = () => <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>;
-const IconDoc    = () => <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>;
 
 const HISTORY_KEY   = 'jangalai-sessions';
 const SRS_KEY       = 'jangalai-srs';
@@ -233,7 +233,7 @@ export default function ForYouSection({ onActivity, onUpload, onSRSReview }) {
         <svg className="daily-dessin" aria-hidden="true" viewBox="0 0 250 210" width="230" height="193" fill="none" strokeLinecap="round" strokeLinejoin="round"><rect x="60" y="34" width="120" height="156" rx="16" fill="#F1CF7A" transform="rotate(-14 125 120)" /><rect x="70" y="30" width="120" height="156" rx="16" fill="#A78BFA" transform="rotate(10 125 120)" /><g transform="rotate(-2 125 120)"><rect x="64" y="34" width="124" height="160" rx="16" fill="#1742A8" /><rect x="64" y="27" width="124" height="160" rx="16" fill="#fff" /><path d="M84 52h52M84 68h36" stroke="#D3DFFB" strokeWidth="8" /><path d="M100 118l18 18 32-40" stroke="#0D9488" strokeWidth="13" /></g></svg>
       </section>
 
-      <div className="daily-exam-row">
+      <div className="daily-exam-row scotch">
         <div>
           <span className="daily-exam-label">Prochain examen</span>
           <span className="daily-exam-status">
@@ -299,8 +299,8 @@ export default function ForYouSection({ onActivity, onUpload, onSRSReview }) {
             const metaCls = sc ? (sc.pct >= 70 ? 'good' : 'low') : 'neutral';
             return (
               <div key={t.name} className="fy-course-card">
+                <Dessin nom={t.name} fond className="fy-image" />
                 <div className="fy-course-left">
-                  <span className="fy-course-icon"><IconDoc /></span>
                   <div className="fy-course-info">
                     <span className="fy-course-name">{t.name}</span>
                     <span className={`fy-course-meta ${metaCls}`}>
@@ -335,10 +335,7 @@ export default function ForYouSection({ onActivity, onUpload, onSRSReview }) {
           })}
         </div>
       ) : (
-        <div className="fy-empty">
-          <IconDoc />
-          <span>Chargez un cours pour voir vos révisions ici</span>
-        </div>
+        <Vide type="mortier">Vos cours apparaîtront ici, chacun avec son quiz et ses cartes.</Vide>
       )}
 
       {/* Recherche libre */}
@@ -492,6 +489,7 @@ function QuizArea({ questions, onComplete }) {
     const pct   = Math.round(score / total * 100);
     return (
       <div className="fy-quiz-area">
+        {pct >= 70 && <Bravo />}
         <div className="fy-quiz-score">
           <span className={pct >= 70 ? 'good' : 'low'}>
             {score} / {total} — {pct} %

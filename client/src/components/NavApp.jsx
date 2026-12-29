@@ -47,7 +47,7 @@ export default function NavApp({ hasFiles, activePanel, santeVisible, onNavigate
         </button>
         {lien('dashboard-panel', t('app.nav.today'), <Icone><circle cx="12" cy="12" r="4" /><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6 7 7M17 17l1.4 1.4M5.6 18.4 7 17M17 7l1.4-1.4" /></Icone>)}
         {lien('library-panel', t('app.nav.courses'), <Icone><path d="M5 4h13v16H7a2 2 0 0 1-2-2V4z" /><path d="M5 18a2 2 0 0 1 2-2h11" /></Icone>, PANNEAUX_COURS.includes(activePanel))}
-        {santeVisible && lien('sante-panel', t('app.nav.health'), <Icone><path d="M10.5 20.5 3.5 13.5a5 5 0 0 1 7-7l7 7a5 5 0 0 1-7 7z" /><path d="m7 10 7 7" /></Icone>)}
+        {santeVisible && lien('sante-panel', <><span className="long">{t('app.nav.health')}</span><span className="court">{t('app.nav.healthShort')}</span></>, <Icone><path d="M10.5 20.5 3.5 13.5a5 5 0 0 1 7-7l7 7a5 5 0 0 1-7 7z" /><path d="m7 10 7 7" /></Icone>)}
         {lien('stats-panel', t('app.nav.progress'), <Icone><path d="M5 20v-7M12 20V5M19 20v-10" /></Icone>)}
       </nav>
       {(hasFiles || ouvertes.length > 0) && (

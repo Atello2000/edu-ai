@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef } from 'react';
+import { Bravo } from './Dessin.jsx';
 import DOMPurify from 'dompurify';
 import { exportQuizToPDF } from '../utils/quizPdf';
 
@@ -81,7 +82,7 @@ export default function QuizSection({
   // ── Score screen ───────────────────────────────────────────────────────────
   if (submitted && score) {
     const { correct, total: tot, pct, timeTaken } = score;
-    const msg    = pct >= 80 ? '// Excellent travail' : pct >= 60 ? '// Bien, continuez ainsi' : '// Révisez encore un peu';
+    const msg    = pct >= 80 ? 'Excellent travail !' : pct >= 60 ? 'Bien, continuez ainsi.' : 'Relisez vos erreurs, puis réessayez.';
     const timeStr = timeTaken
       ? ` · ${Math.floor(timeTaken / 60)}:${String(timeTaken % 60).padStart(2, '0')} min`
       : '';
@@ -89,6 +90,7 @@ export default function QuizSection({
 
     return (
       <>
+        {pct >= 70 && <Bravo />}
         <div id="quiz-score">
           <div className="score-number">{correct}/{tot}</div>
           <div className="score-label">{pct}% de bonnes réponses{timeStr}</div>

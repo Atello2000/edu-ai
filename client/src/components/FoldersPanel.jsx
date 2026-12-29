@@ -1,4 +1,5 @@
 import { useState, useEffect, useRef } from 'react';
+import { Vide } from './Dessin.jsx';
 import { apiFetch } from '../utils/apiFetch';
 import toast from '../utils/toast';
 import { useConfirm } from './ConfirmModal';
@@ -293,10 +294,7 @@ export default function FoldersPanel({ onGoUpload, onUseFiles, userPlan }) {
               </div>
             )}
       {folders.length === 0 ? (
-          <div className="folders-empty">
-            Aucune matière créée.<br />
-            Cliquez sur « + Nouvelle matière » pour commencer.
-          </div>
+          <Vide type="plaquette">Une case par matière : créez la première avec « + Nouvelle matière ».</Vide>
         ) : (
           <div className="folder-grid">
             {folders.map(f => (

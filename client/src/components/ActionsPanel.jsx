@@ -1,4 +1,5 @@
 import { apiFetch } from '../utils/apiFetch';
+import Dessin from './Dessin.jsx';
 import { getLang } from '../utils/lang';
 import toast from '../utils/toast';
 import eventBus from '../utils/eventBus';
@@ -80,9 +81,10 @@ function Badge({ action, dynCosts, hasFiles }) {
   );
 }
 
-function Groupe({ ton, titre, texte, children }) {
+function Groupe({ ton, dessin, titre, texte, children }) {
   return (
     <section className={`groupe ${ton}`}>
+      <Dessin type={dessin} className="groupe-dessin" />
       <h3>{titre}</h3>
       <p>{texte}</p>
       <div className="groupe-feuille">{children}</div>
@@ -281,7 +283,7 @@ export default function ActionsPanel({
           <strong>Aucun fichier en mémoire</strong>
           <p>Les fichiers de la session précédente ne sont plus disponibles. Rechargez votre cours pour utiliser ces actions.</p>
         </div>
-        <button className="act-btn gold" id="no-files-upload-btn" onClick={onGoUpload}>
+        <button className="act-btn" id="no-files-upload-btn" onClick={onGoUpload}>
           Charger un fichier
         </button>
       </div>
@@ -336,7 +338,7 @@ export default function ActionsPanel({
       </section>
 
       <div className="outils">
-        <Groupe ton="or" titre="La fiche" texte="Pour comprendre et relire vite.">
+        <Groupe ton="or" dessin="mortier" titre="La fiche" texte="Pour comprendre et relire vite.">
           <Outil nom="Résumé" texte="L'essentiel du cours en 5 parties" badge={badge('summarize')}
             regen={summaryResults.length > 0 && { id: 'summarize-regen-btn', onClick: onSummaryRegen }}>
             <button className="act-btn" id="summarize-btn" disabled={!hasFiles} onClick={onSummarize}>{summaryResults.length > 0 ? 'Voir' : 'Créer'}</button>
@@ -354,7 +356,7 @@ export default function ActionsPanel({
           </Outil>
         </Groupe>
 
-        <Groupe ton="violet" titre="L'entraînement" texte="Pour retenir, une question à la fois.">
+        <Groupe ton="violet" dessin="gelule" titre="L'entraînement" texte="Pour retenir, une question à la fois.">
           <Outil nom="Quiz" badge={badge('quiz')} reglages={
             <>
               <label><input type="number" id="quiz-count" value={quizCount} min="1" max="20" onChange={e => onQuizCountChange?.(parseInt(e.target.value) || 5)} /> questions</label>
@@ -383,7 +385,7 @@ export default function ActionsPanel({
           </Outil>
         </Groupe>
 
-        <Groupe ton="vert" titre="Le tuteur" texte="Pour poser vos questions, ou en recevoir.">
+        <Groupe ton="vert" dessin="fiole" titre="Le tuteur" texte="Pour poser vos questions, ou en recevoir.">
           <Outil nom="Poser une question" texte="Il répond à partir de vos fichiers" badge={badge('chat')}>
             <button className="act-btn" id="chat-open-btn" disabled={!isLocal && !hasFiles} onClick={onOpenChat}>Ouvrir</button>
           </Outil>
@@ -392,7 +394,7 @@ export default function ActionsPanel({
           </Outil>
         </Groupe>
 
-        <Groupe ton="rose" titre="L'examen" texte="Pour arriver prêt le jour J.">
+        <Groupe ton="rose" dessin="coeur" titre="L'examen" texte="Pour arriver prêt le jour J.">
           <Outil nom="Plan de révision" texte="Jour par jour jusqu'à la date" badge={badge('study-plan')} verrou={!isPro}>
             <button className="act-btn" onClick={onStudyPlan}>Planifier</button>
           </Outil>

@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import { apiFetch } from '../utils/apiFetch';
 
-/** L'Espace santé reste caché aux étudiants tant qu'aucune question n'a été validée. */
+/** La section « Questions de pharmacie » reste cachée aux étudiants tant qu'aucune question n'a été validée. */
 export function useSanteOuvert(user) {
   const isAdmin = !!user?.is_admin;
   const id = user?.id;

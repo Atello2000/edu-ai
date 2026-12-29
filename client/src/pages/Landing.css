@@ -26,6 +26,8 @@
 
 .acc-haut { background:#e9effd linear-gradient(#d3dffb 1px,transparent 1px) 0 0/28px 28px; background-image:linear-gradient(#d3dffb 1px,transparent 1px),linear-gradient(90deg,#d3dffb 1px,transparent 1px); }
 .acc-entete { max-width:1208px; margin:0 auto; padding:18px 24px; display:flex; flex-wrap:wrap; align-items:center; gap:6px 24px; }
+.acc-entete { border:0; text-align:left; }
+.acc-entete::before { content:none; }
 .acc-logo { margin-right:auto; font-size:1.65rem; color:inherit; text-decoration:none; }
 .acc-entete nav { display:flex; gap:24px; }
 .acc-entete nav a { color:inherit; font-weight:600; text-decoration:none; padding:11px 0; }
@@ -139,7 +141,10 @@
 .acc-liens a:hover { text-decoration:underline; }
 
 @media (max-width:700px) {
-  .acc-entete nav { order:3; width:100%; }
+  .acc-entete { padding:14px 16px; gap:10px; flex-wrap:nowrap; }
+  .acc-entete nav { display:none; }
+  .acc-entete .acc-logo { margin-right:auto; zoom:.8; }
+  .acc-entete .acc-btn { padding:10px 13px; font-size:.95rem; white-space:nowrap; }
   .acc-fleche { display:none; }
   .acc-serie { margin-left:0; }
   .acc-image { padding:22px 16px; }

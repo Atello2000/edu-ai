@@ -699,7 +699,7 @@ export default function AppPage() {
           />
         </div>
 
-        {/* ESPACE SANTÉ */}
+        {/* QUESTIONS DE PHARMACIE */}
         {mountedPanels.has('sante-panel') && <div className={`panel${activePanel !== 'sante-panel' ? ' hidden' : ''}`} id="sante-panel">
           <ErrorBoundary>
             <Suspense fallback={<div className="loader-inline"><div className="spinner" style={{width:20,height:20}}/></div>}>
