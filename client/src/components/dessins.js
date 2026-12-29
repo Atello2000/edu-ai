@@ -26,7 +26,7 @@ const MOTS = [
   ['mortier', /gal[eé]n|forme|pr[eé]parat|officin|formul|dermo|cosm[eé]t/],
   ['plante', /botan|v[eé]g[eé]tal|plante|phyto|pharmacogn|nature|nutri|aliment/],
   ['seringue', /diab|insul|endocri|vaccin|inject|h[oô]pital|sant[eé] publique/],
-  ['fiole', /chim|analy|biophys|toxic|intox|dosage|calcul|labo|\beau\b/],
+  ['fiole', /chim|analy|biophys|toxic|intox|dosage|calcul|labo|statisti|\beau\b/],
   ['plaquette', /nerv|neuro|douleur|inflam|psych|respir|digest|estomac|migrain|patholog|femme|contracep/],
   ['gelule', /pharmac|m[eé]dic|thyro|diarrh|sujet [aâ]g[eé]/],
 ];
