@@ -45069,6 +45069,1642 @@
    "mediqal": "",
    "modifiee": false,
    "niveau": "L2"
+  },
+  {
+   "id": "t970",
+   "type": "qcm",
+   "theme": "Physiologie",
+   "cas": "",
+   "question": "Quels organes forment le système nerveux central ?",
+   "options": [
+    "Les nerfs et les ganglions",
+    "L’encéphale et les nerfs crâniens",
+    "L’encéphale et la moelle épinière",
+    "La moelle et les ganglions spinaux",
+    "Le cœur et le cerveau"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 13.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t971",
+   "type": "qcm",
+   "theme": "Physiologie",
+   "cas": "",
+   "question": "Quelles cellules forment la myéline dans le système nerveux central ?",
+   "options": [
+    "Les oligodendrocytes",
+    "Les cellules de Schwann",
+    "Les astrocytes",
+    "La microglie",
+    "Les cellules épendymaires"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 12.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-2-nervous-tissue",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t972",
+   "type": "qcm",
+   "theme": "Physiologie",
+   "cas": "",
+   "question": "Quelles cellules forment la myéline dans le système nerveux périphérique ?",
+   "options": [
+    "Les cellules de Schwann",
+    "Les oligodendrocytes",
+    "Les astrocytes",
+    "Les cellules satellites",
+    "La microglie"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 12.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-2-nervous-tissue",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t973",
+   "type": "qcm",
+   "theme": "Physiologie",
+   "cas": "",
+   "question": "Quelles cellules gliales jouent un rôle proche des macrophages dans le système nerveux central ?",
+   "options": [
+    "Les astrocytes",
+    "La microglie",
+    "Les cellules épendymaires",
+    "Les cellules de Schwann",
+    "Les oligodendrocytes"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 12.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-2-nervous-tissue",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t974",
+   "type": "qcm",
+   "theme": "Physiologie",
+   "cas": "",
+   "question": "Quelles cellules participent à la barrière hémato-encéphalique ?",
+   "options": [
+    "Les cellules satellites",
+    "Les cellules de Schwann",
+    "Les neurones moteurs",
+    "La microglie seule",
+    "Les astrocytes"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 12.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-2-nervous-tissue",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t975",
+   "type": "qcm",
+   "theme": "Physiologie",
+   "cas": "",
+   "question": "Quelle est la valeur habituelle du potentiel de repos d’un neurone ?",
+   "options": [
+    "+30 mV",
+    "0 mV",
+    "−70 mV",
+    "−7 mV",
+    "+70 mV"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 12.4",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t976",
+   "type": "qcm",
+   "theme": "Physiologie",
+   "cas": "",
+   "question": "Quel mouvement d’ions dépolarise le neurone au début du potentiel d’action ?",
+   "options": [
+    "La sortie de sodium",
+    "L’entrée de chlorure",
+    "La sortie de potassium",
+    "La sortie de calcium",
+    "L’entrée de sodium"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 12.4",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t977",
+   "type": "qcm",
+   "theme": "Physiologie",
+   "cas": "",
+   "question": "Quel mouvement d’ions repolarise le neurone ?",
+   "options": [
+    "L’entrée de sodium",
+    "L’entrée de potassium",
+    "La sortie de chlorure",
+    "La sortie de potassium",
+    "L’entrée de calcium"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 12.4",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t978",
+   "type": "qcm",
+   "theme": "Physiologie",
+   "cas": "",
+   "question": "Quels ions la pompe Na⁺/K⁺ ATPase déplace-t-elle à chaque cycle ?",
+   "options": [
+    "2 Na⁺ vers l’extérieur, 3 K⁺ vers l’intérieur",
+    "3 Na⁺ vers l’intérieur, 2 K⁺ vers l’extérieur",
+    "1 Na⁺ et 1 K⁺ vers l’extérieur",
+    "3 Na⁺ vers l’extérieur, 2 K⁺ vers l’intérieur",
+    "3 K⁺ vers l’extérieur, 2 Na⁺ vers l’intérieur"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 3.1",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-1-the-cell-membrane",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t979",
+   "type": "qcm",
+   "theme": "Physiologie",
+   "cas": "",
+   "question": "Qu’est-ce qui ouvre un canal ionique ligand-dépendant ?",
+   "options": [
+    "Un changement de voltage",
+    "La fixation d’une molécule",
+    "Une pression sur la membrane",
+    "La lumière dans tous les cas",
+    "Rien : il est toujours ouvert"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 12.4",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t980",
+   "type": "qcm",
+   "theme": "Physiologie",
+   "cas": "",
+   "question": "Qu’est-ce que la période réfractaire absolue ?",
+   "options": [
+    "Le neurone ne peut plus être excité",
+    "Un stimulus plus faible suffit pour l’exciter",
+    "La membrane est au repos",
+    "Le potentiel d’action double",
+    "Le canal potassium reste fermé à vie"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 12.4",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t981",
+   "type": "qcm",
+   "theme": "Physiologie",
+   "cas": "",
+   "question": "Où le potentiel d’action se régénère-t-il dans une fibre myélinisée ?",
+   "options": [
+    "Sous la gaine de myéline",
+    "Dans les dendrites",
+    "Dans la fente synaptique",
+    "Dans le noyau",
+    "Aux nœuds de Ranvier"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 12.4",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t982",
+   "type": "qcm",
+   "theme": "Physiologie",
+   "cas": "",
+   "question": "Quel ion déclenche la libération du neurotransmetteur dans la terminaison ?",
+   "options": [
+    "Le magnésium",
+    "Le chlorure",
+    "Le lithium",
+    "Le calcium",
+    "Le fer"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 12.5",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t983",
+   "type": "qcm",
+   "theme": "Physiologie",
+   "cas": "",
+   "question": "Quelle enzyme dégrade l’acétylcholine dans la fente synaptique ?",
+   "options": [
+    "La monoamine oxydase",
+    "La choline acétyltransférase",
+    "L’amylase",
+    "L’acétylcholinestérase",
+    "La Na⁺/K⁺ ATPase"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 12.5",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t984",
+   "type": "qcm",
+   "theme": "Physiologie",
+   "cas": "",
+   "question": "Quel neurotransmetteur est inhibiteur en général ?",
+   "options": [
+    "Le glutamate",
+    "L’aspartate",
+    "Le GABA",
+    "L’acétylcholine à la jonction neuromusculaire",
+    "Aucun"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 12.5",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t985",
+   "type": "qcm",
+   "theme": "Physiologie",
+   "cas": "",
+   "question": "Comment appelle-t-on un récepteur sensible à la douleur ?",
+   "options": [
+    "Un barorécepteur",
+    "Un propriocepteur",
+    "Un photorécepteur",
+    "Un nocicepteur",
+    "Un thermostat"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 14.1",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t986",
+   "type": "qcm",
+   "theme": "Physiologie",
+   "cas": "",
+   "question": "Quel sens informe sur la position du corps et des membres ?",
+   "options": [
+    "La nociception",
+    "La gustation",
+    "L’olfaction",
+    "La proprioception",
+    "L’audition"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 14.1",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 14.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t987",
+   "type": "qcm",
+   "theme": "Physiologie",
+   "cas": "",
+   "question": "Quelles cellules de la rétine permettent la vision des couleurs ?",
+   "options": [
+    "Les bâtonnets",
+    "Les cônes",
+    "Les cellules ciliées",
+    "Les cellules de Merkel",
+    "Les cellules gustatives"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 14.1",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t988",
+   "type": "qcm",
+   "theme": "Physiologie",
+   "cas": "",
+   "question": "Où le faisceau spinothalamique croise-t-il la ligne médiane ?",
+   "options": [
+    "Dans le bulbe",
+    "Dans le cortex",
+    "Dans la moelle épinière",
+    "Dans le thalamus",
+    "Il ne croise pas"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 14.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t989",
+   "type": "qcm",
+   "theme": "Physiologie",
+   "cas": "",
+   "question": "Quel relais traverse la plupart des informations sensitives avant le cortex ?",
+   "options": [
+    "L’hypophyse",
+    "Le cervelet",
+    "Le thalamus",
+    "Le ganglion spinal seul",
+    "L’amygdale"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 14.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t990",
+   "type": "qcm",
+   "theme": "Physiologie",
+   "cas": "",
+   "question": "Où le faisceau corticospinal latéral croise-t-il la ligne médiane ?",
+   "options": [
+    "Dans le thalamus",
+    "Dans le cortex moteur",
+    "Dans la moelle sacrée",
+    "Il ne croise pas",
+    "Dans le bulbe"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 14.3",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-3-motor-responses",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t991",
+   "type": "qcm",
+   "theme": "Physiologie",
+   "cas": "",
+   "question": "Quelle aire commande directement les mouvements volontaires ?",
+   "options": [
+    "Le cortex visuel",
+    "Le cortex moteur primaire",
+    "Le cortex auditif",
+    "L’hippocampe",
+    "L’hypothalamus"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 14.3",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-3-motor-responses",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t992",
+   "type": "qcm",
+   "theme": "Physiologie",
+   "cas": "",
+   "question": "Quel réflexe un choc sur le tendon rotulien déclenche-t-il ?",
+   "options": [
+    "Un réflexe de retrait",
+    "Un réflexe d’étirement",
+    "Un réflexe cornéen",
+    "Un réflexe pupillaire",
+    "Un réflexe vagal"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 14.3",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-3-motor-responses",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t993",
+   "type": "qcm",
+   "theme": "Physiologie",
+   "cas": "",
+   "question": "Quel neurotransmetteur tous les neurones préganglionnaires autonomes libèrent-ils ?",
+   "options": [
+    "La noradrénaline",
+    "L’adrénaline",
+    "L’acétylcholine",
+    "La dopamine",
+    "Le GABA"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 15.1",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/15-1-divisions-of-the-autonomic-nervous-system",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t994",
+   "type": "qcm",
+   "theme": "Physiologie",
+   "cas": "",
+   "question": "Quel neurotransmetteur la plupart des neurones postganglionnaires sympathiques libèrent-ils ?",
+   "options": [
+    "L’acétylcholine",
+    "La sérotonine",
+    "Le glutamate",
+    "La noradrénaline",
+    "La glycine"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 15.1",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/15-1-divisions-of-the-autonomic-nervous-system",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t995",
+   "type": "qcm",
+   "theme": "Physiologie",
+   "cas": "",
+   "question": "Quels effets appartiennent au système sympathique ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 15.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/15-2-autonomic-reflexes-and-homeostasis",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 15.1",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/15-1-divisions-of-the-autonomic-nervous-system",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2",
+   "propositions": [
+    "Accélération du cœur",
+    "Contraction de la pupille",
+    "Dilatation de la pupille",
+    "Stimulation de la digestion"
+   ]
+  },
+  {
+   "id": "t996",
+   "type": "qcm",
+   "theme": "Physiologie",
+   "cas": "",
+   "question": "De quelle région de la moelle partent les fibres préganglionnaires sympathiques ?",
+   "options": [
+    "Cervicale",
+    "Sacrée",
+    "Du tronc cérébral seulement",
+    "Thoracique et lombaire haute",
+    "Coccygienne"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 15.1",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/15-1-divisions-of-the-autonomic-nervous-system",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t997",
+   "type": "qcm",
+   "theme": "Physiologie",
+   "cas": "",
+   "question": "Quel nerf crânien porte l’essentiel des fibres parasympathiques vers le thorax et l’abdomen ?",
+   "options": [
+    "Le nerf optique",
+    "Le nerf facial",
+    "Le nerf trijumeau",
+    "Le nerf oculomoteur",
+    "Le nerf vague"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 15.1",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/15-1-divisions-of-the-autonomic-nervous-system",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t998",
+   "type": "qcm",
+   "theme": "Physiologie",
+   "cas": "",
+   "question": "Quelle structure donne normalement le rythme au cœur ?",
+   "options": [
+    "Le nœud auriculoventriculaire",
+    "Le nœud sinusal",
+    "Le faisceau de His",
+    "Les fibres de Purkinje",
+    "La valve mitrale"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 19.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t999",
+   "type": "qcm",
+   "theme": "Physiologie",
+   "cas": "",
+   "question": "Que représente l’onde P de l’électrocardiogramme ?",
+   "options": [
+    "La dépolarisation des ventricules",
+    "La repolarisation des ventricules",
+    "La fermeture des valves",
+    "La pause du nœud sinusal",
+    "La dépolarisation des oreillettes"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 19.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1000",
+   "type": "qcm",
+   "theme": "Physiologie",
+   "cas": "",
+   "question": "Que représente le complexe QRS ?",
+   "options": [
+    "La dépolarisation des oreillettes",
+    "La repolarisation des ventricules",
+    "Le remplissage des oreillettes",
+    "La contraction de l’aorte",
+    "La dépolarisation des ventricules"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 19.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1001",
+   "type": "qcm",
+   "theme": "Physiologie",
+   "cas": "",
+   "question": "Comment calcule-t-on le débit cardiaque ?",
+   "options": [
+    "Fréquence cardiaque ÷ pression artérielle",
+    "Pression systolique − pression diastolique",
+    "Fréquence cardiaque × volume d’éjection systolique",
+    "Volume télédiastolique − fréquence",
+    "Résistance × volume sanguin"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 19.4",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1002",
+   "type": "qcm",
+   "theme": "Physiologie",
+   "cas": "",
+   "question": "Un cœur bat 70 fois par minute et éjecte 70 mL à chaque battement. Quel est son débit ?",
+   "options": [
+    "4,9 L/min",
+    "1 L/min",
+    "0,49 L/min",
+    "9,8 L/min",
+    "140 mL/min"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 19.4",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2",
+   "explication": "70 × 70 mL = 4 900 mL, soit 4,9 L par minute."
+  },
+  {
+   "id": "t1003",
+   "type": "qcm",
+   "theme": "Physiologie",
+   "cas": "",
+   "question": "Quel bruit la fermeture des valves auriculoventriculaires produit-elle ?",
+   "options": [
+    "Le deuxième bruit du cœur (B2)",
+    "Un souffle anormal",
+    "Le premier bruit du cœur (B1)",
+    "Le quatrième bruit",
+    "Aucun bruit"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 19.3",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1004",
+   "type": "qcm",
+   "theme": "Physiologie",
+   "cas": "",
+   "question": "Quels vaisseaux jouent le plus grand rôle dans la résistance périphérique ?",
+   "options": [
+    "Les artérioles",
+    "L’aorte",
+    "Les veines caves",
+    "Les capillaires lymphatiques",
+    "Les veinules"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 20.1",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-1-structure-and-function-of-blood-vessels",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 20.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-2-blood-flow-blood-pressure-and-resistance",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1005",
+   "type": "qcm",
+   "theme": "Physiologie",
+   "cas": "",
+   "question": "Quel facteur influence le plus la résistance à l’écoulement du sang ?",
+   "options": [
+    "Le rayon du vaisseau",
+    "La couleur du sang",
+    "La taille du cœur",
+    "Le nombre de plaquettes",
+    "La longueur du capillaire lymphatique"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 20.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-2-blood-flow-blood-pressure-and-resistance",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1006",
+   "type": "qcm",
+   "theme": "Physiologie",
+   "cas": "",
+   "question": "Où se trouvent les principaux barorécepteurs artériels ?",
+   "options": [
+    "Dans les reins et la vessie",
+    "Dans les capillaires pulmonaires",
+    "Dans le nœud sinusal",
+    "Dans les veines des jambes",
+    "Dans les sinus aortique et carotidiens"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 20.4",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-4-homeostatic-regulation-of-the-vascular-system",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1007",
+   "type": "qcm",
+   "theme": "Physiologie",
+   "cas": "",
+   "question": "Qu’est-ce que l’hématocrite ?",
+   "options": [
+    "La part du volume sanguin occupée par les globules rouges",
+    "Le nombre de globules blancs dans un litre de sang total",
+    "La masse d’hémoglobine par globule",
+    "Le volume du plasma",
+    "Le temps de saignement"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 18.1",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-1-an-overview-of-blood",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1008",
+   "type": "qcm",
+   "theme": "Physiologie",
+   "cas": "",
+   "question": "Quelle est la protéine la plus abondante du plasma ?",
+   "options": [
+    "Le fibrinogène",
+    "L’hémoglobine",
+    "La transferrine",
+    "Les immunoglobulines",
+    "L’albumine"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 18.1",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-1-an-overview-of-blood",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1009",
+   "type": "qcm",
+   "theme": "Physiologie",
+   "cas": "",
+   "question": "Quelle hormone stimule la production des globules rouges ?",
+   "options": [
+    "La thrombopoïétine",
+    "L’insuline",
+    "L’érythropoïétine",
+    "L’aldostérone",
+    "La calcitonine"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 18.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-2-production-of-the-formed-elements",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 18.3",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1010",
+   "type": "qcm",
+   "theme": "Physiologie",
+   "cas": "",
+   "question": "Combien de temps un globule rouge circule-t-il en moyenne ?",
+   "options": [
+    "Environ 120 jours",
+    "Environ 10 jours",
+    "Environ 24 heures",
+    "Environ 1 an",
+    "Environ 10 ans"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 18.3",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1011",
+   "type": "qcm",
+   "theme": "Physiologie",
+   "cas": "",
+   "question": "Que devient l’hème sans son fer quand un globule rouge est détruit ?",
+   "options": [
+    "De l’urée puis de l’ammoniac",
+    "Du glucose puis du lactate",
+    "De la créatine puis de la créatinine",
+    "De la biliverdine puis de la bilirubine",
+    "Du cholestérol puis des sels biliaires"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 18.3",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1012",
+   "type": "qcm",
+   "theme": "Physiologie",
+   "cas": "",
+   "question": "Quelle cellule donne les plaquettes ?",
+   "options": [
+    "Le réticulocyte",
+    "Le monocyte",
+    "Le lymphoblaste",
+    "L’ostéoclaste",
+    "Le mégacaryocyte"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 18.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-2-production-of-the-formed-elements",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 18.4",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-4-leukocytes-and-platelets",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1013",
+   "type": "qcm",
+   "theme": "Physiologie",
+   "cas": "",
+   "question": "Quels leucocytes sont les plus nombreux dans le sang ?",
+   "options": [
+    "Les lymphocytes",
+    "Les monocytes",
+    "Les éosinophiles",
+    "Les neutrophiles",
+    "Les basophiles"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 18.4",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-4-leukocytes-and-platelets",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1014",
+   "type": "qcm",
+   "theme": "Physiologie",
+   "cas": "",
+   "question": "Quelle carence cause l’anémie mégaloblastique ?",
+   "options": [
+    "Le fer ou le cuivre seul",
+    "La vitamine C ou la vitamine E",
+    "Le calcium",
+    "La vitamine B12 ou les folates",
+    "Le magnésium"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 18.3",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1015",
+   "type": "qcm",
+   "theme": "Physiologie",
+   "cas": "",
+   "question": "Quel aspect ont les globules rouges dans l’anémie par carence en fer ?",
+   "options": [
+    "Grands et foncés",
+    "En forme de faux",
+    "Petits et pâles",
+    "Sphériques et foncés",
+    "Normaux et plus nombreux"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 18.3",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1016",
+   "type": "qcm",
+   "theme": "Physiologie",
+   "cas": "",
+   "question": "Quelle vitamine est mal absorbée dans l’anémie pernicieuse ?",
+   "options": [
+    "La vitamine C",
+    "La vitamine K",
+    "La vitamine B12",
+    "La vitamine D",
+    "La vitamine A"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 18.3",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1017",
+   "type": "qcm",
+   "theme": "Physiologie",
+   "cas": "",
+   "question": "Qu’est-ce que la polyglobulie ?",
+   "options": [
+    "Un excès de globules rouges",
+    "Un manque de globules rouges",
+    "Un excès de plasma",
+    "Un manque de plaquettes",
+    "Un excès d’eau dans le sang"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 18.3",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1018",
+   "type": "qcm",
+   "theme": "Physiologie",
+   "cas": "",
+   "question": "Pourquoi la vie en altitude augmente-t-elle le nombre de globules rouges ?",
+   "options": [
+    "Le froid détruit les globules blancs",
+    "La pression augmente le volume du plasma",
+    "Le manque d’oxygène stimule l’érythropoïétine",
+    "Le soleil bloque la rate",
+    "L’air sec augmente la soif seulement"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 18.3",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1019",
+   "type": "qcm",
+   "theme": "Physiologie",
+   "cas": "",
+   "question": "Que devient une hémoglobine S quand l’oxygène manque ?",
+   "options": [
+    "Elle se transforme en bilirubine dans le plasma",
+    "Elle forme des fibres qui déforment le globule rouge",
+    "Elle fixe davantage d’oxygène que l’hémoglobine A",
+    "Elle perd ses quatre atomes de fer",
+    "Elle passe librement dans l’urine"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 18.3",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1020",
+   "type": "qcm",
+   "theme": "Physiologie",
+   "cas": "",
+   "question": "Quel est l’ordre des étapes de l’hémostase ?",
+   "options": [
+    "Coagulation, spasme vasculaire, clou plaquettaire",
+    "Clou plaquettaire, coagulation, spasme vasculaire",
+    "Spasme vasculaire, clou plaquettaire, coagulation",
+    "Fibrinolyse, coagulation, spasme vasculaire",
+    "Coagulation, fibrinolyse, clou plaquettaire"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 18.5",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-5-hemostasis",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1021",
+   "type": "ouverte",
+   "theme": "Physiologie",
+   "cas": "",
+   "question": "Expliquez comment le potentiel d’action naît et se termine dans un neurone.",
+   "options": [],
+   "reponse": "Au seuil, les canaux sodium voltage-dépendants s’ouvrent. Le sodium entre et dépolarise la membrane jusqu’à environ +30 mV. Les canaux sodium s’inactivent et les canaux potassium s’ouvrent. Le potassium sort : la membrane se repolarise, avec une courte hyperpolarisation, puis revient à −70 mV.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 12.4",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-4-the-action-potential",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
   }
  ]
 }
