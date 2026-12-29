@@ -58598,6 +58598,235 @@
    "mediqal": "",
    "modifiee": false,
    "niveau": "M1"
+  },
+  {
+   "id": "t1397",
+   "type": "qcm",
+   "theme": "Eau et santé",
+   "cas": "",
+   "question": "Quel est le plus grand risque pour la salubrité de l’eau potable ?",
+   "options": [
+    "Le calcaire",
+    "La contamination fécale",
+    "Le chlore",
+    "La chaleur",
+    "Le goût ferrugineux de l’eau"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : eau potable",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/drinking-water",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1398",
+   "type": "qcm",
+   "theme": "Eau et santé",
+   "cas": "",
+   "question": "Quelles maladies l’eau contaminée peut-elle transmettre ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : eau potable",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/drinking-water",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "Le choléra",
+    "La fièvre typhoïde",
+    "L’hépatite A",
+    "L’asthme"
+   ]
+  },
+  {
+   "id": "t1399",
+   "type": "qcm",
+   "theme": "Eau et santé",
+   "cas": "",
+   "question": "Quelles substances chimiques sont naturellement présentes dans certaines eaux souterraines ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : eau potable",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/drinking-water",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "L’arsenic",
+    "Le chloroforme",
+    "Le fluorure",
+    "Le benzène"
+   ]
+  },
+  {
+   "id": "t1400",
+   "type": "qcm",
+   "theme": "Eau et santé",
+   "cas": "",
+   "question": "Pourquoi faut-il couvrir les récipients d’eau à la maison ?",
+   "options": [
+    "Pour garder plus longtemps l’eau bien froide",
+    "Pour empêcher les moustiques d’y pondre",
+    "Pour rendre l’eau plus douce",
+    "Pour empêcher l’eau de geler",
+    "Pour enlever l’arsenic"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : eau potable",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/drinking-water",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1401",
+   "type": "qcm",
+   "theme": "Eau et santé",
+   "cas": "",
+   "question": "Quelle bactérie des circuits d’eau tièdes se transmet par des gouttelettes d’eau inhalées ?",
+   "options": [
+    "Vibrio cholerae",
+    "Salmonella Typhi",
+    "Legionella",
+    "Shigella",
+    "Clostridium tetani"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : légionellose",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/legionellosis",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1402",
+   "type": "qcm",
+   "theme": "Eau et santé",
+   "cas": "",
+   "question": "Qui l’hépatite E menace-t-elle le plus ?",
+   "options": [
+    "La femme enceinte",
+    "Le nourrisson allaité",
+    "L’homme sportif",
+    "L’adolescent",
+    "La personne vaccinée contre l’hépatite B"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : hépatite E",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/hepatitis-e",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1403",
+   "type": "qcm",
+   "theme": "Eau et santé",
+   "cas": "",
+   "question": "L’hépatite A devient-elle chronique ?",
+   "options": [
+    "Oui, dans la moitié des cas",
+    "Oui, chez l’enfant",
+    "Non, jamais",
+    "Oui, sans traitement",
+    "Oui, une fois sur dix"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : hépatite A",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/hepatitis-a",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
   }
  ]
 }
