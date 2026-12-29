@@ -57068,6 +57068,785 @@
    "mediqal": "",
    "modifiee": false,
    "niveau": "M1"
+  },
+  {
+   "id": "t1349",
+   "type": "qcm",
+   "theme": "Vaccins",
+   "cas": "",
+   "question": "Que contient un vaccin vivant atténué ?",
+   "options": [
+    "Un germe tué par la chaleur",
+    "Une toxine inactivée",
+    "Une souche affaiblie du germe",
+    "Des anticorps tout prêts",
+    "Une seule protéine du germe"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 18.5",
+     "url": "https://openstax.org/books/microbiology/pages/18-5-vaccines",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1350",
+   "type": "qcm",
+   "theme": "Vaccins",
+   "cas": "",
+   "question": "Chez qui un vaccin vivant atténué présente-t-il surtout un danger ?",
+   "options": [
+    "Le sportif",
+    "La personne hypertendue",
+    "L’adolescent en bonne santé",
+    "La personne immunodéprimée",
+    "La personne allergique au pollen"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 18.5",
+     "url": "https://openstax.org/books/microbiology/pages/18-5-vaccines",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1351",
+   "type": "qcm",
+   "theme": "Vaccins",
+   "cas": "",
+   "question": "Quelles propositions sur les vaccins inactivés sont exactes ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 18.5",
+     "url": "https://openstax.org/books/microbiology/pages/18-5-vaccines",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "Ils ne donnent pas d’infection active",
+    "Ils n’ont jamais besoin de rappel",
+    "Ils se conservent et se transportent facilement",
+    "Ils contiennent un germe vivant"
+   ]
+  },
+  {
+   "id": "t1352",
+   "type": "qcm",
+   "theme": "Vaccins",
+   "cas": "",
+   "question": "Quel type de vaccin est le vaccin contre le tétanos ?",
+   "options": [
+    "Une anatoxine",
+    "Un vaccin vivant atténué",
+    "Un vaccin à ARN messager",
+    "Un vaccin polyosidique seul",
+    "Un vaccin inactivé entier"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : tétanos",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/tetanus",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 18.5",
+     "url": "https://openstax.org/books/microbiology/pages/18-5-vaccines",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1353",
+   "type": "qcm",
+   "theme": "Vaccins",
+   "cas": "",
+   "question": "De quoi un vaccin conjugué est-il formé ?",
+   "options": [
+    "De deux virus vivants",
+    "D’une toxine et d’un ARN",
+    "D’un anticorps lié à un antigène viral",
+    "De deux anatoxines mélangées",
+    "D’un polyoside lié à une protéine"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 18.5",
+     "url": "https://openstax.org/books/microbiology/pages/18-5-vaccines",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1354",
+   "type": "qcm",
+   "theme": "Vaccins",
+   "cas": "",
+   "question": "Pourquoi un vaccin sous-unitaire a-t-il peu d’effets indésirables ?",
+   "options": [
+    "Il est toujours donné par la bouche aux enfants",
+    "Il ne contient que les antigènes essentiels",
+    "Il contient un germe entier tué",
+    "Il ne stimule pas l’immunité",
+    "Il est dilué dix fois"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 18.5",
+     "url": "https://openstax.org/books/microbiology/pages/18-5-vaccines",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1355",
+   "type": "qcm",
+   "theme": "Vaccins",
+   "cas": "",
+   "question": "Quel est l’effet d’un taux élevé de personnes vaccinées sur les non-vaccinés ?",
+   "options": [
+    "Ils deviennent immunisés par contact",
+    "Ils deviennent porteurs du germe",
+    "Ils risquent plus la maladie",
+    "Ils n’en tirent aucun effet",
+    "Ils sont protégés par l’immunité de groupe"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 18.5",
+     "url": "https://openstax.org/books/microbiology/pages/18-5-vaccines",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1356",
+   "type": "qcm",
+   "theme": "Vaccins",
+   "cas": "",
+   "question": "Laquelle de ces propositions sur Jenner est fausse ?",
+   "options": [
+    "Il a utilisé la vaccine de la vache",
+    "Il a créé le premier vaccin contre la rage",
+    "Il protégeait contre la variole",
+    "Il a fait son essai en 1796"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 18.5",
+     "url": "https://openstax.org/books/microbiology/pages/18-5-vaccines",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "genre": "censure"
+  },
+  {
+   "id": "t1357",
+   "type": "qcm",
+   "theme": "Vaccins",
+   "cas": "",
+   "question": "Comment le poliovirus se transmet-il surtout ?",
+   "options": [
+    "Par le sang",
+    "Par un moustique",
+    "Par voie oro-fécale",
+    "Par la salive d’un chien",
+    "Par voie sexuelle"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : poliomyélite",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/poliomyelitis",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1358",
+   "type": "qcm",
+   "theme": "Vaccins",
+   "cas": "",
+   "question": "Quels vaccins contre la polio existent ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : poliomyélite",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/poliomyelitis",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "Le vaccin oral",
+    "Le vaccin nasal",
+    "Le vaccin inactivé",
+    "Le vaccin cutané"
+   ]
+  },
+  {
+   "id": "t1359",
+   "type": "qcm",
+   "theme": "Vaccins",
+   "cas": "",
+   "question": "Le tétanos se transmet-il d’une personne à l’autre ?",
+   "options": [
+    "Non, jamais",
+    "Oui, par la toux",
+    "Oui, par le sang",
+    "Oui, par les mains",
+    "Oui, par la salive"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : tétanos",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/tetanus",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1360",
+   "type": "qcm",
+   "theme": "Vaccins",
+   "cas": "",
+   "question": "Une personne guérie du tétanos doit-elle être vaccinée ?",
+   "options": [
+    "Non, elle est protégée jusqu’à la fin de sa vie",
+    "Non, le vaccin serait dangereux",
+    "Oui, mais seulement après 65 ans",
+    "Non, sauf en cas de voyage",
+    "Oui, car la guérison n’immunise pas"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : tétanos",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/tetanus",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1361",
+   "type": "qcm",
+   "theme": "Vaccins",
+   "cas": "",
+   "question": "Quel premier signe évoque un tétanos néonatal ?",
+   "options": [
+    "Le bébé a la peau jaune",
+    "Le bébé a une diarrhée",
+    "Le bébé n’arrive plus à téter",
+    "Le bébé tousse la nuit",
+    "Le bébé a des taches rouges sur le corps"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : tétanos",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/tetanus",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1362",
+   "type": "qcm",
+   "theme": "Vaccins",
+   "cas": "",
+   "question": "Quelle carence rend la rougeole plus grave chez l’enfant ?",
+   "options": [
+    "La carence en vitamine K",
+    "La carence en iode",
+    "La carence en vitamine B12",
+    "La carence en fluor",
+    "La carence en vitamine A"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : rougeole",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/measles",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1363",
+   "type": "qcm",
+   "theme": "Vaccins",
+   "cas": "",
+   "question": "Quelles complications la rougeole peut-elle donner ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : rougeole",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/measles",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "Une cécité",
+    "Une encéphalite",
+    "Une pneumonie",
+    "Un ulcère de l’estomac"
+   ]
+  },
+  {
+   "id": "t1364",
+   "type": "qcm",
+   "theme": "Vaccins",
+   "cas": "",
+   "question": "Contre quels types de HPV à haut risque tous les vaccins homologués protègent-ils ?",
+   "options": [
+    "6 et 11",
+    "1 et 2",
+    "16 et 18",
+    "31 et 33",
+    "5 et 8"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : cancer du col de l’utérus",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/cervical-cancer",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1365",
+   "type": "qcm",
+   "theme": "Vaccins",
+   "cas": "",
+   "question": "À quel âge l’OMS conseille-t-elle de vacciner les filles contre le HPV ?",
+   "options": [
+    "À la naissance",
+    "De 2 à 5 ans",
+    "De 18 à 25 ans",
+    "Après 30 ans",
+    "De 9 à 14 ans"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : cancer du col de l’utérus",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/cervical-cancer",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1366",
+   "type": "qcm",
+   "theme": "Vaccins",
+   "cas": "",
+   "question": "Que signifie l’objectif mondial « 90–70–90 » contre le cancer du col ?",
+   "options": [
+    "Informer, vacciner, isoler",
+    "Dépister, opérer, surveiller",
+    "Vacciner, dépister, traiter",
+    "Vacciner, isoler, traiter",
+    "Dépister, informer, vacciner"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : cancer du col de l’utérus",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/cervical-cancer",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1367",
+   "type": "qcm",
+   "theme": "Vaccins",
+   "cas": "",
+   "question": "Une femme vaccinée contre le HPV doit-elle encore faire le dépistage du cancer du col ?",
+   "options": [
+    "Non, plus jamais",
+    "Oui, une fois à 20 ans",
+    "Oui, régulièrement",
+    "Non, sauf si elle fume",
+    "Oui, mais après 70 ans"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : cancer du col de l’utérus",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/cervical-cancer",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1368",
+   "type": "qcm",
+   "theme": "Vaccins",
+   "cas": "",
+   "question": "Contre quelles bactéries des méningites existe-t-il un vaccin homologué ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : méningite",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/meningitis",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "Le méningocoque",
+    "Le pneumocoque",
+    "Haemophilus influenzae b",
+    "Le streptocoque du groupe B"
+   ]
+  },
+  {
+   "id": "t1369",
+   "type": "qcm",
+   "theme": "Vaccins",
+   "cas": "",
+   "question": "Quel signe chez le nourrisson évoque une méningite ?",
+   "options": [
+    "La langue blanche",
+    "Le nez qui coule",
+    "La peau jaune",
+    "Le ventre plat",
+    "La fontanelle bombée"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : méningite",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/meningitis",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1370",
+   "type": "qcm",
+   "theme": "Vaccins",
+   "cas": "",
+   "question": "Quels virus grippaux causent les épidémies saisonnières ?",
+   "options": [
+    "Les virus C et D",
+    "Les virus A et B",
+    "Le virus D seul",
+    "Les virus A et D",
+    "Le virus C seul"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : grippe saisonnière",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/influenza-(seasonal)",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1371",
+   "type": "qcm",
+   "theme": "Vaccins",
+   "cas": "",
+   "question": "Combien de temps dure en moyenne l’incubation de la grippe ?",
+   "options": [
+    "2 jours",
+    "12 heures",
+    "7 jours",
+    "14 jours",
+    "21 jours"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : grippe saisonnière",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/influenza-(seasonal)",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1372",
+   "type": "qcm",
+   "theme": "Vaccins",
+   "cas": "",
+   "question": "Quelles personnes risquent une forme grave de grippe ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : grippe saisonnière",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/influenza-(seasonal)",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "Les femmes enceintes",
+    "Les personnes âgées",
+    "Les malades chroniques",
+    "Les jeunes adultes en bonne santé"
+   ]
   }
  ]
 }
