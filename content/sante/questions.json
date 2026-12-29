@@ -7,14 +7,14 @@
   {
    "id": "a30",
    "type": "qcm",
-   "theme": "HTA et cœur",
+   "theme": "Autres sujets",
    "cas": "",
    "question": "Quelle(s) est (sont) la (les) contre-indication(s) d'emploi des parasympatholytiques ?",
    "options": [
     "Hypertension artérielle",
     "Adénome prostatique",
     "Diabète",
-    "Glaucome à angle ferme",
+    "Glaucome à angle fermé",
     "Grossesse"
    ],
    "reponse": [
@@ -170,7 +170,7 @@
   {
    "id": "a114",
    "type": "qcm",
-   "theme": "Parasites",
+   "theme": "Infections et antibiotiques",
    "cas": "",
    "question": "Parmi les antiviraux suivants utilisés pour la thérapeutique anti-herpétique, quel est celui qui inhibe spécifiquement la synthèse de l'ADN viral dans les cellules infectées par un herpès virus simplex ?",
    "options": [
@@ -272,7 +272,7 @@
   {
    "id": "a232",
    "type": "qcm",
-   "theme": "Douleur et inflammation",
+   "theme": "Autres sujets",
    "cas": "",
    "question": "L'action des anti-androgènes dans le cancer de la prostate se fait par l'intermédiaire :",
    "options": [
@@ -560,7 +560,7 @@
   {
    "id": "a29",
    "type": "qcm",
-   "theme": "HTA et cœur",
+   "theme": "Infections et antibiotiques",
    "cas": "",
    "question": "Une diminution de l'efficacité du traitement anti-infectieux par les tétracyclines peut être observée lors de l'association de ces antibiotiques avec :",
    "options": [
@@ -716,7 +716,7 @@
   {
    "id": "a88",
    "type": "qcm",
-   "theme": "Diabète",
+   "theme": "Respiratoire",
    "cas": "",
    "question": "Le salbutamol administré par voie IV peut donner comme effet(s) secondaire(s) :",
    "options": [
@@ -747,7 +747,7 @@
   {
    "id": "a99",
    "type": "qcm",
-   "theme": "Infections et antibiotiques",
+   "theme": "Autres sujets",
    "cas": "",
    "question": "L'adriamycine :",
    "options": [
@@ -811,7 +811,7 @@
   {
    "id": "a116",
    "type": "qcm",
-   "theme": "Respiratoire",
+   "theme": "Autres sujets",
    "cas": "",
    "question": "L'atropine (et les atropiniques de synthèse) :",
    "options": [
@@ -866,9 +866,14 @@
      "nom": "RIMIFON 150 mg, comprimé",
      "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/69568222/extrait#tab-rcp",
      "date": "13/12/2021"
+    },
+    {
+     "nom": "Pan African Medical Journal, Lupus érythémateux systémique induit par l'isoniazide (2015)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4577625/",
+     "date": "29/12/2026"
     }
    ],
-   "noteRelecteur": "",
+   "noteRelecteur": "Le lupus n'est pas dans la notice consultée ; il est décrit dans un article médical (rare).",
    "verification": "Confirmée en partie",
    "mediqal": "15411",
    "modifiee": false
@@ -966,7 +971,7 @@
   {
    "id": "a228",
    "type": "qcm",
-   "theme": "Douleur et inflammation",
+   "theme": "Système nerveux",
    "cas": "",
    "question": "Vous êtes appelé en urgence auprès d'un enfant pesant 10 kg qui convulse encore à votre arrivée. Quel traitement prescrire ?",
    "options": [
@@ -1078,9 +1083,14 @@
      "nom": "RAMIPRIL / HYDROCHLOROTHIAZIDE BIOGARAN 5 mg / 12,5 mg, comprimé",
      "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/68359312/extrait#tab-rcp",
      "date": "07/01/2022"
+    },
+    {
+     "nom": "GPnotebook, IEC et augmentation de la créatinine",
+     "url": "https://gpnotebook.com/fr/pages/gynecologie/inhibiteurs-de-leca-et-augmentation-de-la-creatinine-dans-la-maladie-renale-chronique-mrc",
+     "date": "29/12/2026"
     }
    ],
-   "noteRelecteur": "",
+   "noteRelecteur": "L'arrêt immédiat (A) est à relire : une hausse de moins de 30 % ne fait pas changer la dose ; à partir de 30 %, on cherche d'abord une autre cause.",
    "verification": "Confirmée en partie",
    "mediqal": "19468",
    "modifiee": false
@@ -1088,7 +1098,7 @@
   {
    "id": "a306",
    "type": "qcm",
-   "theme": "HTA et cœur",
+   "theme": "Système nerveux",
    "cas": "",
    "question": "Un traitement adapté d'une névralgie faciale essentielle, peut faire appel à :",
    "options": [
@@ -1119,7 +1129,7 @@
   {
    "id": "a314",
    "type": "qcm",
-   "theme": "Infections et antibiotiques",
+   "theme": "Douleur et inflammation",
    "cas": "",
    "question": "L'acide acétylsalicylique (Aspirine®), à la dose de 50mg/kg/jour :\n1 - Est analgésique\n2 - Est antipyrétique\n3 - Inhibe la synthèse du thromboxane A2 et de la prostacycline\n4 - Est anti-inflammatoire",
    "options": [
@@ -1356,7 +1366,7 @@
   {
    "id": "a1",
    "type": "qcm",
-   "theme": "Tuberculose",
+   "theme": "Autres sujets",
    "cas": "",
    "question": "Les effets indésirables des corticoïdes administrés au long cours comportent :",
    "options": [
@@ -1418,9 +1428,9 @@
   {
    "id": "a3",
    "type": "qcm",
-   "theme": "Tuberculose",
+   "theme": "Pharmacocinétique",
    "cas": "",
-   "question": "Parmi les médicaments suivants, une assoclation indique ceux qui ne sort pas\ninducteurs enzymatiques:\n1. Phénytoïne.\n2. Carbamazépine.\n3. Aspirine.\n4. Erythromycine.\n5. Rifampicine.",
+   "question": "Parmi les médicaments suivants, une association indique ceux qui ne sont pas\ninducteurs enzymatiques:\n1. Phénytoïne.\n2. Carbamazépine.\n3. Aspirine.\n4. Erythromycine.\n5. Rifampicine.",
    "options": [
     "3+5",
     "1+2",
@@ -1463,7 +1473,7 @@
   {
    "id": "a4",
    "type": "qcm",
-   "theme": "VIH et hépatites",
+   "theme": "Infections et antibiotiques",
    "cas": "",
    "question": "Parmi les situations suivantes, laquelle constitue une contre-indication à l'utilisation des tétracyclines?",
    "options": [
@@ -1621,7 +1631,7 @@
    "type": "qcm",
    "theme": "Douleur et inflammation",
    "cas": "",
-   "question": "Parmi les effets indésirables suivants, une assoclation indique ceux qui sont\npotentiellement en rapport avec l’utilisation des anti-inflammatoires non-\nsteroïdierss. Laquelle?\n1. Hémorragies digestives.\n2. Aggravation d'une insuffisance rénale.\n3. Aggravation d'un asthme.\n4. Constitution d'une polynévrite sensitivo-motrice.\n5. Constitution d'une névrite optique rétro-bulbaire.",
+   "question": "Parmi les effets indésirables suivants, une association indique ceux qui sont\npotentiellement en rapport avec l’utilisation des anti-inflammatoires non-\nstéroïdiens. Laquelle?\n1. Hémorragies digestives.\n2. Aggravation d'une insuffisance rénale.\n3. Aggravation d'un asthme.\n4. Constitution d'une polynévrite sensitivo-motrice.\n5. Constitution d'une névrite optique rétro-bulbaire.",
    "options": [
     "1+2+4",
     "1+2+5",
@@ -1649,7 +1659,7 @@
   {
    "id": "a31",
    "type": "qcm",
-   "theme": "HTA et cœur",
+   "theme": "Autres sujets",
    "cas": "",
    "question": "L'administration prolongée de glucocorticoïdes expose à :",
    "options": [
@@ -1682,12 +1692,12 @@
   {
    "id": "a34",
    "type": "qcm",
-   "theme": "HTA et cœur",
+   "theme": "Autres sujets",
    "cas": "",
    "question": "La ciclosporine A peut entraîner deux des effets secondaires suivants, lesquels ?",
    "options": [
     "Une hypertension artérielle",
-    "Une Iymphopénie",
+    "Une lymphopénie",
     "Une neutropénie",
     "Une thrombopénie",
     "Un hirsutisme"
@@ -1713,7 +1723,7 @@
   {
    "id": "a36",
    "type": "qcm",
-   "theme": "HTA et cœur",
+   "theme": "Douleur et inflammation",
    "cas": "",
    "question": "Parmi les effets suivants, lesquels peuvent être attribués aux morphiniques ?",
    "options": [
@@ -2126,7 +2136,7 @@
    "type": "qcm",
    "theme": "Diabète",
    "cas": "",
-   "question": "Les corticostéroïdes provoquent: (Cochez l’assoclation juste)\n1. Une fuite rénale de sodium.\n2. Une rétention de potassium.\n3. Une amyotrophie.\n4. Une hyperglycémie.\n5. Une hypercalcémie.",
+   "question": "Les corticostéroïdes provoquent: (Cochez l’association juste)\n1. Une fuite rénale de sodium.\n2. Une rétention de potassium.\n3. Une amyotrophie.\n4. Une hyperglycémie.\n5. Une hypercalcémie.",
    "options": [
     "1+2",
     "1+3",
@@ -2304,7 +2314,7 @@
   {
    "id": "a110",
    "type": "qcm",
-   "theme": "Paludisme",
+   "theme": "Douleur et inflammation",
    "cas": "",
    "question": "(cochez la réponse juste) Parmi les thérapeutiques suivantes, laquelle n'est pas un traitement de fond de la polyarthrite rhumatoïde :",
    "options": [
@@ -2493,7 +2503,7 @@
   {
    "id": "a137",
    "type": "qcm",
-   "theme": "VIH et hépatites",
+   "theme": "Douleur et inflammation",
    "cas": "",
    "question": "Quelle maladie parmi les suivantes impose-t-elle un traitement par les corticoïdes ?",
    "options": [
@@ -2680,7 +2690,7 @@
   {
    "id": "a184",
    "type": "qcm",
-   "theme": "Autres sujets",
+   "theme": "HTA et cœur",
    "cas": "",
    "question": "Quel est parmi les cinq points suivants celui qui caractérise le retentissement sur l'oeil d'un traitement par Amiodarone® (Cordarone) :",
    "options": [
@@ -2710,7 +2720,7 @@
   {
    "id": "a185",
    "type": "qcm",
-   "theme": "Autres sujets",
+   "theme": "HTA et cœur",
    "cas": "",
    "question": "Quel(s) est(sont) le(s) symptôme(s) oculaire(s) habituellement constaté(s) lors du traitement des cardiopathies par l'amiodarone ?",
    "options": [
@@ -2800,7 +2810,7 @@
   {
    "id": "a205",
    "type": "qcm",
-   "theme": "Diabète",
+   "theme": "Système nerveux",
    "cas": "",
    "question": "Les sels de lithium sont en principe contre-indiqués en cas de :",
    "options": [
@@ -2830,7 +2840,7 @@
   {
    "id": "a209",
    "type": "qcm",
-   "theme": "Diabète",
+   "theme": "Système nerveux",
    "cas": "",
    "question": "Quelles sont les contre-indications d'un traitement par benzodiazépines ?",
    "options": [
@@ -2926,7 +2936,7 @@
   {
    "id": "a222",
    "type": "qcm",
-   "theme": "Digestif",
+   "theme": "HTA et cœur",
    "cas": "",
    "question": "Quel est l'effet indésirable possible induit par un traitement prolongé par l'amiodarone (Cordarone®) :",
    "options": [
@@ -3083,7 +3093,7 @@
   {
    "id": "a277",
    "type": "qcm",
-   "theme": "HTA et cœur",
+   "theme": "Système nerveux",
    "cas": "",
    "question": "Quel est l'effet indésirable qui n'est pas observé avec les neuroleptiques (type Chlorpromazine Largactil®) ?",
    "options": [
@@ -3143,7 +3153,7 @@
   {
    "id": "a280",
    "type": "qcm",
-   "theme": "HTA et cœur",
+   "theme": "Système nerveux",
    "cas": "",
    "question": "Quelles sont les contre-indications des benzodiazépines?",
    "options": [
@@ -3209,7 +3219,7 @@
   {
    "id": "a284",
    "type": "qcm",
-   "theme": "HTA et cœur",
+   "theme": "Autres sujets",
    "cas": "",
    "question": "Parmi les médicaments suivants administrés per os, quels sont ceux qui sont susceptibles d'aggraver le psoriasis ou de révéler un psoriasis latent ?",
    "options": [
@@ -3245,7 +3255,7 @@
   {
    "id": "a287",
    "type": "qcm",
-   "theme": "HTA et cœur",
+   "theme": "Système nerveux",
    "cas": "",
    "question": "Parmi les effets indésirables suivants, lequel(lesquels) peut(peuvent) être attribué(s) à l'association L-DOPA + inhibiteur de la DOPA-décarboxylase périphérique ?",
    "options": [
@@ -3342,7 +3352,7 @@
   {
    "id": "a296",
    "type": "qcm",
-   "theme": "HTA et cœur",
+   "theme": "Douleur et inflammation",
    "cas": "",
    "question": "L'intoxication aiguë par la morphine se traduit par différents signes cliniques.Quel est celui qui n'est jamais observé ?",
    "options": [
@@ -3412,7 +3422,7 @@
   {
    "id": "a305",
    "type": "qcm",
-   "theme": "HTA et cœur",
+   "theme": "Système nerveux",
    "cas": "",
    "question": "Identifiez. parmi les médicaments suivants celui dont l'association à la lévodopa est illogique parce qu'il contrarie son action.",
    "options": [
@@ -3542,7 +3552,7 @@
   {
    "id": "a342",
    "type": "qcm",
-   "theme": "Infections et antibiotiques",
+   "theme": "Coagulation",
    "cas": "",
    "question": "Quel est, parmi les médicaments suivants, celui qui est susceptible de potentialiser l'action des antivitamines K ?",
    "options": [
@@ -3603,7 +3613,7 @@
   {
    "id": "a349",
    "type": "qcm",
-   "theme": "Infections et antibiotiques",
+   "theme": "Autres sujets",
    "cas": "",
    "question": "Parmi les traitements oculaires locaux suivants, quel(s) est celui(ceux) qui sera(ont) prescrit(s) dans une crise de glaucome aigu ?",
    "options": [
@@ -3700,7 +3710,7 @@
   {
    "id": "a360",
    "type": "qcm",
-   "theme": "Respiratoire",
+   "theme": "Douleur et inflammation",
    "cas": "",
    "question": "Un traitement par la D. Pénicillamine (Trolovol®) peut se compliquer :",
    "options": [
@@ -4209,7 +4219,7 @@
    "cas": "Un adolescent, originaire d’Afrique Noire, consulte en urgence pour une crise douloureuse abdominale aiguë fébrile. L’examen clinique révèle une splénomégalie et un ictère.\n\nLe bilan hématologique montre les résultats suivants :\n\nÉrythrocytes : 2,8 T/L\nHémoglobine : 80 g/L\nHématocrite : 0,24\nLeucocytes : 9 G/L avec formule sanguine normale\nRéticulocytes : 7 %",
    "question": "Quelle anomalie doit être recherchée sur le frottis ? Quel est le mécanisme de cette anomalie ?",
    "options": [],
-   "reponse": "L’anomalie à rechercher sur le frottis est la présence dl érythrocytes falciformes ou drépanocytes qui sont directement visibles sur le frottis de sujets homozygotes. Le mécanisme de l’anomalie s’explique par là présence d’une hémoglobine anormale (HbS) qui précipite en l’absence d’oxygène et explique la déformation des érythrocytes.\nL’existence d’une hémoglobine anormale résulte d’une mutation sur le gène de la globine (A->T) 1 entraînant la substitution d’un acide aminé par un autre sur la chaîne bêta de la globine (glu6 >val)",
+   "reponse": "L’anomalie à rechercher sur le frottis est la présence d'érythrocytes falciformes ou drépanocytes qui sont directement visibles sur le frottis de sujets homozygotes. Le mécanisme de l’anomalie s’explique par la présence d’une hémoglobine anormale (HbS) qui précipite en l’absence d’oxygène et explique la déformation des érythrocytes.\nL’existence d’une hémoglobine anormale résulte d’une mutation sur le gène de la globine (A->T) entraînant la substitution d’un acide aminé par un autre sur la chaîne bêta de la globine (glu6 >val)",
    "senegal": "aucun_conflit",
    "noteSenegal": "",
    "sources": [
@@ -4292,7 +4302,7 @@
    "options": [
     "Paludisme",
     "Loase",
-    "Thyphus exanthématique",
+    "Typhus exanthématique",
     "Trypanosomiase américaine",
     "Trypanosomiase africaine"
    ],
@@ -4307,10 +4317,15 @@
      "nom": "OMS, chagas disease",
      "url": "https://www.who.int/fr/news-room/fact-sheets/detail/chagas-disease-(american-trypanosomiasis)",
      "date": "8 avril 2026"
+    },
+    {
+     "nom": "Manuel MSD, Typhus épidémique",
+     "url": "https://www.msdmanuals.com/fr/professional/maladies-infectieuses/rickettsies-et-micro-organismes-apparent%C3%A9s/typhus-%C3%A9pid%C3%A9mique",
+     "date": "29/12/2026"
     }
    ],
-   "noteRelecteur": "Trypanosomiase américaine confirmée. Le typhus n'a pas été vérifié.",
-   "verification": "Confirmée en partie",
+   "noteRelecteur": "Trypanosomiase américaine et typhus confirmés.",
+   "verification": "Confirmée",
    "mediqal": "4973",
    "modifiee": false
   },
@@ -4352,7 +4367,7 @@
    "cas": "",
    "question": "Une hypoglycémie, (en l'absence d'association médicamenteuse) peut être provoquée par la prise de :",
    "options": [
-    "Dysopyramide (Rythmodan®)",
+    "Disopyramide (Rythmodan®)",
     "Quinine (Quinimax®)",
     "Tétracosactide (Synacthène®)",
     "Miconazole (Daktarin®)",
@@ -4369,10 +4384,15 @@
      "nom": "QUINIMAX 125 mg, comprimé pelliculé sécable",
      "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/64289681/extrait#tab-rcp",
      "date": "28/09/2026"
+    },
+    {
+     "nom": "RYTHMODAN 100 mg, gélule",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/63063487/extrait#tab-rcp",
+     "date": "29/12/2026"
     }
    ],
-   "noteRelecteur": "Quinine confirmée. Le disopyramide n'a pas été vérifié.",
-   "verification": "Confirmée en partie",
+   "noteRelecteur": "Quinine et disopyramide confirmés.",
+   "verification": "Confirmée",
    "mediqal": "15677",
    "modifiee": false
   },
@@ -4580,7 +4600,7 @@
   {
    "id": "b135",
    "type": "ouverte",
-   "theme": "Parasites",
+   "theme": "Paludisme",
    "cas": "Mademoiselle B., 25 ans, revient d’un voyage dans le sud-est asiatique. Elle asuivi, pendant son séjour, une chimioprohylaxie à la méfloquine (LARIAM) arrêtée une semaine après son retour en France. Un mois plus tard, elle présente une fièvre irrégulière avec obnubilation et céphalées associée à des troubles digestifs.",
    "question": "Quelle(s) technique(s) devez-vous utiliser pour la mise en évidence du parasite ?",
    "options": [],
@@ -4606,7 +4626,7 @@
    "cas": "Une femme de 30 ans consulte en urgence pour fièvre (40°C) d’installation brutale et accompagnée de frissons.\n 48 heures plus tôt, elle avait présenté le même tableau associant frissons puis sueurs, ces signes avaient régressé au cours de la nuit.\n Lors de l’examen clinique, la patiente est consciente et non désorientée.\n L’abdomen est modérément douloureux, sans défense. Une légère splénomégalie est décelée. L’interrogatoire ne met en évidence aucun antécédents médical mais révèle un séjour de 2 ans au Vietnam. 2 mois avant le retour en France, la patiente avait présenté un accès palustre traité par une molécule non précisée. Au cours des 2 derniers mois du séjour, elle prenait régulièrement une chimioprophylaxie par LARIAM® (méfloquine).\n Les résultats de l’hémogramme sont les suivants :\n - Sg Erythrocytes : 4,6 T/L\n - Lignée blanche normale\n - Sg thrombocytes : 90 G/L\n Devant cette fièvre élevée, plusieurs diagnostics sont évoqués et éliminés :\n - angiocholite (hypochondre droit normal et pas d’hyperleucocytose),\n - absence d’infection urinaire,\n - 3 hémocultures effectuées se sont avérées négatives.\n Le diagnostic de paludisme est évoqué.",
    "question": "Comment expliquer cet accès à Plasmodium vivax un an après le retour en France ?",
    "options": [],
-   "reponse": "Présence d’hypnozoïtes, stades intrahépatocytaires quiescents pouvant provoquer des rechutes pendant 4 ans (accès de reviviscence).",
+   "reponse": "Présence d’hypnozoïtes, stades intrahépatocytaires quiescents pouvant provoquer des rechutes pendant des années (accès de reviviscence).",
    "senegal": "conforme",
    "noteSenegal": "P. vivax n'est pas cité parmi les espèces du Sénégal. P. ovale, rare mais présent, donne aussi des rechutes.",
    "sources": [
@@ -4619,12 +4639,17 @@
      "nom": "SPILF, paludisme d'importation",
      "url": "https://www.infectiologie.com/UserFiles/File/spilf/recos/2017-palu-texte-final.pdf",
      "date": "2017"
+    },
+    {
+     "nom": "Manuel MSD, Paludisme",
+     "url": "https://www.msdmanuals.com/fr/professional/maladies-infectieuses/protozoaires-extra-intestinaux/paludisme",
+     "date": "29/12/2026"
     }
    ],
-   "noteRelecteur": "",
+   "noteRelecteur": "« 4 ans » a été remplacé par « des années » : la source ne donne pas cette durée pour P. vivax.",
    "verification": "Confirmée",
    "mediqal": "4687",
-   "modifiee": false
+   "modifiee": true
   },
   {
    "id": "b84",
@@ -4656,7 +4681,7 @@
   {
    "id": "b137",
    "type": "ouverte",
-   "theme": "Parasites",
+   "theme": "Paludisme",
    "cas": "Mademoiselle B., 25 ans, revient d’un voyage dans le sud-est asiatique. Elle asuivi, pendant son séjour, une chimioprohylaxie à la méfloquine (LARIAM) arrêtée une semaine après son retour en France. Un mois plus tard, elle présente une fièvre irrégulière avec obnubilation et céphalées associée à des troubles digestifs.",
    "question": "Comment Mademoiselle B. a-t-elle contractée cette parasitose ?",
    "options": [],
@@ -4678,7 +4703,7 @@
   {
    "id": "b209",
    "type": "ouverte",
-   "theme": "Parasites",
+   "theme": "Paludisme",
    "cas": "Une femme de 30 ans consulte en urgence pour fièvre (40°C) d’installation brutale et accompagnée de frissons.\n 48 heures plus tôt, elle avait présenté le même tableau associant frissons puis sueurs, ces signes avaient régressé au cours de la nuit.\n Lors de l’examen clinique, la patiente est consciente et non désorientée.\n L’abdomen est modérément douloureux, sans défense. Une légère splénomégalie est décelée. L’interrogatoire ne met en évidence aucun antécédents médical mais révèle un séjour de 2 ans au Vietnam. 2 mois avant le retour en France, la patiente avait présenté un accès palustre traité par une molécule non précisée. Au cours des 2 derniers mois du séjour, elle prenait régulièrement une chimioprophylaxie par LARIAM® (méfloquine).\n Les résultats de l’hémogramme sont les suivants :\n - Sg Erythrocytes : 4,6 T/L\n - Lignée blanche normale\n - Sg thrombocytes : 90 G/L\n Devant cette fièvre élevée, plusieurs diagnostics sont évoqués et éliminés :\n - angiocholite (hypochondre droit normal et pas d’hyperleucocytose),\n - absence d’infection urinaire,\n - 3 hémocultures effectuées se sont avérées négatives.\n Le diagnostic de paludisme est évoqué.",
    "question": "Comment la patiente a-t-elle contractée cette parasitose ?",
    "options": [],
@@ -4732,7 +4757,7 @@
   {
    "id": "b86",
    "type": "ouverte",
-   "theme": "Paludisme",
+   "theme": "Parasites",
    "cas": "Un homme de 30 ans est admis à l'hôpital pour une fièvre à 39 °C au retour d'un séjour de 15 jours au Sénégal. Le bilan biologique d'admission révèle une hyperéosinophilie sanguine et des valeurs augmentées des transaminases (3 fois la limite supérieure des valeurs usuelles). Le frottis sanguin met en évidence Plasmodium falciparum. Malgré une évolution clinique favorable sous traitement antimalarique, les valeurs des transaminases augmentent. L'échographie abdominale montre des images de lésions hépatiques qui évoquent au clinicien un diagnostic de fasciolose.",
    "question": "Comment le patient a-t-il pu contracter cette fasciolose ?",
    "options": [],
@@ -4754,7 +4779,7 @@
   {
    "id": "b87",
    "type": "ouverte",
-   "theme": "Paludisme",
+   "theme": "Parasites",
    "cas": "Un homme de 30 ans est admis à l'hôpital pour une fièvre à 39 °C au retour d'un séjour de 15 jours au Sénégal. Le bilan biologique d'admission révèle une hyperéosinophilie sanguine et des valeurs augmentées des transaminases (3 fois la limite supérieure des valeurs usuelles). Le frottis sanguin met en évidence Plasmodium falciparum. Malgré une évolution clinique favorable sous traitement antimalarique, les valeurs des transaminases augmentent. L'échographie abdominale montre des images de lésions hépatiques qui évoquent au clinicien un diagnostic de fasciolose.",
    "question": "Quel est le médicament indiqué pour traiter cette fasciolose ?",
    "options": [],
@@ -5008,7 +5033,7 @@
    "options": [
     "La mébendazole.",
     "Le praziquantel.",
-    "Le thianbendazole.",
+    "Le thiabendazole.",
     "Le métronidazole.",
     "Le niclosamide."
    ],
@@ -5067,7 +5092,7 @@
   {
    "id": "b342",
    "type": "qcm",
-   "theme": "Tuberculose",
+   "theme": "Parasites",
    "cas": "Un patient âgé de 35 ans, est hospitalisé en médecine interne pour une dyspnée stade III de la NYHA avec tendances lipothymiques évoluant depuis plusieurs mois, et un amaigrissement non chiffré. Par ailleurs, le malade signale une notion de diarrhée glairo-sanglante faite de 6 à 8 selles/jour accompagnée d'épreintes et de douleurs abdominales modérées type colique.\nDans les antécédents, le malade rapporte des épisodes similaires mais de moindre intensité, non traités avec une notion de SPA HLA B27 positif, suivie en rhumatologie depuis plusieurs années.\nA l'examen malade asthénié, apyrétique, très pâle avec une peau sèche, des ongles cassants et indurés, une aphtose buccale et un iritis de l'oeil gauche.\nL'examen digestif retrouve un météorisme abdominal avec une palpation normale.\nLe toucher rectal revient souillé de sang sans aucune lésion ano-périnéale.\nA l'examen cardio-vasculaire, il existe un souffle systolique fonctionnel au foyer mitral, une fréquence cardiaque à 110 battements/mn, la TA est à 100/60 mm Hg aux deux bras.\nExamen ostéo-articulaire en dehors de la rigidité rachidienne en rapport avec la SPA, on note une mono-arthrite du poignet gauche.\nLe reste de l'examen clinique est sans particularité.\nBilan para-clinique l'hémogramme révèle la présence d'une anémie à 8,5 g/dl d'Hb de type microcytaire hypo- chrome hyposidérémique; une hyperleucocytose à 11000 GB/mm3; un syndrome inflammatoire avec une VS à 80 mm à la 1ère heure; une hypo-albuminémie, hypoalpha 2 et hypergammaglobulinémie; la C réactive protéine est positive.",
    "question": "(cochez la réponse juste) Devant la présence d'une surinfection parasitaire chez ce patient, un traitement supplémentaire est nécessaire. Lequel ?",
    "options": [
@@ -5427,7 +5452,7 @@
    "type": "ouverte",
    "theme": "Parasites",
    "cas": "Lors d’un examen systématique à l’embauche, une bilharziose est diagnostiquée chez un antillais venant travailler en France métropolitaine. Un antibilharzien à spectre large lui est administré à la posologie de 40 mg/kg en prise unique. Aucun effet indésirable n’est décelé. Un contrôle parasitologique effectué 6 mois plus tard prouve la guérison.",
-   "question": "Quel est, dans ce cas, l’anitbilharzien administré ?",
+   "question": "Quel est, dans ce cas, l’antibilharzien administré ?",
    "options": [],
    "reponse": "Praziquantel (Biltricide®), antibilharzien actif sur toutes les espèces de Schistosomes.",
    "senegal": "conforme",
@@ -5524,7 +5549,7 @@
    "id": "b126",
    "type": "ouverte",
    "theme": "Parasites",
-   "cas": "Madame Laure C., 32 ans, est enceinte de 5 mois. Elle est séronégative pour la toxoplasmose et suit les recommandations d’hygiène pour la prévention de la toxoplasmose. Elle ne possède pas de chat et habite un appartement à Paris. Elle est vaccinée contre la rubéole.\n Brusquement elle présente une fièvre à 38,5°C accompagnée d’asthénie et d’adénopathies cervicales.\n Le médecin prescrit un bilan biologique dont les résultats sont les suivants : - Hémogramme :\n - Sg Érythrocytes : 4,7 T/L\n - Sg Hématocrite : 0,42\n - Sg Hémoglobine : 130 g/L\n - Sg Leucocytes : 12 G/L\n\n Formule leucocytaire (valeur relative) :\n - Polynucléaires neutrophiles : 0,33\n - Polynucléaires éosinophiles : 0,07\n - Polynucléaires basophiles : 0\n - Lymphocytes : 0,38\n - Monocytes : 0,22\n\n Sg Vitesse de sédimentation érythrocytaire (1 h) : 45 mm\n Sérologie CMV : positive mais évoquant une infection ancienne.\n La dernière sérologie toxoplasme, effectuée 15 jours auparavant était négative.\n\n Une nouvelle détermination, traitée en parallèle, donne les résultats suivants sur le nouveau sérum\n - IgG anti- Toxoplasma gondii (technique ELISA) : 10 UI (seuil significatif 10 UI)\n - IgM anti- Toxoplasma gondii (technique ISAGA par immunocapture) : positif 9+ (seuil\n significatif> 6+)\n - Conclusion : présence d’lgM évoquant une séroconversion. Toxoplasmose évolutive.\n Résultat à confirmer.\n\n La patiente est alors immédiatement traitée par la spiramycine (ROVAMYCINE@) 3 x 3 M UI/jour et dirigée vers un centre de diagnostic anténatal.\n Un examen sérologique de contrôle, réalisé 15 jours plus tard montre, avec les mêmes techniques, une augmentation des IgG (30 UI) et des IgM (12+).\n L’interrogatoire de la patiente révèle une stricte observation des mesures d’hygiène alimentaire à la maison mais quelques repas pris dans un restaurant d’entreprise.",
+   "cas": "Madame Laure C., 32 ans, est enceinte de 5 mois. Elle est séronégative pour la toxoplasmose et suit les recommandations d’hygiène pour la prévention de la toxoplasmose. Elle ne possède pas de chat et habite un appartement à Paris. Elle est vaccinée contre la rubéole.\n Brusquement elle présente une fièvre à 38,5°C accompagnée d’asthénie et d’adénopathies cervicales.\n Le médecin prescrit un bilan biologique dont les résultats sont les suivants : - Hémogramme :\n - Sg Érythrocytes : 4,7 T/L\n - Sg Hématocrite : 0,42\n - Sg Hémoglobine : 130 g/L\n - Sg Leucocytes : 12 G/L\n\n Formule leucocytaire (valeur relative) :\n - Polynucléaires neutrophiles : 0,33\n - Polynucléaires éosinophiles : 0,07\n - Polynucléaires basophiles : 0\n - Lymphocytes : 0,38\n - Monocytes : 0,22\n\n Sg Vitesse de sédimentation érythrocytaire (1 h) : 45 mm\n Sérologie CMV : positive mais évoquant une infection ancienne.\n La dernière sérologie toxoplasme, effectuée 15 jours auparavant était négative.\n\n Une nouvelle détermination, traitée en parallèle, donne les résultats suivants sur le nouveau sérum\n - IgG anti- Toxoplasma gondii (technique ELISA) : 10 UI (seuil significatif 10 UI)\n - IgM anti- Toxoplasma gondii (technique ISAGA par immunocapture) : positif 9+ (seuil\n significatif> 6+)\n - Conclusion : présence d’IgM évoquant une séroconversion. Toxoplasmose évolutive.\n Résultat à confirmer.\n\n La patiente est alors immédiatement traitée par la spiramycine (ROVAMYCINE@) 3 x 3 M UI/jour et dirigée vers un centre de diagnostic anténatal.\n Un examen sérologique de contrôle, réalisé 15 jours plus tard montre, avec les mêmes techniques, une augmentation des IgG (30 UI) et des IgM (12+).\n L’interrogatoire de la patiente révèle une stricte observation des mesures d’hygiène alimentaire à la maison mais quelques repas pris dans un restaurant d’entreprise.",
    "question": "Quelles sont les recommandations d’hygiène pour la prévention de la toxoplasmose ?",
    "options": [],
    "reponse": "- Consommation de viande (toutes les viandes) suffisamment cuite.\n - Hygiène correcte des mains, instruments de cuisine et plans de travail.\n - Non consommation de crudités et fruits lors de repas pris à l’extérieur du domicile.\n - Éviter la présence d’un chat au domicile (nettoyer le bac tous les jours).",
@@ -5546,7 +5571,7 @@
    "id": "b127",
    "type": "ouverte",
    "theme": "Parasites",
-   "cas": "Madame Laure C., 32 ans, est enceinte de 5 mois. Elle est séronégative pour la toxoplasmose et suit les recommandations d’hygiène pour la prévention de la toxoplasmose. Elle ne possède pas de chat et habite un appartement à Paris. Elle est vaccinée contre la rubéole.\n Brusquement elle présente une fièvre à 38,5°C accompagnée d’asthénie et d’adénopathies cervicales.\n Le médecin prescrit un bilan biologique dont les résultats sont les suivants : - Hémogramme :\n - Sg Érythrocytes : 4,7 T/L\n - Sg Hématocrite : 0,42\n - Sg Hémoglobine : 130 g/L\n - Sg Leucocytes : 12 G/L\n\n Formule leucocytaire (valeur relative) :\n - Polynucléaires neutrophiles : 0,33\n - Polynucléaires éosinophiles : 0,07\n - Polynucléaires basophiles : 0\n - Lymphocytes : 0,38\n - Monocytes : 0,22\n\n Sg Vitesse de sédimentation érythrocytaire (1 h) : 45 mm\n Sérologie CMV : positive mais évoquant une infection ancienne.\n La dernière sérologie toxoplasme, effectuée 15 jours auparavant était négative.\n\n Une nouvelle détermination, traitée en parallèle, donne les résultats suivants sur le nouveau sérum\n - IgG anti- Toxoplasma gondii (technique ELISA) : 10 UI (seuil significatif 10 UI)\n - IgM anti- Toxoplasma gondii (technique ISAGA par immunocapture) : positif 9+ (seuil\n significatif> 6+)\n - Conclusion : présence d’lgM évoquant une séroconversion. Toxoplasmose évolutive.\n Résultat à confirmer.\n\n La patiente est alors immédiatement traitée par la spiramycine (ROVAMYCINE@) 3 x 3 M UI/jour et dirigée vers un centre de diagnostic anténatal.\n Un examen sérologique de contrôle, réalisé 15 jours plus tard montre, avec les mêmes techniques, une augmentation des IgG (30 UI) et des IgM (12+).\n L’interrogatoire de la patiente révèle une stricte observation des mesures d’hygiène alimentaire à la maison mais quelques repas pris dans un restaurant d’entreprise.",
+   "cas": "Madame Laure C., 32 ans, est enceinte de 5 mois. Elle est séronégative pour la toxoplasmose et suit les recommandations d’hygiène pour la prévention de la toxoplasmose. Elle ne possède pas de chat et habite un appartement à Paris. Elle est vaccinée contre la rubéole.\n Brusquement elle présente une fièvre à 38,5°C accompagnée d’asthénie et d’adénopathies cervicales.\n Le médecin prescrit un bilan biologique dont les résultats sont les suivants : - Hémogramme :\n - Sg Érythrocytes : 4,7 T/L\n - Sg Hématocrite : 0,42\n - Sg Hémoglobine : 130 g/L\n - Sg Leucocytes : 12 G/L\n\n Formule leucocytaire (valeur relative) :\n - Polynucléaires neutrophiles : 0,33\n - Polynucléaires éosinophiles : 0,07\n - Polynucléaires basophiles : 0\n - Lymphocytes : 0,38\n - Monocytes : 0,22\n\n Sg Vitesse de sédimentation érythrocytaire (1 h) : 45 mm\n Sérologie CMV : positive mais évoquant une infection ancienne.\n La dernière sérologie toxoplasme, effectuée 15 jours auparavant était négative.\n\n Une nouvelle détermination, traitée en parallèle, donne les résultats suivants sur le nouveau sérum\n - IgG anti- Toxoplasma gondii (technique ELISA) : 10 UI (seuil significatif 10 UI)\n - IgM anti- Toxoplasma gondii (technique ISAGA par immunocapture) : positif 9+ (seuil\n significatif> 6+)\n - Conclusion : présence d’IgM évoquant une séroconversion. Toxoplasmose évolutive.\n Résultat à confirmer.\n\n La patiente est alors immédiatement traitée par la spiramycine (ROVAMYCINE@) 3 x 3 M UI/jour et dirigée vers un centre de diagnostic anténatal.\n Un examen sérologique de contrôle, réalisé 15 jours plus tard montre, avec les mêmes techniques, une augmentation des IgG (30 UI) et des IgM (12+).\n L’interrogatoire de la patiente révèle une stricte observation des mesures d’hygiène alimentaire à la maison mais quelques repas pris dans un restaurant d’entreprise.",
    "question": "Citer l’(les) hôte(s) définitif(s) de Toxoplasma gondii, ainsi que trois hôtes intermédiaires.",
    "options": [],
    "reponse": "- Hôtes) définitifs) : chat... mais aussi autres félidés.\n - Trois hôtes intermédiaires : bœuf, mouton, porc par exemple, mais aussi homme et les homéothermes en général (mammifères, oiseaux).",
@@ -5571,7 +5596,7 @@
    "cas": "Mademoiselle C., âgée de 18 ans, et n’ayant jamais quitté la France métropolitaine présente depuis quinze jours une asthénie profonde avec fièvre modérée (38°C). L’examen clinique révèle des adénopathies cervicales non inflammatoires et légèrement douloureuses. Son médecin prescrit immédiatement un hémogramme qui donne les résultats suivants :\n Numération :\n Erythrocytes : 4,5 T/L\n Leucocytes : 9 G/L\n Formule leucocytaire (valeurs relatives) :\n Polynucléaires neutrophiles : 0,58\n Polynucléaires éosinophiles : 0,07\n Polynucléaires basophiles : 0,01\n Lymphocytes : 0,20\n Monocytes : 0,14\n Des examens biologiques complémentaires sont effectués. Tous sont normaux ou négatifs ; seul le diagnostic sérologique de la toxoplasmose donne les résultats suivants :\n Immunoglobuline G (méthode ELISA) : 30 UI/mL (seuil significatif :6 UI/mL)\n Immunoglobuline M (méthode ISAGA) : 12+ (seuil significatif :6 +)\n Le médecin pose le diagnostic d’une toxoplasmose acquise aiguë bénigne.",
    "question": "Quel est l’agent responsable de la toxoplasmose ? dans quel groupe zoologique (embranchement) le classez-vous ? Quel est son hôte définitif habituel ?",
    "options": [],
-   "reponse": "Toxoplasma gondii. C'est un protozoaire de l'embranchement des Apicomplexa. Son hôte définitif habituei est le chat (des félidés sauvages peuvent aussi être parasités).",
+   "reponse": "Toxoplasma gondii. C'est un protozoaire de l'embranchement des Apicomplexa. Son hôte définitif habituel est le chat (des félidés sauvages peuvent aussi être parasités).",
    "senegal": "aucun_conflit",
    "noteSenegal": "",
    "sources": [
@@ -5590,7 +5615,7 @@
    "id": "b129",
    "type": "ouverte",
    "theme": "Parasites",
-   "cas": "Madame Laure C., 32 ans, est enceinte de 5 mois. Elle est séronégative pour la toxoplasmose et suit les recommandations d’hygiène pour la prévention de la toxoplasmose. Elle ne possède pas de chat et habite un appartement à Paris. Elle est vaccinée contre la rubéole.\n Brusquement elle présente une fièvre à 38,5°C accompagnée d’asthénie et d’adénopathies cervicales.\n Le médecin prescrit un bilan biologique dont les résultats sont les suivants : - Hémogramme :\n - Sg Érythrocytes : 4,7 T/L\n - Sg Hématocrite : 0,42\n - Sg Hémoglobine : 130 g/L\n - Sg Leucocytes : 12 G/L\n\n Formule leucocytaire (valeur relative) :\n - Polynucléaires neutrophiles : 0,33\n - Polynucléaires éosinophiles : 0,07\n - Polynucléaires basophiles : 0\n - Lymphocytes : 0,38\n - Monocytes : 0,22\n\n Sg Vitesse de sédimentation érythrocytaire (1 h) : 45 mm\n Sérologie CMV : positive mais évoquant une infection ancienne.\n La dernière sérologie toxoplasme, effectuée 15 jours auparavant était négative.\n\n Une nouvelle détermination, traitée en parallèle, donne les résultats suivants sur le nouveau sérum\n - IgG anti- Toxoplasma gondii (technique ELISA) : 10 UI (seuil significatif 10 UI)\n - IgM anti- Toxoplasma gondii (technique ISAGA par immunocapture) : positif 9+ (seuil\n significatif> 6+)\n - Conclusion : présence d’lgM évoquant une séroconversion. Toxoplasmose évolutive.\n Résultat à confirmer.\n\n La patiente est alors immédiatement traitée par la spiramycine (ROVAMYCINE@) 3 x 3 M UI/jour et dirigée vers un centre de diagnostic anténatal.\n Un examen sérologique de contrôle, réalisé 15 jours plus tard montre, avec les mêmes techniques, une augmentation des IgG (30 UI) et des IgM (12+).\n L’interrogatoire de la patiente révèle une stricte observation des mesures d’hygiène alimentaire à la maison mais quelques repas pris dans un restaurant d’entreprise.",
+   "cas": "Madame Laure C., 32 ans, est enceinte de 5 mois. Elle est séronégative pour la toxoplasmose et suit les recommandations d’hygiène pour la prévention de la toxoplasmose. Elle ne possède pas de chat et habite un appartement à Paris. Elle est vaccinée contre la rubéole.\n Brusquement elle présente une fièvre à 38,5°C accompagnée d’asthénie et d’adénopathies cervicales.\n Le médecin prescrit un bilan biologique dont les résultats sont les suivants : - Hémogramme :\n - Sg Érythrocytes : 4,7 T/L\n - Sg Hématocrite : 0,42\n - Sg Hémoglobine : 130 g/L\n - Sg Leucocytes : 12 G/L\n\n Formule leucocytaire (valeur relative) :\n - Polynucléaires neutrophiles : 0,33\n - Polynucléaires éosinophiles : 0,07\n - Polynucléaires basophiles : 0\n - Lymphocytes : 0,38\n - Monocytes : 0,22\n\n Sg Vitesse de sédimentation érythrocytaire (1 h) : 45 mm\n Sérologie CMV : positive mais évoquant une infection ancienne.\n La dernière sérologie toxoplasme, effectuée 15 jours auparavant était négative.\n\n Une nouvelle détermination, traitée en parallèle, donne les résultats suivants sur le nouveau sérum\n - IgG anti- Toxoplasma gondii (technique ELISA) : 10 UI (seuil significatif 10 UI)\n - IgM anti- Toxoplasma gondii (technique ISAGA par immunocapture) : positif 9+ (seuil\n significatif> 6+)\n - Conclusion : présence d’IgM évoquant une séroconversion. Toxoplasmose évolutive.\n Résultat à confirmer.\n\n La patiente est alors immédiatement traitée par la spiramycine (ROVAMYCINE@) 3 x 3 M UI/jour et dirigée vers un centre de diagnostic anténatal.\n Un examen sérologique de contrôle, réalisé 15 jours plus tard montre, avec les mêmes techniques, une augmentation des IgG (30 UI) et des IgM (12+).\n L’interrogatoire de la patiente révèle une stricte observation des mesures d’hygiène alimentaire à la maison mais quelques repas pris dans un restaurant d’entreprise.",
    "question": "Quels sont les stades de Toxoplasma gondii présents lors d’une infection humaine ? Les décrire.",
    "options": [],
    "reponse": "- Tachyzoites : trophozoïtes à développement rapide. Cellules d’environ 5-7 microns de long, en forme de virgule, avec un noyau .\n - Kystes tissulaires : remplis de bradyzoïtes (trophozoites à développement lent).",
@@ -5612,7 +5637,7 @@
    "id": "b131",
    "type": "ouverte",
    "theme": "Parasites",
-   "cas": "Madame Laure C., 32 ans, est enceinte de 5 mois. Elle est séronégative pour la toxoplasmose et suit les recommandations d’hygiène pour la prévention de la toxoplasmose. Elle ne possède pas de chat et habite un appartement à Paris. Elle est vaccinée contre la rubéole.\n Brusquement elle présente une fièvre à 38,5°C accompagnée d’asthénie et d’adénopathies cervicales.\n Le médecin prescrit un bilan biologique dont les résultats sont les suivants : - Hémogramme :\n - Sg Érythrocytes : 4,7 T/L\n - Sg Hématocrite : 0,42\n - Sg Hémoglobine : 130 g/L\n - Sg Leucocytes : 12 G/L\n\n Formule leucocytaire (valeur relative) :\n - Polynucléaires neutrophiles : 0,33\n - Polynucléaires éosinophiles : 0,07\n - Polynucléaires basophiles : 0\n - Lymphocytes : 0,38\n - Monocytes : 0,22\n\n Sg Vitesse de sédimentation érythrocytaire (1 h) : 45 mm\n Sérologie CMV : positive mais évoquant une infection ancienne.\n La dernière sérologie toxoplasme, effectuée 15 jours auparavant était négative.\n\n Une nouvelle détermination, traitée en parallèle, donne les résultats suivants sur le nouveau sérum\n - IgG anti- Toxoplasma gondii (technique ELISA) : 10 UI (seuil significatif 10 UI)\n - IgM anti- Toxoplasma gondii (technique ISAGA par immunocapture) : positif 9+ (seuil\n significatif> 6+)\n - Conclusion : présence d’lgM évoquant une séroconversion. Toxoplasmose évolutive.\n Résultat à confirmer.\n\n La patiente est alors immédiatement traitée par la spiramycine (ROVAMYCINE@) 3 x 3 M UI/jour et dirigée vers un centre de diagnostic anténatal.\n Un examen sérologique de contrôle, réalisé 15 jours plus tard montre, avec les mêmes techniques, une augmentation des IgG (30 UI) et des IgM (12+).\n L’interrogatoire de la patiente révèle une stricte observation des mesures d’hygiène alimentaire à la maison mais quelques repas pris dans un restaurant d’entreprise.",
+   "cas": "Madame Laure C., 32 ans, est enceinte de 5 mois. Elle est séronégative pour la toxoplasmose et suit les recommandations d’hygiène pour la prévention de la toxoplasmose. Elle ne possède pas de chat et habite un appartement à Paris. Elle est vaccinée contre la rubéole.\n Brusquement elle présente une fièvre à 38,5°C accompagnée d’asthénie et d’adénopathies cervicales.\n Le médecin prescrit un bilan biologique dont les résultats sont les suivants : - Hémogramme :\n - Sg Érythrocytes : 4,7 T/L\n - Sg Hématocrite : 0,42\n - Sg Hémoglobine : 130 g/L\n - Sg Leucocytes : 12 G/L\n\n Formule leucocytaire (valeur relative) :\n - Polynucléaires neutrophiles : 0,33\n - Polynucléaires éosinophiles : 0,07\n - Polynucléaires basophiles : 0\n - Lymphocytes : 0,38\n - Monocytes : 0,22\n\n Sg Vitesse de sédimentation érythrocytaire (1 h) : 45 mm\n Sérologie CMV : positive mais évoquant une infection ancienne.\n La dernière sérologie toxoplasme, effectuée 15 jours auparavant était négative.\n\n Une nouvelle détermination, traitée en parallèle, donne les résultats suivants sur le nouveau sérum\n - IgG anti- Toxoplasma gondii (technique ELISA) : 10 UI (seuil significatif 10 UI)\n - IgM anti- Toxoplasma gondii (technique ISAGA par immunocapture) : positif 9+ (seuil\n significatif> 6+)\n - Conclusion : présence d’IgM évoquant une séroconversion. Toxoplasmose évolutive.\n Résultat à confirmer.\n\n La patiente est alors immédiatement traitée par la spiramycine (ROVAMYCINE@) 3 x 3 M UI/jour et dirigée vers un centre de diagnostic anténatal.\n Un examen sérologique de contrôle, réalisé 15 jours plus tard montre, avec les mêmes techniques, une augmentation des IgG (30 UI) et des IgM (12+).\n L’interrogatoire de la patiente révèle une stricte observation des mesures d’hygiène alimentaire à la maison mais quelques repas pris dans un restaurant d’entreprise.",
    "question": "Quels sont les autres médicaments susceptibles d’être donnés à une femme subissant une séroconversion en fin de grossesse et chez laquelle le liquide amniotique et les échographies sont en faveur d’une toxoplasmose congénitale ?",
    "options": [],
    "reponse": "Pyriméthamine (MALOCIDE®) et sulfadiazine (ADIAZINE®).",
@@ -5703,7 +5728,7 @@
    "cas": "Monsieur A.D., agriculteur normand âgé de 35 ans, est hospitalisé pour une poussée d’ictère associée à une crampe douloureuse au niveau de l’hypocondre droit. Depuis trois mois, ce patient a maigri de quatre kilos et se sent de plus en plus fatigué et souvent nauséeux. L’examen clinique révèle une hépatomégalie objectivée par une légère ascension de la coupole diaphragmatique à la radiographie.\n Les examens biologiques effectués à l’arrivée donne les résultats suivants :\n Sg VS (1h) : 40 mm\n Sg Erythrocytes : 3,9 T/L\n Sg Leucocytes : 18,5 G/L\n Formule leucocytaire (valeurs relatives) :\n Polynucléaires : 0,43\n Polynucléaires : 0,35\n Polynucléaires : 0,01\n Lymphocytes : 0,17\n Monocytes : 0,04\n Se Bilirubine totale : 60 micromol/L dont 80% de bilirubine conjuguée Se Phosphatase alcaline (PAL) 30°C SFBC : 300 UI/L\n Se Gammaglutamyltransférase (GGT 30°C SFBC) : 50 UI/L\n Le lendemain de l’hospitalisation, il est prescrit un examen parasitologique des selles. Il permet, après utilisation, d’une technique de concentration, de poser le diagnostic d’une distomatose à Fasciola hepatica.",
    "question": "Quand et comment a probablement eu lieu l'infestation du patient ?",
    "options": [],
-   "reponse": "L'infestation a eu lieu au moins trois mois plus tôt par consommation de végétaux (cression, pissenlit, mâche...) servant de support aux cercaires enkystées (métacercaires).",
+   "reponse": "L'infestation a eu lieu au moins trois mois plus tôt par consommation de végétaux (cresson, pissenlit, mâche...) servant de support aux cercaires enkystées (métacercaires).",
    "senegal": "aucun_conflit",
    "noteSenegal": "",
    "sources": [
@@ -5725,7 +5750,7 @@
    "cas": "Mademoiselle C., âgée de 18 ans, et n’ayant jamais quitté la France métropolitaine présente depuis quinze jours une asthénie profonde avec fièvre modérée (38°C). L’examen clinique révèle des adénopathies cervicales non inflammatoires et légèrement douloureuses. Son médecin prescrit immédiatement un hémogramme qui donne les résultats suivants :\n Numération :\n Erythrocytes : 4,5 T/L\n Leucocytes : 9 G/L\n Formule leucocytaire (valeurs relatives) :\n Polynucléaires neutrophiles : 0,58\n Polynucléaires éosinophiles : 0,07\n Polynucléaires basophiles : 0,01\n Lymphocytes : 0,20\n Monocytes : 0,14\n Des examens biologiques complémentaires sont effectués. Tous sont normaux ou négatifs ; seul le diagnostic sérologique de la toxoplasmose donne les résultats suivants :\n Immunoglobuline G (méthode ELISA) : 30 UI/mL (seuil significatif :6 UI/mL)\n Immunoglobuline M (méthode ISAGA) : 12+ (seuil significatif :6 +)\n Le médecin pose le diagnostic d’une toxoplasmose acquise aiguë bénigne.",
    "question": "la forme de toxoplasmose acquise présentée par mademoiselle C. est-elle très fréquente ? Préciser votre réponse.",
    "options": [],
-   "reponse": "Non. Les formes inapparentes sans signes cliniques sont les plus nombreuses. Ce n'est que dans 15 à 20 % des cas que se manifeste la forme ganglionnaire avec la triade symptornatique: fièvre, adénopathies, asthénie.",
+   "reponse": "Non. Les formes inapparentes sans signes cliniques sont les plus nombreuses. Ce n'est que dans 15 à 20 % des cas que se manifeste la forme ganglionnaire avec la triade symptomatique: fièvre, adénopathies, asthénie.",
    "senegal": "aucun_conflit",
    "noteSenegal": "",
    "sources": [
@@ -5791,7 +5816,7 @@
    "cas": "Mademoiselle C., âgée de 18 ans, et n’ayant jamais quitté la France métropolitaine présente depuis quinze jours une asthénie profonde avec fièvre modérée (38°C). L’examen clinique révèle des adénopathies cervicales non inflammatoires et légèrement douloureuses. Son médecin prescrit immédiatement un hémogramme qui donne les résultats suivants :\n Numération :\n Erythrocytes : 4,5 T/L\n Leucocytes : 9 G/L\n Formule leucocytaire (valeurs relatives) :\n Polynucléaires neutrophiles : 0,58\n Polynucléaires éosinophiles : 0,07\n Polynucléaires basophiles : 0,01\n Lymphocytes : 0,20\n Monocytes : 0,14\n Des examens biologiques complémentaires sont effectués. Tous sont normaux ou négatifs ; seul le diagnostic sérologique de la toxoplasmose donne les résultats suivants :\n Immunoglobuline G (méthode ELISA) : 30 UI/mL (seuil significatif :6 UI/mL)\n Immunoglobuline M (méthode ISAGA) : 12+ (seuil significatif :6 +)\n Le médecin pose le diagnostic d’une toxoplasmose acquise aiguë bénigne.",
    "question": "Quel traitement est susceptible d’être prescrit à Mademoiselle C.",
    "options": [],
-   "reponse": "Le clinicien pourra avoir deux attitudes :\n Le plus souvent, aucun traitement n'esl prescrit car la toxoplasmose aiguë bénigne guérit de facon spontanée.\n En cas d'asthénie importante et prolongée, il pourra prescrire un traitement par la Spiramycine ou, de façon exceptionnelle par une association pyriméthamine-sulfamide.",
+   "reponse": "Le clinicien pourra avoir deux attitudes :\n Le plus souvent, aucun traitement n'est prescrit car la toxoplasmose aiguë bénigne guérit de façon spontanée.\n En cas d'asthénie importante et prolongée, il pourra prescrire un traitement par la Spiramycine ou, de façon exceptionnelle par une association pyriméthamine-sulfamide.",
    "senegal": "aucun_conflit",
    "noteSenegal": "",
    "sources": [
@@ -5994,7 +6019,7 @@
    "cas": "Monsieur Paul X., 25 ans, coopérant au Sénégal depuis 18 mois est hospitalisé à son retour en France. Il se plaint depuis 3-4 semaines de douleurs de l'hypochondre droit, accompagnées d'une fièvre oscillant entre 38 et 39,2 °C. L'examen clinique révèle une hépatomégalie, douloureuse à la palpation. Le bilan radiologique (scanner) objective une image lacunaire de 4 cm de diamètre, faisant poser le diagnostic d'abcès hépatique. A l’interrogatoire, le malade mentionne la survenue, au début de son séjour en Afrique, d'épisodes diarrhéiques qui ont été traités par des antiseptiques intestinaux et un anti-diarrhéique. Les résultats des analyses biologiques sont les suivants :\n Sg-- Vitesse de sédimentation (1 h): 80 mm\n Sg-- Erythrocytes : 4,6 T/L\n Sg-- Hématocrites : 0,42\n Sg-- Leucocytes : 13 G/L\n Formule leucocytaire:\n Polynucléaires neutrophiles :0,85\n Polynucléaires éosinophiles :0,01\n Polynucléaires basophiles :0,00\n Lymphocytes : 0,11\n Monocytes : :0,03\n Pl-- Fibrinogène : :6,1 g/l (18 μmol/L)\n Se-- Transaminases:\n ALAT : :25 UI/L\n ASAT: :20 UI/L\n Pl-- Bilirubine totale :10 μmol/l\n Se-- C réactive protéine :40 mg/l (N < 10 mg/1)\n L'examen bactériologique des selles est normal et celui des urines est négatif; l’examen parasitologique des selles montre de rares kystes d'amibes et de Giardia. La sérologie parasitaire est fortement évocatrice d'une amibiase.\n Le diagnostic d'abcès hépatique amibien est posé. Après drainage chirurgical de l’abcès et traitement médicamenteux spécifique (ornidazole: Tibéral ® en perfusion, à raison de 1,5 g/j pendant 5 jours), l'évolution est favorable.",
    "question": "Quand et comment ce malade s'est probablement contaminé",
    "options": [],
-   "reponse": "Au cours de son séjour en Afrique, par ingestion d'eau ou d'alimenrs (légumes crus fruits) contaminés par des kystes du protozoaire.",
+   "reponse": "Au cours de son séjour en Afrique, par ingestion d'eau ou d'aliments (légumes crus, fruits) contaminés par des kystes du protozoaire.",
    "senegal": "aucun_conflit",
    "noteSenegal": "",
    "sources": [
@@ -6192,7 +6217,7 @@
    "cas": "Monsieur Paul X., 25 ans, coopérant au Sénégal depuis 18 mois est hospitalisé à son retour en France. Il se plaint depuis 3-4 semaines de douleurs de l'hypochondre droit, accompagnées d'une fièvre oscillant entre 38 et 39,2 °C. L'examen clinique révèle une hépatomégalie, douloureuse à la palpation. Le bilan radiologique (scanner) objective une image lacunaire de 4 cm de diamètre, faisant poser le diagnostic d'abcès hépatique. A l’interrogatoire, le malade mentionne la survenue, au début de son séjour en Afrique, d'épisodes diarrhéiques qui ont été traités par des antiseptiques intestinaux et un anti-diarrhéique. Les résultats des analyses biologiques sont les suivants :\n Sg-- Vitesse de sédimentation (1 h): 80 mm\n Sg-- Erythrocytes : 4,6 T/L\n Sg-- Hématocrites : 0,42\n Sg-- Leucocytes : 13 G/L\n Formule leucocytaire:\n Polynucléaires neutrophiles :0,85\n Polynucléaires éosinophiles :0,01\n Polynucléaires basophiles :0,00\n Lymphocytes : 0,11\n Monocytes : :0,03\n Pl-- Fibrinogène : :6,1 g/l (18 μmol/L)\n Se-- Transaminases:\n ALAT : :25 UI/L\n ASAT: :20 UI/L\n Pl-- Bilirubine totale :10 μmol/l\n Se-- C réactive protéine :40 mg/l (N < 10 mg/1)\n L'examen bactériologique des selles est normal et celui des urines est négatif; l’examen parasitologique des selles montre de rares kystes d'amibes et de Giardia. La sérologie parasitaire est fortement évocatrice d'une amibiase.\n Le diagnostic d'abcès hépatique amibien est posé. Après drainage chirurgical de l’abcès et traitement médicamenteux spécifique (ornidazole: Tibéral ® en perfusion, à raison de 1,5 g/j pendant 5 jours), l'évolution est favorable.",
    "question": "Comment expliquez-vous la localisation de cette parasitose ?",
    "options": [],
-   "reponse": "L'amibiase hépatique est une complication possible d'une amibiase intestinale non traitée ou mal traitée. A partir des ulcérations coliques. les trophozoites d'Entameeba histolytica migrent par voie sanguine (veines mésentériques et système porte) et ils gagnent le foie.",
+   "reponse": "L'amibiase hépatique est une complication possible d'une amibiase intestinale non traitée ou mal traitée. A partir des ulcérations coliques. les trophozoites d'Entamoeba histolytica migrent par voie sanguine (veines mésentériques et système porte) et ils gagnent le foie.",
    "senegal": "aucun_conflit",
    "noteSenegal": "",
    "sources": [
@@ -6739,7 +6764,7 @@
    "id": "b193",
    "type": "ouverte",
    "theme": "Parasites",
-   "cas": "Monsieur X., 35 ans, ingénieur en poste en Afrique centrale, consulte à l’occasion d’un voyage en France. Il se plaint d’une fatigue chronique accompagnant un amaigrissement, et plus récemmement de l’apparition de lésions buccales (dépôts blanchâtres). La recherche d’une contamination par le VIH s’avère positive.",
+   "cas": "Monsieur X., 35 ans, ingénieur en poste en Afrique centrale, consulte à l’occasion d’un voyage en France. Il se plaint d’une fatigue chronique accompagnant un amaigrissement, et plus récemment de l’apparition de lésions buccales (dépôts blanchâtres). La recherche d’une contamination par le VIH s’avère positive.",
    "question": "Dans les mois qui suivent, le patient développe une encéphalite. Quel protozoaire peut-être responsable, et comment l’expliquer vous ?",
    "options": [],
    "reponse": "La toxoplasmose est une infection parasitaire très fréquente, due à Toxoplasma gondii, qui persiste dans l'organisme à l'état de kystes microscopiques chez l'individu sain (à sérologie positive pour la toxoplasmose) tant que le système immunitaire contrôle l’infection.\n Lors de l'installation d'un déficit immunitaire, le parasite peut prolifèrer dans les organes qui l'hébergent, en particulier le cerveau, provoquant maux de tête, fièvre, troubles de la vision. Un échec thérapeutique peut être à l'origine de cette infection opportuniste survenant chez un patient immunodéprimé.\n L'homme qui n'a jamais été en contact avec le parasite antérieurement (sérologie négative pour la toxoplasmose), peut également se contaminer par ingestion d'aliments souillés ou par contact avec les chats (surtout leurs excréments), et développer une infection clinique, surtout s'il est immunodéprimé.",
@@ -7207,7 +7232,7 @@
    "cas": "Véronique H..., 26 ans, célibataire, se rend en consultation au centre médico-social à cause de brûlures vaginales. A l’interrogatoire, elle précise que les symptômes ont débuté 48 heures plus tôt et leur intensité empêche tout rapport sexuel. Cette jeune femme est sous contraception orale ; elle confirme n’avoir jamais eu auparavant d’épisodes similaires. Son partenaire ne se plaint d’aucun symptôme. L’examen gynécologique, très pénible pour la patiente, objective une inflammation importante de la muqueuse vulvo-vaginale, accompagnée de leucorrhées purulentes. Un prélèvement cervico-vaginal est pratiqué et l’examen microscopique immédiat à l’état frais met en évidence des polynucléaires altérés et de nombreuses formes végétatives flagellées, mobiles, mesurant 15 à 20 μm. Une mise en culture des sécrétions vaginales est également effectuée sur milieux spéciaux : les résultats obtenus 3 jours plus tard montrent la présence de très rares colonies de Candida albicans. Les recherches des autres micro-organismes sont négatives.",
    "question": "Quelle est l’origine de la contamination ? Comment expliquez-vous que le partenaire de cette patiente soit asymptomatique ? Quels prélèvements doivent être pratiqués chez l’homme pour mettre en évidence le parasite ?",
    "options": [],
-   "reponse": "Ce parasite est obligatoirement transmis par contact sexuel: en effet. le parasite est très fragile et il ne peut persister dans l'environnement car il ne s'enkyste pas. La trichomonase uro-génitale est une M.S.T. et c'est très certainement son partenaire qui l'a contaminé. Chez l'homme cette infection est dans la plupart des cas asymptomatique (85 à 90 %), ce qui explique que la maladie est souvent méconnue. Chez l'homme, le parasite doit être recherché dans les urines (prélèvement du « premier jet» le matin) ou dans le prélèvement urétral ou encore dans les sécrétions prostatiques, par examen microscopique à l'état frais et par mise en culture.",
+   "reponse": "La trichomonase est une infection sexuellement transmissible : le partenaire est l'origine la plus probable. Chez l'homme, la plupart des infections ne donnent aucun signe ; la maladie passe donc souvent inaperçue. Chez l'homme, on recherche le parasite dans l'urine, le prélèvement urétral ou le sperme, par culture.",
    "senegal": "aucun_conflit",
    "noteSenegal": "",
    "sources": [
@@ -7215,12 +7240,17 @@
      "nom": "OMS, trichomoniasis",
      "url": "https://www.who.int/fr/news-room/fact-sheets/detail/trichomoniasis",
      "date": "21 novembre 2025"
+    },
+    {
+     "nom": "Manuel MSD, Trichomonase",
+     "url": "https://www.msdmanuals.com/fr/professional/maladies-infectieuses/infections-sexuellement-transmissibles-ist/trichomonase",
+     "date": "29/12/2026"
     }
    ],
-   "noteRelecteur": "Forme sans signe confirmée. Prélèvements à relire.",
+   "noteRelecteur": "Réponse réécrite au second contrôle : « obligatoirement » et « 85 à 90 % » n'étaient pas retrouvés dans les sources.",
    "verification": "Confirmée en partie",
    "mediqal": "2530",
-   "modifiee": false
+   "modifiee": true
   },
   {
    "id": "b244",
@@ -7311,7 +7341,7 @@
    "cas": "",
    "question": "Tuberculose. Quelle est la coloration spécifique utilisée pour mettre en évidence le bacille de la tuberculose à l’examen microscopique ?",
    "options": [],
-   "reponse": "Ziehl-Neelson",
+   "reponse": "Ziehl-Neelsen",
    "senegal": "aucun_conflit",
    "noteSenegal": "",
    "sources": [
@@ -7333,7 +7363,7 @@
    "cas": "Monsieur X., âgé de 72 ans, ancien agriculteur, vit à la campagne avec ses deux chiens. Il présente depuis quelques semaines une baisse de l'état général, une asthénie, un fébricule et une toux accompagnée de dyspnée ramenant une expectoration souvent striée de sang. Parmi les antécédents, on note une tuberculose pulmonaire 12 ans auparavant traitée par l'association: isoniazide (5 mg/kg!]), éthambutol (20 mg/kg/j) et rifampicine (10 mg/kg/j). L'examen radiologique du thorax prescrit par son médecin traitant objective, dans le lobe pulmonaire supérieur gauche, deux opacités arrondies de 2 et 3 cm de diamètre. Il prescrit également un hémogramme, une vitesse de sédimentation, un examen microbiologique des crachats, une sérologie aspergillaire. Les résultats du bilan biologique sont les suivants:\n Sg-- Vitesse de sédimentation (1 h) : 45 mm\n Sg- - Erythrocytes : 4,8 T/L\n Sg- - Hématocrite : 0,42\n Sg- - Hémoglobine : 145 g/L\n Sg- - Leucocytes : 6 G/L\n Formule leucocytaire:\n polynucléaires neutrophiles : 0,63\n polynucléaires éosinophiles : 0,02\n polynucléaires basophiles : 0,00\n lymphocytes : 0,30\n monocytes : 0,05\n L'examen bactériologique direct des crachats ne met pas en évidence de germes pathogènes. Après cultures la recherche de bacilles de Koch (BK) et de champignons est négative. La sérologie aspergillaire montre à l'immunoélectrophorèse 8 arcs de précipitation face à Aspergillus fumigatus, avec réactions enzymatiques (chymotrypsine et catalase) positives. Le diagnostic d'aspergillose pulmonaire est posé.",
    "question": "Quel est le principe de mise en évidence de Mycobacterium tuberculosis à l'examen direct dans une expectoration?",
    "options": [],
-   "reponse": "La mise en évidence de Mycobacterium tuberculosis repose sur la coloration de Ziehl-Nielsen ou celle à l'auramine (fluorescence directe) qui caractérise l'acido-alcoolo-résistance des mycobactéries.",
+   "reponse": "La mise en évidence de Mycobacterium tuberculosis repose sur la coloration de Ziehl-Neelsen ou celle à l'auramine (fluorescence directe) qui caractérise l'acido-alcoolo-résistance des mycobactéries.",
    "senegal": "aucun_conflit",
    "noteSenegal": "",
    "sources": [
@@ -7448,8 +7478,8 @@
      "date": "13/12/2021"
     }
    ],
-   "noteRelecteur": "Dose et métabolisme confirmés. Passage dans le liquide cérébrospinal à relire.",
-   "verification": "Confirmée en partie",
+   "noteRelecteur": "Dose, métabolisme et passage dans le liquide cérébrospinal confirmés.",
+   "verification": "Confirmée",
    "mediqal": "12401",
    "modifiee": false
   },
@@ -7476,10 +7506,15 @@
      "nom": "RIMIFON 150 mg, comprimé",
      "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/69568222/extrait#tab-rcp",
      "date": "13/12/2021"
+    },
+    {
+     "nom": "Pan African Medical Journal, Lupus érythémateux systémique induit par l'isoniazide (2015)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4577625/",
+     "date": "29/12/2026"
     }
    ],
-   "noteRelecteur": "Le syndrome lupique n'est pas retrouvé dans la notice consultée.",
-   "verification": "Confirmée en partie",
+   "noteRelecteur": "Le lupus n'est pas dans la notice consultée ; il est décrit dans un article médical (rare).",
+   "verification": "Confirmée",
    "mediqal": "19416",
    "modifiee": false
   },
@@ -8004,7 +8039,7 @@
    "cas": "Madame E. Françoise, 31 ans, 1,65 m, 60 kg, sous contraception orale, consulte pour amaigrissement de 8 kg en 3 mois, asthénie et dyspnée. L'examen radiographique pulmonaire montre un nodule calcifié, un infiltrat du sommet pulmonaire droit et une adénopathie homolatérale hilaire. Cette femme n'a jamais été vaccinée par le BCG, et l'IDR pratiquée est positive. Les examens bactériologiques confirmeront par ailleurs le diagnostic de tuberculose pulmonaire.\n Dans un premier temps, une triple antibiothérapie est mise en route pour 3 mois associant:\n RIFADINE® (rifampicine)\n RIMIFON® (isoniazide)\n et MYAMBUTOL® (éthambutol)\n L'évolution sous ce traitement va être progressivement favorable. Toutefois le bilan de fin du 2ème mois montre une augmentation des transaminases à des taux 10 fois supérieurs à la limite supérieure de la normale.",
    "question": "Quel « risque» présente cette femme sous contraception orale du fait de l'introduction de la thérapeutique antituberculeuse? Pourquoi? Quelle mesure pratique est-il nécessaire d'adopter?",
    "options": [],
-   "reponse": "Cene femme présente le «risque» de grossesse. En effet la rifampicine est un inducteur enzymatique, ce qui va augmenter la métabolisation des contraceptifs oraux et entraîner une diminution de leur efficacité. Il sera donc nécessaire de changer de type de contraception.",
+   "reponse": "Cette femme présente le «risque» de grossesse. En effet la rifampicine est un inducteur enzymatique, ce qui va augmenter la métabolisation des contraceptifs oraux et entraîner une diminution de leur efficacité. Il sera donc nécessaire de changer de type de contraception.",
    "senegal": "aucun_conflit",
    "noteSenegal": "",
    "sources": [
@@ -8048,7 +8083,7 @@
    "cas": "Madame E. Françoise, 31 ans, 1,65 m, 60 kg, sous contraception orale, consulte pour amaigrissement de 8 kg en 3 mois, asthénie et dyspnée. L'examen radiographique pulmonaire montre un nodule calcifié, un infiltrat du sommet pulmonaire droit et une adénopathie homolatérale hilaire. Cette femme n'a jamais été vaccinée par le BCG, et l'IDR pratiquée est positive. Les examens bactériologiques confirmeront par ailleurs le diagnostic de tuberculose pulmonaire.\n Dans un premier temps, une triple antibiothérapie est mise en route pour 3 mois associant:\n RIFADINE® (rifampicine)\n RIMIFON® (isoniazide)\n et MYAMBUTOL® (éthambutol)\n L'évolution sous ce traitement va être progressivement favorable. Toutefois le bilan de fin du 2ème mois montre une augmentation des transaminases à des taux 10 fois supérieurs à la limite supérieure de la normale.",
    "question": "Quel paramètre clinique est-il nécessaire de surveiller chez un patient sous éthambutol? Pourquoi?",
    "options": [],
-   "reponse": "Il est nécessaire de pratiquer une surveillance optalmologique. Ce médicament peut en effet provoquer des anomalies du champ visuel. des troubles de la vision des couleurs et entraîner une névrite optique rétrobulbaire.",
+   "reponse": "Il est nécessaire de pratiquer une surveillance ophtalmologique. Ce médicament peut en effet provoquer des anomalies du champ visuel. des troubles de la vision des couleurs et entraîner une névrite optique rétrobulbaire.",
    "senegal": "aucun_conflit",
    "noteSenegal": "",
    "sources": [
@@ -8154,7 +8189,7 @@
      "date": "2025"
     }
    ],
-   "noteRelecteur": "",
+   "noteRelecteur": "La méthode radiométrique est ancienne : c'est la recherche par PCR qui est rapide aujourd'hui.",
    "verification": "Confirmée",
    "mediqal": "4736",
    "modifiee": false
@@ -8625,7 +8660,7 @@
    "question": "(cochez la réponse juste) Quel traitement preconisez-vous ?",
    "options": [
     "Ampicilline + gentamicine",
-    "Chloramphénlcol",
+    "Chloramphénicol",
     "Vibramycine + gentamicine",
     "Rifampicine + Isonlazide + pyrazlnamlde + éthambutol",
     "Antirétroviraux"
@@ -8784,8 +8819,8 @@
    "options": [
     "L'anergie tuberculine",
     "L'hypergammaglobulinémie",
-    "Un compte absolu en Iymphocytes CD8 + du sang augmenté",
-    "Un compte absolu en Iymphocytes CD4 + du sang diminué de façon constante",
+    "Un compte absolu en lymphocytes CD8 + du sang augmenté",
+    "Un compte absolu en lymphocytes CD4 + du sang diminué de façon constante",
     "Une absence de réponse prolifération lymphocytaire en présence de mitogènes T (PHA ou CONA)"
    ],
    "reponse": [
@@ -9193,7 +9228,7 @@
    "cas": "Marc P., 26 ans, est séropositif pour le VIH1 depuis 8 ans. Il est actuellement traité par une trithérapie antirétrovirale comprenant de la zidovudine. Il doit être hospitalisé pour une brusque diminution de l’acuité visuelle. Un bilan biologique complet ainsi qu’un examen du fond d’œil sont prescrits. Les ophtalmologistes diagnostiquent une rétinite. Un traitement par ganciclovir (CYMÉVAN®) est institué.\n\n Les résultats du bilan biologique sanguin sont les suivants :\n PI Urée : 4,1 mmol/L\n PI Créatinine : 69 micromol/L\n PI Glucose : 4,9 mmol/L\n Se Protéines totales : 66 g/L\n Se Albumine : 38 g/L\n Se ASAT : 25 UI/L\n Se ALAT : 18 UI/L\n Se PAL : 80 UI/L\n Se GGT : 20 UI/L\n Se Bilirubine totale : 14 micromol/L\n Sg Leucocytes : 2,7 G/L\n - polynucléaires neutrophiles : 0,55\n - polynucléaires éosinophiles : 0,04\n - polynucléaires basophiles : 0,01\n - lymphocytes : 0,2\n - monocytes : 0,2\n\n Sg Hémoglobine : 102 g/L\n Sg VGM : 109 fL\n Sg CCMH : 34 %\n Sg TCMH : 31 pg\n Sg Thrombocytes : 100 G/L\n Sg Lymphocytes CD4 : 0,03 G/L",
    "question": "Commenter le bilan biologique.",
    "options": [],
-   "reponse": "Le bilan biochimique est normal. Au niveau hématologique on observe une pancytopénie :\n - leucopénie associant une neutropénie (1485/microL) et une lymphopénie (540/microL).\n A noter que le pourcentage élevé de monocytes ne traduit aucunement une réelle monocytose (540/microL) mais n’est que la conséquence de la diminution des autres populations leucocytaires. .\n - Anémie macrocytaire normochrome dont le caractère régénératif ou pas n’est pas précisé (taux de réticulocytes).\n - Thrombopénie\n Cette pancytopénie est vraisemblablement partiellement liée à la prise de zidovudine, molécule connue pour être anémiante et neutropéniante. De plus, les thrombopénies modérées sont très fréquentes chez les porteurs du VIH. Enfin, la Iymphopénie est liée à la destruction des lymphocytes CD4 + par le VIH (ici le taux de CD4 est très bas).",
+   "reponse": "Le bilan biochimique est normal. Au niveau hématologique on observe une pancytopénie :\n - leucopénie associant une neutropénie (1485/microL) et une lymphopénie (540/microL).\n A noter que le pourcentage élevé de monocytes ne traduit aucunement une réelle monocytose (540/microL) mais n’est que la conséquence de la diminution des autres populations leucocytaires. .\n - Anémie macrocytaire normochrome dont le caractère régénératif ou pas n’est pas précisé (taux de réticulocytes).\n - Thrombopénie\n Cette pancytopénie est vraisemblablement partiellement liée à la prise de zidovudine, molécule connue pour être anémiante et neutropéniante. De plus, les thrombopénies modérées sont très fréquentes chez les porteurs du VIH. Enfin, la lymphopénie est liée à la destruction des lymphocytes CD4 + par le VIH (ici le taux de CD4 est très bas).",
    "senegal": "aucun_conflit",
    "noteSenegal": "",
    "sources": [
@@ -9518,10 +9553,10 @@
    "id": "b398",
    "type": "ouverte",
    "theme": "VIH et hépatites",
-   "cas": "Monsieur X., 35 ans, ingénieur en poste en Afrique centrale, consulte à l’occasion d’un voyage en France. Il se plaint d’une fatigue chronique accompagnant un amaigrissement, et plus récemmement de l’apparition de lésions buccales (dépôts blanchâtres). La recherche d’une contamination par le VIH s’avère positive.",
+   "cas": "Monsieur X., 35 ans, ingénieur en poste en Afrique centrale, consulte à l’occasion d’un voyage en France. Il se plaint d’une fatigue chronique accompagnant un amaigrissement, et plus récemment de l’apparition de lésions buccales (dépôts blanchâtres). La recherche d’une contamination par le VIH s’avère positive.",
    "question": "La symptomatologie est évocatrice de l’évolution de l’infection à VIH. Quel(s) examen(s) peut (peuvent) apporter des informations sur le statut virologique et immunologique du patient ?",
    "options": [],
-   "reponse": "Il est possible, par des techniques de biologie moléculaire (par exemple RT - PCR) de quantifier l'ARN virale plasmatique, assimilé à la \"charge virale\"; exprimé en nombre de copies/ml de plasma (nombre absolu ou logarithme décimal); l'ARN viral est un bon marqueur prédicitf de la progression de la maladie. I1 n'existe cependant pas de valeur seuil au dessous de laquelle il n'existerait pas de progression clinique, par contre les variations de la charge virale sont informatives.\n Le nombre de lymphocytes T CD4 du sang est également un bon marqueur pour prédire la progression, particulièrement quand il descend en dessous de 0,4 G/L (les valeurs considérées comme normales se situent entre 0,5 et 1,6 G/L). Chez le sujet cliniquement stable (dit non progresseur), le nombre de lymphocytes T CD4 peut rester normal ou subnormal et stable pendant des années.",
+   "reponse": "Il est possible, par des techniques de biologie moléculaire (par exemple RT - PCR) de quantifier l'ARN virale plasmatique, assimilé à la \"charge virale\"; exprimé en nombre de copies/ml de plasma (nombre absolu ou logarithme décimal); l'ARN viral est un bon marqueur prédictif de la progression de la maladie. Il n'existe cependant pas de valeur seuil au dessous de laquelle il n'existerait pas de progression clinique, par contre les variations de la charge virale sont informatives.\n Le nombre de lymphocytes T CD4 du sang est également un bon marqueur pour prédire la progression, particulièrement quand il descend en dessous de 0,4 G/L (les valeurs considérées comme normales se situent entre 0,5 et 1,6 G/L). Chez le sujet cliniquement stable (dit non progresseur), le nombre de lymphocytes T CD4 peut rester normal ou subnormal et stable pendant des années.",
    "senegal": "aucun_conflit",
    "noteSenegal": "",
    "sources": [
@@ -9889,7 +9924,7 @@
    "cas": "Une jeune femme âgée de 20 ans, consulte son médecin généraliste pour ictère. Il est noté le retour récent d’un voyage en Afrique tropicale. La patiente signale un malaise général ayant évolué plusieurs jours avant la survenue d’un ictère, avec fièvre, douleurs de l’hypochondre droit, anorexie et nausées. Les examens biologiques, prescrits par le médecin généraliste, donnent les résultats suivants :\n Sg Erythrocytes : 4,7 T/L\n Sg Leucocytes : 5 G/L\n Sg Hématocrite : 0,40\n Sg Hémoglobine : 115 g/L\n Se ALAT (TGP) 30°C SFBC : 800 UI/L\n Se ASAT (TGO) 30°C SFBC : 600 UI/L\n Pl Bilirubine totale : 50 micromol/L\n Pl Bilirubine conjuguée : 40 micromol/L\n Se Gamma GT : 70 UI/L",
    "question": "Compte-tenu de la notion de voyage récent en Afrique, des examens sérologiques sont demandés et donnent les résultats suivants :\n Ac anti-VHA Ig totales: positif\n Ac anti-VHA IgM : positif\n Ag HBs: négatif\n Ac anti-HBc IgM: négatif\n Commenter les résultats sérologiques. Quel est le diagnostic à envisager ?",
    "options": [],
-   "reponse": "- Sérologie hépatite B négative.\n - Sérologie hépatite A positive, la présence d'lgM signe une infection récente.\n - Diagnostic: hépatite virale A aiguë.",
+   "reponse": "- Sérologie hépatite B négative.\n - Sérologie hépatite A positive, la présence d'IgM signe une infection récente.\n - Diagnostic: hépatite virale A aiguë.",
    "senegal": "aucun_conflit",
    "noteSenegal": "",
    "sources": [
@@ -9982,7 +10017,7 @@
    "cas": "Un patient de sexe masculin, âgé de 39 ans, consulte pour un état de fatigue d’apparition brutale associé à des arthralgies, des céphalées, des nausées, des vomissements et un prurit. L’interrogatoire du patient nous apprend que le patient a effectué, il y a moins de deux mois, un voyage d’un mois en Asie du Sud-Est.\n Dans ce but, il s’est fait vacciner contre l’hépatite B, et prescrire une chimioprophylaxie antimalarique. Il a effectué ce voyage dans les conditions précaires (« sac sur le dos » et « couchage chez l’habitant »). L’examen clinique révèle un ictère conjonctival sans hépatomégalie. Un bilan biologique est prescrit qui donne les résultats suivants :\n Bilan hépatique :\n Pl Taux du complexe prothrombinique 95% Se Bilirubine totale 61 μmol/L\n Se Bilirubine conjuguée 49 μmol/L\n Se ASAT 30°C SFBC 1925 UI/L\n Se ALAT 30°C SFBC 2150 UI/L Se PAL 30°C SFBC 170 UI/L\n Se GGT 30°C SFBC 110 UI/L Sérologie virale :\n Ag HBs : négatif\n Anticorps anti-HBs positif IgM anti-HBc négatif\n IgM anti-VHA positif Anticorps anti-VHC négatif",
    "question": "Existe-t’il une prophylaxie spécifique de cette pathologie ? Si oui, laquelle (préciser le principe et les modalités d’utilisation) ?",
    "options": [],
-   "reponse": "Oui. Il existe une vaccination à l’aide d’un vaccin entier inactivé administré par inoculation intramusculaire. Modalités chez l’adulte : une dose, suivie d’un rappel (1 dose) 6 à 12 mois plus tard. L’immunité persiste environ 10 ans. Il existe un dosage enfant et un dosage adulte.",
+   "reponse": "Oui. Il existe une vaccination à l’aide d’un vaccin entier inactivé administré par inoculation intramusculaire. Modalités chez l’adulte : une dose, suivie d’un rappel (1 dose) 6 à 12 mois plus tard. La protection est de longue durée : plus de 97 % des personnes suivies avaient encore des anticorps 20 ans après deux doses. Il existe un dosage enfant et un dosage adulte.",
    "senegal": "conforme",
    "noteSenegal": "Le vaccin contre l'hépatite A ne figure pas parmi les vaccins de la liste nationale 2018.",
    "sources": [
@@ -9995,12 +10030,17 @@
      "nom": "Recommandations sanitaires aux voyageurs (France)",
      "url": "https://afpa.org/content/uploads/2025/07/Recommandations_voyageurs_2025.pdf",
      "date": "2025"
+    },
+    {
+     "nom": "Manuel MSD, Vaccin contre l'hépatite A",
+     "url": "https://www.msdmanuals.com/fr/professional/maladies-infectieuses/vaccination/vaccin-contre-l-h%C3%A9patite-a-hepa",
+     "date": "29/12/2026"
     }
    ],
-   "noteRelecteur": "Vaccin inactivé et rappel confirmés. La durée de 10 ans est à relire.",
+   "noteRelecteur": "La durée d'origine (10 ans) était dépassée : elle a été corrigée au second contrôle.",
    "verification": "Confirmée en partie",
    "mediqal": "2286",
-   "modifiee": false
+   "modifiee": true
   },
   {
    "id": "r1",
@@ -12285,7 +12325,7 @@
     "L'autoclavage",
     "La cryodessication",
     "La nébulisation",
-    "L'irradiation par rayon X",
+    "Le tamisage",
     "La filtration"
    ],
    "reponse": [
@@ -12301,11 +12341,11 @@
      "date": "2025"
     }
    ],
-   "noteRelecteur": "QCM repris de FrenchMedMCQA. La Pharmacopée cite les rayons gamma et les électrons, pas les rayons X.",
+   "noteRelecteur": "QCM repris de FrenchMedMCQA. La source confirme les réponses A et E. L'option D, « L'irradiation par rayon X », était discutable : elle a été remplacée au second contrôle.",
    "verification": "Réponse retrouvée dans la source",
    "mediqal": "",
    "fmq": "d1e375801221a3b64d3ed87fda9fe6dcfe7d81c104c2e5c89fcfd6c379f83878",
-   "modifiee": false
+   "modifiee": true
   },
   {
    "id": "f2",
@@ -12724,7 +12764,7 @@
      "date": "11/2024"
     }
    ],
-   "noteRelecteur": "QCM repris de FrenchMedMCQA.",
+   "noteRelecteur": "QCM repris de FrenchMedMCQA. Les options B et E, comptées fausses, reposent sur la définition classique de la biodisponibilité.",
    "verification": "Réponse retrouvée dans la source",
    "mediqal": "",
    "fmq": "8b34c8eff46a7a9158486a053e958b94d6eb9485decd3e0696fc904b346f968d",
@@ -12762,7 +12802,7 @@
      "date": "11/2024"
     }
    ],
-   "noteRelecteur": "QCM repris de FrenchMedMCQA.",
+   "noteRelecteur": "QCM repris de FrenchMedMCQA. La source confirme B. Le mot « le plus important » de la réponse C est à relire.",
    "verification": "Réponse retrouvée dans la source",
    "mediqal": "",
    "fmq": "5f56ee6db4fe94692724c6b32858d1e50d90b2d6ed67c5042e05306d532bb05d",
@@ -13017,7 +13057,7 @@
      "date": "10/07/2019"
     }
    ],
-   "noteRelecteur": "QCM repris de FrenchMedMCQA.",
+   "noteRelecteur": "QCM repris de FrenchMedMCQA. Réponse D confirmée. L'option A (vigabatrine), comptée fausse, n'est pas traitée par la source.",
    "verification": "Réponse retrouvée dans la source",
    "mediqal": "",
    "fmq": "fdb6abe7116f25d163f24c2d0e580fb48c0b1b5f65e2903131e282890797458f",
@@ -13086,37 +13126,6 @@
    "modifiee": false
   },
   {
-   "id": "f26",
-   "type": "qcm",
-   "theme": "Intoxications",
-   "cas": "",
-   "question": "Parmi les facteurs suivants, lequel n'est pas aggravant en cas d'intoxication par le paracétamol ?",
-   "options": [
-    "Alcoolisme chronique",
-    "Malnutrition",
-    "Prise d'inducteur du cytochrome P450",
-    "Ingestion simultanée d'acide acétylsalicylique",
-    "Déficit en glutathion"
-   ],
-   "reponse": [
-    "D"
-   ],
-   "senegal": "aucun_conflit",
-   "noteSenegal": "",
-   "sources": [
-    {
-     "nom": "Manuel MSD, Intoxication par le paracétamol",
-     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/intoxications-empoisonnements/intoxication-par-le-parac%C3%A9tamol",
-     "date": "consulté le 29/12/2026"
-    }
-   ],
-   "noteRelecteur": "QCM repris de FrenchMedMCQA.",
-   "verification": "Réponse retrouvée dans la source",
-   "mediqal": "",
-   "fmq": "f33cb4d62d2647e6ea005a2043e4d691d8265a0fa355f8f5dc303dd715d2bbc8",
-   "modifiee": false
-  },
-  {
    "id": "f27",
    "type": "qcm",
    "theme": "Intoxications",
@@ -13173,7 +13182,7 @@
      "date": "04/2025"
     }
    ],
-   "noteRelecteur": "QCM repris de FrenchMedMCQA.",
+   "noteRelecteur": "QCM repris de FrenchMedMCQA. Réponses C et E confirmées. Les options B et D, comptées fausses, ne sont pas traitées par la source.",
    "verification": "Réponse retrouvée dans la source",
    "mediqal": "",
    "fmq": "fd77b39ec2d87f83ad94cbfc78889b03a9d1f7d5f4425347b893a9b28a1b67f8",
@@ -13236,7 +13245,7 @@
      "date": "consulté le 29/12/2026"
     }
    ],
-   "noteRelecteur": "QCM repris de FrenchMedMCQA.",
+   "noteRelecteur": "QCM repris de FrenchMedMCQA. Réponses A et C confirmées. Pour l'option D, la source ne donne pas le flumazénil contre le méprobamate.",
    "verification": "Réponse retrouvée dans la source",
    "mediqal": "",
    "fmq": "6698df00f3e7dfe90cb5c0975cba69620af908fe8a19b9f2425e46d1dfc29eca",
@@ -13267,7 +13276,7 @@
      "date": "consulté le 29/12/2026"
     }
    ],
-   "noteRelecteur": "QCM repris de FrenchMedMCQA.",
+   "noteRelecteur": "QCM repris de FrenchMedMCQA. Réponse E par élimination : la source ne cite pas les folates pour l'éthylène glycol. Point à relire.",
    "verification": "Réponse retrouvée dans la source",
    "mediqal": "",
    "fmq": "a4f4302a10b611254de8d30e7c77cf208331c6de2570f4dda45b04bd48139278",
@@ -13618,7 +13627,7 @@
     "Présence quasi-exclusive de trophozoites",
     "Présence de tache de Maurer",
     "Présence de gamétocytes possibles",
-    "Absence de schizontes"
+    "Schizontes rares"
    ],
    "reponse": [
     "A"
@@ -13632,11 +13641,11 @@
      "date": "consulté le 29/12/2026"
     }
    ],
-   "noteRelecteur": "QCM repris de FrenchMedMCQA. La source écrit « rares » pour les schizontes dans le sang, pas « absents ».",
+   "noteRelecteur": "QCM repris de FrenchMedMCQA. L'option E était « Absence de schizontes » ; la source dit « rares ». Elle a été corrigée au second contrôle.",
    "verification": "Réponse retrouvée dans la source",
    "mediqal": "",
    "fmq": "c43481d85cb4799aed6ee31052e2ef84df0d8a4e69174b109eadf822f9210402",
-   "modifiee": false
+   "modifiee": true
   },
   {
    "id": "f43",
@@ -13663,7 +13672,7 @@
      "date": "consulté le 29/12/2026"
     }
    ],
-   "noteRelecteur": "QCM repris de FrenchMedMCQA.",
+   "noteRelecteur": "QCM repris de FrenchMedMCQA. Atteinte pulmonaire confirmée au second contrôle : l'infection peut passer du foie au poumon.",
    "verification": "Réponse retrouvée dans la source",
    "mediqal": "",
    "fmq": "6b420aa8e5f66f65505d7d0d135084b5beb4f007c4935f98e519b2d5776fa181",
@@ -13680,7 +13689,7 @@
     "Elle se contracte par ingestion de kystes",
     "Elle se manifeste par un prurit anal",
     "Elle se traite par le métronidazole (FLAGYL®)",
-    "Elle s'accompagne d'une altération rapide de l'état général"
+    "Elle se traite par le praziquantel"
    ],
    "reponse": [
     "A",
@@ -13696,11 +13705,11 @@
      "date": "consulté le 29/12/2026"
     }
    ],
-   "noteRelecteur": "QCM repris de FrenchMedMCQA. La source ajoute un second médicament pour éliminer les kystes.",
+   "noteRelecteur": "QCM repris de FrenchMedMCQA. L'option E, sur l'altération rapide de l'état général, était discutable : elle a été remplacée au second contrôle. La source ajoute un second médicament pour éliminer les kystes.",
    "verification": "Réponse retrouvée dans la source",
    "mediqal": "",
    "fmq": "905460fd01f5e993ddb98ce3133ab2f27ccde8c9cb12506d85911fa9f66164c2",
-   "modifiee": false
+   "modifiee": true
   },
   {
    "id": "f45",
@@ -13852,9 +13861,14 @@
      "nom": "MSF, Médicaments essentiels : Métronidazole oral",
      "url": "https://medicalguidelines.msf.org/fr/viewport/EssDr/francais/metronidazole-oral-16684156.html",
      "date": "consulté le 29/12/2026"
+    },
+    {
+     "nom": "FLAGYL 125 mg/5 ml, suspension buvable",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/65020253/extrait#tab-rcp",
+     "date": "13/11/2025"
     }
    ],
-   "noteRelecteur": "QCM repris de FrenchMedMCQA.",
+   "noteRelecteur": "QCM repris de FrenchMedMCQA. Options A, B et D contrôlées dans la notice de FLAGYL. La source ne parle pas de toxicité rénale.",
    "verification": "Réponse retrouvée dans la source",
    "mediqal": "",
    "fmq": "78073195b1ac51a96879d9fcaee98c3608a41e153bbe9cdd6b10219004e86b0e",
@@ -13869,7 +13883,7 @@
    "options": [
     "Anti-inflammatoire",
     "Utilisé chez l'enfant à raison de 200 mg/kg/jour",
-    "Une prodrogue",
+    "Un antispasmodique",
     "Un agent kératolytique",
     "Un antipyrétique"
    ],
@@ -13885,11 +13899,11 @@
      "date": "consulté le 29/12/2026"
     }
    ],
-   "noteRelecteur": "QCM repris de FrenchMedMCQA.",
+   "noteRelecteur": "QCM repris de FrenchMedMCQA. L'option C, « Une prodrogue », était discutable : elle a été remplacée au second contrôle.",
    "verification": "Réponse retrouvée dans la source",
    "mediqal": "",
    "fmq": "71d0afb87971beebdf06e39b843330233dcacd8eaea6029512bbeee4d14a1d5b",
-   "modifiee": false
+   "modifiee": true
   },
   {
    "id": "l1",
@@ -13898,7 +13912,7 @@
    "cas": "",
    "question": "L'ordonnance de stupéfiants au Sénégal",
    "options": [],
-   "reponse": "La loi du 13 juin 2023 fixe des règles propres aux stupéfiants. Les voici dans l'ordre où elles servent au comptoir.\n\n## Vérifier l'ordonnance\n- Elle est rédigée sur une feuille extraite d'un carnet à souche (art. 108).\n- Les quantités sont écrites en toutes lettres (art. 108).\n- Elle date de 7 jours au plus : au-delà, il est interdit de l'exécuter (art. 109).\n- La durée prescrite est en principe de 7 jours au plus. Une dérogation de santé publique peut aller jusqu'à 60 jours (art. 109 et 110).\n\n## Après la délivrance\n- Inscrire la sortie au registre des stupéfiants, coté et paraphé, à garder au moins 10 ans après la dernière inscription (art. 90 et 92).\n- Classer les ordonnances par date et les conserver 10 ans (art. 111).\n- Adresser chaque trimestre l'état récapitulatif à la structure de réglementation pharmaceutique (art. 112).\n\n## Ranger et compter\n- Les stupéfiants restent dans une armoire ou un local fermé à clef (art. 95 et 96).\n- Un inventaire est fait au moins une fois par an (art. 92).",
+   "reponse": "La loi du 13 juin 2023 fixe des règles propres aux stupéfiants. Les voici dans l'ordre où elles servent au comptoir.\n\n## Vérifier l'ordonnance\n- Elle est rédigée sur une feuille extraite d'un carnet à souche (art. 108).\n- Les quantités sont écrites en toutes lettres (art. 108).\n- Elle date de 7 jours au plus : au-delà, il est interdit de l'exécuter (art. 109).\n- La durée prescrite est en principe de 7 jours au plus. Une dérogation de santé publique peut aller jusqu'à 60 jours (art. 109 et 110).\n\n## Après la délivrance\n- Inscrire la sortie au registre des stupéfiants, coté et paraphé, à garder au moins 10 ans après la dernière inscription (art. 90 et 92).\n- Classer les ordonnances par date et les conserver 10 ans (art. 111).\n- Adresser chaque trimestre l'état récapitulatif à la structure de réglementation pharmaceutique (art. 112).\n\n## Ranger et compter\n- Les stupéfiants restent dans une armoire ou un local fermé à clef (art. 96).\n- Un inventaire est fait au moins une fois par an (art. 92).",
    "senegal": "conforme",
    "noteSenegal": "",
    "sources": [
