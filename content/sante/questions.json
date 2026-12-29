@@ -64389,6 +64389,161 @@
    "niveau": "M1"
   },
   {
+   "id": "t1580",
+   "type": "qcm",
+   "theme": "Respiratoire",
+   "cas": "",
+   "question": "Quel bronchodilatateur utiliser en urgence pendant une crise d’asthme ?",
+   "options": [
+    "Le salbutamol",
+    "Le salmétérol",
+    "La béclométasone",
+    "Le budésonide",
+    "Le montélukast"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 25.1",
+     "url": "https://openstax.org/books/pharmacology/pages/25-1-adrenergics-and-anticholinergics",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1581",
+   "type": "qcm",
+   "theme": "Respiratoire",
+   "cas": "",
+   "question": "Quelle infection de la bouche un corticoïde inhalé peut-il favoriser ?",
+   "options": [
+    "Un herpès",
+    "Une angine",
+    "Une carie",
+    "Une candidose",
+    "Un aphte"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 25.2",
+     "url": "https://openstax.org/books/pharmacology/pages/25-2-corticosteroids",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1582",
+   "type": "qcm",
+   "theme": "Respiratoire",
+   "cas": "",
+   "question": "Pourquoi ne pas arrêter d’un coup un traitement long par corticoïde ?",
+   "options": [
+    "Risque d’hyperthyroïdie",
+    "Risque de surdité",
+    "Risque de carie",
+    "Risque d’ulcère de la cornée",
+    "Risque d’insuffisance surrénale"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 25.2",
+     "url": "https://openstax.org/books/pharmacology/pages/25-2-corticosteroids",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1583",
+   "type": "qcm",
+   "theme": "Respiratoire",
+   "cas": "",
+   "question": "Pourquoi dose-t-on la théophylline dans le sang ?",
+   "options": [
+    "Elle est invisible dans l’urine",
+    "Elle s’accumule dans les cheveux",
+    "Sa marge entre efficacité et toxicité est étroite",
+    "Elle est détruite par le jeûne",
+    "Elle agit seulement après un mois"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 25.3",
+     "url": "https://openstax.org/books/pharmacology/pages/25-3-xanthines-leukotriene-modifiers-and-mast-cell-stabilizers",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1584",
+   "type": "qcm",
+   "theme": "Respiratoire",
+   "cas": "",
+   "question": "Quelle boisson limiter sous théophylline ?",
+   "options": [
+    "Le lait",
+    "Le jus de mangue",
+    "L’eau gazeuse",
+    "Le bouillon",
+    "Le café"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 25.3",
+     "url": "https://openstax.org/books/pharmacology/pages/25-3-xanthines-leukotriene-modifiers-and-mast-cell-stabilizers",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
    "id": "t1604",
    "type": "qcm",
    "theme": "HTA et cœur",
@@ -64746,6 +64901,128 @@
     "La pioglitazone et les autres glitazones",
     "Les antagonistes des récepteurs des minéralocorticoïdes"
    ]
+  },
+  {
+   "id": "t1615",
+   "type": "qcm",
+   "theme": "Respiratoire",
+   "cas": "",
+   "question": "Quelle est la maladie chronique la plus fréquente chez l’enfant selon l’OMS ?",
+   "options": [
+    "L’asthme",
+    "Le diabète",
+    "L’épilepsie",
+    "La drépanocytose",
+    "La tuberculose"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : asthme",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/asthma",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1616",
+   "type": "qcm",
+   "theme": "Respiratoire",
+   "cas": "",
+   "question": "Quels facteurs peuvent déclencher une crise d’asthme ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Asthme",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-pulmonaires/asthme-et-troubles-associ%C3%A9s/asthme",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "Les anti-inflammatoires non stéroïdiens",
+    "L’effort",
+    "Le reflux gastro-œsophagien",
+    "La prise de paracétamol à dose normale"
+   ]
+  },
+  {
+   "id": "t1617",
+   "type": "qcm",
+   "theme": "Respiratoire",
+   "cas": "",
+   "question": "Quand faut-il penser à un asthme devant une toux inexpliquée ?",
+   "options": [
+    "Quand elle est suivie de fièvre",
+    "Quand elle dure et gêne la nuit",
+    "Quand elle dure un jour",
+    "Quand elle suit un repas salé",
+    "Quand elle guérit seule"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Asthme",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-pulmonaires/asthme-et-troubles-associ%C3%A9s/asthme",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1618",
+   "type": "ouverte",
+   "theme": "Respiratoire",
+   "cas": "",
+   "question": "Un asthmatique prend son salbutamol pendant une crise, mais il n’est pas soulagé. Que faire ?",
+   "options": [],
+   "reponse": "Il doit suivre le plan prévu par son médecin ou aller aux urgences.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Traitement des exacerbations aiguës de l’asthme",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-pulmonaires/asthme-et-troubles-associ%C3%A9s/traitement-des-exacerbations-aigu%C3%ABs-de-l-asthme",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
   },
   {
    "id": "t1624",
