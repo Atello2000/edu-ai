@@ -77481,6 +77481,158 @@
    "modifiee": false,
    "niveau": "M2",
    "explication": "Le guide indique de ne pas faire vomir."
+  },
+  {
+   "id": "t1991",
+   "type": "qcm",
+   "theme": "Statistiques",
+   "cas": "",
+   "question": "À quoi sert surtout l’analyse en composantes principales (ACP) ?",
+   "options": [
+    "À résumer beaucoup de variables en quelques-unes",
+    "À comparer deux moyennes avec un test de Student",
+    "À calculer la taille d’un échantillon avant l’étude",
+    "À prouver qu’une variable en cause une autre"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Penn State, STAT 505, leçon 11 : analyse en composantes principales",
+     "url": "https://online.stat.psu.edu/stat505/Lesson11.html",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1992",
+   "type": "qcm",
+   "theme": "Statistiques",
+   "cas": "",
+   "question": "Dans une ACP, qu’est-ce qu’une composante principale ?",
+   "options": [
+    "Le sujet le plus typique de l’étude",
+    "La variable la plus facile à mesurer",
+    "Une combinaison linéaire des variables",
+    "La moyenne générale des effectifs",
+    "Une valeur manquante remplacée"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Penn State, STAT 505, leçon 11 : analyse en composantes principales",
+     "url": "https://online.stat.psu.edu/stat505/Lesson11.html",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1993",
+   "type": "qcm",
+   "theme": "Statistiques",
+   "cas": "",
+   "question": "Quelle composante d’une ACP a la plus grande variance ?",
+   "options": [
+    "La deuxième",
+    "La première",
+    "La dernière",
+    "Toutes ont la même variance"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Penn State, STAT 505, leçon 11 : analyse en composantes principales",
+     "url": "https://online.stat.psu.edu/stat505/Lesson11.html",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1994",
+   "type": "qcm",
+   "theme": "Statistiques",
+   "cas": "",
+   "question": "Dans une ACP, quel est le lien entre deux composantes principales différentes ?",
+   "options": [
+    "Elles sont toujours identiques",
+    "Elles sont parfaitement corrélées",
+    "Elles ne sont pas corrélées",
+    "L’une est le double de l’autre"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Penn State, STAT 505, leçon 11 : analyse en composantes principales",
+     "url": "https://online.stat.psu.edu/stat505/Lesson11.html",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1995",
+   "type": "qcm",
+   "theme": "Statistiques",
+   "cas": "",
+   "question": "Dans une ACP, à quoi correspond la variance d’une composante principale ?",
+   "options": [
+    "À sa valeur propre",
+    "À son numéro d’ordre",
+    "Au nombre de sujets",
+    "À la valeur p du test",
+    "Au risque alpha"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Penn State, STAT 505, leçon 11 : analyse en composantes principales",
+     "url": "https://online.stat.psu.edu/stat505/Lesson11.html",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
   }
  ]
 }
