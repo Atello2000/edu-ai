@@ -73037,6 +73037,353 @@
    "mediqal": "",
    "modifiee": false,
    "niveau": "M2"
+  },
+  {
+   "id": "t1850",
+   "type": "qcm",
+   "theme": "Pharmacocinétique",
+   "cas": "",
+   "question": "Quand la concentration d’un médicament augmente beaucoup, comment son métabolisme peut-il évoluer ?",
+   "options": [
+    "De l’ordre zéro vers l’ordre 1",
+    "De la phase II vers la phase I",
+    "Du foie vers le poumon",
+    "Il reste toujours d’ordre 1",
+    "De l’ordre 1 vers l’ordre zéro"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Métabolisme des médicaments",
+     "url": "https://www.msdmanuals.com/fr/professional/pharmacologie-clinique/pharmacocin%C3%A9tique/m%C3%A9tabolisme-des-m%C3%A9dicaments",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1851",
+   "type": "qcm",
+   "theme": "Pharmacocinétique",
+   "cas": "",
+   "question": "Pourquoi la concentration maximale seule juge-t-elle mal la biodisponibilité ?",
+   "options": [
+    "Elle ne se mesure que dans l’urine de 24 heures",
+    "Elle ne dépend jamais de la dose",
+    "L’élimination commence dès l’entrée dans le sang",
+    "Elle est la même pour tous les médicaments",
+    "Elle n’existe pas par voie orale"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD professionnel : Biodisponibilité des médicaments",
+     "url": "https://www.msdmanuals.com/fr/professional/pharmacologie-clinique/pharmacocin%C3%A9tique/biodisponibilit%C3%A9-des-m%C3%A9dicaments",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1852",
+   "type": "qcm",
+   "theme": "Pharmacocinétique",
+   "cas": "",
+   "question": "Comment appelle-t-on deux produits qui donnent les mêmes concentrations chez un même patient, au même schéma de doses ?",
+   "options": [
+    "Énantiomères",
+    "Antagonistes",
+    "Bioéquivalents",
+    "Prodrogues",
+    "Isomères"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD professionnel : Biodisponibilité des médicaments",
+     "url": "https://www.msdmanuals.com/fr/professional/pharmacologie-clinique/pharmacocin%C3%A9tique/biodisponibilit%C3%A9-des-m%C3%A9dicaments",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1853",
+   "type": "qcm",
+   "theme": "Pharmacocinétique",
+   "cas": "",
+   "question": "Pour quels médicaments un écart de biodisponibilité est-il le plus dangereux ?",
+   "options": [
+    "Ceux à index thérapeutique très large",
+    "Ceux donnés en une seule fois",
+    "Ceux qui sont très solubles dans l’eau",
+    "Ceux à index thérapeutique faible",
+    "Ceux pris au moment du repas"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD professionnel : Biodisponibilité des médicaments",
+     "url": "https://www.msdmanuals.com/fr/professional/pharmacologie-clinique/pharmacocin%C3%A9tique/biodisponibilit%C3%A9-des-m%C3%A9dicaments",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1854",
+   "type": "qcm",
+   "theme": "Pharmacocinétique",
+   "cas": "",
+   "question": "Un médicament est éliminé inchangé dans l’urine. Pendant combien de demi-vies recueillir l’urine après une dose unique ?",
+   "options": [
+    "1 à 2",
+    "2 à 3",
+    "7 à 10",
+    "20 à 30",
+    "Plus de 50"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD professionnel : Biodisponibilité des médicaments",
+     "url": "https://www.msdmanuals.com/fr/professional/pharmacologie-clinique/pharmacocin%C3%A9tique/biodisponibilit%C3%A9-des-m%C3%A9dicaments",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1855",
+   "type": "qcm",
+   "theme": "Pharmacocinétique",
+   "cas": "",
+   "question": "Après des doses répétées, à quel moment mesure-t-on le médicament dans les urines de 24 heures pour évaluer sa biodisponibilité ?",
+   "options": [
+    "Dès la première heure",
+    "Avant la première dose",
+    "À l’état stationnaire",
+    "Dix jours après l’arrêt",
+    "Au moment du pic"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD professionnel : Biodisponibilité des médicaments",
+     "url": "https://www.msdmanuals.com/fr/professional/pharmacologie-clinique/pharmacocin%C3%A9tique/biodisponibilit%C3%A9-des-m%C3%A9dicaments",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1856",
+   "type": "qcm",
+   "theme": "Pharmacocinétique",
+   "cas": "",
+   "question": "Quelles causes réduisent la biodisponibilité d’un médicament pris par la bouche ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD professionnel : Biodisponibilité des médicaments",
+     "url": "https://www.msdmanuals.com/fr/professional/pharmacologie-clinique/pharmacocin%C3%A9tique/biodisponibilit%C3%A9-des-m%C3%A9dicaments",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "propositions": [
+    "Un métabolisme de premier passage",
+    "Une faible solubilité dans l’eau",
+    "Un passage trop court dans le tube digestif",
+    "Une injection dans la veine"
+   ]
+  },
+  {
+   "id": "t1857",
+   "type": "qcm",
+   "theme": "Pharmacocinétique",
+   "cas": "",
+   "question": "Quel est l’effet de l’acidification des urines sur un médicament acide faible ?",
+   "options": [
+    "Son excrétion diminue",
+    "Son excrétion augmente",
+    "Sa réabsorption s’annule",
+    "Sa liaison à l’albumine double",
+    "Il n’est plus filtré"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Excrétion des médicaments",
+     "url": "https://www.msdmanuals.com/fr/professional/pharmacologie-clinique/pharmacocin%C3%A9tique/excr%C3%A9tion-des-m%C3%A9dicaments",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1858",
+   "type": "qcm",
+   "theme": "Pharmacocinétique",
+   "cas": "",
+   "question": "À 80 ans, que vaut en général la clairance rénale par rapport à celle de 30 ans ?",
+   "options": [
+    "Environ le double",
+    "La même valeur",
+    "Environ un dixième",
+    "Environ les neuf dixièmes",
+    "Environ la moitié"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Excrétion des médicaments",
+     "url": "https://www.msdmanuals.com/fr/professional/pharmacologie-clinique/pharmacocin%C3%A9tique/excr%C3%A9tion-des-m%C3%A9dicaments",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1859",
+   "type": "qcm",
+   "theme": "Pharmacocinétique",
+   "cas": "",
+   "question": "En quoi consiste le cycle entérohépatique ?",
+   "options": [
+    "Le médicament sorti dans la bile est réabsorbé par l’intestin",
+    "Le médicament filtré par le rein est réabsorbé par le tubule de la vessie",
+    "Le médicament stocké dans la graisse est détruit par les poumons",
+    "Le médicament lié à l’albumine est filtré",
+    "Le médicament inhalé passe dans la salive"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Excrétion des médicaments",
+     "url": "https://www.msdmanuals.com/fr/professional/pharmacologie-clinique/pharmacocin%C3%A9tique/excr%C3%A9tion-des-m%C3%A9dicaments",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1860",
+   "type": "qcm",
+   "theme": "Pharmacocinétique",
+   "cas": "",
+   "question": "Comment nomme-t-on l’adaptation du traitement à l’aide des principes de la pharmacocinétique ?",
+   "options": [
+    "La pharmacovigilance spontanée des effets nocifs",
+    "La surveillance thérapeutique des médicaments",
+    "La pharmacognosie appliquée aux plantes",
+    "La substitution générique en officine",
+    "La toxicologie analytique d’urgence"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Revue générale de la pharmacocinétique",
+     "url": "https://www.msdmanuals.com/fr/professional/pharmacologie-clinique/pharmacocin%C3%A9tique/revue-g%C3%A9n%C3%A9rale-de-la-pharmacocin%C3%A9tique",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
   }
  ]
 }
