@@ -77633,6 +77633,280 @@
    "mediqal": "",
    "modifiee": false,
    "niveau": "M2"
+  },
+  {
+   "id": "t1996",
+   "type": "qcm",
+   "theme": "Recherche documentaire",
+   "cas": "",
+   "question": "À quoi sert le logiciel Zotero ?",
+   "options": [
+    "À ranger et citer ses références bibliographiques",
+    "À calculer des tests statistiques",
+    "À traduire des articles de façon automatique",
+    "À dessiner des molécules en trois dimensions"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Zotero, guide de démarrage",
+     "url": "https://www.zotero.org/support/quick_start_guide",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1997",
+   "type": "qcm",
+   "theme": "Recherche documentaire",
+   "cas": "",
+   "question": "Dans Zotero, à quoi sert une collection ?",
+   "options": [
+    "À supprimer les doublons du disque",
+    "À publier un article dans une revue",
+    "À payer l’accès aux articles",
+    "À grouper les documents d’un même sujet"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Zotero, guide de démarrage",
+     "url": "https://www.zotero.org/support/quick_start_guide",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1998",
+   "type": "qcm",
+   "theme": "Recherche documentaire",
+   "cas": "",
+   "question": "Un même article est placé dans deux collections Zotero. Combien de copies y a-t-il dans la bibliothèque ?",
+   "options": [
+    "Deux",
+    "Trois",
+    "Aucune",
+    "Une seule"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Zotero, guide de démarrage",
+     "url": "https://www.zotero.org/support/quick_start_guide",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "explication": "Les collections contiennent des liens vers la même fiche."
+  },
+  {
+   "id": "t1999",
+   "type": "qcm",
+   "theme": "Recherche documentaire",
+   "cas": "",
+   "question": "Quel outil de Zotero enregistre une référence depuis le navigateur ?",
+   "options": [
+    "Le presse-papiers",
+    "Le correcteur d’orthographe",
+    "Le connecteur Zotero",
+    "La corbeille"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Zotero, guide de démarrage",
+     "url": "https://www.zotero.org/support/quick_start_guide",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t2000",
+   "type": "qcm",
+   "theme": "Recherche documentaire",
+   "cas": "",
+   "question": "Quel est le plan habituel d’un article de recherche original ?",
+   "options": [
+    "Introduction, méthodes, résultats, discussion",
+    "Résultats, introduction, méthodes, annexes",
+    "Discussion, résumé, méthodes, préface",
+    "Préface, chapitres, conclusion, index"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "ICMJE, préparer un manuscrit",
+     "url": "https://www.icmje.org/recommendations/browse/manuscript-preparation/preparing-for-submission.html",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t2001",
+   "type": "qcm",
+   "theme": "Recherche documentaire",
+   "cas": "",
+   "question": "Dans quelle partie d’un article énonce-t-on l’objectif de l’étude, après avoir situé le problème ?",
+   "options": [
+    "L’introduction",
+    "La discussion",
+    "Les résultats",
+    "Les remerciements",
+    "Les annexes"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "ICMJE, préparer un manuscrit",
+     "url": "https://www.icmje.org/recommendations/browse/manuscript-preparation/preparing-for-submission.html",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t2002",
+   "type": "qcm",
+   "theme": "Recherche documentaire",
+   "cas": "",
+   "question": "Dans quelle partie d’un article compare-t-on ses résultats à ce que l’on sait déjà ?",
+   "options": [
+    "Les méthodes",
+    "Les résultats",
+    "La discussion",
+    "La page de titre",
+    "Les remerciements"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "ICMJE, préparer un manuscrit",
+     "url": "https://www.icmje.org/recommendations/browse/manuscript-preparation/preparing-for-submission.html",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t2003",
+   "type": "qcm",
+   "theme": "Recherche documentaire",
+   "cas": "",
+   "question": "Selon l’ICMJE, combien de critères faut-il remplir pour être auteur d’un article ?",
+   "options": [
+    "Un seul au choix",
+    "Deux au choix",
+    "Les quatre",
+    "Aucun, il suffit d’être chef de service"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "ICMJE, rôle des auteurs et des contributeurs",
+     "url": "https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "explication": "Contribution importante, rédaction ou relecture critique, accord sur la version finale, responsabilité du travail."
+  },
+  {
+   "id": "t2004",
+   "type": "qcm",
+   "theme": "Recherche documentaire",
+   "cas": "",
+   "question": "Une personne a aidé à l’étude sans remplir les critères d’auteur. Où la mentionne-t-on ?",
+   "options": [
+    "En premier auteur",
+    "Dans les remerciements",
+    "En dernier auteur",
+    "Nulle part, c’est interdit"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "ICMJE, rôle des auteurs et des contributeurs",
+     "url": "https://www.icmje.org/recommendations/browse/roles-and-responsibilities/defining-the-role-of-authors-and-contributors.html",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
   }
  ]
 }
