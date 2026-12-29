@@ -282,6 +282,22 @@ async function initSchema() {
       correction  TEXT,
       reviewer_id INTEGER REFERENCES users(id) ON DELETE SET NULL,
       updated_at  TIMESTAMPTZ NOT NULL DEFAULT NOW()
+    )` },
+    // Parcours par niveau : meilleur score par étape, et questions ratées à revoir.
+    { id: 'create_sante_progression', sql: `CREATE TABLE IF NOT EXISTS sante_progression (
+      user_id    INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+      etape      TEXT NOT NULL,
+      meilleur   INTEGER NOT NULL,
+      total      INTEGER NOT NULL,
+      reussie    BOOLEAN NOT NULL DEFAULT FALSE,
+      updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+      PRIMARY KEY (user_id, etape)
+    )` },
+    { id: 'create_sante_a_revoir', sql: `CREATE TABLE IF NOT EXISTS sante_a_revoir (
+      user_id     INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+      question_id TEXT NOT NULL,
+      created_at  TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+      PRIMARY KEY (user_id, question_id)
     )` }
   ];
 

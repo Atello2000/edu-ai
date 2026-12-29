@@ -1,20 +1,14 @@
 import { useState, useEffect, useCallback, useRef } from 'react';
-import { apiFetch } from '../utils/apiFetch';
+import { lireJson } from '../utils/lireJson';
 import toast from '../utils/toast';
 import eventBus from '../utils/eventBus';
 import { postActivity } from '../utils/activity';
 import Dessin, { Bravo, Vide } from './Dessin.jsx';
+import Parcours from './Parcours.jsx';
 import './EspaceSante.css';
 
 const LETTRES = ['A', 'B', 'C', 'D', 'E'];
 const TAILLE = 10;
-
-async function lireJson(url, options) {
-  const res = await apiFetch(url, options);
-  const data = await res.json().catch(() => ({}));
-  if (!res.ok) throw new Error(data.error || 'Le chargement a échoué. Réessayez.');
-  return data;
-}
 
 // Types de QCM, avec les mots des épreuves de l'UCAD
 const GENRES = {
@@ -118,13 +112,67 @@ function Reponse({ q }) {
 }
 
 // ── Série de questions ───────────────────────────────────────────────────────
-function Serie({ questions, sujet, onFin }) {
+// Fin d'une étape ou d'une révision : le serveur corrige et dit si la suite s'ouvre.
+function FinParcours({ parcours, reponses, onFin, onEtape }) {
+  const [bilan, setBilan] = useState(null);
+  const [erreur, setErreur] = useState('');
+  const [essai, setEssai] = useState(0);
+
+  useEffect(() => {
+    let actif = true;
+    lireJson('/api/sante/parcours/resultat', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ ...parcours, reponses }),
+    })
+      .then(d => { if (actif) { setBilan(d); setErreur(''); } })
+      .catch(err => { if (actif) setErreur(err.message); });
+    return () => { actif = false; };
+  }, [parcours, reponses, essai]);
+
+  if (erreur) {
+    return (
+      <div className="error-banner" role="alert">
+        Votre résultat n&apos;est pas enregistré. {erreur}{' '}
+        <button className="ghost-btn" onClick={() => setEssai(n => n + 1)}>Réessayer</button>{' '}
+        <button className="ghost-btn" onClick={onFin}>Quitter</button>
+      </div>
+    );
+  }
+  if (!bilan) return <div className="loader-inline"><div className="spinner" style={{ width: 20, height: 20 }} /></div>;
+
+  const { justes, total, seuil, reussie, suivante } = bilan;
+  const { revision } = parcours;
+  const titre = revision ? 'Révision terminée' : reussie ? 'Étape réussie' : 'Étape à refaire';
+  let message;
+  if (revision) message = justes === total ? 'Toutes ces questions sont sues.' : 'Les questions ratées restent dans votre liste.';
+  else if (!reussie) message = `Il faut ${seuil} bonnes réponses sur ${total}. Les questions ratées sont dans votre liste à revoir.`;
+  else message = suivante ? 'L’étape suivante est ouverte.' : 'Vous avez terminé cette matière.';
+
+  return (
+    <div id="quiz-score" role="status">
+      {(reussie || (revision && justes === total)) && <Bravo />}
+      <div className="score-number">{justes}/{total}</div>
+      <div className="score-label">{titre}</div>
+      <p className="score-msg">{message}</p>
+      <div className="score-actions">
+        <button className="ghost-btn" onClick={onFin}>Retour au parcours</button>
+        {!revision && !reussie && <button className="act-btn blue" onClick={() => onEtape(parcours)}>Recommencer</button>}
+        {!revision && reussie && suivante && <button className="act-btn blue" onClick={() => onEtape({ ...parcours, etape: suivante })}>Étape suivante</button>}
+      </div>
+    </div>
+  );
+}
+
+function Serie({ questions, sujet, parcours, onFin, onEtape }) {
   const [idx, setIdx] = useState(0);
   const [choix, setChoix] = useState([]);
   const [montre, setMontre] = useState(false);
   const [justes, setJustes] = useState(0);
   const [fini, setFini] = useState(false);
+  const [reponses, setReponses] = useState({}); // question → lettres, ou true / false pour une carte
 
+  if (fini && parcours) return <FinParcours parcours={parcours} reponses={reponses} onFin={onFin} onEtape={onEtape} />;
   if (fini) {
     return (
       <div id="quiz-score">
@@ -153,6 +201,7 @@ function Serie({ questions, sujet, onFin }) {
   }
   function suivante(su = false) {
     if (su) setJustes(n => n + 1);
+    setReponses(r => ({ ...r, [q.id]: estQcm ? choix : su }));
     if (idx === questions.length - 1) {
       setFini(true);
       postActivity(sujet, estQcm ? 'quiz' : 'flashcards', justes + (su ? 1 : 0), questions.length)
@@ -330,7 +379,7 @@ function Relecture({ themes, compte, onChange }) {
 export default function EspaceSante({ isAdmin, demande }) {
   const [infos, setInfos] = useState(null);
   const [erreur, setErreur] = useState('');
-  const [onglet, setOnglet] = useState('reviser');
+  const [onglet, setOnglet] = useState('parcours');
   const [serie, setSerie] = useState(null);
   const [articles, setArticles] = useState([]);
   const [article, setArticle] = useState(null);
@@ -358,6 +407,14 @@ export default function EspaceSante({ isAdmin, demande }) {
     } catch (err) { toast.error(err.message); }
   }, []);
 
+  const lancerParcours = useCallback(async p => {
+    try {
+      const d = await lireJson(p.revision ? '/api/sante/parcours/revision' : `/api/sante/parcours/etape?${new URLSearchParams(p)}`);
+      if (!d.questions.length) { setSerie(null); toast.warn('Rien à revoir pour l’instant.'); return; }
+      setSerie({ questions: d.questions, sujet: p.theme || 'Révision', parcours: p, tour: Date.now() });
+    } catch (err) { toast.error(err.message); }
+  }, []);
+
   // Série choisie depuis l'accueil
   // eslint-disable-next-line react-hooks/set-state-in-effect
   useEffect(() => { if (demande) lancer(demande); }, [demande, lancer]);
@@ -371,18 +428,25 @@ export default function EspaceSante({ isAdmin, demande }) {
         <div>
           <h2 className="panel-title">Questions de pharmacie</h2>
         </div>
-        {isAdmin && !serie && !article && (
+        {!serie && !article && (
           <div className="sante-onglets" role="group" aria-label="Affichage">
-            <button className="ghost-btn" aria-pressed={onglet === 'reviser'} onClick={() => { setOnglet('reviser'); charger(); }}>Réviser</button>
-            <button className="ghost-btn" aria-pressed={onglet === 'relire'} onClick={() => setOnglet('relire')}>Relire</button>
+            <button className="ghost-btn" aria-pressed={onglet === 'parcours'} onClick={() => setOnglet('parcours')}>Parcours</button>
+            <button className="ghost-btn" aria-pressed={onglet === 'reviser'} onClick={() => { setOnglet('reviser'); charger(); }}>Par thème</button>
+            {isAdmin && <button className="ghost-btn" aria-pressed={onglet === 'relire'} onClick={() => setOnglet('relire')}>Relire</button>}
           </div>
         )}
       </div>
 
       {erreur && <div className="error-banner" role="alert">{erreur} <button className="ghost-btn" onClick={charger}>Réessayer</button></div>}
-      {!infos && !erreur && <div className="loader-inline"><div className="spinner" style={{ width: 20, height: 20 }} /></div>}
+      {!infos && !erreur && onglet !== 'parcours' && <div className="loader-inline"><div className="spinner" style={{ width: 20, height: 20 }} /></div>}
 
-      {serie && <Serie key={serie.questions.map(q => q.id).join()} questions={serie.questions} sujet={serie.sujet} onFin={() => setSerie(null)} />}
+      {serie && (
+        <Serie
+          key={`${serie.tour || ''}${serie.questions.map(q => q.id).join()}`}
+          questions={serie.questions} sujet={serie.sujet} parcours={serie.parcours}
+          onFin={() => setSerie(null)} onEtape={lancerParcours}
+        />
+      )}
 
       {article && !serie && (
         <Article
@@ -395,6 +459,8 @@ export default function EspaceSante({ isAdmin, demande }) {
       {infos && !serie && !article && onglet === 'relire' && isAdmin && (
         <Relecture themes={infos.tousThemes || []} compte={infos.relecture} onChange={() => { charger(); eventBus.emit('sante:relue'); }} />
       )}
+
+      {!serie && !article && onglet === 'parcours' && <Parcours onEtape={lancerParcours} onRevision={() => lancerParcours({ revision: true })} />}
 
       {infos && !serie && !article && onglet === 'reviser' && (
         <>
