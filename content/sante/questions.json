@@ -66730,6 +66730,423 @@
    "mediqal": "",
    "modifiee": false,
    "niveau": "M1"
+  },
+  {
+   "id": "t1653",
+   "type": "qcm",
+   "theme": "Vaccins",
+   "cas": "",
+   "question": "Que signifie le sigle MAPI ?",
+   "options": [
+    "Maladie aiguë propagée par injection",
+    "Méthode d’analyse des produits injectables",
+    "Mesure annuelle de la protection immunitaire",
+    "Manifestation post-vaccinale indésirable",
+    "Mise en attente des produits importés"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS Afrique, formation des cadres du PEV, module 9 : sécurité de la vaccination",
+     "url": "https://www.afro.who.int/sites/default/files/2018-10/Fr%20bloc%203%20Module%209-le13Juillet_0.pdf",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1654",
+   "type": "qcm",
+   "theme": "Vaccins",
+   "cas": "",
+   "question": "Quand une MAPI est-elle considérée comme grave ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS Afrique, formation des cadres du PEV, module 9 : sécurité de la vaccination",
+     "url": "https://www.afro.who.int/sites/default/files/2018-10/Fr%20bloc%203%20Module%209-le13Juillet_0.pdf",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "Elle entraîne la mort",
+    "Elle donne une rougeur au point d’injection",
+    "Elle nécessite une hospitalisation",
+    "Elle donne une fièvre légère d’un jour"
+   ],
+   "explication": "Une menace pour la vie, un handicap durable et une malformation congénitale comptent aussi."
+  },
+  {
+   "id": "t1655",
+   "type": "qcm",
+   "theme": "Vaccins",
+   "cas": "",
+   "question": "Un vaccin est mal préparé et l’enfant réagit mal. Comment classe-t-on cette MAPI ?",
+   "options": [
+    "Réaction liée au produit vaccinal lui-même",
+    "Réaction liée à une erreur de vaccination",
+    "Réaction liée à l’anxiété due à la vaccination",
+    "Événement concomitant sans lien avec la vaccination",
+    "Réaction liée à un défaut de qualité du vaccin"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS Afrique, formation des cadres du PEV, module 9 : sécurité de la vaccination",
+     "url": "https://www.afro.who.int/sites/default/files/2018-10/Fr%20bloc%203%20Module%209-le13Juillet_0.pdf",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "explication": "Elle est évitable, par définition."
+  },
+  {
+   "id": "t1656",
+   "type": "qcm",
+   "theme": "Vaccins",
+   "cas": "",
+   "question": "Un adolescent s’évanouit juste après l’injection d’un vaccin. À quoi ce malaise est-il le plus souvent dû ?",
+   "options": [
+    "À la toxicité de l’adjuvant",
+    "À un vaccin périmé",
+    "À une infection par le vaccin",
+    "À un surdosage du vaccin",
+    "Au stress de l’injection"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS Afrique, formation des cadres du PEV, module 9 : sécurité de la vaccination",
+     "url": "https://www.afro.who.int/sites/default/files/2018-10/Fr%20bloc%203%20Module%209-le13Juillet_0.pdf",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1657",
+   "type": "qcm",
+   "theme": "Vaccins",
+   "cas": "",
+   "question": "Que fait-on de l’aiguille juste après une vaccination ?",
+   "options": [
+    "On la jette dans la boîte de sécurité sans remettre le capuchon",
+    "On remet le capuchon, puis on la jette avec les ordures ménagères",
+    "On la lave à l’eau de Javel pour la prochaine séance de vaccination",
+    "On la plie à la main, puis on la range dans un sachet en plastique",
+    "On remet le capuchon, puis on la garde jusqu’au soir"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS Afrique, formation des cadres du PEV, module 9 : sécurité de la vaccination",
+     "url": "https://www.afro.who.int/sites/default/files/2018-10/Fr%20bloc%203%20Module%209-le13Juillet_0.pdf",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1658",
+   "type": "qcm",
+   "theme": "Vaccins",
+   "cas": "",
+   "question": "À quel niveau de remplissage ferme-t-on une boîte de sécurité ?",
+   "options": [
+    "Aux trois quarts",
+    "À ras bord",
+    "Au dixième",
+    "Au quart",
+    "Dès la première seringue"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS Afrique, formation des cadres du PEV, module 9 : sécurité de la vaccination",
+     "url": "https://www.afro.who.int/sites/default/files/2018-10/Fr%20bloc%203%20Module%209-le13Juillet_0.pdf",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1659",
+   "type": "qcm",
+   "theme": "Vaccins",
+   "cas": "",
+   "question": "Quel test fait-on si l’on craint qu’un vaccin sensible à la congélation ait gelé ?",
+   "options": [
+    "Le test de grossesse",
+    "Le test d’agitation",
+    "Le test à l’urée",
+    "Le test de dissolution",
+    "Le test à la tuberculine"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS Afrique, formation des cadres du PEV, module 9 : sécurité de la vaccination",
+     "url": "https://www.afro.who.int/sites/default/files/2018-10/Fr%20bloc%203%20Module%209-le13Juillet_0.pdf",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1660",
+   "type": "qcm",
+   "theme": "Vaccins",
+   "cas": "",
+   "question": "Par quelle voie donne-t-on un vaccin qui contient un adjuvant ?",
+   "options": [
+    "Intramusculaire",
+    "Intradermique",
+    "Intraveineuse",
+    "Orale",
+    "Nasale"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Revue générale des vaccinations",
+     "url": "https://www.msdmanuals.com/fr/professional/maladies-infectieuses/vaccination/revue-g%C3%A9n%C3%A9rale-des-vaccinations",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1661",
+   "type": "qcm",
+   "theme": "Vaccins",
+   "cas": "",
+   "question": "Un enfant a manqué un rendez-vous et sa série de vaccins est interrompue. Que fait-on en général ?",
+   "options": [
+    "On recommence toute la série depuis la première dose",
+    "On donne la dose suivante, sans tout recommencer",
+    "On double la dose suivante pour rattraper le retard",
+    "On attend un an avant toute nouvelle injection",
+    "On arrête la série, car elle ne sert plus à rien"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Revue générale des vaccinations",
+     "url": "https://www.msdmanuals.com/fr/professional/maladies-infectieuses/vaccination/revue-g%C3%A9n%C3%A9rale-des-vaccinations",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1662",
+   "type": "qcm",
+   "theme": "Vaccins",
+   "cas": "",
+   "question": "Deux vaccins à virus vivant injectables n’ont pas été faits le même jour. Quel délai minimal faut-il entre eux ?",
+   "options": [
+    "1 jour",
+    "3 jours",
+    "1 semaine",
+    "1 an",
+    "4 semaines"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Revue générale des vaccinations",
+     "url": "https://www.msdmanuals.com/fr/professional/maladies-infectieuses/vaccination/revue-g%C3%A9n%C3%A9rale-des-vaccinations",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1663",
+   "type": "qcm",
+   "theme": "Vaccins",
+   "cas": "",
+   "question": "Quelles situations font repousser ou éviter un vaccin vivant ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Revue générale des vaccinations",
+     "url": "https://www.msdmanuals.com/fr/professional/maladies-infectieuses/vaccination/revue-g%C3%A9n%C3%A9rale-des-vaccinations",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "Une grossesse",
+    "Un traitement immunosuppresseur",
+    "Une fièvre de plus de 39 °C",
+    "Un simple rhume"
+   ]
+  },
+  {
+   "id": "t1664",
+   "type": "qcm",
+   "theme": "Vaccins",
+   "cas": "",
+   "question": "Quelle allergie contre-indique le vaccin contre la fièvre jaune ?",
+   "options": [
+    "Une allergie au pollen",
+    "Une allergie à la pénicilline",
+    "Une allergie grave à l’œuf",
+    "Une allergie au nickel",
+    "Une allergie au latex"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Revue générale des vaccinations",
+     "url": "https://www.msdmanuals.com/fr/professional/maladies-infectieuses/vaccination/revue-g%C3%A9n%C3%A9rale-des-vaccinations",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1665",
+   "type": "qcm",
+   "theme": "Vaccins",
+   "cas": "",
+   "question": "Peut-on donner plusieurs vaccins le même jour ?",
+   "options": [
+    "Non, jamais chez l’enfant de moins de 5 ans",
+    "Oui, en général, à des endroits différents",
+    "Oui, mais mélangés dans la même seringue",
+    "Non, car leurs effets s’annulent toujours",
+    "Oui, mais seulement par la bouche"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Revue générale des vaccinations",
+     "url": "https://www.msdmanuals.com/fr/professional/maladies-infectieuses/vaccination/revue-g%C3%A9n%C3%A9rale-des-vaccinations",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
   }
  ]
 }
