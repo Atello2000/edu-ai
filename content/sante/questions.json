@@ -30197,6 +30197,1259 @@
    "modifiee": false,
    "niveau": "L3",
    "explication": "Elle est deux fois plus basse pour les préparations pour nourrissons."
+  },
+  {
+   "id": "t500",
+   "type": "qcm",
+   "theme": "Biologie cellulaire",
+   "cas": "",
+   "question": "Que trouve-t-on dans une cellule eucaryote et pas dans une cellule procaryote ?",
+   "options": [
+    "Une membrane plasmique",
+    "Des ribosomes",
+    "Du cytoplasme",
+    "De l’ADN",
+    "Un vrai noyau"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 4.2",
+     "url": "https://openstax.org/books/biology-2e/pages/4-2-prokaryotic-cells",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 4.3",
+     "url": "https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t501",
+   "type": "qcm",
+   "theme": "Biologie cellulaire",
+   "cas": "",
+   "question": "Où se trouve l’ADN d’une cellule procaryote ?",
+   "options": [
+    "Dans un noyau limité par une membrane",
+    "Dans les mitochondries",
+    "Dans la paroi",
+    "Dans l’appareil de Golgi",
+    "Dans une région centrale, le nucléoïde"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 4.2",
+     "url": "https://openstax.org/books/biology-2e/pages/4-2-prokaryotic-cells",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t502",
+   "type": "qcm",
+   "theme": "Biologie cellulaire",
+   "cas": "",
+   "question": "Quelle est la taille habituelle d’une cellule eucaryote ?",
+   "options": [
+    "De 0,1 à 1 nm",
+    "De 1 à 10 nm",
+    "De 10 à 100 µm",
+    "De 1 à 10 mm",
+    "De 10 à 100 mm"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 4.2",
+     "url": "https://openstax.org/books/biology-2e/pages/4-2-prokaryotic-cells",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t503",
+   "type": "qcm",
+   "theme": "Biologie cellulaire",
+   "cas": "",
+   "question": "Selon la théorie cellulaire unifiée, quelles propositions sont exactes ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 4.1",
+     "url": "https://openstax.org/books/biology-2e/pages/4-1-studying-cells",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1",
+   "propositions": [
+    "Tout être vivant est fait d’une ou de plusieurs cellules",
+    "Une cellule peut naître spontanément de matière inerte",
+    "La cellule est l’unité de base de la vie",
+    "Seuls les animaux sont faits de cellules"
+   ],
+   "explication": "Toute nouvelle cellule vient d’une cellule existante."
+  },
+  {
+   "id": "t504",
+   "type": "qcm",
+   "theme": "Biologie cellulaire",
+   "cas": "",
+   "question": "Que contient une cellule végétale et pas une cellule animale ?",
+   "options": [
+    "Des mitochondries",
+    "Des ribosomes",
+    "Un noyau",
+    "Un réticulum endoplasmique",
+    "Des chloroplastes"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 4.3",
+     "url": "https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t505",
+   "type": "qcm",
+   "theme": "Biologie cellulaire",
+   "cas": "",
+   "question": "Quel composant est caractéristique de la paroi des bactéries ?",
+   "options": [
+    "Le peptidoglycane",
+    "La cellulose",
+    "La chitine",
+    "Le collagène",
+    "La kératine"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 4.2",
+     "url": "https://openstax.org/books/biology-2e/pages/4-2-prokaryotic-cells",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t506",
+   "type": "qcm",
+   "theme": "Biologie cellulaire",
+   "cas": "",
+   "question": "De quoi est surtout faite la paroi des cellules végétales ?",
+   "options": [
+    "De cellulose",
+    "De chitine",
+    "De peptidoglycane",
+    "D’actine",
+    "De tubuline"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 4.3",
+     "url": "https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t507",
+   "type": "qcm",
+   "theme": "Biologie cellulaire",
+   "cas": "",
+   "question": "Quelle jonction laisse passer directement des ions et de petites molécules entre deux cellules animales ?",
+   "options": [
+    "La jonction gap",
+    "La jonction serrée",
+    "Le desmosome",
+    "Le plasmodesme",
+    "La lame basale"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 4.6",
+     "url": "https://openstax.org/books/biology-2e/pages/4-6-connections-between-cells-and-cellular-activities",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t508",
+   "type": "ouverte",
+   "theme": "Biologie cellulaire",
+   "cas": "",
+   "question": "À quoi sert une jonction serrée entre deux cellules épithéliales ?",
+   "options": [],
+   "reponse": "Elle rend l’espace entre les cellules étanche et empêche les liquides de passer entre elles.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 4.6",
+     "url": "https://openstax.org/books/biology-2e/pages/4-6-connections-between-cells-and-cellular-activities",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t509",
+   "type": "qcm",
+   "theme": "Biologie cellulaire",
+   "cas": "",
+   "question": "Où les sous-unités des ribosomes commencent-elles à se former ?",
+   "options": [
+    "Dans le lysosome",
+    "Dans le nucléole",
+    "Dans l’appareil de Golgi",
+    "Dans le peroxysome",
+    "Dans le centriole"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 3.3",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-3-the-nucleus-and-dna-replication",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t510",
+   "type": "qcm",
+   "theme": "Biologie cellulaire",
+   "cas": "",
+   "question": "Par où passent les ARN et les protéines entre le noyau et le cytoplasme ?",
+   "options": [
+    "Par les jonctions communicantes",
+    "Par les canaux ioniques",
+    "Par le nucléole",
+    "Par les pores nucléaires",
+    "Par les centrioles"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 3.3",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-3-the-nucleus-and-dna-replication",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t511",
+   "type": "qcm",
+   "theme": "Biologie cellulaire",
+   "cas": "",
+   "question": "Autour de quelles protéines l’ADN s’enroule-t-il pour former la chromatine ?",
+   "options": [
+    "Les kératines",
+    "Les histones",
+    "Les tubulines",
+    "Les cyclines",
+    "Les intégrines"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 3.3",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-3-the-nucleus-and-dna-replication",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t512",
+   "type": "qcm",
+   "theme": "Biologie cellulaire",
+   "cas": "",
+   "question": "Quelle enzyme sépare les deux brins d’ADN au début de la réplication ?",
+   "options": [
+    "La ligase",
+    "L’ADN polymérase",
+    "L’ARN polymérase",
+    "L’hélicase",
+    "La catalase"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 3.3",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-3-the-nucleus-and-dna-replication",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t513",
+   "type": "qcm",
+   "theme": "Biologie cellulaire",
+   "cas": "",
+   "question": "Pourquoi dit-on que la réplication de l’ADN est semi-conservative ?",
+   "options": [
+    "La moitié des gènes seulement est copiée",
+    "Chaque nouvelle molécule garde un brin d’origine",
+    "Un brin sur deux est détruit",
+    "La copie se fait en deux cycles",
+    "Seuls les exons sont copiés"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 3.3",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-3-the-nucleus-and-dna-replication",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t514",
+   "type": "qcm",
+   "theme": "Biologie cellulaire",
+   "cas": "",
+   "question": "Quelle cellule humaine mûre n’a pas de noyau ?",
+   "options": [
+    "Le globule rouge",
+    "Le neurone",
+    "L’hépatocyte",
+    "Le lymphocyte",
+    "Le fibroblaste"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 3.3",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-3-the-nucleus-and-dna-replication",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t515",
+   "type": "qcm",
+   "theme": "Biologie cellulaire",
+   "cas": "",
+   "question": "Quels appariements de bases sont exacts dans l’ADN ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 3.3",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-3-the-nucleus-and-dna-replication",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1",
+   "propositions": [
+    "Adénine et thymine",
+    "Adénine et cytosine",
+    "Guanine et cytosine",
+    "Guanine et thymine"
+   ]
+  },
+  {
+   "id": "t516",
+   "type": "qcm",
+   "theme": "Biologie cellulaire",
+   "cas": "",
+   "question": "Quel rôle joue l’ADN polymérase ?",
+   "options": [
+    "Elle ouvre la double hélice",
+    "Elle retire les introns",
+    "Elle assemble le nouveau brin",
+    "Elle traduit les codons",
+    "Elle sépare les chromatides"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 3.3",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-3-the-nucleus-and-dna-replication",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t517",
+   "type": "qcm",
+   "theme": "Biologie cellulaire",
+   "cas": "",
+   "question": "Pourquoi les phospholipides forment-ils une bicouche dans l’eau ?",
+   "options": [
+    "Ils sont entièrement solubles dans l’eau",
+    "Ils portent tous une charge positive",
+    "Ils sont liés par des liaisons peptidiques",
+    "Leurs têtes aiment l’eau et leurs queues la fuient",
+    "Leurs queues attirent l’eau"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 3.1",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-1-the-cell-membrane",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t518",
+   "type": "qcm",
+   "theme": "Biologie cellulaire",
+   "cas": "",
+   "question": "Quel est le bilan d’un cycle de la pompe sodium-potassium ?",
+   "options": [
+    "2 Na⁺ sortent et 3 K⁺ entrent",
+    "3 Na⁺ entrent et 2 K⁺ sortent",
+    "2 Na⁺ entrent et 2 K⁺ sortent",
+    "1 Na⁺ sort et 1 K⁺ entre",
+    "3 Na⁺ sortent et 2 K⁺ entrent"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 3.1",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-1-the-cell-membrane",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t519",
+   "type": "qcm",
+   "theme": "Biologie cellulaire",
+   "cas": "",
+   "question": "Que devient un globule rouge placé dans une solution hypertonique ?",
+   "options": [
+    "Il gonfle et éclate",
+    "Il garde le même volume",
+    "Il perd de l’eau et se ratatine",
+    "Il se divise",
+    "Il se remplit de sodium et gonfle"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 3.1",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-1-the-cell-membrane",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t520",
+   "type": "qcm",
+   "theme": "Biologie cellulaire",
+   "cas": "",
+   "question": "Comment le glucose entre-t-il dans une cellule en suivant son gradient ?",
+   "options": [
+    "Par simple passage à travers les lipides",
+    "Par phagocytose",
+    "Par diffusion facilitée, grâce à une protéine",
+    "Par exocytose",
+    "Par filtration"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 3.1",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-1-the-cell-membrane",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t521",
+   "type": "qcm",
+   "theme": "Biologie cellulaire",
+   "cas": "",
+   "question": "Quelles molécules traversent directement la bicouche lipidique par diffusion simple ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 3.1",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-1-the-cell-membrane",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1",
+   "propositions": [
+    "L’oxygène",
+    "Le glucose",
+    "Le dioxyde de carbone",
+    "L’ion sodium"
+   ]
+  },
+  {
+   "id": "t522",
+   "type": "qcm",
+   "theme": "Biologie cellulaire",
+   "cas": "",
+   "question": "Quel transport consomme directement de l’ATP ?",
+   "options": [
+    "Le transport du sodium par la pompe Na⁺/K⁺",
+    "L’osmose",
+    "La diffusion simple de l’oxygène",
+    "La diffusion facilitée du glucose",
+    "La diffusion du dioxyde de carbone"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 3.1",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-1-the-cell-membrane",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t523",
+   "type": "qcm",
+   "theme": "Biologie cellulaire",
+   "cas": "",
+   "question": "Comment appelle-t-on l’ingestion d’une grosse particule par une cellule ?",
+   "options": [
+    "La pinocytose",
+    "L’exocytose",
+    "L’osmose",
+    "La cytodiérèse",
+    "La phagocytose"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 3.1",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-1-the-cell-membrane",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t524",
+   "type": "qcm",
+   "theme": "Biologie cellulaire",
+   "cas": "",
+   "question": "Quel canal est défectueux dans la mucoviscidose ?",
+   "options": [
+    "Un canal à calcium",
+    "Un canal à eau",
+    "Un canal à chlorure",
+    "Un canal à potassium",
+    "Un canal à protons"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 3.1",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-1-the-cell-membrane",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t525",
+   "type": "ouverte",
+   "theme": "Biologie cellulaire",
+   "cas": "",
+   "question": "Qu’est-ce que le glycocalyx ?",
+   "options": [],
+   "reponse": "Un revêtement riche en sucres à la surface de la cellule. Il est formé par les glucides des glycoprotéines et d’autres molécules de surface, et aide à la reconnaissance entre cellules.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 3.1",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-1-the-cell-membrane",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t526",
+   "type": "qcm",
+   "theme": "Biologie cellulaire",
+   "cas": "",
+   "question": "Qu’est-ce qui donne son aspect granuleux au réticulum endoplasmique rugueux ?",
+   "options": [
+    "Des grains de glycogène",
+    "Des lysosomes accolés",
+    "Des gouttes de lipides",
+    "Des ribosomes fixés",
+    "Des cristaux de calcium"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 3.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-2-the-cytoplasm-and-cellular-organelles",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t527",
+   "type": "qcm",
+   "theme": "Biologie cellulaire",
+   "cas": "",
+   "question": "Quelles fonctions appartiennent au réticulum endoplasmique lisse ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 3.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-2-the-cytoplasm-and-cellular-organelles",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1",
+   "propositions": [
+    "La synthèse de lipides",
+    "La synthèse des protéines de sécrétion par ses ribosomes",
+    "Le stockage du calcium",
+    "La production de l’ATP cellulaire"
+   ],
+   "explication": "Il participe aussi à la détoxification."
+  },
+  {
+   "id": "t528",
+   "type": "qcm",
+   "theme": "Biologie cellulaire",
+   "cas": "",
+   "question": "Quelle enzyme fabrique l’ARN messager à partir de l’ADN ?",
+   "options": [
+    "L’ADN polymérase",
+    "L’hélicase",
+    "L’ARN polymérase",
+    "La ligase",
+    "La catalase"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 3.4",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-4-protein-synthesis",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t529",
+   "type": "qcm",
+   "theme": "Biologie cellulaire",
+   "cas": "",
+   "question": "Que devient un intron pendant la maturation de l’ARN ?",
+   "options": [
+    "Il est traduit en premier",
+    "Il est recopié en ADN",
+    "Il est retiré par épissage",
+    "Il sert de codon stop",
+    "Il devient un ribosome"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 3.4",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-4-protein-synthesis",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t530",
+   "type": "qcm",
+   "theme": "Biologie cellulaire",
+   "cas": "",
+   "question": "Combien de nucléotides forment un codon ?",
+   "options": [
+    "Un",
+    "Deux",
+    "Quatre",
+    "Trois",
+    "Vingt"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 3.4",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-4-protein-synthesis",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t531",
+   "type": "qcm",
+   "theme": "Biologie cellulaire",
+   "cas": "",
+   "question": "Quel est le rôle de l’ARN de transfert ?",
+   "options": [
+    "Copier l’ADN dans le noyau",
+    "Retirer les introns",
+    "Former la membrane du ribosome",
+    "Détruire l’ARN messager",
+    "Apporter un acide aminé"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 3.4",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-4-protein-synthesis",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t532",
+   "type": "ouverte",
+   "theme": "Biologie cellulaire",
+   "cas": "",
+   "question": "Quelle différence y a-t-il entre transcription et traduction ?",
+   "options": [],
+   "reponse": "La transcription copie un gène en ARN messager dans le noyau. La traduction utilise cet ARN pour assembler une protéine sur un ribosome.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 3.4",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-4-protein-synthesis",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t533",
+   "type": "qcm",
+   "theme": "Biologie cellulaire",
+   "cas": "",
+   "question": "Quel est le rôle principal de l’appareil de Golgi ?",
+   "options": [
+    "Produire l’ATP",
+    "Modifier et trier des protéines",
+    "Dupliquer l’ADN",
+    "Assembler les sous-unités des ribosomes",
+    "Séparer les chromosomes"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 3.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-2-the-cytoplasm-and-cellular-organelles",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t534",
+   "type": "qcm",
+   "theme": "Biologie cellulaire",
+   "cas": "",
+   "question": "Par quelle face les vésicules venues du réticulum entrent-elles dans l’appareil de Golgi ?",
+   "options": [
+    "La face trans",
+    "La face apicale",
+    "La face cis",
+    "La face matricielle",
+    "La face luminale"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 4.4",
+     "url": "https://openstax.org/books/biology-2e/pages/4-4-the-endomembrane-system-and-proteins",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t535",
+   "type": "qcm",
+   "theme": "Biologie cellulaire",
+   "cas": "",
+   "question": "Quel organite digère les déchets cellulaires grâce à ses enzymes ?",
+   "options": [
+    "Le nucléole",
+    "Le ribosome",
+    "Le centriole",
+    "Le lysosome",
+    "Le pore nucléaire"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 3.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-2-the-cytoplasm-and-cellular-organelles",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t536",
+   "type": "qcm",
+   "theme": "Biologie cellulaire",
+   "cas": "",
+   "question": "Comment appelle-t-on la digestion par la cellule de ses propres structures ?",
+   "options": [
+    "L’exocytose",
+    "L’autophagie",
+    "La pinocytose",
+    "La cytodiérèse",
+    "La transcription"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 3.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-2-the-cytoplasm-and-cellular-organelles",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t537",
+   "type": "qcm",
+   "theme": "Biologie cellulaire",
+   "cas": "",
+   "question": "Quel organite détoxifie des substances et transforme le peroxyde d’hydrogène ?",
+   "options": [
+    "Le ribosome",
+    "Le peroxysome",
+    "Le nucléole",
+    "Le centrosome",
+    "L’appareil de Golgi"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 3.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-2-the-cytoplasm-and-cellular-organelles",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t538",
+   "type": "qcm",
+   "theme": "Biologie cellulaire",
+   "cas": "",
+   "question": "Quelles associations entre un élément du cytosquelette et sa protéine sont exactes ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 3.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-2-the-cytoplasm-and-cellular-organelles",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1",
+   "propositions": [
+    "Microtubule et tubuline",
+    "Microfilament et actine",
+    "Filament intermédiaire et kératine",
+    "Microtubule et collagène"
+   ]
+  },
+  {
+   "id": "t539",
+   "type": "qcm",
+   "theme": "Biologie cellulaire",
+   "cas": "",
+   "question": "Que portent les replis de la membrane interne des mitochondries, ou crêtes ?",
+   "options": [
+    "Des ribosomes qui sécrètent le mucus",
+    "Des histones qui enroulent l’ADN",
+    "Des enzymes qui digèrent les bactéries",
+    "Des protéines qui servent à produire l’ATP",
+    "Des pores qui laissent passer l’ARN"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 3.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/3-2-the-cytoplasm-and-cellular-organelles",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
   }
  ]
 }
