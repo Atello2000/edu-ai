@@ -75955,6 +75955,131 @@
    "mediqal": "",
    "modifiee": false,
    "niveau": "M2"
+  },
+  {
+   "id": "t1943",
+   "type": "qcm",
+   "theme": "HTA et cœur",
+   "cas": "",
+   "question": "Quel effet indésirable des inhibiteurs de l’enzyme de conversion peut être mortel ?",
+   "options": [
+    "La toux sèche",
+    "La bouche sèche",
+    "L’angio-œdème",
+    "La fatigue",
+    "Le goût métallique"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD professionnel : Médicaments antihypertenseurs",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-cardiovasculaires/hypertension-art%C3%A9rielle/m%C3%A9dicaments-antihypertenseurs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1944",
+   "type": "qcm",
+   "theme": "HTA et cœur",
+   "cas": "",
+   "question": "Lequel de ces antihypertenseurs n’est pas contre-indiqué pendant la grossesse selon le Manuel MSD ?",
+   "options": [
+    "L’hydralazine",
+    "L’énalapril",
+    "Le losartan",
+    "Le captopril",
+    "Le valsartan"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD professionnel : Médicaments antihypertenseurs",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-cardiovasculaires/hypertension-art%C3%A9rielle/m%C3%A9dicaments-antihypertenseurs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "genre": "censure"
+  },
+  {
+   "id": "t1945",
+   "type": "qcm",
+   "theme": "HTA et cœur",
+   "cas": "",
+   "question": "Pourquoi préfère-t-on l’indapamide à l’hydrochlorothiazide ?",
+   "options": [
+    "Elle agit seulement pendant quelques minutes au pic",
+    "Elle ne fait pas uriner",
+    "Elle est réservée à l’enfant",
+    "Elle est plus puissante et agit plus longtemps",
+    "Elle remplace le régime sans sel"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD professionnel : Médicaments antihypertenseurs",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-cardiovasculaires/hypertension-art%C3%A9rielle/m%C3%A9dicaments-antihypertenseurs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1946",
+   "type": "qcm",
+   "theme": "HTA et cœur",
+   "cas": "",
+   "question": "Quel effet indésirable du minoxidil oral touche les poils ?",
+   "options": [
+    "Une chute totale",
+    "Un blanchiment",
+    "Une infection",
+    "Aucun effet",
+    "Une hypertrichose"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD professionnel : Médicaments antihypertenseurs",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-cardiovasculaires/hypertension-art%C3%A9rielle/m%C3%A9dicaments-antihypertenseurs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
   }
  ]
 }
