@@ -33946,6 +33946,1756 @@
    "mediqal": "",
    "modifiee": false,
    "niveau": "L1"
+  },
+  {
+   "id": "t620",
+   "type": "qcm",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "Quel plan sépare le corps en une partie droite et une partie gauche ?",
+   "options": [
+    "Le plan frontal",
+    "Le plan transversal",
+    "Le plan coronal",
+    "Le plan horizontal",
+    "Le plan sagittal"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 1.6",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t621",
+   "type": "qcm",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "Quel plan sépare l’avant et l’arrière du corps ?",
+   "options": [
+    "Le plan sagittal",
+    "Le plan transversal",
+    "Le plan médian",
+    "Le plan horizontal",
+    "Le plan frontal"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 1.6",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t622",
+   "type": "qcm",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "Le coude est plus proche du tronc que le poignet. Comment le décrit-on par rapport au poignet ?",
+   "options": [
+    "Distal",
+    "Inférieur seulement",
+    "Superficiel",
+    "Postérieur",
+    "Proximal"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 1.6",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t623",
+   "type": "qcm",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "En position anatomique, quelles propositions sont exactes ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 1.6",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1",
+   "propositions": [
+    "Le corps est debout",
+    "Les paumes regardent vers l’arrière",
+    "Les paumes regardent vers l’avant",
+    "Le corps est couché sur le ventre"
+   ]
+  },
+  {
+   "id": "t624",
+   "type": "qcm",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "Quel muscle sépare la cavité thoracique de la cavité abdominopelvienne ?",
+   "options": [
+    "Le grand pectoral",
+    "Le psoas",
+    "Le diaphragme",
+    "Le deltoïde",
+    "Le détrusor"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 1.6",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t625",
+   "type": "qcm",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "Quelle séreuse entoure le cœur ?",
+   "options": [
+    "Le péricarde",
+    "La plèvre",
+    "Le péritoine",
+    "La dure-mère",
+    "Le périoste"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 1.6",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t626",
+   "type": "ouverte",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "Quelle différence y a-t-il entre le feuillet pariétal et le feuillet viscéral d’une séreuse ?",
+   "options": [],
+   "reponse": "Le feuillet pariétal tapisse la paroi de la cavité. Le feuillet viscéral recouvre l’organe. Un peu de liquide entre les deux réduit les frottements.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 1.6",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t627",
+   "type": "qcm",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "Comment appelle-t-on la partie allongée, en tube, d’un os long ?",
+   "options": [
+    "L’épiphyse",
+    "Le périoste",
+    "La diaphyse",
+    "Le trochanter",
+    "La suture"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 6.3",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t628",
+   "type": "qcm",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "Quelle cellule résorbe l’os ?",
+   "options": [
+    "L’ostéoblaste",
+    "L’ostéocyte",
+    "Le chondrocyte",
+    "L’ostéoclaste",
+    "Le fibroblaste"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 6.3",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t629",
+   "type": "qcm",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "Quelle cellule fabrique la nouvelle matrice osseuse ?",
+   "options": [
+    "L’ostéoclaste",
+    "Le chondrocyte",
+    "Le mastocyte",
+    "L’ostéoblaste",
+    "L’adipocyte"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 6.3",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t630",
+   "type": "qcm",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "Où sont produites les cellules du sang chez l’adulte ?",
+   "options": [
+    "Dans la moelle osseuse jaune",
+    "Dans le périoste",
+    "Dans le cartilage articulaire",
+    "Dans le ménisque",
+    "Dans la moelle osseuse rouge"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 6.1",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-1-the-functions-of-the-skeletal-system",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t631",
+   "type": "qcm",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "À quelle catégorie d’os la rotule (patella) appartient-elle ?",
+   "options": [
+    "Os long",
+    "Os plat",
+    "Os sésamoïde",
+    "Os irrégulier",
+    "Os court du carpe"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 6.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-2-bone-classification",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t632",
+   "type": "qcm",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "Quels nombres de vertèbres sont exacts chez l’adulte ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 7.3",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1",
+   "propositions": [
+    "7 cervicales",
+    "10 thoraciques",
+    "5 lombaires",
+    "8 lombaires"
+   ],
+   "explication": "Il y a 12 vertèbres thoraciques."
+  },
+  {
+   "id": "t633",
+   "type": "qcm",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "Quel est le nom de la première vertèbre cervicale ?",
+   "options": [
+    "L’axis",
+    "Le sacrum",
+    "Le coccyx",
+    "La vertèbre proéminente",
+    "L’atlas"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 7.3",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-3-the-vertebral-column",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t634",
+   "type": "ouverte",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "Citez trois rôles du squelette, en plus du soutien.",
+   "options": [],
+   "reponse": "Au choix : protéger les organes, permettre le mouvement, stocker des minéraux et des graisses, produire les cellules du sang.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 6.1",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-1-the-functions-of-the-skeletal-system",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t635",
+   "type": "qcm",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "Comment appelle-t-on une articulation très mobile ?",
+   "options": [
+    "Une synarthrose",
+    "Une amphiarthrose",
+    "Une suture",
+    "Une diarthrose",
+    "Une syndesmose"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 9.1",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-1-classification-of-joints",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t636",
+   "type": "qcm",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "À quel type d’articulation synoviale l’épaule et la hanche appartiennent-elles ?",
+   "options": [
+    "Articulation sphéroïde",
+    "Articulation à charnière",
+    "Articulation à pivot",
+    "Articulation en selle",
+    "Articulation plane"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 9.4",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t637",
+   "type": "qcm",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "Quel est le type synovial de l’articulation entre l’humérus et l’ulna, au coude ?",
+   "options": [
+    "Articulation sphéroïde",
+    "Articulation à charnière",
+    "Articulation en selle",
+    "Articulation à pivot",
+    "Articulation plane"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 9.4",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t638",
+   "type": "qcm",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "Que contient la cavité d’une articulation synoviale ?",
+   "options": [
+    "De la moelle rouge",
+    "Du liquide céphalorachidien",
+    "Du tissu adipeux seul",
+    "De l’air",
+    "Du liquide synovial"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 9.4",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t639",
+   "type": "qcm",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "Quel rôle joue une bourse séreuse près d’une articulation ?",
+   "options": [
+    "Elle produit les cellules du sang",
+    "Elle contracte le muscle",
+    "Elle stocke le calcium",
+    "Elle conduit l’influx nerveux",
+    "Elle réduit les frottements"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 9.4",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t640",
+   "type": "qcm",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "Quel tissu recouvre les surfaces osseuses dans une articulation synoviale ?",
+   "options": [
+    "Le périoste",
+    "Le cartilage articulaire",
+    "La moelle jaune",
+    "L’épiderme",
+    "La dure-mère"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 9.4",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t641",
+   "type": "ouverte",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "Quelle différence y a-t-il entre un ligament et un tendon ?",
+   "options": [],
+   "reponse": "Un ligament relie un os à un autre os. Un tendon relie un muscle à un os.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 9.4",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 4.3",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-3-connective-tissue-supports-and-protects",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t642",
+   "type": "qcm",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "Combien de lobes chaque poumon a-t-il ?",
+   "options": [
+    "Trois à droite, deux à gauche",
+    "Deux à droite, trois à gauche",
+    "Deux de chaque côté",
+    "Trois de chaque côté",
+    "Quatre à droite, deux à gauche"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 22.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t643",
+   "type": "qcm",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "Quelle structure ferme l’entrée du larynx quand on avale ?",
+   "options": [
+    "La luette",
+    "La trachée",
+    "Le cartilage cricoïde",
+    "La carène",
+    "L’épiglotte"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 22.1",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t644",
+   "type": "qcm",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "Quelle cellule alvéolaire sécrète le surfactant ?",
+   "options": [
+    "Le pneumocyte de type I",
+    "Le pneumocyte de type II",
+    "Le macrophage alvéolaire",
+    "La cellule caliciforme",
+    "La cellule ciliée"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 22.1",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t645",
+   "type": "qcm",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "Quelle est la forme des anneaux de cartilage de la trachée ?",
+   "options": [
+    "En C, ouverts vers l’arrière",
+    "En cercle complet",
+    "En spirale",
+    "En C, ouverts vers l’avant",
+    "En plaques séparées"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 22.1",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t646",
+   "type": "qcm",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "À propos de la plèvre, quelles propositions sont exactes ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 22.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1",
+   "propositions": [
+    "Le feuillet viscéral recouvre le poumon",
+    "Le feuillet viscéral tapisse la paroi du thorax",
+    "Le feuillet pariétal tapisse la paroi du thorax",
+    "Il n’y a aucun liquide entre les feuillets"
+   ]
+  },
+  {
+   "id": "t647",
+   "type": "qcm",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "Où ont lieu les échanges gazeux entre l’air et le sang ?",
+   "options": [
+    "Dans la trachée",
+    "Dans les bronches principales",
+    "Dans le larynx",
+    "Dans le pharynx",
+    "Dans les alvéoles"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 22.1",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t648",
+   "type": "qcm",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "Dans quel ordre les aliments traversent-ils l’intestin grêle ?",
+   "options": [
+    "Jéjunum, duodénum, iléon",
+    "Iléon, jéjunum, duodénum",
+    "Duodénum, iléon, jéjunum",
+    "Duodénum, jéjunum, iléon",
+    "Jéjunum, iléon, duodénum"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 23.5",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t649",
+   "type": "qcm",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "Que sécrètent les cellules pariétales de l’estomac ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 23.4",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-4-the-stomach",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1",
+   "propositions": [
+    "L’acide chlorhydrique",
+    "Le pepsinogène",
+    "Le facteur intrinsèque",
+    "Le mucus"
+   ],
+   "explication": "Le pepsinogène vient des cellules principales."
+  },
+  {
+   "id": "t650",
+   "type": "qcm",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "Quel organe produit la bile ?",
+   "options": [
+    "La vésicule biliaire",
+    "Le pancréas",
+    "Le foie",
+    "La rate",
+    "Le duodénum"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 23.6",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-6-accessory-organs-in-digestion-the-liver-pancreas-and-gallbladder",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1",
+   "explication": "La vésicule biliaire la stocke et la concentre."
+  },
+  {
+   "id": "t651",
+   "type": "qcm",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "Quelles structures augmentent la surface d’absorption de l’intestin grêle ?",
+   "options": [
+    "Les haustrations et les ténias",
+    "Les plis gastriques",
+    "Les cryptes amygdaliennes",
+    "Les plis et les villosités",
+    "Les papilles de la langue"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 23.5",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t652",
+   "type": "qcm",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "À quelle partie du gros intestin l’appendice est-il attaché ?",
+   "options": [
+    "Au rectum",
+    "Au côlon sigmoïde",
+    "Au côlon transverse",
+    "Au cæcum",
+    "Au canal anal"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 23.5",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t653",
+   "type": "qcm",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "Quel sphincter règle le passage de l’estomac vers le duodénum ?",
+   "options": [
+    "Le sphincter œsophagien inférieur",
+    "Le sphincter iléocæcal",
+    "Le sphincter anal interne",
+    "Le sphincter pylorique",
+    "Le sphincter d’Oddi"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 23.4",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-4-the-stomach",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t654",
+   "type": "ouverte",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "Citez les trois paires principales de glandes salivaires.",
+   "options": [],
+   "reponse": "Les glandes parotides, submandibulaires et sublinguales.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 23.3",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t655",
+   "type": "qcm",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "Combien de paires de nerfs crâniens compte l’être humain ?",
+   "options": [
+    "12",
+    "8",
+    "10",
+    "24",
+    "31"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 13.4",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t656",
+   "type": "qcm",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "Combien de paires de nerfs spinaux compte l’être humain ?",
+   "options": [
+    "31",
+    "12",
+    "24",
+    "33",
+    "46"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 13.4",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t657",
+   "type": "qcm",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "Où le liquide céphalorachidien est-il produit ?",
+   "options": [
+    "Dans la pie-mère",
+    "Dans le cervelet",
+    "Dans les ganglions spinaux",
+    "Dans l’hypophyse",
+    "Dans les plexus choroïdes"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 13.3",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-3-circulation-and-the-central-nervous-system",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t658",
+   "type": "qcm",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "Quelle est la méninge la plus externe ?",
+   "options": [
+    "La pie-mère",
+    "La dure-mère",
+    "L’arachnoïde",
+    "L’épendyme",
+    "Le périoste"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 13.3",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-3-circulation-and-the-central-nervous-system",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t659",
+   "type": "qcm",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "Quel faisceau de fibres relie les deux hémisphères cérébraux ?",
+   "options": [
+    "Le tronc cérébral",
+    "Le corps calleux",
+    "Le cervelet",
+    "L’hypothalamus",
+    "La queue de cheval"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 13.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t660",
+   "type": "qcm",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "À propos des racines de la moelle épinière, quelles propositions sont exactes ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 13.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 13.4",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1",
+   "propositions": [
+    "La racine dorsale est sensitive",
+    "La racine dorsale est motrice",
+    "La racine ventrale est motrice",
+    "La racine ventrale est sensitive"
+   ]
+  },
+  {
+   "id": "t661",
+   "type": "qcm",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "Quel nerf crânien innerve de nombreux organes du thorax et de l’abdomen ?",
+   "options": [
+    "Le nerf optique (II)",
+    "Le nerf olfactif (I)",
+    "Le nerf vague (X)",
+    "Le nerf facial (VII)",
+    "Le nerf trochléaire (IV)"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 13.4",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t662",
+   "type": "qcm",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "Où l’urine passe-t-elle après avoir quitté le rein ?",
+   "options": [
+    "Dans l’uretère",
+    "Dans l’urètre",
+    "Dans le col utérin",
+    "Dans la prostate",
+    "Dans le cæcum"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 25.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-gross-anatomy-of-urine-transport",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t663",
+   "type": "qcm",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "Quel est le nom du muscle de la paroi de la vessie ?",
+   "options": [
+    "Le diaphragme",
+    "Le psoas",
+    "Le détrusor",
+    "Le myomètre",
+    "Le deltoïde"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 25.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-gross-anatomy-of-urine-transport",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t664",
+   "type": "qcm",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "Quelle est l’unité fonctionnelle du rein ?",
+   "options": [
+    "Le néphron",
+    "Le lobule",
+    "L’alvéole",
+    "L’ostéon",
+    "L’acinus"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 25.3",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-3-gross-anatomy-of-the-kidney",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t665",
+   "type": "qcm",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "Pourquoi l’infection urinaire basse est-elle plus fréquente chez la femme que chez l’homme ?",
+   "options": [
+    "Son urètre est plus court",
+    "Sa vessie est plus grande",
+    "Ses reins sont plus bas",
+    "Son uretère est plus large",
+    "Elle n’a pas de sphincter"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 25.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-2-gross-anatomy-of-urine-transport",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t666",
+   "type": "qcm",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "Quelle couche musculaire de l’utérus se contracte pendant l’accouchement ?",
+   "options": [
+    "L’endomètre",
+    "Le périmètre",
+    "Le détrusor",
+    "Le myomètre",
+    "Le myocarde"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 27.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t667",
+   "type": "qcm",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "Où les spermatozoïdes finissent-ils leur maturation et sont-ils stockés ?",
+   "options": [
+    "Dans l’épididyme",
+    "Dans la prostate",
+    "Dans l’urètre",
+    "Dans la vessie",
+    "Dans les vésicules séminales"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 27.1",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t668",
+   "type": "qcm",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "Quel est le type d’épithélium de l’épiderme ?",
+   "options": [
+    "Pavimenteux simple",
+    "Cylindrique simple",
+    "Pseudostratifié cilié",
+    "Pavimenteux stratifié kératinisé",
+    "De transition"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 5.1",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t669",
+   "type": "qcm",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "Dans quelle couche de l’épiderme les nouvelles cellules se forment-elles ?",
+   "options": [
+    "La couche cornée",
+    "La couche claire",
+    "La couche granuleuse",
+    "La couche basale",
+    "L’hypoderme"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 5.1",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t670",
+   "type": "qcm",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "Quelles cellules produisent la mélanine ?",
+   "options": [
+    "Les kératinocytes",
+    "Les mélanocytes",
+    "Les cellules de Merkel",
+    "Les cellules de Langerhans",
+    "Les fibroblastes"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 5.1",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t671",
+   "type": "qcm",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "Où trouve-t-on la couche claire (stratum lucidum) ?",
+   "options": [
+    "Dans la peau des paupières",
+    "Dans le cuir chevelu seulement",
+    "Dans la peau du dos",
+    "Dans la paume des mains",
+    "Dans l’hypoderme"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 5.1",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t672",
+   "type": "qcm",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "Quelle glande de la peau sécrète le sébum ?",
+   "options": [
+    "La glande eccrine",
+    "La glande apocrine",
+    "La glande parotide",
+    "La glande sébacée",
+    "La glande de Brunner"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 5.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t673",
+   "type": "qcm",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "Quels rôles la peau joue-t-elle ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 5.3",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-3-functions-of-the-integumentary-system",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1",
+   "propositions": [
+    "Elle participe à la synthèse de la vitamine D",
+    "Elle produit l’insuline",
+    "Elle aide à régler la température du corps",
+    "Elle fabrique la bile"
+   ]
+  },
+  {
+   "id": "t674",
+   "type": "qcm",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "Quel muscle dresse le poil quand on a froid ?",
+   "options": [
+    "Le muscle dartos",
+    "Le détrusor",
+    "Le muscle arrecteur du poil",
+    "Le peaucier du cou",
+    "Le diaphragme"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 5.1",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 5.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t675",
+   "type": "ouverte",
+   "theme": "Anatomie",
+   "cas": "",
+   "question": "De quoi l’hypoderme est-il surtout fait, et à quoi sert-il ?",
+   "options": [],
+   "reponse": "De tissu conjonctif lâche et de tissu adipeux. Il relie la peau aux tissus profonds, stocke de la graisse et aide à isoler le corps.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 5.1",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
   }
  ]
 }
