@@ -62224,6 +62224,432 @@
    "niveau": "M1"
   },
   {
+   "id": "t1512",
+   "type": "qcm",
+   "theme": "Pharmacie clinique",
+   "cas": "",
+   "question": "Quel type d’effet indésirable est prévisible et lié à la dose ?",
+   "options": [
+    "Le type B",
+    "Le type D",
+    "Le type A",
+    "Le type E",
+    "Le type F"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Effets indésirables des médicaments",
+     "url": "https://www.msdmanuals.com/fr/professional/pharmacologie-clinique/concepts-de-pharmacoth%C3%A9rapie/effets-ind%C3%A9sirables-des-m%C3%A9dicaments",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1513",
+   "type": "qcm",
+   "theme": "Pharmacie clinique",
+   "cas": "",
+   "question": "Dans quel type classe-t-on un syndrome de Stevens-Johnson dû à un médicament ?",
+   "options": [
+    "Le type A",
+    "Le type C",
+    "Le type D",
+    "Le type B",
+    "Le type E"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Effets indésirables des médicaments",
+     "url": "https://www.msdmanuals.com/fr/professional/pharmacologie-clinique/concepts-de-pharmacoth%C3%A9rapie/effets-ind%C3%A9sirables-des-m%C3%A9dicaments",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1514",
+   "type": "qcm",
+   "theme": "Pharmacie clinique",
+   "cas": "",
+   "question": "Quel exemple illustre un effet indésirable de type E ?",
+   "options": [
+    "L’hypotension due à un antihypertenseur",
+    "Une allergie à la pénicilline",
+    "Une malformation du fœtus",
+    "Un échec de la pilule",
+    "Le sevrage après l’arrêt d’un opioïde"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Effets indésirables des médicaments",
+     "url": "https://www.msdmanuals.com/fr/professional/pharmacologie-clinique/concepts-de-pharmacoth%C3%A9rapie/effets-ind%C3%A9sirables-des-m%C3%A9dicaments",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1515",
+   "type": "qcm",
+   "theme": "Pharmacie clinique",
+   "cas": "",
+   "question": "Pourquoi un médicament à index thérapeutique étroit demande-t-il plus de surveillance ?",
+   "options": [
+    "Il coûte plus cher",
+    "La dose toxique est proche de la dose utile",
+    "Il ne passe pas dans le sang",
+    "Il agit seulement la nuit",
+    "Il ne peut être donné que par injection"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Biodisponibilité des médicaments",
+     "url": "https://www.msdmanuals.com/fr/professional/pharmacologie-clinique/pharmacocin%C3%A9tique/biodisponibilit%C3%A9-des-m%C3%A9dicaments",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "Manuel MSD, Effets indésirables des médicaments",
+     "url": "https://www.msdmanuals.com/fr/professional/pharmacologie-clinique/concepts-de-pharmacoth%C3%A9rapie/effets-ind%C3%A9sirables-des-m%C3%A9dicaments",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1516",
+   "type": "qcm",
+   "theme": "Pharmacie clinique",
+   "cas": "",
+   "question": "Quels médicaments sont des inducteurs des enzymes du foie ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Interactions pharmacologiques",
+     "url": "https://www.msdmanuals.com/fr/professional/pharmacologie-clinique/facteurs-affectant-la-r%C3%A9ponse-aux-m%C3%A9dicaments/interactions-pharmacologiques",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "La rifampicine",
+    "La carbamazépine",
+    "Le phénobarbital",
+    "La clarithromycine"
+   ]
+  },
+  {
+   "id": "t1517",
+   "type": "qcm",
+   "theme": "Pharmacie clinique",
+   "cas": "",
+   "question": "Quels médicaments inhibent des enzymes du foie ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Interactions pharmacologiques",
+     "url": "https://www.msdmanuals.com/fr/professional/pharmacologie-clinique/facteurs-affectant-la-r%C3%A9ponse-aux-m%C3%A9dicaments/interactions-pharmacologiques",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "Le fluconazole",
+    "La rifampicine",
+    "La clarithromycine",
+    "Le millepertuis"
+   ]
+  },
+  {
+   "id": "t1518",
+   "type": "qcm",
+   "theme": "Pharmacie clinique",
+   "cas": "",
+   "question": "Quel jus de fruit peut inhiber des enzymes qui détruisent les médicaments ?",
+   "options": [
+    "Le jus de pomme",
+    "Le jus de mangue",
+    "Le jus de pamplemousse",
+    "Le jus de bissap",
+    "Le jus de raisin"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Interactions pharmacologiques",
+     "url": "https://www.msdmanuals.com/fr/professional/pharmacologie-clinique/facteurs-affectant-la-r%C3%A9ponse-aux-m%C3%A9dicaments/interactions-pharmacologiques",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1519",
+   "type": "qcm",
+   "theme": "Pharmacie clinique",
+   "cas": "",
+   "question": "Un médicament ralentit l’élimination d’un autre. De quel type d’interaction s’agit-il ?",
+   "options": [
+    "Pharmacodynamique",
+    "Pharmacocinétique",
+    "Physique en flacon",
+    "Allergique",
+    "Génétique"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Interactions pharmacologiques",
+     "url": "https://www.msdmanuals.com/fr/professional/pharmacologie-clinique/facteurs-affectant-la-r%C3%A9ponse-aux-m%C3%A9dicaments/interactions-pharmacologiques",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1520",
+   "type": "qcm",
+   "theme": "Pharmacie clinique",
+   "cas": "",
+   "question": "Un patient prend deux benzodiazépines, l’une pour l’anxiété, l’autre pour dormir. Quel est ce problème ?",
+   "options": [
+    "Une induction enzymatique",
+    "Une chélation",
+    "Une tachyphylaxie",
+    "Une duplication thérapeutique",
+    "Un effet nocebo"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Interactions pharmacologiques",
+     "url": "https://www.msdmanuals.com/fr/professional/pharmacologie-clinique/facteurs-affectant-la-r%C3%A9ponse-aux-m%C3%A9dicaments/interactions-pharmacologiques",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1521",
+   "type": "qcm",
+   "theme": "Pharmacie clinique",
+   "cas": "",
+   "question": "Quelles causes expliquent souvent la mauvaise prise d’un traitement ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Observance du protocole médicamenteux",
+     "url": "https://www.msdmanuals.com/fr/professional/pharmacologie-clinique/facteurs-affectant-la-r%C3%A9ponse-aux-m%C3%A9dicaments/observance-du-protocole-m%C3%A9dicamenteux",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "Des prises trop fréquentes",
+    "Le déni de la maladie",
+    "Le coût",
+    "Une seule prise par jour"
+   ]
+  },
+  {
+   "id": "t1522",
+   "type": "qcm",
+   "theme": "Pharmacie clinique",
+   "cas": "",
+   "question": "Quelle part des patients prend son traitement comme il est prescrit, selon le Manuel MSD ?",
+   "options": [
+    "Presque tous",
+    "La moitié environ",
+    "Un sur dix",
+    "Neuf sur dix",
+    "Un sur cent"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Observance du protocole médicamenteux",
+     "url": "https://www.msdmanuals.com/fr/professional/pharmacologie-clinique/facteurs-affectant-la-r%C3%A9ponse-aux-m%C3%A9dicaments/observance-du-protocole-m%C3%A9dicamenteux",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1523",
+   "type": "qcm",
+   "theme": "Pharmacie clinique",
+   "cas": "",
+   "question": "Que signifie la tolérance à un médicament ?",
+   "options": [
+    "Le médicament est bien supporté",
+    "Le patient est allergique",
+    "Il faut augmenter la dose pour le même effet",
+    "Le microbe est devenu résistant au médicament",
+    "La dose doit être réduite"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Tolérance et résistance",
+     "url": "https://www.msdmanuals.com/fr/professional/pharmacologie-clinique/facteurs-affectant-la-r%C3%A9ponse-aux-m%C3%A9dicaments/tol%C3%A9rance-et-r%C3%A9sistance",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1524",
+   "type": "qcm",
+   "theme": "Pharmacie clinique",
+   "cas": "",
+   "question": "Que faire dès qu’une erreur médicamenteuse est découverte ?",
+   "options": [
+    "Attendre le prochain rendez-vous",
+    "La cacher au patient",
+    "Effacer l’ordonnance",
+    "Doubler la dose suivante",
+    "La signaler tout de suite"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Erreurs médicamenteuses",
+     "url": "https://www.msdmanuals.com/fr/professional/pharmacologie-clinique/concepts-de-pharmacoth%C3%A9rapie/erreurs-m%C3%A9dicamenteuses",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
    "id": "t1624",
    "type": "qcm",
    "theme": "Hématologie",
@@ -62296,6 +62722,382 @@
     "L’ankylostomiase",
     "Le rhume"
    ]
+  },
+  {
+   "id": "t1641",
+   "type": "qcm",
+   "theme": "Pharmacie clinique",
+   "cas": "",
+   "question": "Quelle est l’éruption la plus fréquente due à un médicament ?",
+   "options": [
+    "Le syndrome de Lyell",
+    "L’éruption maculopapuleuse",
+    "Le lupus induit",
+    "La nécrose cutanée",
+    "L’érythème noueux"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Éruptions et réactions médicamenteuses",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-dermatologiques/hypersensibilit%C3%A9-et-troubles-cutan%C3%A9s-r%C3%A9actifs/%C3%A9ruptions-et-r%C3%A9actions-m%C3%A9dicamenteuses",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1642",
+   "type": "qcm",
+   "theme": "Pharmacie clinique",
+   "cas": "",
+   "question": "Quelle éruption revient au même endroit à chaque prise du médicament ?",
+   "options": [
+    "L’urticaire",
+    "L’érythème pigmenté fixe",
+    "L’acné",
+    "Le purpura",
+    "L’érythrodermie"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Éruptions et réactions médicamenteuses",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-dermatologiques/hypersensibilit%C3%A9-et-troubles-cutan%C3%A9s-r%C3%A9actifs/%C3%A9ruptions-et-r%C3%A9actions-m%C3%A9dicamenteuses",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1643",
+   "type": "qcm",
+   "theme": "Pharmacie clinique",
+   "cas": "",
+   "question": "Quel antibiotique donne des réactions au soleil ?",
+   "options": [
+    "La doxycycline",
+    "L’amoxicilline",
+    "La gentamicine",
+    "La rifampicine",
+    "La vancomycine"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Éruptions et réactions médicamenteuses",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-dermatologiques/hypersensibilit%C3%A9-et-troubles-cutan%C3%A9s-r%C3%A9actifs/%C3%A9ruptions-et-r%C3%A9actions-m%C3%A9dicamenteuses",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1644",
+   "type": "qcm",
+   "theme": "Pharmacie clinique",
+   "cas": "",
+   "question": "Quels médicaments peuvent provoquer un syndrome de Stevens-Johnson ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Éruptions et réactions médicamenteuses",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-dermatologiques/hypersensibilit%C3%A9-et-troubles-cutan%C3%A9s-r%C3%A9actifs/%C3%A9ruptions-et-r%C3%A9actions-m%C3%A9dicamenteuses",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "Les antiépileptiques",
+    "Les sulfamides",
+    "Les anti-inflammatoires non stéroïdiens",
+    "Les solutions de réhydratation"
+   ]
+  },
+  {
+   "id": "t1645",
+   "type": "ouverte",
+   "theme": "Pharmacie clinique",
+   "cas": "",
+   "question": "Un patient a une éruption quelques jours après le début d’un antibiotique. Quel est le premier réflexe du soignant ?",
+   "options": [],
+   "reponse": "Penser au médicament et arrêter l’agent suspect, puis traiter les symptômes. Une fièvre, des bulles ou une atteinte de la bouche font craindre une forme grave.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Éruptions et réactions médicamenteuses",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-dermatologiques/hypersensibilit%C3%A9-et-troubles-cutan%C3%A9s-r%C3%A9actifs/%C3%A9ruptions-et-r%C3%A9actions-m%C3%A9dicamenteuses",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1646",
+   "type": "qcm",
+   "theme": "Pharmacie clinique",
+   "cas": "",
+   "question": "Quel traitement donner en premier dans l’urticaire ?",
+   "options": [
+    "Une crème à la cortisone",
+    "Un antibiotique",
+    "Un antifongique",
+    "Un antihistaminique peu sédatif",
+    "Une crème antihistaminique"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Urticaire",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-dermatologiques/prise-en-charge-du-patient-atteint-de-troubles-dermatologiques/urticaire",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1647",
+   "type": "qcm",
+   "theme": "Pharmacie clinique",
+   "cas": "",
+   "question": "Quand un œdème de Quincke peut-il tuer ?",
+   "options": [
+    "Quand il touche les paupières",
+    "Quand il dure plus d’une heure sur les mains",
+    "Quand il touche la langue ou le larynx",
+    "Quand il gratte",
+    "Quand il touche les mains"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Urticaire",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-dermatologiques/prise-en-charge-du-patient-atteint-de-troubles-dermatologiques/urticaire",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1648",
+   "type": "qcm",
+   "theme": "Pharmacie clinique",
+   "cas": "",
+   "question": "Que signifie le mot tératogène ?",
+   "options": [
+    "Qui provoque un cancer",
+    "Qui abîme le foie",
+    "Qui peut nuire au développement du fœtus",
+    "Qui crée une dépendance chez la mère",
+    "Qui stérilise un instrument"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 1.4",
+     "url": "https://openstax.org/books/pharmacology/pages/1-4-special-considerations",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1649",
+   "type": "qcm",
+   "theme": "Pharmacie clinique",
+   "cas": "",
+   "question": "Il n’existe aucune donnée sur un médicament pendant la grossesse. Que peut-on en conclure ?",
+   "options": [
+    "Il est sans danger",
+    "Il est interdit par la loi",
+    "On ne peut pas dire qu’il est sans danger",
+    "Il est sans danger car il ne passe pas le placenta",
+    "Il est sûr après trois mois"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 1.4",
+     "url": "https://openstax.org/books/pharmacology/pages/1-4-special-considerations",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1650",
+   "type": "qcm",
+   "theme": "Pharmacie clinique",
+   "cas": "",
+   "question": "Quelles mentions une prescription doit-elle comporter ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Clinical Nursing Skills (manuel universitaire, en anglais), 11.1",
+     "url": "https://openstax.org/books/clinical-nursing-skills/pages/11-1-rights-of-medication-administration",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "Le nom du médicament",
+    "La dose et la fréquence",
+    "La voie d’administration",
+    "Le prix du médicament"
+   ]
+  },
+  {
+   "id": "t1651",
+   "type": "qcm",
+   "theme": "Pharmacie clinique",
+   "cas": "",
+   "question": "Que veut dire une prescription « si besoin » pour un mal de tête ?",
+   "options": [
+    "Il se prend tous les jours",
+    "Le médicament peut servir pour toutes les douleurs",
+    "Le médicament sert seulement à cette indication",
+    "Il se prend une seule fois dans la vie",
+    "Il doit être pris à jeun"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Clinical Nursing Skills (manuel universitaire, en anglais), 11.1",
+     "url": "https://openstax.org/books/clinical-nursing-skills/pages/11-1-rights-of-medication-administration",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1652",
+   "type": "qcm",
+   "theme": "Pharmacie clinique",
+   "cas": "",
+   "question": "Sous quel nom est-il recommandé d’écrire le médicament sur une prescription ?",
+   "options": [
+    "Le nom chimique",
+    "Le nom de marque",
+    "La dénomination commune",
+    "Une abréviation",
+    "Le nom du laboratoire"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Clinical Nursing Skills (manuel universitaire, en anglais), 11.1",
+     "url": "https://openstax.org/books/clinical-nursing-skills/pages/11-1-rights-of-medication-administration",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
   }
  ]
 }
