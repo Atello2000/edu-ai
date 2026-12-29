@@ -67631,6 +67631,161 @@
     "Un trouble du rythme cardiaque",
     "Une constipation chronique"
    ]
+  },
+  {
+   "id": "t1681",
+   "type": "qcm",
+   "theme": "Hématologie",
+   "cas": "",
+   "question": "Quels anticorps une personne de groupe O a-t-elle dans son plasma ?",
+   "options": [
+    "Anti-A seulement",
+    "Anti-A et anti-B",
+    "Anti-B seulement",
+    "Anti-O seulement",
+    "Aucun"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 18.6",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-6-blood-typing",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1682",
+   "type": "qcm",
+   "theme": "Hématologie",
+   "cas": "",
+   "question": "Quel antigène porte un globule rouge de groupe B ?",
+   "options": [
+    "L’antigène A",
+    "L’antigène B",
+    "Les antigènes A et B",
+    "L’antigène O",
+    "Aucun antigène"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 18.6",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-6-blood-typing",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1683",
+   "type": "qcm",
+   "theme": "Hématologie",
+   "cas": "",
+   "question": "Quel groupe sanguin est appelé « receveur universel » de globules rouges ?",
+   "options": [
+    "AB+",
+    "O−",
+    "O+",
+    "A−",
+    "B−"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 18.6",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-6-blood-typing",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1684",
+   "type": "qcm",
+   "theme": "Hématologie",
+   "cas": "",
+   "question": "Dans quelle situation le fœtus risque-t-il une maladie hémolytique due au Rhésus ?",
+   "options": [
+    "Mère Rh positif et bébé Rh négatif",
+    "Mère et bébé Rh négatif",
+    "Mère et bébé Rh positif",
+    "Mère Rh négatif et bébé Rh positif",
+    "Mère de groupe AB et bébé de groupe AB"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 18.6",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-6-blood-typing",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1685",
+   "type": "qcm",
+   "theme": "Hématologie",
+   "cas": "",
+   "question": "À quoi sert l’immunoglobuline anti-Rh donnée à une femme Rh négatif ?",
+   "options": [
+    "Elle transforme son sang en sang Rh positif",
+    "Elle augmente les globules rouges du fœtus",
+    "Elle change le groupe sanguin du bébé",
+    "Elle évite qu’elle fabrique des anticorps anti-Rh",
+    "Elle soigne l’anémie par manque de fer"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 18.6",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-6-blood-typing",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
   }
  ]
 }
