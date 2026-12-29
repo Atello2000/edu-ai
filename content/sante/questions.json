@@ -43351,6 +43351,854 @@
    "mediqal": "",
    "modifiee": false,
    "niveau": "L2"
+  },
+  {
+   "id": "t915",
+   "type": "qcm",
+   "theme": "Chimie analytique",
+   "cas": "",
+   "question": "Quelle règle résume la solubilité entre un soluté et un solvant ?",
+   "options": [
+    "Les contraires se dissolvent entre eux",
+    "Tout solide se dissout dans l’eau",
+    "Seuls les gaz sont solubles",
+    "La couleur décide de la solubilité",
+    "Les semblables se dissolvent entre eux"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 11.3",
+     "url": "https://openstax.org/books/chemistry-2e/pages/11-3-solubility",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 11.1",
+     "url": "https://openstax.org/books/chemistry-2e/pages/11-1-the-dissolution-process",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t916",
+   "type": "qcm",
+   "theme": "Chimie analytique",
+   "cas": "",
+   "question": "Comment appelle-t-on deux liquides qui se mélangent en toutes proportions ?",
+   "options": [
+    "Miscibles",
+    "Immiscibles",
+    "Colloïdaux",
+    "Isotoniques",
+    "Saturés"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 11.3",
+     "url": "https://openstax.org/books/chemistry-2e/pages/11-3-solubility",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t917",
+   "type": "qcm",
+   "theme": "Chimie analytique",
+   "cas": "",
+   "question": "Comment la solubilité d’un gaz dans l’eau change-t-elle quand la température augmente ?",
+   "options": [
+    "Elle augmente",
+    "Elle ne change pas",
+    "Elle devient infinie",
+    "Elle diminue",
+    "Elle double toujours"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 11.3",
+     "url": "https://openstax.org/books/chemistry-2e/pages/11-3-solubility",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t918",
+   "type": "qcm",
+   "theme": "Chimie analytique",
+   "cas": "",
+   "question": "Selon la loi de Henry, de quoi dépend la quantité de gaz dissous à température fixe ?",
+   "options": [
+    "De la pression partielle du gaz",
+    "De la couleur du gaz",
+    "Du volume du récipient seul",
+    "De la masse du solvant seule",
+    "Du pH de la solution"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 11.3",
+     "url": "https://openstax.org/books/chemistry-2e/pages/11-3-solubility",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t919",
+   "type": "qcm",
+   "theme": "Chimie analytique",
+   "cas": "",
+   "question": "Que signifie « solution saturée » ?",
+   "options": [
+    "Elle contient le maximum de soluté dissous à cette température",
+    "Elle ne contient aucun soluté dissous à cette température",
+    "Elle contient seulement un gaz dissous",
+    "Elle contient deux solvants non miscibles",
+    "Elle conduit toujours le courant"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 11.3",
+     "url": "https://openstax.org/books/chemistry-2e/pages/11-3-solubility",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t920",
+   "type": "qcm",
+   "theme": "Chimie analytique",
+   "cas": "",
+   "question": "Quel composé est un électrolyte fort dans l’eau ?",
+   "options": [
+    "Le chlorure de sodium",
+    "Le glucose",
+    "L’éthanol",
+    "L’acide acétique",
+    "L’ammoniac"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 11.2",
+     "url": "https://openstax.org/books/chemistry-2e/pages/11-2-electrolytes",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t921",
+   "type": "qcm",
+   "theme": "Chimie analytique",
+   "cas": "",
+   "question": "Quelle est la base conjuguée de l’acide acétique CH3COOH ?",
+   "options": [
+    "CH3COOH2⁺",
+    "H3O⁺",
+    "CH4",
+    "CH3COO⁻",
+    "OH⁻"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 14.3",
+     "url": "https://openstax.org/books/chemistry-2e/pages/14-3-relative-strengths-of-acids-and-bases",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 14.6",
+     "url": "https://openstax.org/books/chemistry-2e/pages/14-6-buffers",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t922",
+   "type": "qcm",
+   "theme": "Chimie analytique",
+   "cas": "",
+   "question": "Quelle espèce peut se comporter en acide ou en base ?",
+   "options": [
+    "Une espèce inerte",
+    "Un gaz noble",
+    "Un acide fort seulement",
+    "Une espèce amphotère",
+    "Un cation alcalin"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 14.1",
+     "url": "https://openstax.org/books/chemistry-2e/pages/14-1-bronsted-lowry-acids-and-bases",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t923",
+   "type": "qcm",
+   "theme": "Chimie analytique",
+   "cas": "",
+   "question": "Quel est le pH à l’équivalence quand on dose un acide faible par une base forte ?",
+   "options": [
+    "Égal à 7",
+    "Supérieur à 7",
+    "Inférieur à 7",
+    "Égal à 0",
+    "Toujours égal au pKa"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 14.7",
+     "url": "https://openstax.org/books/chemistry-2e/pages/14-7-acid-base-titrations",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t924",
+   "type": "qcm",
+   "theme": "Chimie analytique",
+   "cas": "",
+   "question": "Quel est le pH à l’équivalence du dosage de HCl par NaOH ?",
+   "options": [
+    "0,00",
+    "4,76",
+    "7,00",
+    "8,72",
+    "14,00"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 14.7",
+     "url": "https://openstax.org/books/chemistry-2e/pages/14-7-acid-base-titrations",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t925",
+   "type": "qcm",
+   "theme": "Chimie analytique",
+   "cas": "",
+   "question": "À quoi sert un indicateur coloré dans un dosage acide-base ?",
+   "options": [
+    "À accélérer la réaction",
+    "À repérer le changement de pH",
+    "À fournir les protons",
+    "À faire précipiter le sel",
+    "À stabiliser le pH"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 14.7",
+     "url": "https://openstax.org/books/chemistry-2e/pages/14-7-acid-base-titrations",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t926",
+   "type": "qcm",
+   "theme": "Chimie analytique",
+   "cas": "",
+   "question": "Dans un complexe, que donne le ligand au métal ?",
+   "options": [
+    "Un proton",
+    "Un neutron",
+    "Un électron seul",
+    "Un doublet d’électrons",
+    "Un noyau"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 19.2",
+     "url": "https://openstax.org/books/chemistry-2e/pages/19-2-coordination-chemistry-of-transition-metals",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t927",
+   "type": "qcm",
+   "theme": "Chimie analytique",
+   "cas": "",
+   "question": "Qu’est-ce que l’indice de coordination d’un métal ?",
+   "options": [
+    "Son nombre de protons",
+    "Sa charge totale",
+    "Le nombre d’atomes donneurs liés à lui",
+    "Sa masse molaire",
+    "Le nombre de complexes en solution"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 19.2",
+     "url": "https://openstax.org/books/chemistry-2e/pages/19-2-coordination-chemistry-of-transition-metals",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t928",
+   "type": "qcm",
+   "theme": "Chimie analytique",
+   "cas": "",
+   "question": "Combien d’atomes donneurs l’EDTA peut-il engager avec un ion métallique ?",
+   "options": [
+    "Un",
+    "Deux",
+    "Six",
+    "Trois",
+    "Douze"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 19.2",
+     "url": "https://openstax.org/books/chemistry-2e/pages/19-2-coordination-chemistry-of-transition-metals",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t929",
+   "type": "qcm",
+   "theme": "Chimie analytique",
+   "cas": "",
+   "question": "Que mesure la constante de formation Kf d’un complexe ?",
+   "options": [
+    "Sa couleur",
+    "Sa température de fusion",
+    "Son odeur",
+    "Sa densité",
+    "Sa stabilité"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 15.2",
+     "url": "https://openstax.org/books/chemistry-2e/pages/15-2-lewis-acids-and-bases",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t930",
+   "type": "qcm",
+   "theme": "Chimie analytique",
+   "cas": "",
+   "question": "Selon Lewis, qu’est-ce qu’une base ?",
+   "options": [
+    "Un accepteur de doublet d’électrons",
+    "Un donneur de proton",
+    "Un accepteur d’hydroxyde",
+    "Un donneur de doublet d’électrons",
+    "Un ion métallique"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 15.2",
+     "url": "https://openstax.org/books/chemistry-2e/pages/15-2-lewis-acids-and-bases",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t931",
+   "type": "qcm",
+   "theme": "Chimie analytique",
+   "cas": "",
+   "question": "Quelle est l’expression du produit de solubilité de AgCl ?",
+   "options": [
+    "[Ag⁺][Cl⁻]",
+    "[Ag⁺] + [Cl⁻]",
+    "[Ag⁺] / [Cl⁻]",
+    "[AgCl] / [Ag⁺][Cl⁻]",
+    "[Ag⁺]² [Cl⁻]"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 15.1",
+     "url": "https://openstax.org/books/chemistry-2e/pages/15-1-precipitation-and-dissolution",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t932",
+   "type": "qcm",
+   "theme": "Chimie analytique",
+   "cas": "",
+   "question": "Quand un précipité se forme-t-il ?",
+   "options": [
+    "Quand Q est supérieur à Ks",
+    "Quand Q est inférieur à Ks",
+    "Quand Q est nul",
+    "Quand Ks est nul",
+    "Quand Q et Ks sont égaux depuis toujours"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 15.1",
+     "url": "https://openstax.org/books/chemistry-2e/pages/15-1-precipitation-and-dissolution",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t933",
+   "type": "qcm",
+   "theme": "Chimie analytique",
+   "cas": "",
+   "question": "Quel est l’effet d’un ion commun sur la solubilité d’un sel peu soluble ?",
+   "options": [
+    "Il l’augmente",
+    "Il ne la change jamais",
+    "Il la diminue",
+    "Il la rend infinie",
+    "Il détruit le sel"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 15.1",
+     "url": "https://openstax.org/books/chemistry-2e/pages/15-1-precipitation-and-dissolution",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t934",
+   "type": "qcm",
+   "theme": "Chimie analytique",
+   "cas": "",
+   "question": "Dans quel ordre deux sels précipitent-ils quand on ajoute lentement un réactif commun ?",
+   "options": [
+    "Celui dont la masse molaire est la plus forte",
+    "Celui qui atteint son Ks en premier",
+    "Celui qui est le plus coloré",
+    "Toujours les deux ensemble",
+    "Celui qui est le plus soluble"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 15.1",
+     "url": "https://openstax.org/books/chemistry-2e/pages/15-1-precipitation-and-dissolution",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t935",
+   "type": "qcm",
+   "theme": "Chimie analytique",
+   "cas": "",
+   "question": "Que fait un oxydant pendant une réaction ?",
+   "options": [
+    "Il perd des électrons",
+    "Il perd des protons",
+    "Il gagne des électrons",
+    "Il gagne des neutrons",
+    "Il ne change pas"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 4.2",
+     "url": "https://openstax.org/books/chemistry-2e/pages/4-2-classifying-chemical-reactions",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t936",
+   "type": "qcm",
+   "theme": "Chimie analytique",
+   "cas": "",
+   "question": "Quel est le nombre d’oxydation du manganèse dans MnO4⁻ ?",
+   "options": [
+    "+2",
+    "+4",
+    "+5",
+    "+7",
+    "−1"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 17.1",
+     "url": "https://openstax.org/books/chemistry-2e/pages/17-1-review-of-redox-chemistry",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t937",
+   "type": "qcm",
+   "theme": "Chimie analytique",
+   "cas": "",
+   "question": "Où se produit l’oxydation dans une pile ?",
+   "options": [
+    "À la cathode",
+    "Dans le pont salin",
+    "Dans le fil",
+    "À l’anode",
+    "Aux deux électrodes"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 17.2",
+     "url": "https://openstax.org/books/chemistry-2e/pages/17-2-galvanic-cells",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t938",
+   "type": "qcm",
+   "theme": "Chimie analytique",
+   "cas": "",
+   "question": "Quelle équation relie le potentiel aux concentrations ?",
+   "options": [
+    "La loi de Henry",
+    "La loi de Hess",
+    "L’équation d’Arrhenius",
+    "L’équation de Nernst",
+    "La loi de Beer-Lambert"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 17.4",
+     "url": "https://openstax.org/books/chemistry-2e/pages/17-4-potential-free-energy-and-equilibrium",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t939",
+   "type": "qcm",
+   "theme": "Chimie analytique",
+   "cas": "",
+   "question": "Quel est le potentiel standard de l’électrode à hydrogène ?",
+   "options": [
+    "1 V",
+    "−1 V",
+    "0,76 V",
+    "7 V",
+    "0 V"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 17.3",
+     "url": "https://openstax.org/books/chemistry-2e/pages/17-3-electrode-and-cell-potentials",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t940",
+   "type": "qcm",
+   "theme": "Chimie analytique",
+   "cas": "",
+   "question": "Une amine est dissoute dans l’éther avec un composé neutre. Que faut-il ajouter pour la faire passer dans l’eau ?",
+   "options": [
+    "Une solution aqueuse de soude",
+    "De l’hexane",
+    "Du sel sec seulement",
+    "De l’éther en plus",
+    "Une solution aqueuse d’acide"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 24.3",
+     "url": "https://openstax.org/books/organic-chemistry/pages/24-3-basicity-of-amines",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2",
+   "explication": "L’acide transforme l’amine en sel d’ammonium, soluble dans l’eau. Le composé neutre reste dans l’éther."
+  },
+  {
+   "id": "t941",
+   "type": "qcm",
+   "theme": "Chimie analytique",
+   "cas": "",
+   "question": "Comment récupère-t-on l’amine à partir de son sel d’ammonium en solution aqueuse ?",
+   "options": [
+    "En ajoutant de la soude",
+    "En ajoutant de l’acide chlorhydrique",
+    "En refroidissant l’éther",
+    "En ajoutant un sucre",
+    "En filtrant l’eau pure"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 24.3",
+     "url": "https://openstax.org/books/organic-chemistry/pages/24-3-basicity-of-amines",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
   }
  ]
 }
