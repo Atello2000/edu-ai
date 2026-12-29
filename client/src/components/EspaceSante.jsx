@@ -101,6 +101,7 @@ function Reponse({ q }) {
       {q.type === 'ouverte' && <div className="sante-reponse">{q.reponse}</div>}
       {q.type === 'article' && <TexteArticle texte={q.reponse} />}
       {q.noteSenegal && <div className="explanation"><strong>Au Sénégal.</strong> {q.noteSenegal}</div>}
+      <h4 className="sante-article-sources">Pour en savoir plus</h4>
       <Sources sources={q.sources} />
     </div>
   );

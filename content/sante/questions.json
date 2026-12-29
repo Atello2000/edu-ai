@@ -1065,14 +1065,13 @@
    "cas": "",
    "question": "Une augmentation brutale de la concentration plasmatique de la créatinine au début d'un traitement par inhibiteur de l'enzyme de conversion (IEC) doit faire :",
    "options": [
-    "Interrompre immédiatement la prescription d'IEC",
+    "Interrompre définitivement l'IEC, quelle que soit l'importance de la hausse",
     "Rechercher des sténoses des artères rénales",
     "Envisager une libération accrue de créatinine à partir des stocks musculaires",
     "Envisager une réaction allergique avec stimulation de la phosphocréatine kinase",
     "Penser à une baisse brutale de la filtration glomérulaire"
    ],
    "reponse": [
-    "A",
     "B",
     "E"
    ],
@@ -1088,12 +1087,17 @@
      "nom": "GPnotebook, IEC et augmentation de la créatinine",
      "url": "https://gpnotebook.com/fr/pages/gynecologie/inhibiteurs-de-leca-et-augmentation-de-la-creatinine-dans-la-maladie-renale-chronique-mrc",
      "date": "29/12/2026"
+    },
+    {
+     "nom": "La Revue du Praticien, Conditions de prescription des inhibiteurs du système rénine-angiotensine",
+     "url": "https://www.larevuedupraticien.fr/outil/conditions-de-prescription-des-inhibiteurs-du-systeme-renine-angiotensine",
+     "date": "consulté le 29/12/2026"
     }
    ],
-   "noteRelecteur": "L'arrêt immédiat (A) est à relire : une hausse de moins de 30 % ne fait pas changer la dose ; à partir de 30 %, on cherche d'abord une autre cause.",
+   "noteRelecteur": "Proposition A réécrite : l'énoncé ne dit pas de combien monte la créatinine. Sous 30 %, on ne change pas la dose ; au-delà de 30 %, l'arrêt est transitoire et on cherche une sténose des artères rénales.",
    "verification": "Confirmée en partie",
    "mediqal": "19468",
-   "modifiee": false
+   "modifiee": true
   },
   {
    "id": "a306",
@@ -7725,7 +7729,7 @@
    "cas": "Madame E. Françoise, 31 ans, 1,65 m, 60 kg, sous contraception orale, consulte pour amaigrissement de 8 kg en 3 mois, asthénie et dyspnée. L'examen radiographique pulmonaire montre un nodule calcifié, un infiltrat du sommet pulmonaire droit et une adénopathie homolatérale hilaire. Cette femme n'a jamais été vaccinée par le BCG, et l'IDR pratiquée est positive. Les examens bactériologiques confirmeront par ailleurs le diagnostic de tuberculose pulmonaire.\n Dans un premier temps, une triple antibiothérapie est mise en route pour 3 mois associant:\n RIFADINE® (rifampicine)\n RIMIFON® (isoniazide)\n et MYAMBUTOL® (éthambutol)\n L'évolution sous ce traitement va être progressivement favorable. Toutefois le bilan de fin du 2ème mois montre une augmentation des transaminases à des taux 10 fois supérieurs à la limite supérieure de la normale.",
    "question": "Quel est le médicament probablement responsable de l'augmentation des transaminases? Par quel mécanisme? Quelle mesure sera adoptée?",
    "options": [],
-   "reponse": "L'isoniazide est le plus probablement en cause (cytolyse), sa toxicité étant favorisée par la rifampicine, inducteur enzymatique. À 10 fois la normale, il faut arrêter tout de suite les antituberculeux toxiques pour le foie (isoniazide et rifampicine, et pyrazinamide s'il est donné), surveiller le bilan hépatique, chercher une autre cause (hépatite virale, alcool), puis réintroduire les médicaments un par un, sous contrôle et avec un avis spécialisé.",
+   "reponse": "L'isoniazide est le plus probablement en cause (cytolyse), sa toxicité étant favorisée par la rifampicine, inducteur enzymatique. À 10 fois la normale, il faut arrêter tout de suite tous les antituberculeux : le seuil d'arrêt est de 5 fois la normale sans symptôme, ou de 3 fois avec des signes d'hépatite. On contrôle le bilan hépatique chaque semaine et on reprend le traitement quand il redescend sous 3 fois la normale. Si l'atteinte revient, on réintroduit les médicaments un par un : éthambutol et rifampicine d'abord, puis isoniazide 3 à 7 jours plus tard.",
    "senegal": "aucun_conflit",
    "noteSenegal": "",
    "sources": [
@@ -7733,10 +7737,15 @@
      "nom": "RIMIFON 150 mg, comprimé",
      "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/69568222/extrait#tab-rcp",
      "date": "13/12/2021"
+    },
+    {
+     "nom": "MSF, guide Tuberculose, Hepatotoxicity (en anglais)",
+     "url": "https://medicalguidelines.msf.org/en/viewport/TUB/english/Hepatotoxicity",
+     "date": "consulté le 29/12/2026"
     }
    ],
-   "noteRelecteur": "À relire avec attention. La réponse d'origine n'arrêtait que l'isoniazide à 10 fois la normale. Aucun seuil trouvé dans les guides nationaux.",
-   "verification": "Confirmée en partie",
+   "noteRelecteur": "Seuils et reprise selon le guide MSF. Aucun seuil trouvé dans les guides nationaux.",
+   "verification": "Confirmée",
    "mediqal": "1860",
    "modifiee": true
   },
@@ -8257,9 +8266,9 @@
    "cas": "Vous êtes appelé à l'infirmerie d'un centre de formation pour un étudiant qui présente une hyperthermie et des lésions purpuriques de type pétéchial sur les membres inférieurs, qui semblent augmenter en nombre. Il s'agit d'un jeune homme de 21 ans, pensionnaire, n'ayant aucun antécédent particulier, ni allergie médicamenteuse connue. Il se plaint de céphalées et a vomi juste avant votre arrivée. A l'examen clinique, il est fébrile à 39°C. Sa pression artérielle est de 110/60 mm Hg, sa fréquence cardiaque de 100 /mn, sa fréquence respiratoire de 25/mn. La conscience est normale mais il est anxieux et agité.L'examen clinique est gêné par l'agitation, néanmoins il ne semble pas exister de signe de focalisation, les réflexes ostéo-tendineux sont vifs et symétriques, il n'y a pas de signe de Babinski, la nuque est raide. L'examen du tégument montre des lésions purpuriques sur les membres inférieurs jusqu'à mi-mollets, deux d'entre elles sont nettement nécrotiques avec un diamètre de 3 à 4 mm. Le reste de l'examen est sans particularité, notamment sur le plan cardio-pulmonaire et ORL.",
    "question": "Quel traitement étiologique prescrivez-vous ? Précisez le ou les molécules, doses, voie d'administration, durée de traitement, justifiez votre choix.",
    "options": [],
-   "reponse": "Purpura fulminans suspecté : ceftriaxone IV 75 à 100 mg/kg par jour tout de suite, sans attendre la ponction lombaire. Durée : 5 jours si méningocoque, 7 jours si pneumocoque.",
+   "reponse": "Purpura fulminans suspecté : ceftriaxone IV 75 à 100 mg/kg par jour tout de suite, sans attendre la ponction lombaire. Durée : 5 jours si méningocoque, 7 jours si pneumocoque (rare).",
    "senegal": "adaptee",
-   "noteSenegal": "Doses et durée du guide national.",
+   "noteSenegal": "Doses et durées du tableau « Purpura fulminans » du guide national (p. 54). Le même guide donne 5 jours après 14 ans hors épidémie (p. 56), mais sa liste générale des méningites indique 7 jours pour le méningocoque et 10 à 14 jours pour le pneumocoque.",
    "sources": [
     {
      "nom": "Guide national pour un usage rationnel des antibiotiques, Ministère de la Santé (Sénégal) (2021), p. 54",
@@ -8272,12 +8281,17 @@
      "date": ""
     },
     {
+     "nom": "Guide national pour un usage rationnel des antibiotiques, Ministère de la Santé (Sénégal) (2021), p. 56",
+     "url": "https://www.prescribingcompanion.com/media/1948/guide-antibiotherapie-version-2021-final.pdf",
+     "date": ""
+    },
+    {
      "nom": "ARS, aide-mémoire méningocoque",
      "url": "https://www.corse.ars.sante.fr/media/98922/download",
      "date": "06/2022"
     }
    ],
-   "noteRelecteur": "À relire avec attention. Le guide se contredit : 5 jours pour le purpura fulminans à méningocoque (tableau p. 54), 7 jours dans la règle générale. Il prévoit aussi, chez l'adulte avec une méningite à pneumocoque ou méningocoque, dexaméthasone 10 mg toutes les 6 heures pendant 4 jours. La réponse suit la ligne « purpura fulminans ».",
+   "noteRelecteur": "Tranché : 5 jours si méningocoque, durée donnée par deux tableaux du guide (p. 54 et 56). Le guide prévoit aussi, chez l'adulte avec une méningite à pneumocoque ou méningocoque, dexaméthasone 10 mg toutes les 6 heures pendant 4 jours.",
    "verification": "Confirmée en partie",
    "mediqal": "3879",
    "modifiee": true
@@ -12788,9 +12802,14 @@
      "nom": "Manuel MSD, Principes généraux sur les intoxications",
      "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/intoxications-empoisonnements/principes-g%C3%A9n%C3%A9raux-sur-les-intoxications",
      "date": "consulté le 29/12/2026"
+    },
+    {
+     "nom": "CIUSSS de la Capitale-Nationale (Québec), antidotes : fomépizole (en anglais)",
+     "url": "https://www.ciusss-capitalenationale.gouv.qc.ca/en/antidotes/fomepizole",
+     "date": "consulté le 29/12/2026"
     }
    ],
-   "noteRelecteur": "QCM repris de FrenchMedMCQA. Réponse E par élimination : la source ne cite pas les folates pour l'éthylène glycol. Point à relire.",
+   "noteRelecteur": "QCM repris de FrenchMedMCQA. Réponse E confirmée : les folates sont un complément pour le méthanol ; pour l'éthylène glycol, ce sont la pyridoxine et la thiamine.",
    "verification": "Réponse retrouvée dans la source",
    "mediqal": "",
    "fmq": "a4f4302a10b611254de8d30e7c77cf208331c6de2570f4dda45b04bd48139278",
