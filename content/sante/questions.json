@@ -75831,6 +75831,130 @@
    "mediqal": "",
    "modifiee": false,
    "niveau": "M2"
+  },
+  {
+   "id": "t1939",
+   "type": "qcm",
+   "theme": "Respiratoire",
+   "cas": "",
+   "question": "Quelle est la base du traitement de fond de l’asthme ?",
+   "options": [
+    "Un antibiotique oral",
+    "Un antitussif",
+    "Un glucocorticoïde inhalé",
+    "Un sirop antihistaminique",
+    "Un diurétique"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD professionnel : Traitement médicamenteux de l’asthme",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-pulmonaires/asthme-et-troubles-associ%C3%A9s/traitement-m%C3%A9dicamenteux-de-l-asthme",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1940",
+   "type": "qcm",
+   "theme": "Respiratoire",
+   "cas": "",
+   "question": "Avec quoi faut-il toujours associer un bêta-2-agoniste à longue durée d’action dans l’asthme ?",
+   "options": [
+    "Un bêta-bloqueur",
+    "Un fluidifiant oral",
+    "Un glucocorticoïde inhalé",
+    "Un antileucotriène, à l’exclusion de tout autre",
+    "Rien, il s’utilise seul"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD professionnel : Traitement médicamenteux de l’asthme",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-pulmonaires/asthme-et-troubles-associ%C3%A9s/traitement-m%C3%A9dicamenteux-de-l-asthme",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1941",
+   "type": "qcm",
+   "theme": "Respiratoire",
+   "cas": "",
+   "question": "Un asthmatique utilise très souvent son bronchodilatateur de secours. Que faut-il en penser ?",
+   "options": [
+    "Son asthme est guéri",
+    "Son asthme est mal contrôlé",
+    "Il est allergique au dispositif",
+    "Sa dose de fond est trop forte",
+    "C’est l’effet recherché"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD professionnel : Traitement médicamenteux de l’asthme",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-pulmonaires/asthme-et-troubles-associ%C3%A9s/traitement-m%C3%A9dicamenteux-de-l-asthme",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1942",
+   "type": "qcm",
+   "theme": "Respiratoire",
+   "cas": "",
+   "question": "À quels effets indésirables faut-il penser avant de prescrire du montélukast ?",
+   "options": [
+    "Des fractures des côtes",
+    "Des effets neuropsychiatriques",
+    "Des calculs de la vessie",
+    "Des caries dentaires",
+    "Des troubles durables de l’odorat"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD professionnel : Traitement médicamenteux de l’asthme",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-pulmonaires/asthme-et-troubles-associ%C3%A9s/traitement-m%C3%A9dicamenteux-de-l-asthme",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
   }
  ]
 }
