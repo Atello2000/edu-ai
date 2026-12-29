@@ -63369,6 +63369,252 @@
    "niveau": "M1"
   },
   {
+   "id": "t1548",
+   "type": "qcm",
+   "theme": "Cancer",
+   "cas": "",
+   "question": "Pourquoi une chimiothérapie fait-elle tomber les cheveux ?",
+   "options": [
+    "Elle touche les cellules qui se divisent vite",
+    "Elle provoque une allergie sévère du cuir chevelu",
+    "Elle bloque la vitamine A",
+    "Elle assèche les cheveux",
+    "Elle bouche les vaisseaux du crâne"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 8.2",
+     "url": "https://openstax.org/books/pharmacology/pages/8-2-chemotherapeutic-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1549",
+   "type": "qcm",
+   "theme": "Cancer",
+   "cas": "",
+   "question": "Comment nomme-t-on le moment où les cellules du sang sont au plus bas après une chimiothérapie ?",
+   "options": [
+    "Le pic",
+    "La rémission",
+    "L’extravasation",
+    "Le plateau",
+    "Le nadir"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 8.2",
+     "url": "https://openstax.org/books/pharmacology/pages/8-2-chemotherapeutic-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1550",
+   "type": "qcm",
+   "theme": "Cancer",
+   "cas": "",
+   "question": "Quel est le danger d’un médicament vésicant qui sort de la veine ?",
+   "options": [
+    "Une perte d’efficacité seule",
+    "Une chute de tension passagère",
+    "Une coloration des urines",
+    "Une prise de poids",
+    "Une destruction des tissus"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 8.2",
+     "url": "https://openstax.org/books/pharmacology/pages/8-2-chemotherapeutic-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1551",
+   "type": "qcm",
+   "theme": "Cancer",
+   "cas": "",
+   "question": "Que désigne une pancytopénie ?",
+   "options": [
+    "Une baisse des plaquettes seules",
+    "Une hausse isolée des globules blancs",
+    "Une baisse du fer",
+    "Une baisse de toutes les cellules du sang",
+    "Une infection du pancréas"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 8.2",
+     "url": "https://openstax.org/books/pharmacology/pages/8-2-chemotherapeutic-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1552",
+   "type": "ouverte",
+   "theme": "Cancer",
+   "cas": "",
+   "question": "Un patient sous chimiothérapie a plus de 38 °C de fièvre. Que doit-il faire ?",
+   "options": [],
+   "reponse": "Il doit prévenir tout de suite son équipe de soins. La chimiothérapie fait baisser les globules blancs et une infection peut devenir grave.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 8.2",
+     "url": "https://openstax.org/books/pharmacology/pages/8-2-chemotherapeutic-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1553",
+   "type": "qcm",
+   "theme": "Cancer",
+   "cas": "",
+   "question": "Quels anticancéreux viennent des plantes ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 8.2",
+     "url": "https://openstax.org/books/pharmacology/pages/8-2-chemotherapeutic-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "La vincristine",
+    "Le cisplatine",
+    "L’étoposide",
+    "Le tamoxifène"
+   ]
+  },
+  {
+   "id": "t1554",
+   "type": "qcm",
+   "theme": "Cancer",
+   "cas": "",
+   "question": "Combien de temps après la perfusion des vomissements sont-ils dits retardés ?",
+   "options": [
+    "Plus de 24 heures",
+    "Plus de 1 heure",
+    "Plus de 6 heures",
+    "Plus de 1 mois",
+    "Plus de 10 jours"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 8.2",
+     "url": "https://openstax.org/books/pharmacology/pages/8-2-chemotherapeutic-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1555",
+   "type": "qcm",
+   "theme": "Cancer",
+   "cas": "",
+   "question": "Contre quel type de cancer du sein le tamoxifène agit-il ?",
+   "options": [
+    "Celui qui n’a aucun récepteur",
+    "Tous les cancers du sein",
+    "Celui qui a des récepteurs hormonaux",
+    "Celui de l’homme jeune seulement",
+    "Celui qui a guéri"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 8.3",
+     "url": "https://openstax.org/books/pharmacology/pages/8-3-hormonal-therapy",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
    "id": "t1624",
    "type": "qcm",
    "theme": "Hématologie",
