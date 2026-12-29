@@ -44199,6 +44199,876 @@
    "mediqal": "",
    "modifiee": false,
    "niveau": "L2"
+  },
+  {
+   "id": "t942",
+   "type": "qcm",
+   "theme": "Chimie minérale",
+   "cas": "",
+   "question": "À quelle famille le sodium et le potassium appartiennent-ils ?",
+   "options": [
+    "Les halogènes",
+    "Les gaz nobles",
+    "Les métaux alcalins",
+    "Les chalcogènes",
+    "Les alcalino-terreux"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 18.1",
+     "url": "https://openstax.org/books/chemistry-2e/pages/18-1-periodicity",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t943",
+   "type": "qcm",
+   "theme": "Chimie minérale",
+   "cas": "",
+   "question": "Combien d’électrons de valence un métal alcalin possède-t-il ?",
+   "options": [
+    "Deux",
+    "Cinq",
+    "Sept",
+    "Un",
+    "Huit"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 18.1",
+     "url": "https://openstax.org/books/chemistry-2e/pages/18-1-periodicity",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t944",
+   "type": "qcm",
+   "theme": "Chimie minérale",
+   "cas": "",
+   "question": "Quelle est la charge habituelle de l’ion d’un métal alcalino-terreux ?",
+   "options": [
+    "1+",
+    "2+",
+    "3+",
+    "1−",
+    "2−"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 18.1",
+     "url": "https://openstax.org/books/chemistry-2e/pages/18-1-periodicity",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t945",
+   "type": "qcm",
+   "theme": "Chimie minérale",
+   "cas": "",
+   "question": "Que dégage un métal alcalin qui réagit avec l’eau ?",
+   "options": [
+    "Du dioxygène",
+    "Du chlore",
+    "Du dioxyde de carbone",
+    "De l’hélium",
+    "Du dihydrogène"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 18.1",
+     "url": "https://openstax.org/books/chemistry-2e/pages/18-1-periodicity",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t946",
+   "type": "qcm",
+   "theme": "Chimie minérale",
+   "cas": "",
+   "question": "Pourquoi conserve-t-on le sodium dans l’huile minérale ou le kérosène ?",
+   "options": [
+    "Il s’évapore à froid",
+    "Il réagit avec l’air et l’eau",
+    "Il est radioactif",
+    "Il est liquide à 20 °C",
+    "Il se colore à la lumière"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 18.1",
+     "url": "https://openstax.org/books/chemistry-2e/pages/18-1-periodicity",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t947",
+   "type": "qcm",
+   "theme": "Chimie minérale",
+   "cas": "",
+   "question": "Quelle est la géométrie de la molécule de méthane CH4 ?",
+   "options": [
+    "Plane",
+    "Tétraédrique",
+    "Linéaire",
+    "Pyramidale",
+    "Octaédrique"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 7.6",
+     "url": "https://openstax.org/books/chemistry-2e/pages/7-6-molecular-structure-and-polarity",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t948",
+   "type": "qcm",
+   "theme": "Chimie minérale",
+   "cas": "",
+   "question": "Quelle est la géométrie de l’ammoniac NH3 ?",
+   "options": [
+    "Pyramide trigonale",
+    "Trigonale plane",
+    "Linéaire",
+    "Coudée",
+    "Octaédrique"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 7.6",
+     "url": "https://openstax.org/books/chemistry-2e/pages/7-6-molecular-structure-and-polarity",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t949",
+   "type": "qcm",
+   "theme": "Chimie minérale",
+   "cas": "",
+   "question": "Quelle hybridation a un atome central à géométrie linéaire, comme dans BeCl2 ?",
+   "options": [
+    "sp²",
+    "sp³",
+    "sp³d",
+    "sp",
+    "sp³d²"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 8.2",
+     "url": "https://openstax.org/books/chemistry-2e/pages/8-2-hybrid-atomic-orbitals",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t950",
+   "type": "qcm",
+   "theme": "Chimie minérale",
+   "cas": "",
+   "question": "Quelle hybridation porte le carbone du méthane ?",
+   "options": [
+    "sp",
+    "sp²",
+    "sp³d",
+    "sp³",
+    "Aucune"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 8.2",
+     "url": "https://openstax.org/books/chemistry-2e/pages/8-2-hybrid-atomic-orbitals",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t951",
+   "type": "qcm",
+   "theme": "Chimie minérale",
+   "cas": "",
+   "question": "Pourquoi le CO2 est-il apolaire malgré ses liaisons polaires ?",
+   "options": [
+    "Il ne contient pas d’oxygène",
+    "Il est coudé",
+    "Ses moments dipolaires s’annulent",
+    "Il est un gaz",
+    "Ses liaisons sont ioniques"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 7.6",
+     "url": "https://openstax.org/books/chemistry-2e/pages/7-6-molecular-structure-and-polarity",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t952",
+   "type": "qcm",
+   "theme": "Chimie minérale",
+   "cas": "",
+   "question": "Que prévoit la théorie VSEPR ?",
+   "options": [
+    "La couleur des solutions",
+    "La vitesse des réactions",
+    "La masse des isotopes",
+    "Le pH d’un acide",
+    "La géométrie des molécules"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 7.6",
+     "url": "https://openstax.org/books/chemistry-2e/pages/7-6-molecular-structure-and-polarity",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t953",
+   "type": "qcm",
+   "theme": "Chimie minérale",
+   "cas": "",
+   "question": "Comment calcule-t-on l’indice de liaison ?",
+   "options": [
+    "(électrons liants + électrons antiliants) / 2",
+    "électrons antiliants − électrons liants",
+    "électrons liants × 2",
+    "protons − neutrons",
+    "(électrons liants − électrons antiliants) / 2"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 8.4",
+     "url": "https://openstax.org/books/chemistry-2e/pages/8-4-molecular-orbital-theory",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t954",
+   "type": "qcm",
+   "theme": "Chimie minérale",
+   "cas": "",
+   "question": "Quel est l’indice de liaison de He2 ?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "0",
+    "0,5"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 8.4",
+     "url": "https://openstax.org/books/chemistry-2e/pages/8-4-molecular-orbital-theory",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t955",
+   "type": "qcm",
+   "theme": "Chimie minérale",
+   "cas": "",
+   "question": "Pourquoi le dioxygène est-il attiré par un aimant ?",
+   "options": [
+    "Il a une liaison simple",
+    "Il est ionisé dans l’air",
+    "Il contient du fer",
+    "Il a deux électrons célibataires",
+    "Tous ses électrons sont appariés"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 8.4",
+     "url": "https://openstax.org/books/chemistry-2e/pages/8-4-molecular-orbital-theory",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t956",
+   "type": "qcm",
+   "theme": "Chimie minérale",
+   "cas": "",
+   "question": "Quel isotope de l’hydrogène est radioactif ?",
+   "options": [
+    "Le protium",
+    "Le tritium",
+    "Le deutérium",
+    "L’hydrure",
+    "L’hydron"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 18.5",
+     "url": "https://openstax.org/books/chemistry-2e/pages/18-5-occurrence-preparation-and-compounds-of-hydrogen",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 2.3",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t957",
+   "type": "qcm",
+   "theme": "Chimie minérale",
+   "cas": "",
+   "question": "Quel est le nombre d’oxydation de l’hydrogène dans l’hydrure de sodium NaH ?",
+   "options": [
+    "−1",
+    "+1",
+    "0",
+    "+2",
+    "−2"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 4.2",
+     "url": "https://openstax.org/books/chemistry-2e/pages/4-2-classifying-chemical-reactions",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t958",
+   "type": "qcm",
+   "theme": "Chimie minérale",
+   "cas": "",
+   "question": "Que forme un hydrure ionique au contact de l’eau ?",
+   "options": [
+    "Du dioxygène",
+    "Du dihydrogène",
+    "De l’ozone",
+    "Du peroxyde d’hydrogène",
+    "Du dichlore"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 18.5",
+     "url": "https://openstax.org/books/chemistry-2e/pages/18-5-occurrence-preparation-and-compounds-of-hydrogen",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t959",
+   "type": "qcm",
+   "theme": "Chimie minérale",
+   "cas": "",
+   "question": "Quel est l’allotrope de l’oxygène de formule O3 ?",
+   "options": [
+    "L’ozone",
+    "Le superoxyde",
+    "Le peroxyde",
+    "L’eau oxygénée",
+    "L’oxyde nitrique"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 18.9",
+     "url": "https://openstax.org/books/chemistry-2e/pages/18-9-occurrence-preparation-and-compounds-of-oxygen",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t960",
+   "type": "qcm",
+   "theme": "Chimie minérale",
+   "cas": "",
+   "question": "Quel est le nombre d’oxydation de l’oxygène dans le peroxyde d’hydrogène ?",
+   "options": [
+    "−1",
+    "−2",
+    "0",
+    "+1",
+    "+2"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 4.2",
+     "url": "https://openstax.org/books/chemistry-2e/pages/4-2-classifying-chemical-reactions",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t961",
+   "type": "qcm",
+   "theme": "Chimie minérale",
+   "cas": "",
+   "question": "Sous quelle forme moléculaire le soufre solide est-il le plus stable à température ambiante ?",
+   "options": [
+    "S8",
+    "S2",
+    "S3",
+    "S",
+    "S12"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 18.10",
+     "url": "https://openstax.org/books/chemistry-2e/pages/18-10-occurrence-preparation-and-properties-of-sulfur",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t962",
+   "type": "qcm",
+   "theme": "Chimie minérale",
+   "cas": "",
+   "question": "Quel est l’acide formé quand SO3 réagit avec l’eau ?",
+   "options": [
+    "L’acide sulfureux",
+    "L’acide sulfurique",
+    "L’acide sulfhydrique",
+    "L’acide nitrique",
+    "L’acide chlorhydrique"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 18.10",
+     "url": "https://openstax.org/books/chemistry-2e/pages/18-10-occurrence-preparation-and-properties-of-sulfur",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 18.9",
+     "url": "https://openstax.org/books/chemistry-2e/pages/18-9-occurrence-preparation-and-compounds-of-oxygen",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t963",
+   "type": "qcm",
+   "theme": "Chimie minérale",
+   "cas": "",
+   "question": "Quel halogène est le plus électronégatif ?",
+   "options": [
+    "Le chlore",
+    "Le brome",
+    "L’iode",
+    "L’astate",
+    "Le fluor"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 7.2",
+     "url": "https://openstax.org/books/chemistry-2e/pages/7-2-covalent-bonding",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t964",
+   "type": "qcm",
+   "theme": "Chimie minérale",
+   "cas": "",
+   "question": "Quel halogène est liquide à température ambiante ?",
+   "options": [
+    "Le brome",
+    "Le fluor",
+    "Le chlore",
+    "L’iode",
+    "L’astate"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 18.11",
+     "url": "https://openstax.org/books/chemistry-2e/pages/18-11-occurrence-preparation-and-properties-of-halogens",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t965",
+   "type": "qcm",
+   "theme": "Chimie minérale",
+   "cas": "",
+   "question": "Quel halogène déplace le brome d’une solution de bromure ?",
+   "options": [
+    "L’iode",
+    "L’astate",
+    "Aucun",
+    "Le chlore",
+    "Le brome lui-même"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 18.11",
+     "url": "https://openstax.org/books/chemistry-2e/pages/18-11-occurrence-preparation-and-properties-of-halogens",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t966",
+   "type": "qcm",
+   "theme": "Chimie minérale",
+   "cas": "",
+   "question": "Pourquoi les gaz nobles réagissent-ils très peu ?",
+   "options": [
+    "Ils sont trop lourds",
+    "Ils n’ont pas d’électrons",
+    "Ils sont tous radioactifs",
+    "Leur couche externe est pleine",
+    "Ils sont toujours liquides"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 18.12",
+     "url": "https://openstax.org/books/chemistry-2e/pages/18-12-occurrence-preparation-and-properties-of-the-noble-gases",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t967",
+   "type": "qcm",
+   "theme": "Chimie minérale",
+   "cas": "",
+   "question": "Quel gaz noble forme le plus de composés connus ?",
+   "options": [
+    "Le xénon",
+    "L’hélium",
+    "Le néon",
+    "L’argon",
+    "Aucun"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 18.12",
+     "url": "https://openstax.org/books/chemistry-2e/pages/18-12-occurrence-preparation-and-properties-of-the-noble-gases",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t968",
+   "type": "qcm",
+   "theme": "Chimie minérale",
+   "cas": "",
+   "question": "Quel gaz noble a le point d’ébullition le plus bas ?",
+   "options": [
+    "Le néon",
+    "L’hélium",
+    "L’argon",
+    "Le krypton",
+    "Le xénon"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 18.12",
+     "url": "https://openstax.org/books/chemistry-2e/pages/18-12-occurrence-preparation-and-properties-of-the-noble-gases",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t969",
+   "type": "ouverte",
+   "theme": "Chimie minérale",
+   "cas": "",
+   "question": "Pourquoi les molécules CH4, NH3 et H2O n’ont-elles pas la même géométrie alors que leur atome central porte quatre paires d’électrons ?",
+   "options": [],
+   "reponse": "Les quatre paires se placent toujours à peu près en tétraèdre. CH4 n’a que des paires liantes : il est tétraédrique. NH3 a un doublet libre : il est en pyramide trigonale. H2O en a deux : il est coudé.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 7.6",
+     "url": "https://openstax.org/books/chemistry-2e/pages/7-6-molecular-structure-and-polarity",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
   }
  ]
 }
