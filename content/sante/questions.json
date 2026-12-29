@@ -35696,6 +35696,1285 @@
    "mediqal": "",
    "modifiee": false,
    "niveau": "L1"
+  },
+  {
+   "id": "t676",
+   "type": "qcm",
+   "theme": "Botanique",
+   "cas": "",
+   "question": "Dans quel ordre, du plus large au plus précis, range-t-on ces niveaux de classification ?",
+   "options": [
+    "Famille, genre, espèce",
+    "Espèce, genre, famille",
+    "Genre, famille, espèce",
+    "Famille, espèce, genre",
+    "Espèce, famille, genre"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 20.1",
+     "url": "https://openstax.org/books/biology-2e/pages/20-1-organizing-life-on-earth",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t677",
+   "type": "qcm",
+   "theme": "Botanique",
+   "cas": "",
+   "question": "Comment écrit-on correctement un nom d’espèce en nomenclature binominale ?",
+   "options": [
+    "Genre en minuscule, espèce avec majuscule",
+    "Genre et espèce avec majuscule",
+    "Genre et espèce en minuscule",
+    "Le nom de l’espèce avant le genre",
+    "Genre avec majuscule, espèce en minuscule"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 20.1",
+     "url": "https://openstax.org/books/biology-2e/pages/20-1-organizing-life-on-earth",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1",
+   "explication": "Le nom s’écrit en italique."
+  },
+  {
+   "id": "t678",
+   "type": "qcm",
+   "theme": "Botanique",
+   "cas": "",
+   "question": "Quel tissu végétal contient des cellules qui se divisent toute la vie de la plante ?",
+   "options": [
+    "Le xylème",
+    "Le sclérenchyme",
+    "Le méristème",
+    "L’épiderme",
+    "Le liège"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 30.1",
+     "url": "https://openstax.org/books/biology-2e/pages/30-1-the-plant-body",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 30.2",
+     "url": "https://openstax.org/books/biology-2e/pages/30-2-stems",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t679",
+   "type": "qcm",
+   "theme": "Botanique",
+   "cas": "",
+   "question": "Quel tissu conduit surtout l’eau et les sels minéraux ?",
+   "options": [
+    "Le phloème",
+    "L’épiderme",
+    "Le collenchyme",
+    "Le xylème",
+    "Le parenchyme"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 30.1",
+     "url": "https://openstax.org/books/biology-2e/pages/30-1-the-plant-body",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 30.2",
+     "url": "https://openstax.org/books/biology-2e/pages/30-2-stems",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t680",
+   "type": "qcm",
+   "theme": "Botanique",
+   "cas": "",
+   "question": "Quel tissu transporte les sucres produits par la photosynthèse ?",
+   "options": [
+    "Le xylème",
+    "L’épiderme",
+    "Le phloème",
+    "Le sclérenchyme",
+    "Le liège"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 30.1",
+     "url": "https://openstax.org/books/biology-2e/pages/30-1-the-plant-body",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 30.2",
+     "url": "https://openstax.org/books/biology-2e/pages/30-2-stems",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t681",
+   "type": "qcm",
+   "theme": "Botanique",
+   "cas": "",
+   "question": "Quelle structure règle les échanges de gaz à la surface de la feuille ?",
+   "options": [
+    "La coiffe",
+    "Le stomate",
+    "Le poil absorbant",
+    "Le nœud",
+    "La stipule"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 30.2",
+     "url": "https://openstax.org/books/biology-2e/pages/30-2-stems",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 30.4",
+     "url": "https://openstax.org/books/biology-2e/pages/30-4-leaves",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t682",
+   "type": "qcm",
+   "theme": "Botanique",
+   "cas": "",
+   "question": "Quelles sont les deux phases qui alternent dans le cycle de vie d’une plante ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 25.1",
+     "url": "https://openstax.org/books/biology-2e/pages/25-1-early-plant-life",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 32.1",
+     "url": "https://openstax.org/books/biology-2e/pages/32-1-reproductive-development-and-structure",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1",
+   "propositions": [
+    "Le gamétophyte haploïde",
+    "Le gamétophyte triploïde",
+    "Le sporophyte diploïde",
+    "Le sporophyte haploïde"
+   ],
+   "explication": "On parle d’alternance de générations."
+  },
+  {
+   "id": "t683",
+   "type": "qcm",
+   "theme": "Botanique",
+   "cas": "",
+   "question": "Quelle structure protège l’extrémité de la racine quand elle pousse ?",
+   "options": [
+    "La coiffe",
+    "Le cambium",
+    "Le péricycle",
+    "La stipule",
+    "Le tubercule"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 30.3",
+     "url": "https://openstax.org/books/biology-2e/pages/30-3-roots",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t684",
+   "type": "qcm",
+   "theme": "Botanique",
+   "cas": "",
+   "question": "Quel système racinaire est typique des dicotylédones ?",
+   "options": [
+    "Des racines fasciculées",
+    "Des racines uniquement aériennes",
+    "Aucune racine",
+    "Des rhizoïdes",
+    "Une racine principale pivotante"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 30.3",
+     "url": "https://openstax.org/books/biology-2e/pages/30-3-roots",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t685",
+   "type": "qcm",
+   "theme": "Botanique",
+   "cas": "",
+   "question": "Quel rôle jouent les poils absorbants de la racine ?",
+   "options": [
+    "Ils augmentent la surface d’absorption",
+    "Ils produisent le pollen",
+    "Ils protègent la fleur",
+    "Ils stockent l’amidon",
+    "Ils réalisent la photosynthèse"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 30.3",
+     "url": "https://openstax.org/books/biology-2e/pages/30-3-roots",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t686",
+   "type": "qcm",
+   "theme": "Botanique",
+   "cas": "",
+   "question": "Comment appelle-t-on l’endroit de la tige où s’attachent les feuilles ?",
+   "options": [
+    "L’entre-nœud",
+    "La coiffe",
+    "Le nœud",
+    "Le pétiole",
+    "La nervure"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 30.2",
+     "url": "https://openstax.org/books/biology-2e/pages/30-2-stems",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t687",
+   "type": "qcm",
+   "theme": "Botanique",
+   "cas": "",
+   "question": "Qu’est-ce qu’un rhizome ?",
+   "options": [
+    "Une tige souterraine horizontale",
+    "Une racine aérienne",
+    "Une feuille modifiée en épine",
+    "Un fruit sec",
+    "Une racine pivotante"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 30.2",
+     "url": "https://openstax.org/books/biology-2e/pages/30-2-stems",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1",
+   "explication": "Le gingembre en est un exemple."
+  },
+  {
+   "id": "t688",
+   "type": "qcm",
+   "theme": "Botanique",
+   "cas": "",
+   "question": "De quel organe la pomme de terre est-elle une modification ?",
+   "options": [
+    "La racine",
+    "La tige",
+    "La feuille",
+    "Le fruit",
+    "La graine"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 30.2",
+     "url": "https://openstax.org/books/biology-2e/pages/30-2-stems",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t689",
+   "type": "qcm",
+   "theme": "Botanique",
+   "cas": "",
+   "question": "Comment appelle-t-on la tige fine qui relie le limbe de la feuille à la plante ?",
+   "options": [
+    "Le pédoncule",
+    "Le style",
+    "Le filet",
+    "Le pétiole",
+    "Le funicule"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 30.4",
+     "url": "https://openstax.org/books/biology-2e/pages/30-4-leaves",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t690",
+   "type": "qcm",
+   "theme": "Botanique",
+   "cas": "",
+   "question": "Quelle nervation est typique d’une feuille de monocotylédone ?",
+   "options": [
+    "Des nervures en réseau",
+    "Une nervation en éventail",
+    "Une absence de nervures",
+    "Une nervure unique au bord",
+    "Des nervures parallèles"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 30.4",
+     "url": "https://openstax.org/books/biology-2e/pages/30-4-leaves",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t691",
+   "type": "qcm",
+   "theme": "Botanique",
+   "cas": "",
+   "question": "Comment décrit-on une feuille dont le limbe est divisé en folioles séparées ?",
+   "options": [
+    "Simple",
+    "Sessile",
+    "Opposée",
+    "Composée",
+    "Entière"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 30.4",
+     "url": "https://openstax.org/books/biology-2e/pages/30-4-leaves",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t692",
+   "type": "ouverte",
+   "theme": "Botanique",
+   "cas": "",
+   "question": "Qu’est-ce qu’une feuille sessile ?",
+   "options": [],
+   "reponse": "Une feuille sans pétiole : son limbe est attaché directement à la tige.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 30.4",
+     "url": "https://openstax.org/books/biology-2e/pages/30-4-leaves",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t693",
+   "type": "qcm",
+   "theme": "Botanique",
+   "cas": "",
+   "question": "De quoi l’étamine est-elle formée ?",
+   "options": [
+    "D’un stigmate et d’un style",
+    "D’une anthère et d’un filet",
+    "D’un ovaire et d’un ovule",
+    "D’un sépale et d’un pétale",
+    "D’un cotylédon et d’un embryon"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 32.1",
+     "url": "https://openstax.org/books/biology-2e/pages/32-1-reproductive-development-and-structure",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 26.3",
+     "url": "https://openstax.org/books/biology-2e/pages/26-3-angiosperms",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t694",
+   "type": "qcm",
+   "theme": "Botanique",
+   "cas": "",
+   "question": "Comment appelle-t-on l’ensemble des sépales ?",
+   "options": [
+    "La corolle",
+    "L’androcée",
+    "Le gynécée",
+    "Le calice",
+    "Le réceptacle"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 32.1",
+     "url": "https://openstax.org/books/biology-2e/pages/32-1-reproductive-development-and-structure",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 26.3",
+     "url": "https://openstax.org/books/biology-2e/pages/26-3-angiosperms",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t695",
+   "type": "qcm",
+   "theme": "Botanique",
+   "cas": "",
+   "question": "Où le grain de pollen doit-il se déposer pour la pollinisation ?",
+   "options": [
+    "Sur l’anthère",
+    "Sur le sépale",
+    "Sur le stigmate",
+    "Dans l’ovule",
+    "Sur le filet"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 32.2",
+     "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 32.1",
+     "url": "https://openstax.org/books/biology-2e/pages/32-1-reproductive-development-and-structure",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 26.3",
+     "url": "https://openstax.org/books/biology-2e/pages/26-3-angiosperms",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t696",
+   "type": "qcm",
+   "theme": "Botanique",
+   "cas": "",
+   "question": "Que devient l’ovule fécondé d’une angiosperme ?",
+   "options": [
+    "Le fruit",
+    "La fleur",
+    "La graine",
+    "Le pollen",
+    "Le sépale"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 32.2",
+     "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 26.3",
+     "url": "https://openstax.org/books/biology-2e/pages/26-3-angiosperms",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t697",
+   "type": "qcm",
+   "theme": "Botanique",
+   "cas": "",
+   "question": "Quelle partie de la fleur donne le plus souvent le fruit ?",
+   "options": [
+    "L’anthère",
+    "Le sépale",
+    "Le style",
+    "Le pétale",
+    "L’ovaire"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 32.2",
+     "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 26.3",
+     "url": "https://openstax.org/books/biology-2e/pages/26-3-angiosperms",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t698",
+   "type": "qcm",
+   "theme": "Botanique",
+   "cas": "",
+   "question": "Que forme la double fécondation des angiospermes ?",
+   "options": [
+    "Deux embryons identiques",
+    "Deux grains de pollen",
+    "Un ovaire et un ovule",
+    "Un zygote et un albumen",
+    "Une spore et un fruit"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 32.2",
+     "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 26.3",
+     "url": "https://openstax.org/books/biology-2e/pages/26-3-angiosperms",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1",
+   "explication": "L’albumen nourrit l’embryon."
+  },
+  {
+   "id": "t699",
+   "type": "qcm",
+   "theme": "Botanique",
+   "cas": "",
+   "question": "Quel agent transporte le pollen dans une pollinisation anémophile ?",
+   "options": [
+    "L’eau",
+    "Les abeilles",
+    "Les chauves-souris",
+    "Le vent",
+    "Les oiseaux"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 32.2",
+     "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t700",
+   "type": "qcm",
+   "theme": "Botanique",
+   "cas": "",
+   "question": "Comment appelle-t-on une plante qui porte les fleurs mâles et femelles sur des pieds différents ?",
+   "options": [
+    "Monoïque",
+    "Hermaphrodite",
+    "Dioïque",
+    "Bisannuelle",
+    "Autogame"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 32.1",
+     "url": "https://openstax.org/books/biology-2e/pages/32-1-reproductive-development-and-structure",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 32.2",
+     "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 26.3",
+     "url": "https://openstax.org/books/biology-2e/pages/26-3-angiosperms",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t701",
+   "type": "qcm",
+   "theme": "Botanique",
+   "cas": "",
+   "question": "Que trouve-t-on dans une graine d’angiosperme ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 32.2",
+     "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 26.3",
+     "url": "https://openstax.org/books/biology-2e/pages/26-3-angiosperms",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1",
+   "propositions": [
+    "Un embryon",
+    "Une étamine",
+    "Une réserve nutritive",
+    "Un stigmate"
+   ]
+  },
+  {
+   "id": "t702",
+   "type": "qcm",
+   "theme": "Botanique",
+   "cas": "",
+   "question": "Quel caractère manque aux bryophytes, comme les mousses ?",
+   "options": [
+    "De vrais tissus conducteurs",
+    "La chlorophylle",
+    "La reproduction par spores",
+    "Les cellules à noyau",
+    "La photosynthèse"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 25.3",
+     "url": "https://openstax.org/books/biology-2e/pages/25-3-bryophytes",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 25.1",
+     "url": "https://openstax.org/books/biology-2e/pages/25-1-early-plant-life",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t703",
+   "type": "qcm",
+   "theme": "Botanique",
+   "cas": "",
+   "question": "Chez les mousses, quelle phase domine le cycle de vie ?",
+   "options": [
+    "Le gamétophyte haploïde",
+    "Le sporophyte diploïde",
+    "La graine",
+    "La fleur",
+    "Le fruit"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 25.3",
+     "url": "https://openstax.org/books/biology-2e/pages/25-3-bryophytes",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 25.4",
+     "url": "https://openstax.org/books/biology-2e/pages/25-4-seedless-vascular-plants",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t704",
+   "type": "qcm",
+   "theme": "Botanique",
+   "cas": "",
+   "question": "À quel groupe les fougères appartiennent-elles ?",
+   "options": [
+    "Aux gymnospermes",
+    "Aux plantes vasculaires sans graines",
+    "Aux angiospermes",
+    "Aux bryophytes",
+    "Aux champignons"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 25.4",
+     "url": "https://openstax.org/books/biology-2e/pages/25-4-seedless-vascular-plants",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t705",
+   "type": "qcm",
+   "theme": "Botanique",
+   "cas": "",
+   "question": "Que veut dire « gymnosperme » ?",
+   "options": [
+    "Graine enfermée dans un ovaire",
+    "Plante sans racines",
+    "Plante sans graines",
+    "Fleur sans pétales",
+    "Graine nue, non enfermée dans un fruit"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 26.2",
+     "url": "https://openstax.org/books/biology-2e/pages/26-2-gymnosperms",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t706",
+   "type": "qcm",
+   "theme": "Botanique",
+   "cas": "",
+   "question": "Quel groupe de plantes possède des fleurs et des fruits ?",
+   "options": [
+    "Les gymnospermes",
+    "Les fougères",
+    "Les angiospermes",
+    "Les mousses",
+    "Les algues vertes"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 26.3",
+     "url": "https://openstax.org/books/biology-2e/pages/26-3-angiosperms",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t707",
+   "type": "qcm",
+   "theme": "Botanique",
+   "cas": "",
+   "question": "Combien de cotylédons compte l’embryon d’une monocotylédone ?",
+   "options": [
+    "Aucun",
+    "Deux",
+    "Trois",
+    "Quatre",
+    "Un"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 26.3",
+     "url": "https://openstax.org/books/biology-2e/pages/26-3-angiosperms",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t708",
+   "type": "qcm",
+   "theme": "Botanique",
+   "cas": "",
+   "question": "Quels caractères orientent vers une dicotylédone vraie (eudicotylédone) ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 26.3",
+     "url": "https://openstax.org/books/biology-2e/pages/26-3-angiosperms",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1",
+   "propositions": [
+    "Deux cotylédons",
+    "Des nervures parallèles",
+    "Des pièces florales par quatre ou cinq",
+    "Des pièces florales par trois"
+   ]
+  },
+  {
+   "id": "t709",
+   "type": "qcm",
+   "theme": "Botanique",
+   "cas": "",
+   "question": "Quels organismes sont considérés comme les plus proches parents des plantes terrestres ?",
+   "options": [
+    "Les algues brunes",
+    "Les champignons",
+    "Les algues rouges",
+    "Certaines algues vertes",
+    "Les cyanobactéries"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 25.2",
+     "url": "https://openstax.org/books/biology-2e/pages/25-2-green-algae-precursors-of-land-plants",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 25.1",
+     "url": "https://openstax.org/books/biology-2e/pages/25-1-early-plant-life",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t710",
+   "type": "qcm",
+   "theme": "Botanique",
+   "cas": "",
+   "question": "De quel arbre provient à l’origine l’acide salicylique, à la base de l’aspirine ?",
+   "options": [
+    "L’eucalyptus",
+    "Le quinquina",
+    "L’if",
+    "Le pin",
+    "Le saule"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 26.4",
+     "url": "https://openstax.org/books/biology-2e/pages/26-4-the-role-of-seed-plants",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t711",
+   "type": "qcm",
+   "theme": "Botanique",
+   "cas": "",
+   "question": "Quelle plante produit la digitaline, active sur le cœur ?",
+   "options": [
+    "Le pavot",
+    "Le caféier",
+    "L’éphédra",
+    "Le saule",
+    "La digitale"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 26.4",
+     "url": "https://openstax.org/books/biology-2e/pages/26-4-the-role-of-seed-plants",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t712",
+   "type": "qcm",
+   "theme": "Botanique",
+   "cas": "",
+   "question": "De quelle plante la morphine est-elle tirée ?",
+   "options": [
+    "La digitale",
+    "Le quinquina",
+    "Le saule",
+    "Le pavot à opium",
+    "L’if"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 20.4",
+     "url": "https://openstax.org/books/chemistry-2e/pages/20-4-amines-and-amides",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 26.4",
+     "url": "https://openstax.org/books/biology-2e/pages/26-4-the-role-of-seed-plants",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t713",
+   "type": "ouverte",
+   "theme": "Botanique",
+   "cas": "",
+   "question": "Quel médicament contre le paludisme vient de l’écorce de quinquina ?",
+   "options": [],
+   "reponse": "La quinine.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 26.4",
+     "url": "https://openstax.org/books/biology-2e/pages/26-4-the-role-of-seed-plants",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
   }
  ]
 }
