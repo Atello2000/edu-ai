@@ -75453,6 +75453,223 @@
    "mediqal": "",
    "modifiee": false,
    "niveau": "M2"
+  },
+  {
+   "id": "t1927",
+   "type": "qcm",
+   "theme": "Recherche documentaire",
+   "cas": "",
+   "question": "Dans PubMed, quel opérateur ne garde que les résultats contenant tous les termes ?",
+   "options": [
+    "OR",
+    "AND",
+    "NOT",
+    "NEAR",
+    "PLUS"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Bibliothèque nationale de médecine des États-Unis, aide de PubMed (en anglais)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/help/",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1928",
+   "type": "qcm",
+   "theme": "Recherche documentaire",
+   "cas": "",
+   "question": "Trop peu de résultats : quel opérateur ajoute un synonyme et élargit la recherche ?",
+   "options": [
+    "AND",
+    "OR",
+    "NOT",
+    "[au]",
+    "[dp]"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Bibliothèque nationale de médecine des États-Unis, aide de PubMed (en anglais)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/help/",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1929",
+   "type": "qcm",
+   "theme": "Recherche documentaire",
+   "cas": "",
+   "question": "Dans PubMed, quel signe remplace la fin d’un mot (troncature) ?",
+   "options": [
+    "Le point d’interrogation ?",
+    "Le dièse #",
+    "Le tiret -",
+    "L’astérisque *",
+    "Le pourcentage %"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Bibliothèque nationale de médecine des États-Unis, aide de PubMed (en anglais)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/help/",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1930",
+   "type": "qcm",
+   "theme": "Recherche documentaire",
+   "cas": "",
+   "question": "Que signifie MeSH ?",
+   "options": [
+    "Medicine Engine Search Helper",
+    "Medical Science Hub",
+    "Main Subject History",
+    "Medline Shared Home",
+    "Medical Subject Headings"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Bibliothèque nationale de médecine des États-Unis, introduction au MeSH (en anglais)",
+     "url": "https://www.nlm.nih.gov/mesh/introduction.html",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1931",
+   "type": "qcm",
+   "theme": "Recherche documentaire",
+   "cas": "",
+   "question": "Que fait PubMed quand on cherche un descripteur MeSH large ?",
+   "options": [
+    "Il exclut tous les descripteurs les plus précis",
+    "Il cherche seulement dans les titres",
+    "Il traduit la recherche en français",
+    "Il inclut aussi les descripteurs plus précis",
+    "Il limite aux articles gratuits"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Bibliothèque nationale de médecine des États-Unis, MeSH (en anglais)",
+     "url": "https://www.nlm.nih.gov/mesh/intro_retrieval.html",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1932",
+   "type": "qcm",
+   "theme": "Recherche documentaire",
+   "cas": "",
+   "question": "Comment chercher une expression exacte dans PubMed ?",
+   "options": [
+    "L’écrire en lettres majuscules",
+    "La souligner",
+    "L’écrire à l’envers",
+    "La mettre au pluriel",
+    "La mettre entre guillemets"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Bibliothèque nationale de médecine des États-Unis, aide de PubMed (en anglais)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/help/",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1933",
+   "type": "qcm",
+   "theme": "Recherche documentaire",
+   "cas": "",
+   "question": "On ne connaît pas le bon terme MeSH. Par quoi la NLM (bibliothèque de médecine américaine) conseille-t-elle de commencer ?",
+   "options": [
+    "Une recherche avec des mots du texte",
+    "Une recherche par nom de pays et par ville",
+    "Un achat d’article",
+    "Une lettre à l’éditeur",
+    "Une recherche par volume"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Bibliothèque nationale de médecine des États-Unis, MeSH (en anglais)",
+     "url": "https://www.nlm.nih.gov/mesh/intro_retrieval.html",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
   }
  ]
 }
