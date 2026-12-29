@@ -41296,6 +41296,977 @@
    "mediqal": "",
    "modifiee": false,
    "niveau": "L1"
+  },
+  {
+   "id": "t850",
+   "type": "qcm",
+   "theme": "Biologie moléculaire",
+   "cas": "",
+   "question": "Quels éléments composent un nucléotide ?",
+   "options": [
+    "Une base azotée, un hexose et un sulfate",
+    "Un acide aminé, un pentose et un phosphate",
+    "Un acide gras, un glycérol et un phosphate",
+    "Une base azotée, un pentose et un phosphate",
+    "Deux bases azotées et un pentose"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 3.5",
+     "url": "https://openstax.org/books/biology-2e/pages/3-5-nucleic-acids",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t851",
+   "type": "qcm",
+   "theme": "Biologie moléculaire",
+   "cas": "",
+   "question": "Quelle base de l’ADN est une purine ?",
+   "options": [
+    "La cytosine",
+    "La thymine",
+    "L’uracile",
+    "La guanine"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 14.2",
+     "url": "https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t852",
+   "type": "qcm",
+   "theme": "Biologie moléculaire",
+   "cas": "",
+   "question": "Combien de liaisons hydrogène unissent la guanine et la cytosine ?",
+   "options": [
+    "Trois",
+    "Une",
+    "Deux",
+    "Quatre",
+    "Cinq"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 14.2",
+     "url": "https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t853",
+   "type": "qcm",
+   "theme": "Biologie moléculaire",
+   "cas": "",
+   "question": "Dans un ADN double brin, 30 % des bases sont des adénines. Quel est le pourcentage de guanines ?",
+   "options": [
+    "30 %",
+    "20 %",
+    "40 %",
+    "60 %",
+    "70 %"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 14.2",
+     "url": "https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2",
+   "explication": "A = T = 30 %, soit 60 %. Il reste 40 % pour G et C, donc 20 % chacune."
+  },
+  {
+   "id": "t854",
+   "type": "qcm",
+   "theme": "Biologie moléculaire",
+   "cas": "",
+   "question": "Quel sucre l’ARN contient-il ?",
+   "options": [
+    "Le désoxyribose",
+    "Le glucose",
+    "Le fructose",
+    "Le ribose",
+    "Le galactose"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 3.5",
+     "url": "https://openstax.org/books/biology-2e/pages/3-5-nucleic-acids",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t855",
+   "type": "qcm",
+   "theme": "Biologie moléculaire",
+   "cas": "",
+   "question": "Quelles propositions sur la double hélice d’ADN sont exactes ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 14.2",
+     "url": "https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2",
+   "propositions": [
+    "Ses deux brins sont antiparallèles",
+    "Ses bases sont à l’extérieur",
+    "Le squelette est fait de sucres et de phosphates",
+    "A s’associe à G"
+   ]
+  },
+  {
+   "id": "t856",
+   "type": "qcm",
+   "theme": "Biologie moléculaire",
+   "cas": "",
+   "question": "Quel nucléotide arrête l’élongation dans le séquençage de Sanger ?",
+   "options": [
+    "Un nucléotide à uracile",
+    "Un désoxynucléotide normal",
+    "Un ribonucléotide triphosphate",
+    "Un didésoxynucléotide",
+    "Un nucléoside sans base"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 14.2",
+     "url": "https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t857",
+   "type": "qcm",
+   "theme": "Biologie moléculaire",
+   "cas": "",
+   "question": "Pourquoi un didésoxynucléotide bloque-t-il l’ADN polymérase ?",
+   "options": [
+    "Il lui manque la base azotée",
+    "Il lui manque le groupe 3’-OH",
+    "Il lui manque le phosphate en 5’",
+    "Il porte un sucre à six carbones",
+    "Il se lie aux deux brins"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 14.2",
+     "url": "https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t858",
+   "type": "qcm",
+   "theme": "Biologie moléculaire",
+   "cas": "",
+   "question": "À quoi sert la PCR ?",
+   "options": [
+    "À traduire un ARN en protéine",
+    "À couper l’ADN en sites précis",
+    "À amplifier une séquence d’ADN",
+    "À séparer des protéines selon leur charge",
+    "À compter les chromosomes"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 17.1",
+     "url": "https://openstax.org/books/biology-2e/pages/17-1-biotechnology",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t859",
+   "type": "qcm",
+   "theme": "Biologie moléculaire",
+   "cas": "",
+   "question": "Vers quel pôle l’ADN migre-t-il dans une électrophorèse en gel ?",
+   "options": [
+    "Le pôle négatif",
+    "Aucun : il ne migre pas",
+    "Les deux pôles à la fois",
+    "Le pôle positif",
+    "Le pôle dépend de la séquence"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 17.1",
+     "url": "https://openstax.org/books/biology-2e/pages/17-1-biotechnology",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t860",
+   "type": "qcm",
+   "theme": "Biologie moléculaire",
+   "cas": "",
+   "question": "Que font les enzymes de restriction ?",
+   "options": [
+    "Elles relient deux fragments d’ADN",
+    "Elles recopient l’ARN en ADN",
+    "Elles coupent l’ADN à des séquences précises",
+    "Elles ajoutent des nucléotides en 3’",
+    "Elles déroulent la double hélice"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 17.1",
+     "url": "https://openstax.org/books/biology-2e/pages/17-1-biotechnology",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t861",
+   "type": "qcm",
+   "theme": "Biologie moléculaire",
+   "cas": "",
+   "question": "Dans quel sens l’ADN polymérase allonge-t-elle le brin ?",
+   "options": [
+    "De 3’ vers 5’",
+    "Dans les deux sens",
+    "Au hasard selon le brin",
+    "De 5’ vers 3’",
+    "Du centre vers les bouts"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 14.4",
+     "url": "https://openstax.org/books/biology-2e/pages/14-4-dna-replication-in-prokaryotes",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t862",
+   "type": "qcm",
+   "theme": "Biologie moléculaire",
+   "cas": "",
+   "question": "Quelle enzyme fabrique l’amorce d’ARN ?",
+   "options": [
+    "L’hélicase",
+    "La primase",
+    "La ligase",
+    "La topo-isomérase",
+    "La télomérase"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 14.4",
+     "url": "https://openstax.org/books/biology-2e/pages/14-4-dna-replication-in-prokaryotes",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t863",
+   "type": "qcm",
+   "theme": "Biologie moléculaire",
+   "cas": "",
+   "question": "Comment appelle-t-on les courts fragments du brin retardé ?",
+   "options": [
+    "Les introns",
+    "Les nucléosomes",
+    "Les fragments d’Okazaki",
+    "Les télomères",
+    "Les codons"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 14.4",
+     "url": "https://openstax.org/books/biology-2e/pages/14-4-dna-replication-in-prokaryotes",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t864",
+   "type": "qcm",
+   "theme": "Biologie moléculaire",
+   "cas": "",
+   "question": "Quelles associations entre une enzyme de la réplication et son rôle sont exactes ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 14.4",
+     "url": "https://openstax.org/books/biology-2e/pages/14-4-dna-replication-in-prokaryotes",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2",
+   "propositions": [
+    "Hélicase – ouvre la double hélice",
+    "Ligase – fabrique les amorces",
+    "Topo-isomérase – évite le surenroulement",
+    "Primase – relie les fragments"
+   ]
+  },
+  {
+   "id": "t865",
+   "type": "qcm",
+   "theme": "Biologie moléculaire",
+   "cas": "",
+   "question": "Quelle structure la télomérase allonge-t-elle ?",
+   "options": [
+    "Le centromère",
+    "L’extrémité des chromosomes",
+    "L’origine de réplication",
+    "Le nucléole",
+    "Le fragment d’Okazaki"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 14.5",
+     "url": "https://openstax.org/books/biology-2e/pages/14-5-dna-replication-in-eukaryotes",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t866",
+   "type": "qcm",
+   "theme": "Biologie moléculaire",
+   "cas": "",
+   "question": "Quel est le codon d’initiation habituel ?",
+   "options": [
+    "UAA",
+    "AUG",
+    "UAG",
+    "UGA",
+    "GGG"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 15.1",
+     "url": "https://openstax.org/books/biology-2e/pages/15-1-the-genetic-code",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t867",
+   "type": "qcm",
+   "theme": "Biologie moléculaire",
+   "cas": "",
+   "question": "Parmi ces codons, lequel n’est pas un codon stop ?",
+   "options": [
+    "UAA",
+    "AUG",
+    "UAG",
+    "UGA"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 11.4",
+     "url": "https://openstax.org/books/microbiology/pages/11-4-protein-synthesis-translation",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2",
+   "genre": "censure"
+  },
+  {
+   "id": "t868",
+   "type": "qcm",
+   "theme": "Biologie moléculaire",
+   "cas": "",
+   "question": "Que signifie « le code génétique est dégénéré » ?",
+   "options": [
+    "Un codon désigne plusieurs acides aminés à la fois",
+    "Le code change à chaque division",
+    "Les codons se chevauchent toujours",
+    "Plusieurs codons peuvent désigner le même acide aminé",
+    "Le code perd des bases avec l’âge"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 15.1",
+     "url": "https://openstax.org/books/biology-2e/pages/15-1-the-genetic-code",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t869",
+   "type": "qcm",
+   "theme": "Biologie moléculaire",
+   "cas": "",
+   "question": "Que retire l’épissage de l’ARN pré-messager ?",
+   "options": [
+    "Les exons",
+    "La coiffe en 5’",
+    "Les introns",
+    "La queue poly-A",
+    "Le codon stop"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 15.4",
+     "url": "https://openstax.org/books/biology-2e/pages/15-4-rna-processing-in-eukaryotes",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t870",
+   "type": "qcm",
+   "theme": "Biologie moléculaire",
+   "cas": "",
+   "question": "Quelles modifications subit l’ARN pré-messager chez les eucaryotes ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 15.4",
+     "url": "https://openstax.org/books/biology-2e/pages/15-4-rna-processing-in-eukaryotes",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2",
+   "propositions": [
+    "Ajout d’une coiffe en 5’",
+    "Ajout d’une queue poly-A en 3’",
+    "Épissage",
+    "Ajout de bases thymine"
+   ]
+  },
+  {
+   "id": "t871",
+   "type": "qcm",
+   "theme": "Biologie moléculaire",
+   "cas": "",
+   "question": "Par quel site du ribosome l’ARNt chargé entre-t-il en général ?",
+   "options": [
+    "Le site A",
+    "Le site P",
+    "Le site E",
+    "Le site actif du noyau",
+    "Le site promoteur"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 15.5",
+     "url": "https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t872",
+   "type": "qcm",
+   "theme": "Biologie moléculaire",
+   "cas": "",
+   "question": "Quelle activité du ribosome forme la liaison peptidique ?",
+   "options": [
+    "L’hélicase",
+    "La peptidyl transférase",
+    "L’aminoacyl-ARNt synthétase",
+    "La ligase",
+    "La primase"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 15.5",
+     "url": "https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t873",
+   "type": "qcm",
+   "theme": "Biologie moléculaire",
+   "cas": "",
+   "question": "Quel est le rôle de l’aminoacyl-ARNt synthétase ?",
+   "options": [
+    "Fixer le ribosome sur l’ADN",
+    "Fixer l’acide aminé sur son ARNt",
+    "Couper l’ARNm au codon stop",
+    "Copier l’ADN en ARN",
+    "Replier la protéine terminée"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 15.5",
+     "url": "https://openstax.org/books/biology-2e/pages/15-5-ribosomes-and-protein-synthesis",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t874",
+   "type": "qcm",
+   "theme": "Biologie moléculaire",
+   "cas": "",
+   "question": "Quelle lésion les rayons ultraviolets provoquent-ils souvent dans l’ADN ?",
+   "options": [
+    "Des dimères de thymine",
+    "Des triplets d’adénine",
+    "La perte des télomères",
+    "Une coiffe en 5’",
+    "La formation d’introns"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 14.6",
+     "url": "https://openstax.org/books/biology-2e/pages/14-6-dna-repair",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t875",
+   "type": "qcm",
+   "theme": "Biologie moléculaire",
+   "cas": "",
+   "question": "Qu’est-ce qu’une mutation silencieuse ?",
+   "options": [
+    "Elle crée un codon stop",
+    "Elle décale le cadre de lecture",
+    "Elle supprime un chromosome",
+    "Elle ne change pas l’acide aminé",
+    "Elle remplace un acide aminé"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 14.6",
+     "url": "https://openstax.org/books/biology-2e/pages/14-6-dna-repair",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t876",
+   "type": "qcm",
+   "theme": "Biologie moléculaire",
+   "cas": "",
+   "question": "Qu’est-ce qu’une mutation non-sens ?",
+   "options": [
+    "Elle remplace un acide aminé par un autre",
+    "Elle ne change rien à la protéine",
+    "Elle double le gène",
+    "Elle déplace un gène sur un autre chromosome",
+    "Elle crée un codon stop"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 11.5",
+     "url": "https://openstax.org/books/microbiology/pages/11-5-mutations",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t877",
+   "type": "qcm",
+   "theme": "Biologie moléculaire",
+   "cas": "",
+   "question": "Quel est l’effet de l’insertion d’une seule base dans une séquence codante ?",
+   "options": [
+    "Aucun effet possible",
+    "La perte du promoteur",
+    "Un décalage du cadre de lecture",
+    "Une duplication du chromosome",
+    "Une simple substitution"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 11.5",
+     "url": "https://openstax.org/books/microbiology/pages/11-5-mutations",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t878",
+   "type": "qcm",
+   "theme": "Biologie moléculaire",
+   "cas": "",
+   "question": "Quel système corrige les erreurs restées après la réplication ?",
+   "options": [
+    "L’épissage",
+    "La réparation des mésappariements",
+    "La traduction",
+    "La méthylation du ribosome",
+    "La télomérase"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 14.6",
+     "url": "https://openstax.org/books/biology-2e/pages/14-6-dna-repair",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t879",
+   "type": "qcm",
+   "theme": "Biologie moléculaire",
+   "cas": "",
+   "question": "Quelle maladie est due à un défaut de réparation par excision de nucléotides ?",
+   "options": [
+    "La drépanocytose",
+    "La mucoviscidose",
+    "L’hémophilie A",
+    "Le xeroderma pigmentosum",
+    "La trisomie 21"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 14.6",
+     "url": "https://openstax.org/books/biology-2e/pages/14-6-dna-repair",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t880",
+   "type": "ouverte",
+   "theme": "Biologie moléculaire",
+   "cas": "",
+   "question": "Expliquez pourquoi un brin d’ADN est copié en continu et l’autre par fragments.",
+   "options": [],
+   "reponse": "L’ADN polymérase allonge un brin seulement de 5’ vers 3’. Les deux brins parentaux sont antiparallèles. Le brin avancé est donc copié en continu vers la fourche. Le brin retardé est copié dans l’autre sens, par fragments d’Okazaki, ensuite reliés par la ligase.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 14.4",
+     "url": "https://openstax.org/books/biology-2e/pages/14-4-dna-replication-in-prokaryotes",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
   }
  ]
 }
