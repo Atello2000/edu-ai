@@ -61854,6 +61854,192 @@
    "niveau": "M1"
   },
   {
+   "id": "t1500",
+   "type": "qcm",
+   "theme": "Développement du médicament",
+   "cas": "",
+   "question": "Que cherche-t-on surtout en phase 1 d’un essai clinique ?",
+   "options": [
+    "L’efficacité sur des milliers de malades",
+    "Les effets rares après la vente",
+    "La dose supportée",
+    "Le prix du médicament",
+    "L’effet chez l’animal"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Évaluation de l’efficacité et de la sécurité des médicaments",
+     "url": "https://www.msdmanuals.com/fr/professional/pharmacologie-clinique/concepts-de-pharmacoth%C3%A9rapie/%C3%A9valuation-de-l-efficacit%C3%A9-et-de-la-s%C3%A9curit%C3%A9-des-m%C3%A9dicaments",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1501",
+   "type": "qcm",
+   "theme": "Développement du médicament",
+   "cas": "",
+   "question": "Chez qui la phase 1 se fait-elle habituellement ?",
+   "options": [
+    "Des milliers de malades",
+    "20 à 100 volontaires sains",
+    "Des animaux",
+    "Des femmes enceintes",
+    "Des malades en réanimation"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Évaluation de l’efficacité et de la sécurité des médicaments",
+     "url": "https://www.msdmanuals.com/fr/professional/pharmacologie-clinique/concepts-de-pharmacoth%C3%A9rapie/%C3%A9valuation-de-l-efficacit%C3%A9-et-de-la-s%C3%A9curit%C3%A9-des-m%C3%A9dicaments",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1502",
+   "type": "qcm",
+   "theme": "Développement du médicament",
+   "cas": "",
+   "question": "Quelle phase compare le médicament à un traitement existant ou à un placebo chez beaucoup de malades ?",
+   "options": [
+    "La phase 0",
+    "La phase 1",
+    "La phase 3",
+    "La phase 2",
+    "La phase 4"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Évaluation de l’efficacité et de la sécurité des médicaments",
+     "url": "https://www.msdmanuals.com/fr/professional/pharmacologie-clinique/concepts-de-pharmacoth%C3%A9rapie/%C3%A9valuation-de-l-efficacit%C3%A9-et-de-la-s%C3%A9curit%C3%A9-des-m%C3%A9dicaments",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1503",
+   "type": "qcm",
+   "theme": "Développement du médicament",
+   "cas": "",
+   "question": "Qu’est-ce que le criblage dans la recherche de médicaments ?",
+   "options": [
+    "Peser les matières premières",
+    "Tamiser une poudre",
+    "Choisir les patients d’un essai clinique",
+    "Contrôler la publicité",
+    "Tester un grand nombre de molécules"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Évaluation de l’efficacité et de la sécurité des médicaments",
+     "url": "https://www.msdmanuals.com/fr/professional/pharmacologie-clinique/concepts-de-pharmacoth%C3%A9rapie/%C3%A9valuation-de-l-efficacit%C3%A9-et-de-la-s%C3%A9curit%C3%A9-des-m%C3%A9dicaments",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1504",
+   "type": "qcm",
+   "theme": "Développement du médicament",
+   "cas": "",
+   "question": "Dans un essai sur l’hypertension, qu’est-ce qu’un critère de substitution ?",
+   "options": [
+    "La mortalité",
+    "La baisse de la tension",
+    "L’infarctus évité",
+    "L’AVC évité",
+    "La qualité de vie"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Évaluation de l’efficacité et de la sécurité des médicaments",
+     "url": "https://www.msdmanuals.com/fr/professional/pharmacologie-clinique/concepts-de-pharmacoth%C3%A9rapie/%C3%A9valuation-de-l-efficacit%C3%A9-et-de-la-s%C3%A9curit%C3%A9-des-m%C3%A9dicaments",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1505",
+   "type": "qcm",
+   "theme": "Développement du médicament",
+   "cas": "",
+   "question": "Où teste-t-on d’abord la sécurité d’une nouvelle molécule ?",
+   "options": [
+    "Sur des volontaires sains bien payés",
+    "Sur des malades",
+    "Sur des enfants",
+    "Dans les officines",
+    "Sur des cellules et des animaux"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Évaluation de l’efficacité et de la sécurité des médicaments",
+     "url": "https://www.msdmanuals.com/fr/professional/pharmacologie-clinique/concepts-de-pharmacoth%C3%A9rapie/%C3%A9valuation-de-l-efficacit%C3%A9-et-de-la-s%C3%A9curit%C3%A9-des-m%C3%A9dicaments",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
    "id": "t1624",
    "type": "qcm",
    "theme": "Hématologie",
