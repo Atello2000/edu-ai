@@ -79,8 +79,8 @@ export default {
   landing: {
     nav: { features: 'Fonctionnalités', pricing: 'Tarifs', faq: 'FAQ', login: 'Connexion', start: 'Commencer' },
     hero: {
-      title1: 'Donnez votre cours.',
-      title2: 'On vous interroge dessus.',
+      title1: 'La pharmacie,',
+      title2: 'ça se retient.',
       subtitle: 'Importez un PDF, un PowerPoint ou un Word de pharmacie. Vous repartez avec une fiche, un quiz et vos cartes à revoir.',
       cta: 'Ajouter mon premier cours',
       noteLabel: 'votre cours',

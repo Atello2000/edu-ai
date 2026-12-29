@@ -10,6 +10,7 @@
   --or:#d4a94c;     --or-o:#94701f;
   --encre:#1c1917;
   --nav:232px;
+  --tete:66px;
 }
 body { font-weight:400; line-height:1.5; }
 body :focus-visible { outline:3px solid var(--or); outline-offset:2px; }
@@ -25,9 +26,9 @@ body :focus-visible { outline:3px solid var(--or); outline-offset:2px; }
 .napp-ajout:active { transform:translateY(4px); box-shadow:0 1px 0 var(--bleu-o); }
 
 @media (min-width:900px) {
-  .napp { position:fixed; z-index:50; top:56px; left:0; bottom:0; width:var(--nav); padding:22px 16px; display:flex; flex-direction:column; gap:4px; background:var(--card); border-right:1px solid var(--border); overflow-y:auto; }
+  .napp { position:fixed; z-index:50; top:var(--tete); left:0; bottom:0; width:var(--nav); padding:22px 16px; display:flex; flex-direction:column; gap:4px; background:var(--card); border-right:1px solid var(--border); overflow-y:auto; }
   .napp-ajout { min-height:52px; margin-bottom:20px; }
-  .napp-cours { position:fixed; z-index:51; left:16px; width:calc(var(--nav) - 33px); top:370px; bottom:12px; display:flex; flex-direction:column; gap:2px; border-top:1px solid var(--border); padding-top:14px; background:var(--card); overflow-y:auto; }
+  .napp-cours { position:fixed; z-index:51; left:16px; width:calc(var(--nav) - 33px); top:380px; bottom:12px; display:flex; flex-direction:column; gap:2px; border-top:1px solid var(--border); padding-top:14px; background:var(--card); overflow-y:auto; }
   .napp-cours p { padding:0 14px 6px; color:var(--muted); font-size:.9rem; }
   .napp-cours .napp-lien { flex:none; min-height:40px; }
   .napp ~ main { max-width:1080px; margin-left:max(calc(var(--nav) + 12px), calc(var(--nav) + (100vw - var(--nav) - 1080px) / 2)); margin-right:12px; }
@@ -40,14 +41,12 @@ body :focus-visible { outline:3px solid var(--or); outline-offset:2px; }
   .napp .napp-ajout { order:2; flex:none; width:52px; height:48px; min-height:48px; padding:0; margin:-2px 4px 0; }
   .napp .napp-ajout span { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
   .napp .napp-lien:nth-child(n+4) { order:3; }
-  .napp-cours { position:sticky; top:56px; z-index:60; display:flex; gap:6px; overflow-x:auto; background:var(--card); border-bottom:1px solid var(--border); padding:6px 12px; scrollbar-width:none; }
+  .napp-cours { position:sticky; top:var(--tete); z-index:60; display:flex; gap:6px; overflow-x:auto; background:var(--card); border-bottom:1px solid var(--border); padding:6px 12px; scrollbar-width:none; }
   .napp-cours p { display:none; }
   .napp-cours .napp-lien { flex:none; min-height:44px; }
 }
 
 /* ── En-tête ── */
-body header.app-header { background:var(--card); backdrop-filter:none; -webkit-backdrop-filter:none; }
-body .streak-badge { font-weight:800; }
 
 /* ── Panneaux ── */
 body .panel { border:2px solid var(--border); border-bottom-width:5px; border-radius:var(--radius); box-shadow:none; padding:28px clamp(16px,3vw,34px) 32px; }
@@ -268,3 +267,42 @@ body .score-msg { font:700 1.8rem/1.2 'Caveat',cursive; color:var(--blue); }
   body .feedback-panel { bottom:calc(144px + env(safe-area-inset-bottom)); }
 }
 body:has(.fy-result-overlay) .feedback-fab { display:none; }
+
+/* ═══ Barre du haut : bleu nuit de l'accueil, semée de gélules et de comprimés ═══ */
+body header.app-header {
+  height:var(--tete) !important; padding:0 20px !important; border:0; box-shadow:inset 0 -4px 0 #d4a94c;
+  background:#10245c url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='66' fill='none' stroke='%236f8fe6' stroke-opacity='.38' stroke-width='2'%3E%3Cg transform='rotate(-28 34 24)'%3E%3Crect x='18' y='17' width='32' height='14' rx='7'/%3E%3Cpath d='M34 17v14'/%3E%3C/g%3E%3Ccircle cx='88' cy='42' r='8'/%3E%3Cpath d='M83 42h10'/%3E%3Cg transform='rotate(24 142 22)'%3E%3Crect x='128' y='16' width='28' height='12' rx='6'/%3E%3Cpath d='M142 16v12'/%3E%3C/g%3E%3Cpath d='M188 34v14M181 41h14'/%3E%3C/svg%3E") 60px 0 repeat-x;
+  backdrop-filter:none; -webkit-backdrop-filter:none;
+}
+body .header-logo { padding-left:0; }
+body .header-logo .jlogo { font-size:1.45rem; background:#10245c; border-radius:12px; padding:4px 14px 4px 0; }
+.header-logo .jlogo-word { color:#fff; font-weight:700; }
+.header-logo .jlogo .jlogo-word em { color:#f1cf7a; font-weight:800; }
+.header-logo .jlogo-spark > path:first-child { fill:#5b8cff; }
+.app-header .header-right { gap:10px; }
+.app-header .theme-toggle-btn, .app-header .pomo-toggle-btn, .app-header .back-home-btn { width:42px; height:42px; padding:0; background:#1d3a86; color:#fff; border:0; border-radius:13px; box-shadow:0 3px 0 #091740; }
+.app-header .theme-toggle-btn svg, .app-header .pomo-toggle-btn svg { width:20px; height:20px; }
+.app-header .theme-toggle-btn:hover, .app-header .pomo-toggle-btn:hover, .app-header .back-home-btn:hover { background:#2a4da8; color:#fff; box-shadow:0 3px 0 #091740; }
+.app-header .pomo-toggle-btn.active { background:#f1cf7a; color:#1c1917; box-shadow:0 3px 0 #94701f; }
+.app-header .streak-badge { height:42px; padding:0 13px; background:#f1cf7a; color:#1c1917; border:0; border-radius:13px; box-shadow:0 3px 0 #94701f; font:800 1.05rem 'Outfit',sans-serif; }
+.app-header .jeton-widget { --teal:#5fd6c4; --gold:#f1cf7a; --rose:#ff9db2; height:42px; padding:0 14px 0 6px; background:#1d3a86; border:0; border-radius:13px; box-shadow:0 3px 0 #091740; animation:none; }
+.app-header .jeton-widget:hover { background:#2a4da8; box-shadow:0 3px 0 #091740; }
+.app-header .jw-track { stroke:#10245c; }
+.app-header .jw-label { color:#fff; font-size:.95rem; font-weight:600; }
+.app-header .user-menu-btn { height:42px; padding:0; background:none; border:0; border-radius:50%; }
+.app-header .user-avatar { width:42px; height:42px; background:var(--bleu); border:3px solid #fff; font-size:1.05rem; font-weight:800; }
+.app-header :is(button,.header-logo):focus-visible { outline:3px solid #f1cf7a; outline-offset:2px; }
+@media (max-width:899px) {
+  :root { --tete:60px; }
+  body header.app-header { padding:0 12px !important; }
+  body .header-logo .jlogo { font-size:1.15rem; padding-right:6px; gap:.25em; }
+  .app-header .header-right { gap:7px; }
+  .app-header .theme-toggle-btn, .app-header .pomo-toggle-btn, .app-header .jeton-widget, .app-header .streak-badge { height:38px; }
+  .app-header .theme-toggle-btn, .app-header .pomo-toggle-btn { width:38px; }
+  .app-header .streak-badge { padding:0 9px; font-size:.95rem; }
+  .app-header .user-avatar, .app-header .user-menu-btn { width:38px; height:38px; }
+}
+@media (max-width:520px) { .app-header .jeton-widget { padding:0 3px; } }
+.app-header .streak-badge { white-space:nowrap; }
+/* Petit écran avec une série affichée : le thème se change dans Paramètres. */
+@media (max-width:430px) { .app-header .header-right:has(.streak-badge) .theme-toggle-btn { display:none; } }

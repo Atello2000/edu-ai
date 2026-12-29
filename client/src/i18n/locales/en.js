@@ -78,8 +78,8 @@ export default {
   landing: {
     nav: { features: 'Features', pricing: 'Pricing', faq: 'FAQ', login: 'Log in', start: 'Get started' },
     hero: {
-      title1: 'Hand over your course.',
-      title2: 'We quiz you on it.',
+      title1: 'Pharmacy,',
+      title2: 'made to stick.',
       subtitle: 'Upload a pharmacy PDF, PowerPoint or Word file. You leave with a study sheet, a quiz and your cards to review.',
       cta: 'Add my first course',
       noteLabel: 'your course',
