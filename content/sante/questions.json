@@ -63807,6 +63807,230 @@
    ]
   },
   {
+   "id": "t1562",
+   "type": "qcm",
+   "theme": "Douleur et inflammation",
+   "cas": "",
+   "question": "Quel antalgique n’a pas d’effet anti-inflammatoire ?",
+   "options": [
+    "L’ibuprofène",
+    "Le naproxène",
+    "Le kétoprofène",
+    "L’aspirine à forte dose",
+    "Le paracétamol"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 14.2",
+     "url": "https://openstax.org/books/pharmacology/pages/14-2-nonopioid-analgesics",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1563",
+   "type": "qcm",
+   "theme": "Douleur et inflammation",
+   "cas": "",
+   "question": "Quelle cyclo-oxygénase protège la muqueuse de l’estomac ?",
+   "options": [
+    "La COX-2",
+    "La COX-1",
+    "La COX-3",
+    "Les deux à égalité",
+    "Aucune"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 14.2",
+     "url": "https://openstax.org/books/pharmacology/pages/14-2-nonopioid-analgesics",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1564",
+   "type": "qcm",
+   "theme": "Douleur et inflammation",
+   "cas": "",
+   "question": "Avec quel médicament d’un enfant grippé redoute-t-on un syndrome de Reye ?",
+   "options": [
+    "Le paracétamol",
+    "L’amoxicilline",
+    "L’aspirine",
+    "Le salbutamol",
+    "Le fer"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 14.2",
+     "url": "https://openstax.org/books/pharmacology/pages/14-2-nonopioid-analgesics",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1565",
+   "type": "qcm",
+   "theme": "Douleur et inflammation",
+   "cas": "",
+   "question": "En quoi la codéine est-elle transformée pour calmer la douleur ?",
+   "options": [
+    "En naloxone",
+    "En fentanyl",
+    "En méthadone",
+    "En tramadol",
+    "En morphine"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 14.3",
+     "url": "https://openstax.org/books/pharmacology/pages/14-3-opioid-agonists-and-antagonists",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1566",
+   "type": "qcm",
+   "theme": "Douleur et inflammation",
+   "cas": "",
+   "question": "Que risque un métaboliseur ultrarapide du CYP2D6 qui prend de la codéine ?",
+   "options": [
+    "Une absence complète d’effet",
+    "Une hépatite",
+    "Une chute des cheveux",
+    "Une hyperglycémie",
+    "Une dépression respiratoire"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 14.3",
+     "url": "https://openstax.org/books/pharmacology/pages/14-3-opioid-agonists-and-antagonists",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1567",
+   "type": "qcm",
+   "theme": "Douleur et inflammation",
+   "cas": "",
+   "question": "Quel effet indésirable touche presque tous les patients sous opioïdes au long cours ?",
+   "options": [
+    "La diarrhée",
+    "La baisse de l’audition",
+    "La fièvre",
+    "La constipation",
+    "La toux"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 14.3",
+     "url": "https://openstax.org/books/pharmacology/pages/14-3-opioid-agonists-and-antagonists",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1568",
+   "type": "qcm",
+   "theme": "Douleur et inflammation",
+   "cas": "",
+   "question": "Quels médicaments peuvent soulager une douleur neuropathique ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 14.2",
+     "url": "https://openstax.org/books/pharmacology/pages/14-2-nonopioid-analgesics",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "L’amitriptyline",
+    "La prégabaline",
+    "L’amoxicilline",
+    "La duloxétine"
+   ],
+   "explication": "Les propositions exactes sont : 1, 2, 4. "
+  },
+  {
    "id": "t1624",
    "type": "qcm",
    "theme": "Hématologie",
