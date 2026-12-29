@@ -38027,6 +38027,1377 @@
    "mediqal": "",
    "modifiee": false,
    "niveau": "L1"
+  },
+  {
+   "id": "t747",
+   "type": "qcm",
+   "theme": "Chimie",
+   "cas": "",
+   "question": "Que représente le numéro atomique Z ?",
+   "options": [
+    "Le nombre de neutrons du noyau",
+    "Le total des protons et des neutrons",
+    "Le nombre de couches occupées",
+    "Le nombre de protons du noyau",
+    "La masse en grammes d’un atome"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 2.3",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t748",
+   "type": "qcm",
+   "theme": "Chimie",
+   "cas": "",
+   "question": "Qu’est-ce qui diffère entre deux isotopes d’un même élément ?",
+   "options": [
+    "Le nombre de protons",
+    "Le numéro atomique",
+    "Le nombre de neutrons",
+    "Le nombre d’électrons de l’atome neutre",
+    "La place dans le tableau périodique"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 2.3",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t749",
+   "type": "qcm",
+   "theme": "Chimie",
+   "cas": "",
+   "question": "Un atome a 6 protons et 8 neutrons. Quel est son nombre de masse ?",
+   "options": [
+    "2",
+    "6",
+    "8",
+    "48",
+    "14"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 2.3",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t750",
+   "type": "qcm",
+   "theme": "Chimie",
+   "cas": "",
+   "question": "Quelle est la configuration électronique du carbone (Z = 6) ?",
+   "options": [
+    "1s² 2s⁴",
+    "1s² 2s² 2p²",
+    "1s² 2p⁴",
+    "1s² 2s¹ 2p³ à l’état fondamental",
+    "1s⁶"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 6.4",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t751",
+   "type": "qcm",
+   "theme": "Chimie",
+   "cas": "",
+   "question": "Que dit le principe d’exclusion de Pauli ?",
+   "options": [
+    "Les orbitales de même énergie se remplissent d’abord par paires",
+    "Deux électrons d’un atome n’ont jamais les quatre mêmes nombres quantiques",
+    "Un atome a toujours huit électrons externes",
+    "Les électrons remplissent d’abord les niveaux les plus hauts",
+    "Une orbitale peut contenir trois électrons"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 6.4",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t752",
+   "type": "qcm",
+   "theme": "Chimie",
+   "cas": "",
+   "question": "Selon la règle de Hund, comment se remplissent des orbitales de même énergie ?",
+   "options": [
+    "Un électron dans chacune avant tout appariement",
+    "Deux électrons dans la première, puis la suivante",
+    "Trois électrons par orbitale",
+    "Au hasard, sans règle",
+    "En commençant par la plus éloignée du noyau"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 6.4",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-4-electronic-structure-of-atoms-electron-configurations",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t753",
+   "type": "qcm",
+   "theme": "Chimie",
+   "cas": "",
+   "question": "Comment l’électronégativité varie-t-elle dans le tableau périodique ?",
+   "options": [
+    "Elle diminue de gauche à droite",
+    "Elle augmente de gauche à droite",
+    "Elle augmente de haut en bas",
+    "Elle reste constante dans une période",
+    "Elle est nulle pour les non-métaux"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 7.2",
+     "url": "https://openstax.org/books/chemistry-2e/pages/7-2-covalent-bonding",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t754",
+   "type": "qcm",
+   "theme": "Chimie",
+   "cas": "",
+   "question": "Comment le rayon atomique varie-t-il de haut en bas dans une colonne ?",
+   "options": [
+    "Il diminue",
+    "Il reste identique",
+    "Il augmente",
+    "Il devient nul",
+    "Il varie sans tendance"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 6.5",
+     "url": "https://openstax.org/books/chemistry-2e/pages/6-5-periodic-variations-in-element-properties",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t755",
+   "type": "qcm",
+   "theme": "Chimie",
+   "cas": "",
+   "question": "Comment une liaison ionique se forme-t-elle ?",
+   "options": [
+    "Par attraction entre ions opposés",
+    "Par partage égal d’électrons",
+    "Par recouvrement de deux noyaux",
+    "Par échange de neutrons",
+    "Par partage de protons"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 7.1",
+     "url": "https://openstax.org/books/chemistry-2e/pages/7-1-ionic-bonding",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 2.6",
+     "url": "https://openstax.org/books/chemistry-2e/pages/2-6-ionic-and-molecular-compounds",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t756",
+   "type": "qcm",
+   "theme": "Chimie",
+   "cas": "",
+   "question": "Que se passe-t-il dans une liaison covalente ?",
+   "options": [
+    "Des électrons sont partagés entre deux atomes",
+    "Un proton passe d’un atome à l’autre",
+    "Deux ions de même charge s’attirent",
+    "Des neutrons sont mis en commun",
+    "Un électron quitte la molécule"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 7.2",
+     "url": "https://openstax.org/books/chemistry-2e/pages/7-2-covalent-bonding",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t757",
+   "type": "qcm",
+   "theme": "Chimie",
+   "cas": "",
+   "question": "Quelle est l’hybridation du carbone dans le méthane ?",
+   "options": [
+    "sp",
+    "sp²",
+    "sp³d",
+    "sp³",
+    "Aucune hybridation"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 8.2",
+     "url": "https://openstax.org/books/chemistry-2e/pages/8-2-hybrid-atomic-orbitals",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t758",
+   "type": "qcm",
+   "theme": "Chimie",
+   "cas": "",
+   "question": "Quel angle sépare les orbitales hybrides sp² ?",
+   "options": [
+    "120°",
+    "90°",
+    "104,5°",
+    "109,5°",
+    "180°"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 8.2",
+     "url": "https://openstax.org/books/chemistry-2e/pages/8-2-hybrid-atomic-orbitals",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t759",
+   "type": "qcm",
+   "theme": "Chimie",
+   "cas": "",
+   "question": "De quoi une double liaison est-elle faite ?",
+   "options": [
+    "De deux liaisons σ",
+    "De deux liaisons π",
+    "D’une liaison ionique et d’une liaison σ",
+    "D’une liaison σ et d’une liaison π",
+    "De trois liaisons π"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 8.3",
+     "url": "https://openstax.org/books/chemistry-2e/pages/8-3-multiple-bonds",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t760",
+   "type": "qcm",
+   "theme": "Chimie",
+   "cas": "",
+   "question": "Quelle est la forme de la molécule d’eau ?",
+   "options": [
+    "Linéaire",
+    "Tétraédrique régulière",
+    "Coudée",
+    "Plane carrée",
+    "Trigonale plane"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 7.6",
+     "url": "https://openstax.org/books/chemistry-2e/pages/7-6-molecular-structure-and-polarity",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t761",
+   "type": "qcm",
+   "theme": "Chimie",
+   "cas": "",
+   "question": "À propos du dioxyde de carbone, quelles propositions sont exactes ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 7.6",
+     "url": "https://openstax.org/books/chemistry-2e/pages/7-6-molecular-structure-and-polarity",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1",
+   "propositions": [
+    "La molécule est linéaire",
+    "La molécule est coudée",
+    "La molécule est apolaire",
+    "Ses liaisons C=O sont apolaires"
+   ]
+  },
+  {
+   "id": "t762",
+   "type": "ouverte",
+   "theme": "Chimie",
+   "cas": "",
+   "question": "Que dit la règle de l’octet ?",
+   "options": [],
+   "reponse": "Les atomes des éléments des groupes principaux tendent à former assez de liaisons pour s’entourer de huit électrons de valence. L’hydrogène fait exception : il lui en faut deux.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 7.3",
+     "url": "https://openstax.org/books/chemistry-2e/pages/7-3-lewis-symbols-and-structures",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t763",
+   "type": "qcm",
+   "theme": "Chimie",
+   "cas": "",
+   "question": "Qu’est-ce que la molarité ?",
+   "options": [
+    "Le nombre de grammes de soluté par litre de solvant",
+    "Le nombre de moles de soluté par kilo de solvant",
+    "Le nombre de litres de solvant par mole",
+    "Le nombre de moles de soluté par litre de solution",
+    "La masse de solution par mole de solvant"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 3.3",
+     "url": "https://openstax.org/books/chemistry-2e/pages/3-3-molarity",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t764",
+   "type": "qcm",
+   "theme": "Chimie",
+   "cas": "",
+   "question": "On dissout 0,5 mol de soluté pour obtenir 250 mL de solution. Quelle est la molarité ?",
+   "options": [
+    "0,125 mol/L",
+    "0,5 mol/L",
+    "2 mol/L",
+    "1 mol/L",
+    "4 mol/L"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 3.3",
+     "url": "https://openstax.org/books/chemistry-2e/pages/3-3-molarity",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1",
+   "explication": "0,5 ÷ 0,250 = 2."
+  },
+  {
+   "id": "t765",
+   "type": "qcm",
+   "theme": "Chimie",
+   "cas": "",
+   "question": "On prend 10 mL d’une solution à 1 mol/L et on complète à 100 mL. Quelle est la nouvelle concentration ?",
+   "options": [
+    "0,01 mol/L",
+    "0,2 mol/L",
+    "0,9 mol/L",
+    "0,1 mol/L",
+    "10 mol/L"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 3.3",
+     "url": "https://openstax.org/books/chemistry-2e/pages/3-3-molarity",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1",
+   "explication": "C₁V₁ = C₂V₂."
+  },
+  {
+   "id": "t766",
+   "type": "qcm",
+   "theme": "Chimie",
+   "cas": "",
+   "question": "Combien d’entités contient une mole ?",
+   "options": [
+    "Environ 6,02 × 10²⁰",
+    "Environ 1,66 × 10²⁴",
+    "Environ 6,02 × 10²³",
+    "Environ 3,01 × 10²³",
+    "Environ 9,65 × 10⁴"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 3.1",
+     "url": "https://openstax.org/books/chemistry-2e/pages/3-1-formula-mass-and-the-mole-concept",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t767",
+   "type": "qcm",
+   "theme": "Chimie",
+   "cas": "",
+   "question": "Une solution contient 5 g de soluté dans 100 g de solution. Quel est son pourcentage en masse ?",
+   "options": [
+    "5 %",
+    "0,5 %",
+    "4,8 %",
+    "9,5 %",
+    "50 %"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 3.4",
+     "url": "https://openstax.org/books/chemistry-2e/pages/3-4-other-units-for-solution-concentrations",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t768",
+   "type": "qcm",
+   "theme": "Chimie",
+   "cas": "",
+   "question": "Quel est le signe de ΔH pour une réaction exothermique ?",
+   "options": [
+    "Positif",
+    "Nul",
+    "Négatif",
+    "Toujours égal à +1",
+    "Il dépend seulement du catalyseur"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 5.3",
+     "url": "https://openstax.org/books/chemistry-2e/pages/5-3-enthalpy",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 5.1",
+     "url": "https://openstax.org/books/chemistry-2e/pages/5-1-energy-basics",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t769",
+   "type": "qcm",
+   "theme": "Chimie",
+   "cas": "",
+   "question": "Que dit la loi de Hess ?",
+   "options": [
+    "Les enthalpies des étapes s’additionnent",
+    "L’enthalpie dépend du nombre d’étapes",
+    "L’énergie d’un système isolé augmente",
+    "La vitesse dépend de la température",
+    "Le volume est proportionnel à la pression"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 5.3",
+     "url": "https://openstax.org/books/chemistry-2e/pages/5-3-enthalpy",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t770",
+   "type": "qcm",
+   "theme": "Chimie",
+   "cas": "",
+   "question": "Quelle est l’enthalpie standard de formation d’un élément dans son état le plus stable ?",
+   "options": [
+    "+1 kJ/mol",
+    "−1 kJ/mol",
+    "+298 kJ/mol",
+    "Elle n’est pas définie",
+    "Zéro"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 5.3",
+     "url": "https://openstax.org/books/chemistry-2e/pages/5-3-enthalpy",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t771",
+   "type": "qcm",
+   "theme": "Chimie",
+   "cas": "",
+   "question": "Que dit le premier principe de la thermodynamique ?",
+   "options": [
+    "L’énergie d’un gaz est toujours nulle",
+    "La chaleur ne se transforme jamais en travail",
+    "L’énergie n’est ni créée ni détruite",
+    "Toute réaction dégage de la chaleur",
+    "L’enthalpie est toujours positive"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 5.3",
+     "url": "https://openstax.org/books/chemistry-2e/pages/5-3-enthalpy",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 5.1",
+     "url": "https://openstax.org/books/chemistry-2e/pages/5-1-energy-basics",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t772",
+   "type": "qcm",
+   "theme": "Chimie",
+   "cas": "",
+   "question": "Que se passe-t-il quand un équilibre chimique est atteint ?",
+   "options": [
+    "Toutes les réactions s’arrêtent",
+    "Les réactifs ont tous disparu",
+    "Les concentrations sont toutes égales",
+    "La température devient nulle",
+    "Les deux réactions inverses ont la même vitesse"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 13.1",
+     "url": "https://openstax.org/books/chemistry-2e/pages/13-1-chemical-equilibria",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t773",
+   "type": "qcm",
+   "theme": "Chimie",
+   "cas": "",
+   "question": "Que dit le principe de Le Chatelier ?",
+   "options": [
+    "Un équilibre perturbé ne revient jamais à l’équilibre",
+    "La constante dépend du catalyseur",
+    "Une réaction va toujours vers les réactifs",
+    "La pression ne modifie aucun équilibre",
+    "Un équilibre perturbé évolue pour s’opposer au changement"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 13.3",
+     "url": "https://openstax.org/books/chemistry-2e/pages/13-3-shifting-equilibria-le-chateliers-principle",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t774",
+   "type": "qcm",
+   "theme": "Chimie",
+   "cas": "",
+   "question": "Quel est l’effet d’un catalyseur sur un équilibre ?",
+   "options": [
+    "Il est déplacé vers les produits",
+    "Il est déplacé vers les réactifs",
+    "Sa constante augmente",
+    "Il devient impossible",
+    "Il est atteint plus vite"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 13.3",
+     "url": "https://openstax.org/books/chemistry-2e/pages/13-3-shifting-equilibria-le-chateliers-principle",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t775",
+   "type": "qcm",
+   "theme": "Chimie",
+   "cas": "",
+   "question": "Qu’indique une constante d’équilibre K très grande ?",
+   "options": [
+    "L’équilibre favorise les réactifs",
+    "L’équilibre favorise les produits",
+    "La réaction est très rapide",
+    "La réaction est impossible",
+    "La réaction est toujours endothermique"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 13.2",
+     "url": "https://openstax.org/books/chemistry-2e/pages/13-2-equilibrium-constants",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t776",
+   "type": "qcm",
+   "theme": "Chimie",
+   "cas": "",
+   "question": "Selon Brønsted et Lowry, qu’est-ce qu’un acide ?",
+   "options": [
+    "Un accepteur de proton",
+    "Un donneur d’électrons",
+    "Un donneur d’ions hydroxyde",
+    "Un accepteur de neutrons",
+    "Un donneur de proton"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 14.1",
+     "url": "https://openstax.org/books/chemistry-2e/pages/14-1-bronsted-lowry-acids-and-bases",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t777",
+   "type": "qcm",
+   "theme": "Chimie",
+   "cas": "",
+   "question": "Quel est le pH d’une solution où [H₃O⁺] = 10⁻³ mol/L ?",
+   "options": [
+    "−3",
+    "3",
+    "7",
+    "10",
+    "11"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 14.2",
+     "url": "https://openstax.org/books/chemistry-2e/pages/14-2-ph-and-poh",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t778",
+   "type": "qcm",
+   "theme": "Chimie",
+   "cas": "",
+   "question": "Quel est le produit ionique de l’eau à 25 °C ?",
+   "options": [
+    "1,0 × 10⁻¹⁴",
+    "1,0 × 10⁻⁷",
+    "1,0 × 10¹⁴",
+    "7,0 × 10⁻¹⁴",
+    "1,0 × 10⁻¹⁰"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 14.1",
+     "url": "https://openstax.org/books/chemistry-2e/pages/14-1-bronsted-lowry-acids-and-bases",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 14.2",
+     "url": "https://openstax.org/books/chemistry-2e/pages/14-2-ph-and-poh",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t779",
+   "type": "qcm",
+   "theme": "Chimie",
+   "cas": "",
+   "question": "De deux acides, lequel est le plus fort ?",
+   "options": [
+    "Celui dont le pKa est le plus petit",
+    "Celui dont le pKa est le plus grand",
+    "Celui dont le Ka est le plus petit",
+    "Celui dont la base conjuguée est la plus forte",
+    "Celui qui est le moins ionisé"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 14.3",
+     "url": "https://openstax.org/books/chemistry-2e/pages/14-3-relative-strengths-of-acids-and-bases",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t780",
+   "type": "qcm",
+   "theme": "Chimie",
+   "cas": "",
+   "question": "De quoi une solution tampon est-elle faite ?",
+   "options": [
+    "D’un acide fort et d’une base forte",
+    "D’un acide fort et de son sel",
+    "D’un acide faible et de sa base conjuguée",
+    "D’eau pure et de chlorure de sodium",
+    "De deux acides forts"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 14.6",
+     "url": "https://openstax.org/books/chemistry-2e/pages/14-6-buffers",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t781",
+   "type": "qcm",
+   "theme": "Chimie",
+   "cas": "",
+   "question": "Dans un tampon, que vaut le pH quand l’acide et sa base conjuguée ont la même concentration ?",
+   "options": [
+    "7 dans tous les cas",
+    "Le pKa + 1",
+    "Le pKa − 1",
+    "Le double du pKa",
+    "Le pKa"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 14.6",
+     "url": "https://openstax.org/books/chemistry-2e/pages/14-6-buffers",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1",
+   "explication": "C’est ce que donne l’équation de Henderson-Hasselbalch, car log 1 = 0."
+  },
+  {
+   "id": "t782",
+   "type": "qcm",
+   "theme": "Chimie",
+   "cas": "",
+   "question": "Quel est le pH d’une solution de chlorure d’ammonium, sel d’acide fort et de base faible ?",
+   "options": [
+    "Égal à 7",
+    "Supérieur à 7",
+    "Inférieur à 7",
+    "Égal à 14",
+    "Toujours égal à 0"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 14.4",
+     "url": "https://openstax.org/books/chemistry-2e/pages/14-4-hydrolysis-of-salts",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t783",
+   "type": "ouverte",
+   "theme": "Chimie",
+   "cas": "",
+   "question": "Qu’est-ce qu’une espèce amphotère ? Donnez un exemple.",
+   "options": [],
+   "reponse": "Une espèce qui peut réagir comme un acide ou comme une base. L’eau en est un exemple, comme l’ion hydrogénocarbonate.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 14.1",
+     "url": "https://openstax.org/books/chemistry-2e/pages/14-1-bronsted-lowry-acids-and-bases",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t784",
+   "type": "qcm",
+   "theme": "Chimie",
+   "cas": "",
+   "question": "Qu’est-ce qu’une oxydation ?",
+   "options": [
+    "Une perte d’électrons",
+    "Un gain d’électrons",
+    "Un gain de protons",
+    "Une perte de neutrons",
+    "Un partage d’électrons"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 4.2",
+     "url": "https://openstax.org/books/chemistry-2e/pages/4-2-classifying-chemical-reactions",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 17.1",
+     "url": "https://openstax.org/books/chemistry-2e/pages/17-1-review-of-redox-chemistry",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t785",
+   "type": "qcm",
+   "theme": "Chimie",
+   "cas": "",
+   "question": "Quel est le nombre d’oxydation habituel de l’oxygène dans l’eau ?",
+   "options": [
+    "0",
+    "−1",
+    "+1",
+    "−2",
+    "+2"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 4.2",
+     "url": "https://openstax.org/books/chemistry-2e/pages/4-2-classifying-chemical-reactions",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t786",
+   "type": "qcm",
+   "theme": "Chimie",
+   "cas": "",
+   "question": "Que fait un agent réducteur pendant une réaction ?",
+   "options": [
+    "Il gagne des électrons et se réduit",
+    "Il gagne des électrons et s’oxyde",
+    "Il ne change pas",
+    "Il cède des électrons et s’oxyde",
+    "Il cède des protons et se réduit"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 4.2",
+     "url": "https://openstax.org/books/chemistry-2e/pages/4-2-classifying-chemical-reactions",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t787",
+   "type": "qcm",
+   "theme": "Chimie",
+   "cas": "",
+   "question": "Comment un catalyseur accélère-t-il une réaction ?",
+   "options": [
+    "En abaissant l’énergie d’activation",
+    "En augmentant l’enthalpie de réaction",
+    "En augmentant la température",
+    "En étant consommé par la réaction",
+    "En changeant la constante d’équilibre"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 12.7",
+     "url": "https://openstax.org/books/chemistry-2e/pages/12-7-catalysis",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 12.2",
+     "url": "https://openstax.org/books/chemistry-2e/pages/12-2-factors-affecting-reaction-rates",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t788",
+   "type": "qcm",
+   "theme": "Chimie",
+   "cas": "",
+   "question": "Quel est, en général, l’effet d’une hausse de température sur la vitesse d’une réaction ?",
+   "options": [
+    "La vitesse augmente",
+    "La vitesse diminue",
+    "La vitesse ne change pas",
+    "La réaction s’arrête",
+    "La vitesse devient négative"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 12.2",
+     "url": "https://openstax.org/books/chemistry-2e/pages/12-2-factors-affecting-reaction-rates",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 12.5",
+     "url": "https://openstax.org/books/chemistry-2e/pages/12-5-collision-theory",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t789",
+   "type": "qcm",
+   "theme": "Chimie",
+   "cas": "",
+   "question": "Pour une réaction d’ordre 1, de quoi la demi-vie dépend-elle ?",
+   "options": [
+    "De la constante de vitesse seulement",
+    "De la concentration de départ seulement",
+    "Du volume de la solution",
+    "De la masse des produits",
+    "De la couleur du soluté"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 12.3",
+     "url": "https://openstax.org/books/chemistry-2e/pages/12-3-rate-laws",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 12.1",
+     "url": "https://openstax.org/books/chemistry-2e/pages/12-1-chemical-reaction-rates",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 12.4",
+     "url": "https://openstax.org/books/chemistry-2e/pages/12-4-integrated-rate-laws",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
   }
  ]
 }
