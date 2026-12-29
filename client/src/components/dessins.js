@@ -23,7 +23,7 @@ const MOTS = [
   ['plante', /botan|plante|phyto|pharmacogn|nature/],
   ['seringue', /diab|insul|endocri|vaccin|inject|h[oô]pital/],
   ['fiole', /chim|analy|toxic|intox|dosage|calcul|labo/],
-  ['plaquette', /nerv|neuro|douleur|inflam|psych|respir|digest/],
+  ['plaquette', /nerv|neuro|douleur|inflam|psych|respir|digest|estomac|migrain/],
   ['gelule', /pharmac|m[eé]dic/],
 ];
 

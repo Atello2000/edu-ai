@@ -57,6 +57,26 @@ describe('contenu de la banque', () => {
   });
 });
 
+describe('types de QCM', () => {
+  const genre = id => bank.genreOf(bank.BY_ID.get(id));
+
+  it('reconnaît élection, censure, groupage et réponses multiples', () => {
+    expect([genre('t1'), genre('t3'), genre('t4'), genre('a361')]).toEqual(['election', 'censure', 'groupage', 'multiple']);
+    expect([genre('a55'), genre('a314'), genre('k1')]).toEqual(['censure', 'groupage', null]);
+  });
+
+  it('une seule lettre à trouver en élection, censure et groupage', () => {
+    for (const q of bank.QUESTIONS)
+      if (['election', 'censure', 'groupage'].includes(bank.genreOf(q))) expect([q.id, q.reponse.length]).toEqual([q.id, 1]);
+  });
+
+  it('suit la correction du pharmacien', () => {
+    const q = bank.BY_ID.get('t1');
+    const review = { version: q.version, verdict: 'corriger', correction: 'A,B' };
+    expect(bank.present(q, review).genre).toBe('multiple');
+  });
+});
+
 describe('sources', () => {
   it('chaque question reprise ou article a au moins une source avec un lien', () => {
     for (const q of bank.QUESTIONS.filter(x => x.fmq || !x.mediqal))

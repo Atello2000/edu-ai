@@ -20,11 +20,23 @@ function versionOf(q) {
 const QUESTIONS = data.questions.map(q => ({ ...q, version: versionOf(q) }));
 // Recherche : sans accents ni majuscules, tous les mots doivent être présents.
 const simple = t => String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/œ/g, 'oe').toLowerCase();
-const TEXTES = new Map(QUESTIONS.map(q => [q.id, simple([q.theme, q.cas, q.question, ...(q.options || [])].join(' '))]));
+const TEXTES = new Map(QUESTIONS.map(q => [q.id, simple([q.theme, q.cas, q.question, ...(q.propositions || []), ...(q.options || [])].join(' '))]));
 const motsDe = q => simple(typeof q === 'string' ? q.slice(0, 100) : '').split(/[^a-z0-9]+/).filter(m => m.length > 1);
 const contient = (q, mots) => mots.every(m => TEXTES.get(q.id).includes(m));
 
 const BY_ID     = new Map(QUESTIONS.map(q => [q.id, q]));
+
+// Type de QCM, avec les mots des épreuves de l'UCAD.
+// Les anciennes fiches de censure sont listées ici : y ajouter un champ changerait
+// leur version et ferait perdre la relecture du pharmacien.
+const CENSURES = new Set(['a55', 'a110', 'a200', 'a217', 'a277', 'a288', 'a296', 'b353', 'f11', 'f31', 'f42', 'f43']);
+const COMBINAISON = /^\d( ?\+ ?\d)+$/;
+function genreOf(q) {
+  if (q.type !== 'qcm') return null;
+  if (q.options.filter(o => COMBINAISON.test(o.trim())).length > 1) return 'groupage';
+  if (q.reponse.length > 1) return 'multiple';
+  return q.genre === 'censure' || CENSURES.has(q.id) ? 'censure' : 'election';
+}
 
 // « a, c » → ['A','C'] ; null si une lettre n'existe pas dans la question
 function parseLettres(texte, q) {
@@ -56,6 +68,7 @@ function present(q, review) {
   if (out.etat === 'corriger' && review.correction) {
     out.reponse = q.type === 'qcm' ? parseLettres(review.correction, q) : review.correction;
   }
+  out.genre = genreOf(out); // après correction : le nombre de réponses a pu changer
   return out;
 }
 
@@ -68,4 +81,4 @@ function shuffle(list) {
   return a;
 }
 
-module.exports = { QUESTIONS, BY_ID, CREDIT: data.credit, motsDe, contient, parseLettres, etatOf, visible, present, shuffle };
+module.exports = { QUESTIONS, BY_ID, CREDIT: data.credit, motsDe, contient, parseLettres, etatOf, genreOf, visible, present, shuffle };

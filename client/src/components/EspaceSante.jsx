@@ -16,6 +16,14 @@ async function lireJson(url, options) {
   return data;
 }
 
+// Types de QCM, avec les mots des épreuves de l'UCAD
+const GENRES = {
+  election: ['Élection', 'Une seule réponse est juste.'],
+  censure: ['Censure', 'Trouvez l’intrus : une seule réponse à cocher.'],
+  groupage: ['Groupage', 'Choisissez la bonne combinaison.'],
+  multiple: ['Réponses multiples', 'Plusieurs réponses à cocher.'],
+};
+
 const pluriel = (n, mot) => `${n} ${mot}${n > 1 ? 's' : ''}`;
 const memes = (a, b) => a.length === b.length && a.every(x => b.includes(x));
 
@@ -85,9 +93,10 @@ function Relu({ q }) {
 function Enonce({ q }) {
   return (
     <>
-      <div className="quiz-file-title">{q.theme}</div>
+      <div className="quiz-file-title">{[q.theme, q.niveau, GENRES[q.genre]?.[0]].filter(Boolean).join(' · ')}</div>
       {q.cas && <div className="sante-cas"><strong>Cas clinique</strong>{q.cas}</div>}
       <div className="question-text">{q.question}</div>
+      {q.propositions?.length > 0 && <ol className="sante-propositions">{q.propositions.map(p => <li key={p}>{p}</li>)}</ol>}
     </>
   );
 }
@@ -100,6 +109,7 @@ function Reponse({ q }) {
       </div>
       {q.type === 'ouverte' && <div className="sante-reponse">{q.reponse}</div>}
       {q.type === 'article' && <TexteArticle texte={q.reponse} />}
+      {q.explication && <div className="explanation">{q.explication}</div>}
       {q.noteSenegal && <div className="explanation"><strong>Au Sénégal.</strong> {q.noteSenegal}</div>}
       <h4 className="sante-article-sources">Pour en savoir plus</h4>
       <Sources sources={q.sources} />
@@ -134,6 +144,7 @@ function Serie({ questions, sujet, onFin }) {
 
   function basculer(l) {
     if (montre) return;
+    if (q.genre && q.genre !== 'multiple') { setChoix([l]); return; }
     setChoix(c => (c.includes(l) ? c.filter(x => x !== l) : [...c, l]));
   }
   function valider() {
@@ -166,7 +177,7 @@ function Serie({ questions, sujet, onFin }) {
         <Enonce q={q} />
         {estQcm && (
           <>
-            {!montre && <p className="sante-aide">Une ou plusieurs réponses possibles.</p>}
+            {!montre && <p className="sante-aide">{GENRES[q.genre]?.[1] || 'Une ou plusieurs réponses possibles.'}</p>}
             <div className="options-grid">
               {q.options.map((texte, i) => {
                 const l = LETTRES[i];
@@ -289,7 +300,7 @@ function Relecture({ themes, compte, onChange }) {
 
   return (
     <>
-      <p className="sante-intro">Une question ou un article n&apos;apparaît dans l&apos;app que si vous l&apos;avez gardé ou corrigé.</p>
+      <p className="sante-intro">Tout est visible dans l&apos;app, sauf ce que vous jetez. Garder ou corriger ajoute la mention « Relu par un pharmacien ».</p>
       <div className="sante-filtres">
         <label>Thème
           <select value={theme} onChange={e => setTheme(e.target.value)}>
