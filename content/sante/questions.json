@@ -70532,6 +70532,261 @@
     "L’homme infecté n’a souvent aucun signe",
     "Elle se traite par un antifongique"
    ]
+  },
+  {
+   "id": "t1771",
+   "type": "qcm",
+   "theme": "Sujet âgé et enfant",
+   "cas": "",
+   "question": "Que devient la demi-vie du diazépam chez une personne âgée ?",
+   "options": [
+    "Elle s’allonge",
+    "Elle devient nulle",
+    "Elle se raccourcit beaucoup",
+    "Elle ne change jamais",
+    "Elle dépend seulement du repas"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Pharmacocinétique chez les personnes âgées",
+     "url": "https://www.msdmanuals.com/fr/professional/g%C3%A9riatrie/traitement-pharmacologique-chez-les-personnes-%C3%A2g%C3%A9es/pharmacocin%C3%A9tique-chez-les-personnes-%C3%A2g%C3%A9es",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "explication": "La part de graisse du corps augmente avec l’âge."
+  },
+  {
+   "id": "t1772",
+   "type": "qcm",
+   "theme": "Sujet âgé et enfant",
+   "cas": "",
+   "question": "Pourquoi une créatinine sanguine normale peut-elle tromper chez une personne âgée ?",
+   "options": [
+    "Elle élimine la créatinine par la peau et par les poumons",
+    "Elle boit plus d’eau et dilue tout son sang",
+    "Elle transforme la créatinine en urée dans le foie",
+    "Elle fabrique plus de créatinine en dormant peu",
+    "Elle a moins de muscle et fabrique moins de créatinine"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Pharmacocinétique chez les personnes âgées",
+     "url": "https://www.msdmanuals.com/fr/professional/g%C3%A9riatrie/traitement-pharmacologique-chez-les-personnes-%C3%A2g%C3%A9es/pharmacocin%C3%A9tique-chez-les-personnes-%C3%A2g%C3%A9es",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1773",
+   "type": "qcm",
+   "theme": "Sujet âgé et enfant",
+   "cas": "",
+   "question": "Qu’est-ce qu’une prescription en cascade ?",
+   "options": [
+    "Un médicament dont la dose double à chaque nouvelle semaine de traitement",
+    "Un médicament ajouté pour traiter l’effet indésirable d’un autre",
+    "Une ordonnance renouvelée par plusieurs pharmaciens de la même ville",
+    "Deux médicaments de même classe pris par erreur le même jour",
+    "Un médicament partagé entre plusieurs membres de la famille"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Problèmes liés aux médicaments chez les personnes âgées",
+     "url": "https://www.msdmanuals.com/fr/professional/g%C3%A9riatrie/traitement-pharmacologique-chez-les-personnes-%C3%A2g%C3%A9es/probl%C3%A8mes-li%C3%A9s-aux-m%C3%A9dicaments-chez-les-personnes-%C3%A2g%C3%A9es",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1774",
+   "type": "qcm",
+   "theme": "Sujet âgé et enfant",
+   "cas": "",
+   "question": "Quels risques les benzodiazépines augmentent-elles chez la personne âgée ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Catégories de médicaments préoccupants chez les personnes âgées",
+     "url": "https://www.msdmanuals.com/fr/professional/g%C3%A9riatrie/traitement-pharmacologique-chez-les-personnes-%C3%A2g%C3%A9es/cat%C3%A9gories-de-m%C3%A9dicaments-pr%C3%A9occupants-chez-les-personnes-%C3%A2g%C3%A9es",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "propositions": [
+    "Les chutes",
+    "La confusion",
+    "Les fractures",
+    "Les calculs rénaux"
+   ]
+  },
+  {
+   "id": "t1775",
+   "type": "qcm",
+   "theme": "Sujet âgé et enfant",
+   "cas": "",
+   "question": "Quelle liste sert à repérer les médicaments à risque chez les personnes âgées ?",
+   "options": [
+    "Les critères d’Amsel",
+    "Les critères de Beers",
+    "Le score d’Apgar",
+    "L’échelle de Glasgow",
+    "Le score de Wells"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Problèmes liés aux médicaments chez les personnes âgées",
+     "url": "https://www.msdmanuals.com/fr/professional/g%C3%A9riatrie/traitement-pharmacologique-chez-les-personnes-%C3%A2g%C3%A9es/probl%C3%A8mes-li%C3%A9s-aux-m%C3%A9dicaments-chez-les-personnes-%C3%A2g%C3%A9es",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1776",
+   "type": "qcm",
+   "theme": "Sujet âgé et enfant",
+   "cas": "",
+   "question": "Pourquoi un médicament passe-t-il plus par la peau chez le nouveau-né ?",
+   "options": [
+    "Sa peau n’a pas de vaisseaux",
+    "Sa température est plus basse",
+    "Son sang est plus acide",
+    "Sa couche cornée est mince",
+    "Ses glandes sébacées sont fermées"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Pharmacocinétique chez l’enfant",
+     "url": "https://www.msdmanuals.com/fr/professional/p%C3%A9diatrie/principes-du-traitement-m%C3%A9dicamenteux-chez-l-enfant/pharmacocin%C3%A9tique-chez-l-enfant",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1777",
+   "type": "qcm",
+   "theme": "Sujet âgé et enfant",
+   "cas": "",
+   "question": "Pourquoi un jeune enfant peut-il avoir besoin de plus de médicament hydrosoluble par kilo ?",
+   "options": [
+    "Son estomac détruit tous les médicaments avalés",
+    "Son foie élimine le médicament avant son absorption",
+    "Son corps contient une plus grande part de graisse",
+    "Son corps contient une plus grande part d’eau",
+    "Son sang ne contient aucune protéine de transport"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Pharmacocinétique chez l’enfant",
+     "url": "https://www.msdmanuals.com/fr/professional/p%C3%A9diatrie/principes-du-traitement-m%C3%A9dicamenteux-chez-l-enfant/pharmacocin%C3%A9tique-chez-l-enfant",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1778",
+   "type": "qcm",
+   "theme": "Sujet âgé et enfant",
+   "cas": "",
+   "question": "Que devient la part libre des médicaments liés à l’albumine chez le nouveau-né ?",
+   "options": [
+    "Elle devient nulle",
+    "Elle reste égale à celle de l’adulte",
+    "Elle diminue de moitié",
+    "Elle peut augmenter",
+    "Elle dépend seulement du sexe"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Pharmacocinétique chez l’enfant",
+     "url": "https://www.msdmanuals.com/fr/professional/p%C3%A9diatrie/principes-du-traitement-m%C3%A9dicamenteux-chez-l-enfant/pharmacocin%C3%A9tique-chez-l-enfant",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
   }
  ]
 }
