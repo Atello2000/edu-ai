@@ -48258,6 +48258,1523 @@
    "mediqal": "",
    "modifiee": false,
    "niveau": "L2"
+  },
+  {
+   "id": "t1072",
+   "type": "qcm",
+   "theme": "Biochimie",
+   "cas": "",
+   "question": "Combien d’acides aminés courants forment les protéines ?",
+   "options": [
+    "20",
+    "4",
+    "12",
+    "64",
+    "100"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 26.1",
+     "url": "https://openstax.org/books/organic-chemistry/pages/26-1-structures-of-amino-acids",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1073",
+   "type": "qcm",
+   "theme": "Biochimie",
+   "cas": "",
+   "question": "Quel acide aminé courant n’a pas de carbone chiral ?",
+   "options": [
+    "La glycine",
+    "L’alanine",
+    "La sérine",
+    "La leucine",
+    "La valine"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 26.1",
+     "url": "https://openstax.org/books/organic-chemistry/pages/26-1-structures-of-amino-acids",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1074",
+   "type": "qcm",
+   "theme": "Biochimie",
+   "cas": "",
+   "question": "Quel acide aminé contient un groupe thiol ?",
+   "options": [
+    "La cystéine",
+    "La sérine",
+    "La lysine",
+    "La tyrosine",
+    "La proline"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 26.1",
+     "url": "https://openstax.org/books/organic-chemistry/pages/26-1-structures-of-amino-acids",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1075",
+   "type": "qcm",
+   "theme": "Biochimie",
+   "cas": "",
+   "question": "Sous quelle forme un acide aminé neutre existe-t-il surtout dans l’eau à pH proche de 7 ?",
+   "options": [
+    "Un anion seulement",
+    "Un cation seulement",
+    "Un zwitterion",
+    "Une molécule sans charge",
+    "Un radical libre"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 26.1",
+     "url": "https://openstax.org/books/organic-chemistry/pages/26-1-structures-of-amino-acids",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1076",
+   "type": "qcm",
+   "theme": "Biochimie",
+   "cas": "",
+   "question": "Quels acides aminés ont une chaîne latérale basique ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 26.1",
+     "url": "https://openstax.org/books/organic-chemistry/pages/26-1-structures-of-amino-acids",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2",
+   "propositions": [
+    "Lysine",
+    "Acide glutamique",
+    "Arginine",
+    "Acide aspartique"
+   ]
+  },
+  {
+   "id": "t1077",
+   "type": "qcm",
+   "theme": "Biochimie",
+   "cas": "",
+   "question": "Qu’est-ce que le point isoélectrique d’un acide aminé ?",
+   "options": [
+    "Le pH où il est le plus acide",
+    "La température où il fond",
+    "Le pH où sa charge nette est nulle",
+    "Le pH où il se décompose",
+    "La concentration où il précipite"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 26.2",
+     "url": "https://openstax.org/books/organic-chemistry/pages/26-2-amino-acids-and-the-henderson-hasselbalch-equation-isoelectric-points",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1078",
+   "type": "qcm",
+   "theme": "Biochimie",
+   "cas": "",
+   "question": "Vers quelle électrode un acide aminé migre-t-il quand le pH est inférieur à son point isoélectrique ?",
+   "options": [
+    "L’anode (positive)",
+    "Aucune",
+    "Les deux à la fois",
+    "Cela dépend de la lumière",
+    "La cathode (négative)"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 26.2",
+     "url": "https://openstax.org/books/organic-chemistry/pages/26-2-amino-acids-and-the-henderson-hasselbalch-equation-isoelectric-points",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2",
+   "explication": "Sous son point isoélectrique, il porte une charge nette positive : il va vers l’électrode négative."
+  },
+  {
+   "id": "t1079",
+   "type": "qcm",
+   "theme": "Biochimie",
+   "cas": "",
+   "question": "Entre quels groupes la liaison peptidique se forme-t-elle ?",
+   "options": [
+    "Deux amines",
+    "Deux thiols",
+    "Un carboxyle et une amine",
+    "Deux carboxyles",
+    "Un alcool et un phosphate"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 26.4",
+     "url": "https://openstax.org/books/organic-chemistry/pages/26-4-peptides-and-proteins",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1080",
+   "type": "qcm",
+   "theme": "Biochimie",
+   "cas": "",
+   "question": "Quelle liaison covalente relie deux cystéines ?",
+   "options": [
+    "Une liaison hydrogène",
+    "Un pont disulfure",
+    "Une liaison ionique",
+    "Une liaison osidique",
+    "Une liaison ester"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 26.4",
+     "url": "https://openstax.org/books/organic-chemistry/pages/26-4-peptides-and-proteins",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1081",
+   "type": "qcm",
+   "theme": "Biochimie",
+   "cas": "",
+   "question": "Qu’est-ce que la structure primaire d’une protéine ?",
+   "options": [
+    "Son repliement en hélice alpha",
+    "L’association de sous-unités",
+    "Sa forme globale dans l’espace",
+    "Son nombre de ponts disulfures",
+    "La séquence de ses acides aminés"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 26.9",
+     "url": "https://openstax.org/books/organic-chemistry/pages/26-9-protein-structure",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1082",
+   "type": "qcm",
+   "theme": "Biochimie",
+   "cas": "",
+   "question": "Quelles sont les deux structures secondaires les plus courantes ?",
+   "options": [
+    "La double hélice et la boucle",
+    "Le globule et la fibre",
+    "Le dimère et le tétramère",
+    "Le coude et la triple hélice",
+    "L’hélice alpha et le feuillet bêta"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 26.9",
+     "url": "https://openstax.org/books/organic-chemistry/pages/26-9-protein-structure",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1083",
+   "type": "qcm",
+   "theme": "Biochimie",
+   "cas": "",
+   "question": "Que décrit la structure quaternaire ?",
+   "options": [
+    "L’association de plusieurs chaînes",
+    "La suite des acides aminés",
+    "Le repliement en hélice alpha",
+    "La liaison entre deux cystéines",
+    "La liaison du sucre à la protéine"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 26.9",
+     "url": "https://openstax.org/books/organic-chemistry/pages/26-9-protein-structure",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1084",
+   "type": "qcm",
+   "theme": "Biochimie",
+   "cas": "",
+   "question": "Que perd une protéine dénaturée par la chaleur ?",
+   "options": [
+    "Sa séquence d’acides aminés",
+    "Sa structure tertiaire",
+    "Ses liaisons peptidiques",
+    "Ses atomes d’azote",
+    "Sa masse molaire"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 26.9",
+     "url": "https://openstax.org/books/organic-chemistry/pages/26-9-protein-structure",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1085",
+   "type": "qcm",
+   "theme": "Biochimie",
+   "cas": "",
+   "question": "Quel réactif la dégradation d’Edman utilise-t-elle ?",
+   "options": [
+    "Le phénylisothiocyanate",
+    "La ninhydrine",
+    "Le bromure de cyanogène",
+    "L’acide nitrique",
+    "L’iode"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 26.6",
+     "url": "https://openstax.org/books/organic-chemistry/pages/26-6-peptide-sequencing-the-edman-degradation",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1086",
+   "type": "qcm",
+   "theme": "Biochimie",
+   "cas": "",
+   "question": "Que fait une enzyme à la réaction qu’elle catalyse ?",
+   "options": [
+    "Elle change l’équilibre",
+    "Elle abaisse l’énergie d’activation",
+    "Elle augmente l’énergie libre",
+    "Elle fournit la chaleur",
+    "Elle est consommée"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 6.5",
+     "url": "https://openstax.org/books/biology-2e/pages/6-5-enzymes",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1087",
+   "type": "qcm",
+   "theme": "Biochimie",
+   "cas": "",
+   "question": "Où le substrat se fixe-t-il sur l’enzyme ?",
+   "options": [
+    "Au site allostérique",
+    "Au noyau",
+    "Au codon",
+    "Au site actif",
+    "À la membrane"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 6.5",
+     "url": "https://openstax.org/books/biology-2e/pages/6-5-enzymes",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1088",
+   "type": "qcm",
+   "theme": "Biochimie",
+   "cas": "",
+   "question": "Que décrit le modèle de l’ajustement induit ?",
+   "options": [
+    "L’enzyme et le substrat sont rigides comme clé et serrure",
+    "L’enzyme change un peu de forme quand le substrat se fixe",
+    "Le substrat détruit l’enzyme",
+    "L’enzyme ne touche pas le substrat",
+    "Deux enzymes s’unissent toujours"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 6.5",
+     "url": "https://openstax.org/books/biology-2e/pages/6-5-enzymes",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1089",
+   "type": "qcm",
+   "theme": "Biochimie",
+   "cas": "",
+   "question": "Où un inhibiteur compétitif se fixe-t-il ?",
+   "options": [
+    "Au site allostérique",
+    "Sur le produit",
+    "Au site actif",
+    "Sur l’ADN de l’enzyme",
+    "Sur le coenzyme libéré"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 6.5",
+     "url": "https://openstax.org/books/biology-2e/pages/6-5-enzymes",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1090",
+   "type": "qcm",
+   "theme": "Biochimie",
+   "cas": "",
+   "question": "Quel est l’effet d’un inhibiteur compétitif sur la vitesse maximale ?",
+   "options": [
+    "Il l’augmente",
+    "Aucun effet",
+    "Il la diminue toujours",
+    "Il l’annule",
+    "Il la double"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 6.5",
+     "url": "https://openstax.org/books/biology-2e/pages/6-5-enzymes",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1091",
+   "type": "qcm",
+   "theme": "Biochimie",
+   "cas": "",
+   "question": "Comment appelle-t-on le blocage d’une voie par son produit final ?",
+   "options": [
+    "L’ajustement induit",
+    "La dénaturation",
+    "La saturation",
+    "Le rétrocontrôle négatif",
+    "L’épissage"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 6.5",
+     "url": "https://openstax.org/books/biology-2e/pages/6-5-enzymes",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1092",
+   "type": "qcm",
+   "theme": "Biochimie",
+   "cas": "",
+   "question": "Qu’est-ce qu’un coenzyme ?",
+   "options": [
+    "Une protéine qui détruit l’enzyme",
+    "Une molécule organique qui aide l’enzyme",
+    "Un métal lourd toxique",
+    "Le substrat de toutes les enzymes",
+    "Un gène de l’enzyme"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 6.5",
+     "url": "https://openstax.org/books/biology-2e/pages/6-5-enzymes",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1093",
+   "type": "qcm",
+   "theme": "Biochimie",
+   "cas": "",
+   "question": "Quelle classe d’enzymes catalyse les oxydoréductions ?",
+   "options": [
+    "Les hydrolases",
+    "Les ligases",
+    "Les isomérases",
+    "Les transférases",
+    "Les oxydoréductases"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 26.10",
+     "url": "https://openstax.org/books/organic-chemistry/pages/26-10-enzymes-and-coenzymes",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1094",
+   "type": "qcm",
+   "theme": "Biochimie",
+   "cas": "",
+   "question": "Quelle classe d’enzymes coupe une liaison grâce à l’eau ?",
+   "options": [
+    "Les ligases",
+    "Les isomérases",
+    "Les hydrolases",
+    "Les lyases",
+    "Les oxydoréductases"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 26.10",
+     "url": "https://openstax.org/books/organic-chemistry/pages/26-10-enzymes-and-coenzymes",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1095",
+   "type": "qcm",
+   "theme": "Biochimie",
+   "cas": "",
+   "question": "Quel est le signe de ΔG pour une réaction spontanée ?",
+   "options": [
+    "Positif",
+    "Négatif",
+    "Nul",
+    "Il change à chaque seconde",
+    "Il est toujours égal à 1"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 6.2",
+     "url": "https://openstax.org/books/biology-2e/pages/6-2-potential-kinetic-free-and-activation-energy",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1096",
+   "type": "qcm",
+   "theme": "Biochimie",
+   "cas": "",
+   "question": "Comment l’hydrolyse de l’ATP aide-t-elle une réaction défavorable ?",
+   "options": [
+    "Par couplage énergétique",
+    "Par inhibition",
+    "Par diffusion",
+    "Par dilution",
+    "Par dénaturation"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 6.4",
+     "url": "https://openstax.org/books/biology-2e/pages/6-4-atp-adenosine-triphosphate",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1097",
+   "type": "qcm",
+   "theme": "Biochimie",
+   "cas": "",
+   "question": "Que reçoit le NAD⁺ quand il devient NADH ?",
+   "options": [
+    "Un phosphate",
+    "Un acide aminé",
+    "Du dioxygène",
+    "Un neutron",
+    "Des électrons"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 7.1",
+     "url": "https://openstax.org/books/biology-2e/pages/7-1-energy-in-living-systems",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1098",
+   "type": "qcm",
+   "theme": "Biochimie",
+   "cas": "",
+   "question": "Où la glycolyse se déroule-t-elle ?",
+   "options": [
+    "Dans la matrice mitochondriale",
+    "Dans le noyau",
+    "Dans les lysosomes",
+    "Dans le cytoplasme",
+    "Dans la membrane interne"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 7.2",
+     "url": "https://openstax.org/books/biology-2e/pages/7-2-glycolysis",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1099",
+   "type": "qcm",
+   "theme": "Biochimie",
+   "cas": "",
+   "question": "Quel est le bilan net en ATP de la glycolyse pour un glucose ?",
+   "options": [
+    "4 ATP",
+    "2 ATP",
+    "1 ATP",
+    "30 ATP",
+    "0 ATP"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 7.2",
+     "url": "https://openstax.org/books/biology-2e/pages/7-2-glycolysis",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1100",
+   "type": "qcm",
+   "theme": "Biochimie",
+   "cas": "",
+   "question": "Quelle enzyme phosphoryle le glucose à la première étape de la glycolyse ?",
+   "options": [
+    "L’aldolase",
+    "La pyruvate kinase",
+    "L’hexokinase",
+    "L’énolase",
+    "La glycogène synthase"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 7.2",
+     "url": "https://openstax.org/books/biology-2e/pages/7-2-glycolysis",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1101",
+   "type": "qcm",
+   "theme": "Biochimie",
+   "cas": "",
+   "question": "Combien de pyruvates la glycolyse produit-elle à partir d’un glucose ?",
+   "options": [
+    "Un",
+    "Trois",
+    "Quatre",
+    "Six",
+    "Deux"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 7.2",
+     "url": "https://openstax.org/books/biology-2e/pages/7-2-glycolysis",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1102",
+   "type": "qcm",
+   "theme": "Biochimie",
+   "cas": "",
+   "question": "Quelle enzyme est la principale étape de régulation de la glycolyse ?",
+   "options": [
+    "La phosphofructokinase",
+    "L’aldolase",
+    "L’énolase",
+    "La triose-phosphate isomérase",
+    "La lactate déshydrogénase"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 7.7",
+     "url": "https://openstax.org/books/biology-2e/pages/7-7-regulation-of-cellular-respiration",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1103",
+   "type": "qcm",
+   "theme": "Biochimie",
+   "cas": "",
+   "question": "Que devient le pyruvate dans le muscle quand l’oxygène manque ?",
+   "options": [
+    "Du lactate",
+    "De l’acétone",
+    "Du cholestérol",
+    "De l’urée",
+    "Du glycérol"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 24.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/24-2-carbohydrate-metabolism",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1104",
+   "type": "qcm",
+   "theme": "Biochimie",
+   "cas": "",
+   "question": "Quel organe est le principal siège de la néoglucogenèse ?",
+   "options": [
+    "Le cerveau",
+    "Le muscle",
+    "Le foie",
+    "La rate",
+    "Le poumon"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 24.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/24-2-carbohydrate-metabolism",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1105",
+   "type": "qcm",
+   "theme": "Biochimie",
+   "cas": "",
+   "question": "Où le cycle de Krebs se déroule-t-il chez l’eucaryote ?",
+   "options": [
+    "Dans le cytoplasme",
+    "Dans la matrice mitochondriale",
+    "Dans le noyau",
+    "Dans le réticulum",
+    "Dans l’espace intermembranaire"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 7.3",
+     "url": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1106",
+   "type": "qcm",
+   "theme": "Biochimie",
+   "cas": "",
+   "question": "Avec quelle molécule l’acétyl-CoA se condense-t-il pour entrer dans le cycle ?",
+   "options": [
+    "L’oxaloacétate",
+    "Le malate",
+    "Le succinate",
+    "Le pyruvate",
+    "Le citrate"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 7.3",
+     "url": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1107",
+   "type": "qcm",
+   "theme": "Biochimie",
+   "cas": "",
+   "question": "Quel composé se forme à la première étape du cycle ?",
+   "options": [
+    "Le citrate",
+    "Le fumarate",
+    "Le succinyl-CoA",
+    "Le lactate",
+    "Le malate"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 7.3",
+     "url": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1108",
+   "type": "qcm",
+   "theme": "Biochimie",
+   "cas": "",
+   "question": "Que produit un tour de cycle de Krebs ?",
+   "options": [
+    "2 NADH, 2 FADH2 et 4 ATP",
+    "3 NADH, 1 FADH2 et 1 GTP ou ATP",
+    "1 NADH, 3 FADH2 et 2 GTP",
+    "6 NADH et aucun FADH2",
+    "2 ATP et 2 lactates"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 7.3",
+     "url": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1109",
+   "type": "qcm",
+   "theme": "Biochimie",
+   "cas": "",
+   "question": "Quel est l’accepteur final des électrons de la chaîne respiratoire ?",
+   "options": [
+    "Le NAD⁺",
+    "L’oxygène",
+    "L’eau",
+    "Le dioxyde de carbone",
+    "Le pyruvate"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 7.4",
+     "url": "https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1110",
+   "type": "qcm",
+   "theme": "Biochimie",
+   "cas": "",
+   "question": "Quelle force fait tourner l’ATP synthase ?",
+   "options": [
+    "Le gradient de protons",
+    "Le gradient de glucose",
+    "La lumière",
+    "La chaleur du noyau",
+    "Le flux de sodium du sang"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 7.4",
+     "url": "https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1111",
+   "type": "qcm",
+   "theme": "Biochimie",
+   "cas": "",
+   "question": "Où les protons sont-ils pompés par la chaîne respiratoire ?",
+   "options": [
+    "Dans la matrice mitochondriale",
+    "Dans le cytosol",
+    "Dans le noyau",
+    "Dans les lysosomes",
+    "Dans l’espace intermembranaire"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 7.4",
+     "url": "https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1112",
+   "type": "qcm",
+   "theme": "Biochimie",
+   "cas": "",
+   "question": "Pourquoi le FADH2 produit-il moins d’ATP que le NADH ?",
+   "options": [
+    "Il ne porte pas d’électrons",
+    "Il reste dans le cytosol",
+    "Il détruit l’ATP synthase",
+    "Il n’alimente pas le complexe I",
+    "Il bloque l’oxygène"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 7.4",
+     "url": "https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1113",
+   "type": "qcm",
+   "theme": "Biochimie",
+   "cas": "",
+   "question": "Quelle forme de réserve du glucose le foie et le muscle contiennent-ils ?",
+   "options": [
+    "L’amidon",
+    "La cellulose",
+    "Le saccharose",
+    "La chitine",
+    "Le glycogène"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 24.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/24-2-carbohydrate-metabolism",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 7.6",
+     "url": "https://openstax.org/books/biology-2e/pages/7-6-connections-of-carbohydrate-protein-and-lipid-metabolic-pathways",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1114",
+   "type": "qcm",
+   "theme": "Biochimie",
+   "cas": "",
+   "question": "Quelle hormone stimule la dégradation du glycogène du foie ?",
+   "options": [
+    "L’insuline",
+    "La calcitonine",
+    "L’ocytocine",
+    "La gastrine",
+    "Le glucagon"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 24.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/24-2-carbohydrate-metabolism",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 24.1",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/24-1-overview-of-metabolic-reactions",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1115",
+   "type": "qcm",
+   "theme": "Biochimie",
+   "cas": "",
+   "question": "De quoi un triglycéride est-il formé ?",
+   "options": [
+    "De trois glycérols et d’un acide gras",
+    "De trois acides aminés",
+    "D’un stérol et d’un phosphate",
+    "D’un glucose et de trois acides gras",
+    "D’un glycérol et de trois acides gras"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 2.5",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/2-5-organic-compounds-essential-to-human-functioning",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 27.1",
+     "url": "https://openstax.org/books/organic-chemistry/pages/27-1-waxes-fats-and-oils",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1116",
+   "type": "qcm",
+   "theme": "Biochimie",
+   "cas": "",
+   "question": "Qu’est-ce qu’un acide gras insaturé ?",
+   "options": [
+    "Il a au moins une double liaison C=C",
+    "Il n’a aucun hydrogène",
+    "Il a un phosphate",
+    "Il a un cycle aromatique",
+    "Il n’a que des liaisons simples"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 27.1",
+     "url": "https://openstax.org/books/organic-chemistry/pages/27-1-waxes-fats-and-oils",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 2.5",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/2-5-organic-compounds-essential-to-human-functioning",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1117",
+   "type": "qcm",
+   "theme": "Biochimie",
+   "cas": "",
+   "question": "Que produit la bêta-oxydation des acides gras ?",
+   "options": [
+    "De l’acétyl-CoA",
+    "Du glucose",
+    "De l’urée",
+    "Des acides aminés",
+    "Du lactate"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 24.3",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/24-3-lipid-metabolism",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1118",
+   "type": "qcm",
+   "theme": "Biochimie",
+   "cas": "",
+   "question": "Quand le foie produit-il beaucoup de corps cétoniques ?",
+   "options": [
+    "Après un repas riche en sucre",
+    "Quand l’insuline est en excès",
+    "Quand la bilirubine augmente",
+    "Quand le glucose manque aux cellules",
+    "Quand on boit beaucoup d’eau"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 24.3",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/24-3-lipid-metabolism",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1119",
+   "type": "ouverte",
+   "theme": "Biochimie",
+   "cas": "",
+   "question": "Résumez le trajet du glucose jusqu’à l’ATP en présence d’oxygène.",
+   "options": [],
+   "reponse": "La glycolyse coupe le glucose en deux pyruvates dans le cytoplasme et donne 2 ATP nets et du NADH. Le pyruvate devient de l’acétyl-CoA dans la mitochondrie. Le cycle de Krebs produit du NADH, du FADH2 et un peu de GTP ou d’ATP. La chaîne respiratoire utilise ces électrons, réduit l’oxygène en eau et crée un gradient de protons. L’ATP synthase s’en sert pour former la plus grande partie de l’ATP.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 7.2",
+     "url": "https://openstax.org/books/biology-2e/pages/7-2-glycolysis",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 7.3",
+     "url": "https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 7.4",
+     "url": "https://openstax.org/books/biology-2e/pages/7-4-oxidative-phosphorylation",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
   }
  ]
 }
