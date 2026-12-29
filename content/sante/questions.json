@@ -68770,6 +68770,331 @@
     "Elle peut démissionner sans préavis",
     "Son contrat prend fin à l’accouchement"
    ]
+  },
+  {
+   "id": "t1716",
+   "type": "qcm",
+   "theme": "Système nerveux",
+   "cas": "",
+   "question": "Quelle structure du cerveau perd ses neurones à dopamine dans la maladie de Parkinson ?",
+   "options": [
+    "Le cervelet",
+    "L’hippocampe",
+    "Le bulbe olfactif seul",
+    "Le cortex visuel",
+    "La substance noire"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Maladie de Parkinson",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-neurologiques/troubles-du-mouvement-et-troubles-c%C3%A9r%C3%A9belleux/maladie-de-parkinson",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1717",
+   "type": "qcm",
+   "theme": "Système nerveux",
+   "cas": "",
+   "question": "Quels signes sont typiques de la maladie de Parkinson ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Maladie de Parkinson",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-neurologiques/troubles-du-mouvement-et-troubles-c%C3%A9r%C3%A9belleux/maladie-de-parkinson",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "propositions": [
+    "Un tremblement de repos",
+    "Une rigidité musculaire",
+    "Des mouvements lents",
+    "Une paralysie brutale d’un côté"
+   ]
+  },
+  {
+   "id": "t1718",
+   "type": "qcm",
+   "theme": "Système nerveux",
+   "cas": "",
+   "question": "Pourquoi associe-t-on la carbidopa à la lévodopa ?",
+   "options": [
+    "Elle accélère son élimination par le rein",
+    "Elle remplace la dopamine dans le cerveau",
+    "Elle détruit les protéines de l’alimentation",
+    "Elle bloque les récepteurs de la dopamine",
+    "Elle évite sa transformation hors du cerveau"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Maladie de Parkinson",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-neurologiques/troubles-du-mouvement-et-troubles-c%C3%A9r%C3%A9belleux/maladie-de-parkinson",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1719",
+   "type": "qcm",
+   "theme": "Système nerveux",
+   "cas": "",
+   "question": "Pourquoi vaut-il mieux prendre la lévodopa en dehors des repas ?",
+   "options": [
+    "Les graisses la transforment en produit toxique",
+    "Le sucre bloque son passage dans le cerveau",
+    "Les protéines peuvent réduire son absorption",
+    "Le sel accélère son élimination par le rein",
+    "Les fibres augmentent trop son effet"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Maladie de Parkinson",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-neurologiques/troubles-du-mouvement-et-troubles-c%C3%A9r%C3%A9belleux/maladie-de-parkinson",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1720",
+   "type": "qcm",
+   "theme": "Système nerveux",
+   "cas": "",
+   "question": "Quel médicament est le plus efficace dans la maladie de Parkinson ?",
+   "options": [
+    "L’amantadine",
+    "La sélégiline",
+    "La lévodopa",
+    "Le trihexyphénidyle",
+    "Le pramipéxole"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Maladie de Parkinson",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-neurologiques/troubles-du-mouvement-et-troubles-c%C3%A9r%C3%A9belleux/maladie-de-parkinson",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1721",
+   "type": "qcm",
+   "theme": "Système nerveux",
+   "cas": "",
+   "question": "Quelle classe de médicaments faut-il éviter dans la maladie de Parkinson ?",
+   "options": [
+    "Les antipsychotiques",
+    "Les antihistaminiques H2",
+    "Les statines",
+    "Les pénicillines",
+    "Les laxatifs de lest"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Maladie de Parkinson",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-neurologiques/troubles-du-mouvement-et-troubles-c%C3%A9r%C3%A9belleux/maladie-de-parkinson",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "explication": "Quelques-uns, comme la clozapine ou la quétiapine, restent utilisables dans certains cas."
+  },
+  {
+   "id": "t1722",
+   "type": "qcm",
+   "theme": "Système nerveux",
+   "cas": "",
+   "question": "Quels antiépileptiques peuvent réduire l’effet des contraceptifs oraux ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Médicaments antiépileptiques",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-neurologiques/troubles-convulsifs/m%C3%A9dicaments-anti%C3%A9pileptiques",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "propositions": [
+    "La carbamazépine",
+    "La phénytoïne",
+    "Le phénobarbital",
+    "La gabapentine"
+   ],
+   "explication": "Ils accélèrent le travail des enzymes du foie."
+  },
+  {
+   "id": "t1723",
+   "type": "qcm",
+   "theme": "Système nerveux",
+   "cas": "",
+   "question": "Quel antiépileptique expose le plus aux anomalies du tube neural chez le fœtus ?",
+   "options": [
+    "Le valproate",
+    "La lamotrigine",
+    "La gabapentine",
+    "Le lévétiracétam",
+    "Le clobazam"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Médicaments antiépileptiques",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-neurologiques/troubles-convulsifs/m%C3%A9dicaments-anti%C3%A9pileptiques",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1724",
+   "type": "qcm",
+   "theme": "Système nerveux",
+   "cas": "",
+   "question": "Une femme épileptique bien équilibrée est enceinte. Que conseille-t-on en général pour son traitement ?",
+   "options": [
+    "L’arrêter dès le test de grossesse positif",
+    "Le remplacer par des plantes",
+    "Le prendre un jour sur deux",
+    "Le poursuivre, avec un suivi",
+    "Doubler toutes les doses"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Médicaments antiépileptiques",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-neurologiques/troubles-convulsifs/m%C3%A9dicaments-anti%C3%A9pileptiques",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "explication": "Des crises non contrôlées peuvent nuire au fœtus."
+  },
+  {
+   "id": "t1725",
+   "type": "qcm",
+   "theme": "Système nerveux",
+   "cas": "",
+   "question": "Quel antiépileptique est à éviter chez un patient qui a déjà eu des calculs rénaux ?",
+   "options": [
+    "Le valproate",
+    "Le topiramate",
+    "La lamotrigine",
+    "La phénytoïne",
+    "L’éthosuximide"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Médicaments antiépileptiques",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-neurologiques/troubles-convulsifs/m%C3%A9dicaments-anti%C3%A9pileptiques",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
   }
  ]
 }
