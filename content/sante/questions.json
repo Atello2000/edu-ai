@@ -36975,6 +36975,1058 @@
    "mediqal": "",
    "modifiee": false,
    "niveau": "L1"
+  },
+  {
+   "id": "t714",
+   "type": "qcm",
+   "theme": "Biologie animale",
+   "cas": "",
+   "question": "Chez un animal triploblastique, quel feuillet s’ajoute à l’ectoderme et à l’endoderme ?",
+   "options": [
+    "L’épiderme",
+    "Le trophoblaste",
+    "L’hypoderme",
+    "Le mésoderme",
+    "Le péritoine"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 28.3",
+     "url": "https://openstax.org/books/biology-2e/pages/28-3-superphylum-lophotrochozoa-flatworms-rotifers-and-nemerteans",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t715",
+   "type": "qcm",
+   "theme": "Biologie animale",
+   "cas": "",
+   "question": "Comment dit-on d’un animal qui n’a pas de cavité générale, comme un ver plat ?",
+   "options": [
+    "Cœlomate",
+    "Pseudocœlomate",
+    "Diploblastique",
+    "Métamérisé",
+    "Acœlomate"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 28.3",
+     "url": "https://openstax.org/books/biology-2e/pages/28-3-superphylum-lophotrochozoa-flatworms-rotifers-and-nemerteans",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t716",
+   "type": "qcm",
+   "theme": "Biologie animale",
+   "cas": "",
+   "question": "À quel embranchement les ténias appartiennent-ils ?",
+   "options": [
+    "Les nématodes",
+    "Les arthropodes",
+    "Les mollusques",
+    "Les annélides",
+    "Les plathelminthes"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 28.3",
+     "url": "https://openstax.org/books/biology-2e/pages/28-3-superphylum-lophotrochozoa-flatworms-rotifers-and-nemerteans",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t717",
+   "type": "qcm",
+   "theme": "Biologie animale",
+   "cas": "",
+   "question": "À quel embranchement les insectes appartiennent-ils ?",
+   "options": [
+    "Les annélides",
+    "Les nématodes",
+    "Les mollusques",
+    "Les arthropodes",
+    "Les plathelminthes"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 28.6",
+     "url": "https://openstax.org/books/biology-2e/pages/28-6-superphylum-ecdysozoa-arthropods",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t718",
+   "type": "qcm",
+   "theme": "Biologie animale",
+   "cas": "",
+   "question": "Quel embranchement regroupe les éponges ?",
+   "options": [
+    "Les cnidaires",
+    "Les mollusques",
+    "Les spongiaires (Porifera)",
+    "Les nématodes",
+    "Les échinodermes"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 28.1",
+     "url": "https://openstax.org/books/biology-2e/pages/28-1-phylum-porifera",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t719",
+   "type": "qcm",
+   "theme": "Biologie animale",
+   "cas": "",
+   "question": "Quelle cellule urticante est caractéristique des cnidaires ?",
+   "options": [
+    "Le choanocyte",
+    "La cellule flamme",
+    "Le mastocyte",
+    "L’amibocyte",
+    "Le cnidocyte"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 28.2",
+     "url": "https://openstax.org/books/biology-2e/pages/28-2-phylum-cnidaria",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t720",
+   "type": "qcm",
+   "theme": "Biologie animale",
+   "cas": "",
+   "question": "Comment les amibes se déplacent-elles ?",
+   "options": [
+    "Avec un long flagelle",
+    "Avec des cils",
+    "Avec des pseudopodes",
+    "Avec des ventouses",
+    "Avec des pattes articulées"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 23.2",
+     "url": "https://openstax.org/books/biology-2e/pages/23-2-characteristics-of-protists",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 23.3",
+     "url": "https://openstax.org/books/biology-2e/pages/23-3-groups-of-protists",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t721",
+   "type": "qcm",
+   "theme": "Biologie animale",
+   "cas": "",
+   "question": "Quel organite de déplacement caractérise la paramécie ?",
+   "options": [
+    "Un flagelle unique",
+    "Des pseudopodes",
+    "Une membrane ondulante",
+    "Les cils",
+    "Des soies"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 23.2",
+     "url": "https://openstax.org/books/biology-2e/pages/23-2-characteristics-of-protists",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 23.3",
+     "url": "https://openstax.org/books/biology-2e/pages/23-3-groups-of-protists",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t722",
+   "type": "qcm",
+   "theme": "Biologie animale",
+   "cas": "",
+   "question": "À quel groupe Plasmodium appartient-il ?",
+   "options": [
+    "Les ciliés",
+    "Les dinoflagellés",
+    "Les amibozoaires",
+    "Les euglénoïdes",
+    "Les apicomplexés"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 23.3",
+     "url": "https://openstax.org/books/biology-2e/pages/23-3-groups-of-protists",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t723",
+   "type": "qcm",
+   "theme": "Biologie animale",
+   "cas": "",
+   "question": "Quel protozoaire flagellé cause la maladie du sommeil africaine ?",
+   "options": [
+    "Plasmodium falciparum",
+    "Trypanosoma brucei",
+    "Entamoeba histolytica",
+    "Toxoplasma gondii",
+    "Paramecium caudatum"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 23.3",
+     "url": "https://openstax.org/books/biology-2e/pages/23-3-groups-of-protists",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 23.4",
+     "url": "https://openstax.org/books/biology-2e/pages/23-4-ecology-of-protists",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t724",
+   "type": "qcm",
+   "theme": "Biologie animale",
+   "cas": "",
+   "question": "À quoi sert la vacuole contractile de nombreux protistes d’eau douce ?",
+   "options": [
+    "À digérer les proies",
+    "À produire l’ATP",
+    "À stocker l’ADN",
+    "À fabriquer des protéines",
+    "À rejeter l’excès d’eau"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 23.1",
+     "url": "https://openstax.org/books/biology-2e/pages/23-1-eukaryotic-origins",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 23.2",
+     "url": "https://openstax.org/books/biology-2e/pages/23-2-characteristics-of-protists",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 23.3",
+     "url": "https://openstax.org/books/biology-2e/pages/23-3-groups-of-protists",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t725",
+   "type": "qcm",
+   "theme": "Biologie animale",
+   "cas": "",
+   "question": "Quels noyaux trouve-t-on chez la paramécie ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 23.3",
+     "url": "https://openstax.org/books/biology-2e/pages/23-3-groups-of-protists",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1",
+   "propositions": [
+    "Un macronoyau",
+    "Aucun noyau",
+    "Un micronoyau",
+    "Un nucléoïde"
+   ]
+  },
+  {
+   "id": "t726",
+   "type": "qcm",
+   "theme": "Biologie animale",
+   "cas": "",
+   "question": "Que devient une forme mobile de protozoaire (trophozoïte) quand elle s’entoure d’une paroi résistante ?",
+   "options": [
+    "Un zygote",
+    "Une spore de moisissure",
+    "Une larve",
+    "Un kyste",
+    "Un gamète"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 23.2",
+     "url": "https://openstax.org/books/biology-2e/pages/23-2-characteristics-of-protists",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t727",
+   "type": "qcm",
+   "theme": "Biologie animale",
+   "cas": "",
+   "question": "Que manque-t-il à un ténia adulte ?",
+   "options": [
+    "Un système reproducteur",
+    "Un scolex",
+    "Des segments",
+    "Un tube digestif",
+    "Un hôte"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 28.3",
+     "url": "https://openstax.org/books/biology-2e/pages/28-3-superphylum-lophotrochozoa-flatworms-rotifers-and-nemerteans",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t728",
+   "type": "qcm",
+   "theme": "Biologie animale",
+   "cas": "",
+   "question": "Comment appelle-t-on la tête du ténia, qui le fixe à l’intestin ?",
+   "options": [
+    "Le scolex",
+    "Le proglottis",
+    "Le miracidium",
+    "La cercaire",
+    "Le métacercaire"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 28.3",
+     "url": "https://openstax.org/books/biology-2e/pages/28-3-superphylum-lophotrochozoa-flatworms-rotifers-and-nemerteans",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t729",
+   "type": "qcm",
+   "theme": "Biologie animale",
+   "cas": "",
+   "question": "Comment appelle-t-on les segments du corps d’un ténia ?",
+   "options": [
+    "Les scolex",
+    "Les métamères thoraciques",
+    "Les proglottis",
+    "Les cercaires",
+    "Les sporocystes"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 28.3",
+     "url": "https://openstax.org/books/biology-2e/pages/28-3-superphylum-lophotrochozoa-flatworms-rotifers-and-nemerteans",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t730",
+   "type": "qcm",
+   "theme": "Biologie animale",
+   "cas": "",
+   "question": "Par quel embranchement les hôtes intermédiaires de Schistosoma sont-ils représentés ?",
+   "options": [
+    "Les arthropodes (mouches)",
+    "Les annélides (sangsues)",
+    "Les poissons",
+    "Les mollusques (escargots)",
+    "Les cnidaires"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 28.3",
+     "url": "https://openstax.org/books/biology-2e/pages/28-3-superphylum-lophotrochozoa-flatworms-rotifers-and-nemerteans",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t731",
+   "type": "qcm",
+   "theme": "Biologie animale",
+   "cas": "",
+   "question": "Que sont, le plus souvent, les vers plats du point de vue du sexe ?",
+   "options": [
+    "Hermaphrodites",
+    "À sexes toujours séparés",
+    "Sans organes sexuels",
+    "Uniquement femelles",
+    "Uniquement mâles"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 28.3",
+     "url": "https://openstax.org/books/biology-2e/pages/28-3-superphylum-lophotrochozoa-flatworms-rotifers-and-nemerteans",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t732",
+   "type": "qcm",
+   "theme": "Biologie animale",
+   "cas": "",
+   "question": "Quelle est la forme générale d’un nématode ?",
+   "options": [
+    "Plate et segmentée",
+    "Plate, en feuille",
+    "Cylindrique, faite d’anneaux",
+    "Ronde avec une coquille",
+    "Cylindrique, non segmentée"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 28.5",
+     "url": "https://openstax.org/books/biology-2e/pages/28-5-superphylum-ecdysozoa-nematodes-and-tardigrades",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t733",
+   "type": "qcm",
+   "theme": "Biologie animale",
+   "cas": "",
+   "question": "Que doit faire un nématode pour grandir ?",
+   "options": [
+    "Changer de cuticule par mues",
+    "Ajouter des segments",
+    "Fabriquer une coquille",
+    "Perdre son tube digestif",
+    "Changer de sexe"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 28.5",
+     "url": "https://openstax.org/books/biology-2e/pages/28-5-superphylum-ecdysozoa-nematodes-and-tardigrades",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t734",
+   "type": "qcm",
+   "theme": "Biologie animale",
+   "cas": "",
+   "question": "Quel type de tube digestif un nématode possède-t-il ?",
+   "options": [
+    "Incomplet, avec un seul orifice",
+    "Aucun tube digestif",
+    "Complet, avec bouche et anus",
+    "Un sac sans orifice",
+    "Des cellules digestives isolées"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 28.5",
+     "url": "https://openstax.org/books/biology-2e/pages/28-5-superphylum-ecdysozoa-nematodes-and-tardigrades",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t735",
+   "type": "qcm",
+   "theme": "Biologie animale",
+   "cas": "",
+   "question": "Quel petit nématode sert de modèle en laboratoire ?",
+   "options": [
+    "Ascaris lumbricoides",
+    "Caenorhabditis elegans",
+    "Taenia solium",
+    "Drosophila melanogaster",
+    "Trichinella spiralis"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 28.5",
+     "url": "https://openstax.org/books/biology-2e/pages/28-5-superphylum-ecdysozoa-nematodes-and-tardigrades",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t736",
+   "type": "qcm",
+   "theme": "Biologie animale",
+   "cas": "",
+   "question": "Quel nématode donne une éléphantiasis transmise par un moustique ?",
+   "options": [
+    "Ascaris lumbricoides",
+    "Enterobius vermicularis",
+    "Taenia saginata",
+    "Wuchereria bancrofti",
+    "Trichinella spiralis"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 28.5",
+     "url": "https://openstax.org/books/biology-2e/pages/28-5-superphylum-ecdysozoa-nematodes-and-tardigrades",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t737",
+   "type": "qcm",
+   "theme": "Biologie animale",
+   "cas": "",
+   "question": "De quoi est surtout faite la cuticule des arthropodes ?",
+   "options": [
+    "De chitine et de protéines",
+    "De cellulose et de lignine",
+    "De kératine et d’os",
+    "De peptidoglycane",
+    "De calcaire pur"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 28.6",
+     "url": "https://openstax.org/books/biology-2e/pages/28-6-superphylum-ecdysozoa-arthropods",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t738",
+   "type": "qcm",
+   "theme": "Biologie animale",
+   "cas": "",
+   "question": "Quels caractères sont communs aux arthropodes ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 28.6",
+     "url": "https://openstax.org/books/biology-2e/pages/28-6-superphylum-ecdysozoa-arthropods",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1",
+   "propositions": [
+    "Un exosquelette",
+    "Une colonne vertébrale",
+    "Des appendices articulés",
+    "Un corps sans segments"
+   ]
+  },
+  {
+   "id": "t739",
+   "type": "qcm",
+   "theme": "Biologie animale",
+   "cas": "",
+   "question": "Combien de paires de pattes un insecte adulte a-t-il ?",
+   "options": [
+    "Deux",
+    "Quatre",
+    "Cinq",
+    "Dix",
+    "Trois"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 28.6",
+     "url": "https://openstax.org/books/biology-2e/pages/28-6-superphylum-ecdysozoa-arthropods",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t740",
+   "type": "qcm",
+   "theme": "Biologie animale",
+   "cas": "",
+   "question": "Quel organe respiratoire trouve-t-on chez des arachnides comme les scorpions ?",
+   "options": [
+    "Des branchies plumeuses",
+    "Des alvéoles",
+    "Des poumons lamellaires",
+    "Un siphon",
+    "Une vessie gazeuse"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 28.6",
+     "url": "https://openstax.org/books/biology-2e/pages/28-6-superphylum-ecdysozoa-arthropods",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t741",
+   "type": "qcm",
+   "theme": "Biologie animale",
+   "cas": "",
+   "question": "Par quoi les insectes respirent-ils ?",
+   "options": [
+    "Par des poumons alvéolaires",
+    "Par des branchies externes",
+    "Par des trachées",
+    "Par la bouche seulement",
+    "Par un siphon"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 28.6",
+     "url": "https://openstax.org/books/biology-2e/pages/28-6-superphylum-ecdysozoa-arthropods",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t742",
+   "type": "qcm",
+   "theme": "Biologie animale",
+   "cas": "",
+   "question": "Comment appelle-t-on la cavité du corps où circule l’hémolymphe des arthropodes ?",
+   "options": [
+    "L’hémocœle",
+    "Le manteau",
+    "Le blastocœle",
+    "Le siphon",
+    "La cavité gastrovasculaire"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 28.6",
+     "url": "https://openstax.org/books/biology-2e/pages/28-6-superphylum-ecdysozoa-arthropods",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t743",
+   "type": "qcm",
+   "theme": "Biologie animale",
+   "cas": "",
+   "question": "Quelle structure sécrète la coquille des mollusques ?",
+   "options": [
+    "Le manteau",
+    "Le pied",
+    "La radula",
+    "La branchie",
+    "Le siphon"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 28.4",
+     "url": "https://openstax.org/books/biology-2e/pages/28-4-superphylum-lophotrochozoa-mollusks-and-annelids",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t744",
+   "type": "qcm",
+   "theme": "Biologie animale",
+   "cas": "",
+   "question": "À quoi sert la radula des mollusques ?",
+   "options": [
+    "À respirer",
+    "À nager",
+    "À pondre",
+    "À râper la nourriture",
+    "À filtrer le sang"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 28.4",
+     "url": "https://openstax.org/books/biology-2e/pages/28-4-superphylum-lophotrochozoa-mollusks-and-annelids",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t745",
+   "type": "qcm",
+   "theme": "Biologie animale",
+   "cas": "",
+   "question": "À quelle classe les escargots et les limaces appartiennent-ils ?",
+   "options": [
+    "Les gastéropodes",
+    "Les bivalves",
+    "Les céphalopodes",
+    "Les polyplacophores",
+    "Les scaphopodes"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 28.4",
+     "url": "https://openstax.org/books/biology-2e/pages/28-4-superphylum-lophotrochozoa-mollusks-and-annelids",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t746",
+   "type": "ouverte",
+   "theme": "Biologie animale",
+   "cas": "",
+   "question": "Citez les trois parties du corps d’un insecte.",
+   "options": [],
+   "reponse": "La tête, le thorax et l’abdomen.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 28.6",
+     "url": "https://openstax.org/books/biology-2e/pages/28-6-superphylum-ecdysozoa-arthropods",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
   }
  ]
 }
