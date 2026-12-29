@@ -59728,6 +59728,836 @@
    "mediqal": "",
    "modifiee": false,
    "niveau": "M1"
+  },
+  {
+   "id": "t1433",
+   "type": "qcm",
+   "theme": "Hématologie",
+   "cas": "",
+   "question": "Où le fer est-il absorbé ?",
+   "options": [
+    "Dans l’estomac",
+    "Dans l’iléon terminal et le côlon droit",
+    "Dans le côlon",
+    "Dans le rectum",
+    "Dans le duodénum et le haut du jéjunum"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Anémie ferriprive",
+     "url": "https://www.msdmanuals.com/fr/professional/h%C3%A9matologie/an%C3%A9mies-caus%C3%A9es-par-un-trouble-de-l-%C3%A9rythropo%C3%AF%C3%A8se/an%C3%A9mie-ferriprive",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1434",
+   "type": "qcm",
+   "theme": "Hématologie",
+   "cas": "",
+   "question": "Quelle vitamine augmente l’absorption du fer des végétaux ?",
+   "options": [
+    "La vitamine D",
+    "La vitamine K",
+    "La vitamine C",
+    "La vitamine B12",
+    "La vitamine A"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Anémie ferriprive",
+     "url": "https://www.msdmanuals.com/fr/professional/h%C3%A9matologie/an%C3%A9mies-caus%C3%A9es-par-un-trouble-de-l-%C3%A9rythropo%C3%AF%C3%A8se/an%C3%A9mie-ferriprive",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1435",
+   "type": "qcm",
+   "theme": "Hématologie",
+   "cas": "",
+   "question": "Quels produits réduisent l’absorption du fer non héminique ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Anémie ferriprive",
+     "url": "https://www.msdmanuals.com/fr/professional/h%C3%A9matologie/an%C3%A9mies-caus%C3%A9es-par-un-trouble-de-l-%C3%A9rythropo%C3%AF%C3%A8se/an%C3%A9mie-ferriprive",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "Le thé",
+    "Les produits laitiers",
+    "Le son",
+    "Le jus d’orange"
+   ]
+  },
+  {
+   "id": "t1436",
+   "type": "qcm",
+   "theme": "Hématologie",
+   "cas": "",
+   "question": "Quelle protéine transporte le fer dans le sang ?",
+   "options": [
+    "La ferritine",
+    "L’hémosidérine",
+    "L’hepcidine",
+    "L’haptoglobine",
+    "La transferrine"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Anémie ferriprive",
+     "url": "https://www.msdmanuals.com/fr/professional/h%C3%A9matologie/an%C3%A9mies-caus%C3%A9es-par-un-trouble-de-l-%C3%A9rythropo%C3%AF%C3%A8se/an%C3%A9mie-ferriprive",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1437",
+   "type": "qcm",
+   "theme": "Hématologie",
+   "cas": "",
+   "question": "Quelle est la principale forme de réserve du fer ?",
+   "options": [
+    "La transferrine",
+    "La myoglobine",
+    "La ferritine",
+    "L’hepcidine",
+    "La bilirubine"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Anémie ferriprive",
+     "url": "https://www.msdmanuals.com/fr/professional/h%C3%A9matologie/an%C3%A9mies-caus%C3%A9es-par-un-trouble-de-l-%C3%A9rythropo%C3%AF%C3%A8se/an%C3%A9mie-ferriprive",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1438",
+   "type": "qcm",
+   "theme": "Hématologie",
+   "cas": "",
+   "question": "Quel bilan est typique d’une anémie par manque de fer ?",
+   "options": [
+    "Ferritine haute, capacité de fixation basse",
+    "Ferritine basse, capacité de fixation élevée",
+    "Ferritine haute, capacité de fixation élevée",
+    "Ferritine normale, capacité de fixation basse",
+    "Ferritine basse, capacité de fixation basse"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Anémie ferriprive",
+     "url": "https://www.msdmanuals.com/fr/professional/h%C3%A9matologie/an%C3%A9mies-caus%C3%A9es-par-un-trouble-de-l-%C3%A9rythropo%C3%AF%C3%A8se/an%C3%A9mie-ferriprive",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1439",
+   "type": "qcm",
+   "theme": "Hématologie",
+   "cas": "",
+   "question": "Comment nomme-t-on l’envie de manger de la glace ou de la terre dans la carence en fer ?",
+   "options": [
+    "La boulimie",
+    "Le pica",
+    "La dysgueusie",
+    "L’anorexie",
+    "La polyphagie"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Anémie ferriprive",
+     "url": "https://www.msdmanuals.com/fr/professional/h%C3%A9matologie/an%C3%A9mies-caus%C3%A9es-par-un-trouble-de-l-%C3%A9rythropo%C3%AF%C3%A8se/an%C3%A9mie-ferriprive",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1440",
+   "type": "qcm",
+   "theme": "Hématologie",
+   "cas": "",
+   "question": "Chez un homme avec une anémie par manque de fer, que faut-il rechercher ?",
+   "options": [
+    "Une carence en iode",
+    "Une allergie",
+    "Un excès de vitamine C",
+    "Une infection virale",
+    "Un saignement digestif"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Anémie ferriprive",
+     "url": "https://www.msdmanuals.com/fr/professional/h%C3%A9matologie/an%C3%A9mies-caus%C3%A9es-par-un-trouble-de-l-%C3%A9rythropo%C3%AF%C3%A8se/an%C3%A9mie-ferriprive",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1441",
+   "type": "qcm",
+   "theme": "Hématologie",
+   "cas": "",
+   "question": "Quel volume globulaire moyen définit une macrocytose ?",
+   "options": [
+    "Plus de 100 fL",
+    "Moins de 80 fL",
+    "De 80 à 90 fL",
+    "De 90 à 95 fL",
+    "Plus de 60 fL"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Anémies mégaloblastiques macrocytaires",
+     "url": "https://www.msdmanuals.com/fr/professional/h%C3%A9matologie/an%C3%A9mies-caus%C3%A9es-par-un-trouble-de-l-%C3%A9rythropo%C3%AF%C3%A8se/an%C3%A9mies-m%C3%A9galoblastiques-macrocytaires",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1442",
+   "type": "qcm",
+   "theme": "Hématologie",
+   "cas": "",
+   "question": "Que manque-t-il dans l’anémie pernicieuse pour absorber la vitamine B12 ?",
+   "options": [
+    "La bile",
+    "La lipase du pancréas",
+    "L’hepcidine",
+    "La lactase",
+    "Le facteur intrinsèque"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Anémies mégaloblastiques macrocytaires",
+     "url": "https://www.msdmanuals.com/fr/professional/h%C3%A9matologie/an%C3%A9mies-caus%C3%A9es-par-un-trouble-de-l-%C3%A9rythropo%C3%AF%C3%A8se/an%C3%A9mies-m%C3%A9galoblastiques-macrocytaires",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1443",
+   "type": "qcm",
+   "theme": "Hématologie",
+   "cas": "",
+   "question": "Quels signes orientent vers un manque de vitamine B12 plutôt que de folates ?",
+   "options": [
+    "Une diarrhée",
+    "Des troubles neurologiques",
+    "Une fatigue avec une pâleur",
+    "Une pâleur",
+    "Une glossite"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Anémies mégaloblastiques macrocytaires",
+     "url": "https://www.msdmanuals.com/fr/professional/h%C3%A9matologie/an%C3%A9mies-caus%C3%A9es-par-un-trouble-de-l-%C3%A9rythropo%C3%AF%C3%A8se/an%C3%A9mies-m%C3%A9galoblastiques-macrocytaires",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1444",
+   "type": "qcm",
+   "theme": "Hématologie",
+   "cas": "",
+   "question": "Pourquoi ne pas donner des folates seuls sans vérifier la vitamine B12 ?",
+   "options": [
+    "Les troubles nerveux peuvent s’aggraver",
+    "L’anémie devient incurable",
+    "Les folates détruisent la B12",
+    "Le fer devient toxique",
+    "Les folates restent sans effet sur l’anémie"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Anémies mégaloblastiques macrocytaires",
+     "url": "https://www.msdmanuals.com/fr/professional/h%C3%A9matologie/an%C3%A9mies-caus%C3%A9es-par-un-trouble-de-l-%C3%A9rythropo%C3%AF%C3%A8se/an%C3%A9mies-m%C3%A9galoblastiques-macrocytaires",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1445",
+   "type": "qcm",
+   "theme": "Hématologie",
+   "cas": "",
+   "question": "Quel régime alimentaire expose à une carence en vitamine B12 ?",
+   "options": [
+    "Le régime végétalien",
+    "Le régime sans sel",
+    "Le régime sans gluten",
+    "Le régime riche en poisson",
+    "Le régime sans sucre"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Anémies mégaloblastiques macrocytaires",
+     "url": "https://www.msdmanuals.com/fr/professional/h%C3%A9matologie/an%C3%A9mies-caus%C3%A9es-par-un-trouble-de-l-%C3%A9rythropo%C3%AF%C3%A8se/an%C3%A9mies-m%C3%A9galoblastiques-macrocytaires",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1446",
+   "type": "qcm",
+   "theme": "Hématologie",
+   "cas": "",
+   "question": "Quelles substances peuvent déclencher une hémolyse en cas de déficit en G6PD ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Déficit en G6PD",
+     "url": "https://www.msdmanuals.com/fr/professional/h%C3%A9matologie/an%C3%A9mies-h%C3%A9molytiques/d%C3%A9ficit-en-glucose-6-phosphate-d%C3%A9shydrog%C3%A9nase-g6pd",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "La primaquine",
+    "La dapsone",
+    "Les fèves",
+    "L’amoxicilline"
+   ]
+  },
+  {
+   "id": "t1447",
+   "type": "qcm",
+   "theme": "Hématologie",
+   "cas": "",
+   "question": "Pourquoi le déficit en G6PD touche-t-il surtout les hommes ?",
+   "options": [
+    "Le gène est sur le chromosome Y",
+    "Les hommes manquent de fer",
+    "Les règles protègent les femmes",
+    "Les hormones détruisent l’enzyme",
+    "Le gène est sur le chromosome X"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Déficit en G6PD",
+     "url": "https://www.msdmanuals.com/fr/professional/h%C3%A9matologie/an%C3%A9mies-h%C3%A9molytiques/d%C3%A9ficit-en-glucose-6-phosphate-d%C3%A9shydrog%C3%A9nase-g6pd",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1448",
+   "type": "qcm",
+   "theme": "Hématologie",
+   "cas": "",
+   "question": "Pourquoi le dosage de la G6PD peut-il être faussement normal pendant une hémolyse ?",
+   "options": [
+    "Les plaquettes libèrent de la G6PD",
+    "Les jeunes globules rouges sont riches en G6PD",
+    "Le plasma dilue le sang",
+    "Le foie fabrique de la G6PD",
+    "Le réactif est détruit par le fer des globules rouges"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Déficit en G6PD",
+     "url": "https://www.msdmanuals.com/fr/professional/h%C3%A9matologie/an%C3%A9mies-h%C3%A9molytiques/d%C3%A9ficit-en-glucose-6-phosphate-d%C3%A9shydrog%C3%A9nase-g6pd",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1449",
+   "type": "qcm",
+   "theme": "Hématologie",
+   "cas": "",
+   "question": "À quelle température les concentrés de globules rouges se conservent-ils ?",
+   "options": [
+    "À −18 °C",
+    "Entre 15 et 25 °C",
+    "Entre 1 et 6 °C",
+    "À 37 °C",
+    "À −80 °C"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Produits sanguins",
+     "url": "https://www.msdmanuals.com/fr/professional/h%C3%A9matologie/m%C3%A9decine-transfusionnelle/produits-sanguins",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1450",
+   "type": "qcm",
+   "theme": "Hématologie",
+   "cas": "",
+   "question": "De combien une poche de globules rouges augmente-t-elle l’hémoglobine d’un adulte ?",
+   "options": [
+    "D’environ 0,1 g/dL",
+    "D’environ 3 g/dL",
+    "D’environ 1 g/dL",
+    "D’environ 5 g/dL",
+    "D’environ 10 g/dL"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Produits sanguins",
+     "url": "https://www.msdmanuals.com/fr/professional/h%C3%A9matologie/m%C3%A9decine-transfusionnelle/produits-sanguins",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1451",
+   "type": "qcm",
+   "theme": "Hématologie",
+   "cas": "",
+   "question": "Que contient le plasma frais congelé ?",
+   "options": [
+    "Tous les facteurs de la coagulation",
+    "Des plaquettes vivantes et des globules blancs",
+    "Des globules rouges",
+    "Seulement de l’albumine",
+    "Des globules blancs"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Produits sanguins",
+     "url": "https://www.msdmanuals.com/fr/professional/h%C3%A9matologie/m%C3%A9decine-transfusionnelle/produits-sanguins",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1452",
+   "type": "qcm",
+   "theme": "Hématologie",
+   "cas": "",
+   "question": "Pour quel apport utilise-t-on surtout le cryoprécipité aujourd’hui ?",
+   "options": [
+    "Le fer",
+    "L’albumine",
+    "Les plaquettes",
+    "La vitamine K",
+    "Le fibrinogène"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Produits sanguins",
+     "url": "https://www.msdmanuals.com/fr/professional/h%C3%A9matologie/m%C3%A9decine-transfusionnelle/produits-sanguins",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1453",
+   "type": "qcm",
+   "theme": "Hématologie",
+   "cas": "",
+   "question": "En combien de temps au plus une poche de sang doit-elle être passée ?",
+   "options": [
+    "1 heure",
+    "4 heures",
+    "12 heures",
+    "24 heures",
+    "30 minutes"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Technique de la transfusion",
+     "url": "https://www.msdmanuals.com/fr/professional/h%C3%A9matologie/m%C3%A9decine-transfusionnelle/technique-de-la-transfusion",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1454",
+   "type": "qcm",
+   "theme": "Hématologie",
+   "cas": "",
+   "question": "Quelle est la cause la plus fréquente d’hémolyse transfusionnelle aiguë ?",
+   "options": [
+    "Une allergie au plastique",
+    "Une poche trop froide",
+    "Une incompatibilité ABO",
+    "Un excès de fer",
+    "Une infection virale"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Complications des transfusions",
+     "url": "https://www.msdmanuals.com/fr/professional/h%C3%A9matologie/m%C3%A9decine-transfusionnelle/complications-des-transfusions",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1455",
+   "type": "qcm",
+   "theme": "Hématologie",
+   "cas": "",
+   "question": "Un patient a des frissons et mal au dos pendant une transfusion. Que faire en premier ?",
+   "options": [
+    "Arrêter la transfusion",
+    "Accélérer la transfusion",
+    "Donner un antibiotique",
+    "Réchauffer la poche",
+    "Attendre une heure"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Complications des transfusions",
+     "url": "https://www.msdmanuals.com/fr/professional/h%C3%A9matologie/m%C3%A9decine-transfusionnelle/complications-des-transfusions",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1456",
+   "type": "qcm",
+   "theme": "Hématologie",
+   "cas": "",
+   "question": "Quel sang donne-t-on en urgence quand le groupe du patient n’est pas connu ?",
+   "options": [
+    "AB Rh positif",
+    "A Rh positif",
+    "O Rh négatif",
+    "B Rh négatif",
+    "AB Rh négatif"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Complications des transfusions",
+     "url": "https://www.msdmanuals.com/fr/professional/h%C3%A9matologie/m%C3%A9decine-transfusionnelle/complications-des-transfusions",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1624",
+   "type": "qcm",
+   "theme": "Hématologie",
+   "cas": "",
+   "question": "Quels signes peuvent révéler une anémie sévère ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : anémie",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/anaemia",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "Une peau pâle",
+    "Un cœur rapide",
+    "Un essoufflement",
+    "Une prise de poids"
+   ]
+  },
+  {
+   "id": "t1625",
+   "type": "qcm",
+   "theme": "Hématologie",
+   "cas": "",
+   "question": "Quelles maladies infectieuses peuvent causer une anémie ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : anémie",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/anaemia",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "Le paludisme",
+    "La schistosomiase",
+    "L’ankylostomiase",
+    "Le rhume"
+   ]
   }
  ]
 }
