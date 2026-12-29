@@ -53759,6 +53759,1767 @@
    "mediqal": "",
    "modifiee": false,
    "niveau": "L2"
+  },
+  {
+   "id": "t1246",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "Quel polysaccharide forme la paroi des champignons ?",
+   "options": [
+    "La cellulose",
+    "Le peptidoglycane",
+    "La chitine",
+    "L’amidon",
+    "La pectine"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 5.3",
+     "url": "https://openstax.org/books/microbiology/pages/5-3-fungi",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1247",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "Quel stérol remplace le cholestérol dans la membrane des champignons ?",
+   "options": [
+    "Le sitostérol",
+    "Le stigmastérol",
+    "Le cortisol",
+    "Le lanostérol",
+    "L’ergostérol"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 5.3",
+     "url": "https://openstax.org/books/microbiology/pages/5-3-fungi",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1248",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "Comment appelle-t-on les filaments des moisissures ?",
+   "options": [
+    "Les pili",
+    "Les flagelles",
+    "Les stolons",
+    "Les rhizomes",
+    "Les hyphes"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 5.3",
+     "url": "https://openstax.org/books/microbiology/pages/5-3-fungi",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1249",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "Que forment les hyphes quand ils s’enchevêtrent ?",
+   "options": [
+    "Un mycélium",
+    "Un biofilm",
+    "Un bourgeon",
+    "Un sclérote",
+    "Un kyste"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 5.3",
+     "url": "https://openstax.org/books/microbiology/pages/5-3-fungi",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1250",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "Comment qualifie-t-on des hyphes sans cloison entre les cellules ?",
+   "options": [
+    "Cénocytiques",
+    "Septés",
+    "Dikaryotiques",
+    "Dimorphiques",
+    "Capsulés"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 5.3",
+     "url": "https://openstax.org/books/microbiology/pages/5-3-fungi",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1251",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "Comment les levures bourgeonnantes se reproduisent-elles sans sexualité ?",
+   "options": [
+    "Par des œufs embryonnés",
+    "Par conjugaison bactérienne",
+    "Par des spores munies d’un flagelle",
+    "Par une cellule fille plus petite",
+    "Par scission en quatre"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 5.3",
+     "url": "https://openstax.org/books/microbiology/pages/5-3-fungi",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1252",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "Qu’est-ce qu’un champignon dimorphique ?",
+   "options": [
+    "Il infecte toujours deux hôtes à la fois",
+    "Il peut être levure ou moisissure",
+    "Il porte deux noyaux par cellule",
+    "Il vit avec une algue verte",
+    "Il produit deux toxines"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 5.3",
+     "url": "https://openstax.org/books/microbiology/pages/5-3-fungi",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1253",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "Quelles propositions sur Histoplasma capsulatum sont exactes ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 5.3",
+     "url": "https://openstax.org/books/microbiology/pages/5-3-fungi",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "Il est filamenteux dans le sol",
+    "Il est filamenteux à 37 °C dans le poumon",
+    "Il est sous forme de levure à 37 °C",
+    "C’est une bactérie"
+   ]
+  },
+  {
+   "id": "t1254",
+   "type": "ouverte",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "Pourquoi est-il plus difficile de trouver un médicament contre les champignons que contre les bactéries ?",
+   "options": [],
+   "reponse": "Les champignons sont des eucaryotes, comme l’être humain : leurs ribosomes, leur cytosquelette et leurs membranes se ressemblent. Il y a donc moins de cibles propres au champignon ; l’ergostérol et la paroi en font partie.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 5.3",
+     "url": "https://openstax.org/books/microbiology/pages/5-3-fungi",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1255",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "Qu’est-ce qu’un champignon opportuniste ?",
+   "options": [
+    "Il infecte surtout si l’immunité baisse",
+    "Il infecte surtout les personnes en bonne santé",
+    "Il ne vit que sur les plantes",
+    "Il ne pousse qu’en laboratoire",
+    "Il ne produit aucune spore"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 5.3",
+     "url": "https://openstax.org/books/microbiology/pages/5-3-fungi",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1256",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "De quoi un lichen est-il formé ?",
+   "options": [
+    "D’une mousse et d’une bactérie à Gram positif",
+    "D’un champignon et d’une algue ou cyanobactérie",
+    "De deux champignons de genres différents",
+    "D’une levure et d’un virus",
+    "D’une algue et d’un protozoaire"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 5.5",
+     "url": "https://openstax.org/books/microbiology/pages/5-5-lichens",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1257",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "Quel est le partenaire obligatoire des Glomeromycota mycorhiziens ?",
+   "options": [
+    "Les insectes",
+    "Les racines des plantes",
+    "Les algues vertes",
+    "Les bactéries libres du sol",
+    "Les oiseaux"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 5.3",
+     "url": "https://openstax.org/books/microbiology/pages/5-3-fungi",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1258",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "Quelles associations entre un groupe et ses spores sexuées sont exactes ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 5.3",
+     "url": "https://openstax.org/books/microbiology/pages/5-3-fungi",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "Zygomycota – zygospores",
+    "Ascomycota – ascospores",
+    "Basidiomycota – basidiospores",
+    "Ascomycota – endospores"
+   ]
+  },
+  {
+   "id": "t1259",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "Comment appelle-t-on la fusion des cytoplasmes de deux gamètes de champignon ?",
+   "options": [
+    "La plasmogamie",
+    "La caryogamie",
+    "La méiose",
+    "La sporulation",
+    "La germination"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 5.3",
+     "url": "https://openstax.org/books/microbiology/pages/5-3-fungi",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1260",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "Comment appelle-t-on les spores asexuées d’Aspergillus ?",
+   "options": [
+    "Les ascospores",
+    "Les basidiospores",
+    "Les zygospores",
+    "Les endospores",
+    "Les conidies"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 5.3",
+     "url": "https://openstax.org/books/microbiology/pages/5-3-fungi",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1261",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "À quel groupe Cryptococcus neoformans et Amanita phalloides appartiennent-ils ?",
+   "options": [
+    "Les ascomycètes",
+    "Les basidiomycètes",
+    "Les zygomycètes",
+    "Les chytridiomycètes",
+    "Les microsporidies"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 5.3",
+     "url": "https://openstax.org/books/microbiology/pages/5-3-fungi",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1262",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "À quel groupe Candida albicans et les dermatophytes appartiennent-ils ?",
+   "options": [
+    "Les basidiomycètes",
+    "Les zygomycètes",
+    "Les ascomycètes",
+    "Les gloméromycètes",
+    "Les microsporidies"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 5.3",
+     "url": "https://openstax.org/books/microbiology/pages/5-3-fungi",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1263",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "Quelles propositions sur les microsporidies sont exactes ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 5.3",
+     "url": "https://openstax.org/books/microbiology/pages/5-3-fungi",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "Elles sont unicellulaires",
+    "Elles possèdent des mitochondries",
+    "Ce sont des parasites intracellulaires obligatoires",
+    "Elles vivent librement dans l’air"
+   ]
+  },
+  {
+   "id": "t1264",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "Quel signe Enterocytozoon bieneusi donne-t-il surtout ?",
+   "options": [
+    "Une teigne",
+    "Un mycétome",
+    "Un ulcère de la peau",
+    "Une diarrhée",
+    "Une cécité"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 5.3",
+     "url": "https://openstax.org/books/microbiology/pages/5-3-fungi",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1265",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "Dans quelles situations les moisissures toxinogènes contaminent-elles les aliments ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : mycotoxines",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/mycotoxins",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "Avant la récolte",
+    "Pendant le stockage",
+    "Après la cuisson seulement",
+    "Jamais dans les céréales"
+   ],
+   "explication": "Les propositions exactes sont : 1, 2. La contamination peut survenir avant ou après la récolte et pendant le stockage."
+  },
+  {
+   "id": "t1266",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "Quel fruit est la principale source de patuline ?",
+   "options": [
+    "La pomme",
+    "La banane",
+    "La mangue",
+    "L’orange",
+    "Le raisin"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : mycotoxines",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/mycotoxins",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1267",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "De quelle protéine les dermatophytes ont-ils besoin pour pousser ?",
+   "options": [
+    "Le collagène",
+    "L’élastine",
+    "L’albumine",
+    "La kératine",
+    "La myosine"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 21.4",
+     "url": "https://openstax.org/books/microbiology/pages/21-4-mycoses-of-the-skin",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1268",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "Lequel de ces genres n’est pas un dermatophyte ?",
+   "options": [
+    "Trichophyton",
+    "Microsporum",
+    "Aspergillus",
+    "Epidermophyton"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 21.4",
+     "url": "https://openstax.org/books/microbiology/pages/21-4-mycoses-of-the-skin",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "genre": "censure"
+  },
+  {
+   "id": "t1269",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "Quelles associations entre une teigne et son siège sont exactes ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 21.4",
+     "url": "https://openstax.org/books/microbiology/pages/21-4-mycoses-of-the-skin",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "Tinea capitis – cuir chevelu",
+    "Tinea pedis – pieds",
+    "Tinea cruris – aine",
+    "Tinea unguium – barbe"
+   ]
+  },
+  {
+   "id": "t1270",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "Comment une lésion de tinea corporis s’étend-elle ?",
+   "options": [
+    "En ligne droite, le long d’un vaisseau",
+    "En profondeur, jusqu’à l’os",
+    "En nappe, sans bord visible",
+    "En anneau, avec guérison au centre",
+    "En bulles, avec du pus"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 21.4",
+     "url": "https://openstax.org/books/microbiology/pages/21-4-mycoses-of-the-skin",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1271",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "Quel est le rôle de la potasse (KOH) dans l’examen direct d’une squame ?",
+   "options": [
+    "Dissoudre la kératine",
+    "Colorer les spores",
+    "Tuer les bactéries",
+    "Fixer le tissu",
+    "Nourrir le champignon"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 21.4",
+     "url": "https://openstax.org/books/microbiology/pages/21-4-mycoses-of-the-skin",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1272",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "Quel milieu de culture sert à isoler les dermatophytes ?",
+   "options": [
+    "La gélose de Chapman",
+    "La gélose de MacConkey",
+    "La gélose de Sabouraud",
+    "La gélose de Löwenstein",
+    "La gélose de Thayer-Martin"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 21.4",
+     "url": "https://openstax.org/books/microbiology/pages/21-4-mycoses-of-the-skin",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1273",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "Quel antifongique des teignes se prend par la bouche et agit sur les microtubules ?",
+   "options": [
+    "Le clotrimazole",
+    "La nystatine",
+    "La caspofungine",
+    "La griséofulvine",
+    "La flucytosine"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 21.4",
+     "url": "https://openstax.org/books/microbiology/pages/21-4-mycoses-of-the-skin",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 14.4",
+     "url": "https://openstax.org/books/microbiology/pages/14-4-mechanisms-of-other-antimicrobial-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1274",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "Où trouve-t-on Candida albicans chez une personne en bonne santé ?",
+   "options": [
+    "Dans le sang et la lymphe",
+    "Dans l’urine de la vessie",
+    "Dans le liquide céphalorachidien",
+    "Sur la peau et dans l’intestin",
+    "Dans la moelle osseuse"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 5.3",
+     "url": "https://openstax.org/books/microbiology/pages/5-3-fungi",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1275",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "Qu’est-ce que l’intertrigo ?",
+   "options": [
+    "Une infection de l’ongle",
+    "Un abcès du poumon",
+    "Une plaque blanche sur la langue et les joues",
+    "Un nodule sous la peau",
+    "Une éruption dans un pli de la peau"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 21.4",
+     "url": "https://openstax.org/books/microbiology/pages/21-4-mycoses-of-the-skin",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1276",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "Quel est le facteur de virulence majeur de Cryptococcus neoformans ?",
+   "options": [
+    "Son flagelle",
+    "Sa toxine paralysante",
+    "Sa capsule épaisse",
+    "Son pilus",
+    "Son endospore"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 26.4",
+     "url": "https://openstax.org/books/microbiology/pages/26-4-fungal-and-parasitic-diseases-of-the-nervous-system",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 22.4",
+     "url": "https://openstax.org/books/microbiology/pages/22-4-respiratory-mycoses",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1277",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "Quelle préparation rend visible la capsule du cryptocoque ?",
+   "options": [
+    "La coloration de Gram",
+    "Le Ziehl-Neelsen",
+    "Le lugol",
+    "Le May-Grünwald",
+    "L’encre de Chine"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 22.4",
+     "url": "https://openstax.org/books/microbiology/pages/22-4-respiratory-mycoses",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1278",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "À quel réservoir le cryptocoque est-il surtout associé ?",
+   "options": [
+    "Les fientes de pigeon",
+    "L’eau de mer",
+    "La viande crue",
+    "Le lait de vache non bouilli",
+    "Les moustiques"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 26.4",
+     "url": "https://openstax.org/books/microbiology/pages/26-4-fungal-and-parasitic-diseases-of-the-nervous-system",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1279",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "Quelle association traite d’abord une cryptococcose grave ?",
+   "options": [
+    "Terbinafine et griséofulvine",
+    "Nystatine et clotrimazole",
+    "Amphotéricine B et flucytosine",
+    "Triméthoprime et sulfaméthoxazole",
+    "Pénicilline et gentamicine"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 22.4",
+     "url": "https://openstax.org/books/microbiology/pages/22-4-respiratory-mycoses",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 26.4",
+     "url": "https://openstax.org/books/microbiology/pages/26-4-fungal-and-parasitic-diseases-of-the-nervous-system",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1280",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "Laquelle de ces mycoses n’est pas due à un champignon dimorphique ?",
+   "options": [
+    "L’histoplasmose",
+    "La coccidioïdomycose",
+    "L’aspergillose",
+    "La blastomycose"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 22.4",
+     "url": "https://openstax.org/books/microbiology/pages/22-4-respiratory-mycoses",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "genre": "censure"
+  },
+  {
+   "id": "t1281",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "Comment attrape-t-on l’histoplasmose ?",
+   "options": [
+    "En inhalant des spores",
+    "Par contact avec un malade",
+    "Par une piqûre de tique",
+    "En buvant de l’eau sale",
+    "Par transfusion"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 22.4",
+     "url": "https://openstax.org/books/microbiology/pages/22-4-respiratory-mycoses",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1282",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "Dans quelle cellule Histoplasma se multiplie-t-il après l’inhalation ?",
+   "options": [
+    "Le lymphocyte B de la rate",
+    "Le macrophage alvéolaire",
+    "Le globule rouge",
+    "L’hépatocyte",
+    "La plaquette"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 22.4",
+     "url": "https://openstax.org/books/microbiology/pages/22-4-respiratory-mycoses",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1283",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "Quelle forme Coccidioides prend-il dans les tissus ?",
+   "options": [
+    "Des levures entourées d’une grosse capsule",
+    "Des sphérules pleines d’endospores",
+    "Des hyphes à angle droit",
+    "Des grains noirs",
+    "Des kystes à quatre noyaux"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 22.4",
+     "url": "https://openstax.org/books/microbiology/pages/22-4-respiratory-mycoses",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1284",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "Quel examen est surtout utilisé pour la coccidioïdomycose, car la culture est dangereuse ?",
+   "options": [
+    "L’encre de Chine",
+    "La sérologie",
+    "La lampe de Wood",
+    "La coproculture",
+    "Le frottis sanguin"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 22.4",
+     "url": "https://openstax.org/books/microbiology/pages/22-4-respiratory-mycoses",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1285",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "Qu’est-ce qu’un aspergillome ?",
+   "options": [
+    "Une tumeur de la peau du visage",
+    "Une boule de champignons dans le poumon",
+    "Un kyste rempli de liquide dans le foie",
+    "Une allergie de la muqueuse du nez",
+    "Un abcès du cerveau"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 22.4",
+     "url": "https://openstax.org/books/microbiology/pages/22-4-respiratory-mycoses",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1286",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "Quel antifongique est préféré dans l’aspergillose invasive ?",
+   "options": [
+    "La nystatine",
+    "La griséofulvine",
+    "Le voriconazole",
+    "La terbinafine",
+    "Le clotrimazole"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 21.4",
+     "url": "https://openstax.org/books/microbiology/pages/21-4-mycoses-of-the-skin",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1287",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "Quel traitement est de choix pour la pneumonie à Pneumocystis jirovecii ?",
+   "options": [
+    "Le fluconazole",
+    "Le cotrimoxazole",
+    "L’amphotéricine B",
+    "La terbinafine",
+    "La rifampicine"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 22.4",
+     "url": "https://openstax.org/books/microbiology/pages/22-4-respiratory-mycoses",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1288",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "Quel signe évoque une mucormycose rhinocérébrale ?",
+   "options": [
+    "Des plaques rouges en anneau",
+    "Un écoulement avec des grains",
+    "Des lésions noires dans la bouche",
+    "Des ongles jaunes et épais",
+    "Des bulles sur les mains"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 22.4",
+     "url": "https://openstax.org/books/microbiology/pages/22-4-respiratory-mycoses",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1289",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "Comment la sporotrichose se contracte-t-elle le plus souvent ?",
+   "options": [
+    "Par inhalation d’eau tiède",
+    "Par une piqûre d’épine ou une écharde",
+    "Par un baiser",
+    "Par une piqûre de moustique la nuit",
+    "Par un aliment moisi"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 21.4",
+     "url": "https://openstax.org/books/microbiology/pages/21-4-mycoses-of-the-skin",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1290",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "Quel antifongique est conseillé en général dans la sporotrichose ?",
+   "options": [
+    "La nystatine",
+    "L’itraconazole",
+    "La griséofulvine",
+    "La flucytosine",
+    "Le miconazole"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 21.4",
+     "url": "https://openstax.org/books/microbiology/pages/21-4-mycoses-of-the-skin",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1291",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "Quelle triade caractérise le mycétome ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : mycétome",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/mycetoma",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "Une masse sous la peau, sans douleur",
+    "Des fistules multiples",
+    "Un écoulement avec des grains",
+    "Une fièvre à 40 °C"
+   ]
+  },
+  {
+   "id": "t1292",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "Quels agents peuvent causer un mycétome ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : mycétome",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/mycetoma",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "Des bactéries",
+    "Des virus",
+    "Des champignons",
+    "Des vers"
+   ]
+  },
+  {
+   "id": "t1293",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "Quelle partie du corps le mycétome touche-t-il le plus souvent ?",
+   "options": [
+    "Le pied",
+    "Le cuir chevelu",
+    "La main",
+    "Le visage",
+    "Le thorax"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : mycétome",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/mycetoma",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1294",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "Quel conseil prévient le mycétome dans une zone d’endémie comme le Sénégal ?",
+   "options": [
+    "Faire bouillir l’eau",
+    "Ne pas marcher pieds nus",
+    "Dormir sous moustiquaire",
+    "Se faire vacciner",
+    "Éviter le lait cru"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : mycétome",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/mycetoma",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1295",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "Comment les azolés agissent-ils ?",
+   "options": [
+    "Ils percent la membrane du champignon",
+    "Ils bloquent la synthèse de la chitine de la paroi",
+    "Ils cassent les microtubules",
+    "Ils bloquent la synthèse de l’ARN",
+    "Ils bloquent la synthèse de l’ergostérol"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 14.4",
+     "url": "https://openstax.org/books/microbiology/pages/14-4-mechanisms-of-other-antimicrobial-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1296",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "Comment les polyènes, comme la nystatine, agissent-ils ?",
+   "options": [
+    "Ils bloquent la synthèse du glucane",
+    "Ils bloquent la synthèse de l’ADN",
+    "Ils créent des pores dans la membrane",
+    "Ils cassent les microtubules",
+    "Ils inhibent l’acide folique"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 14.4",
+     "url": "https://openstax.org/books/microbiology/pages/14-4-mechanisms-of-other-antimicrobial-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1297",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "Quelle est la cible de la caspofungine ?",
+   "options": [
+    "La synthèse de l’ergostérol de la membrane",
+    "La synthèse du glucane de la paroi",
+    "L’ADN gyrase",
+    "Les microtubules",
+    "Le ribosome 70S"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 14.4",
+     "url": "https://openstax.org/books/microbiology/pages/14-4-mechanisms-of-other-antimicrobial-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1298",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "Quel est le principal organe exposé à la toxicité de l’amphotéricine B ?",
+   "options": [
+    "Le rein",
+    "Le pancréas",
+    "L’œil",
+    "La peau",
+    "La thyroïde"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 14.4",
+     "url": "https://openstax.org/books/microbiology/pages/14-4-mechanisms-of-other-antimicrobial-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1299",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "Quels effets indésirables sont associés à la flucytosine ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 14.4",
+     "url": "https://openstax.org/books/microbiology/pages/14-4-mechanisms-of-other-antimicrobial-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "Une toxicité du foie",
+    "Une surdité définitive",
+    "Une atteinte de la moelle osseuse",
+    "Une fibrose du poumon"
+   ]
+  },
+  {
+   "id": "t1300",
+   "type": "qcm",
+   "theme": "Mycologie",
+   "cas": "",
+   "question": "À quelle famille la terbinafine appartient-elle ?",
+   "options": [
+    "Les polyènes",
+    "Les triazolés",
+    "Les allylamines",
+    "Les échinocandines",
+    "Les imidazolés"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 14.4",
+     "url": "https://openstax.org/books/microbiology/pages/14-4-mechanisms-of-other-antimicrobial-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
   }
  ]
 }
