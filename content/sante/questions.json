@@ -70148,6 +70148,390 @@
    "mediqal": "",
    "modifiee": false,
    "niveau": "M2"
+  },
+  {
+   "id": "t1759",
+   "type": "qcm",
+   "theme": "Santé de la femme",
+   "cas": "",
+   "question": "Quelles situations interdisent la pilule œstroprogestative ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Contraceptifs oraux",
+     "url": "https://www.msdmanuals.com/fr/professional/gyn%C3%A9cologie-et-obst%C3%A9trique/planning-familial/contraceptifs-oraux",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "propositions": [
+    "Une migraine avec aura",
+    "Un tabagisme après 35 ans",
+    "Un antécédent d’embolie pulmonaire",
+    "Des règles douloureuses"
+   ]
+  },
+  {
+   "id": "t1760",
+   "type": "qcm",
+   "theme": "Santé de la femme",
+   "cas": "",
+   "question": "Comment la pilule à progestatif seul agit-elle surtout ?",
+   "options": [
+    "Elle détruit les spermatozoïdes dans le sang",
+    "Elle accélère les règles",
+    "Elle épaissit la glaire cervicale",
+    "Elle rend le vagin plus acide",
+    "Elle empêche la formation de tout ovule à vie"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Contraceptifs oraux",
+     "url": "https://www.msdmanuals.com/fr/professional/gyn%C3%A9cologie-et-obst%C3%A9trique/planning-familial/contraceptifs-oraux",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1761",
+   "type": "qcm",
+   "theme": "Santé de la femme",
+   "cas": "",
+   "question": "Une femme a oublié un seul comprimé de sa pilule œstroprogestative. Que lui conseille le Manuel MSD ?",
+   "options": [
+    "Jeter la plaquette et attendre un mois",
+    "Prendre 7 comprimés en une fois",
+    "Prendre 2 comprimés le jour suivant",
+    "Arrêter la pilule pendant 7 jours",
+    "Doubler la dose jusqu’à la fin de la plaquette"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Contraceptifs oraux",
+     "url": "https://www.msdmanuals.com/fr/professional/gyn%C3%A9cologie-et-obst%C3%A9trique/planning-familial/contraceptifs-oraux",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1762",
+   "type": "qcm",
+   "theme": "Santé de la femme",
+   "cas": "",
+   "question": "Une femme a oublié sa pilule œstroprogestative 2 jours de suite. Combien de temps doit-elle ajouter une autre méthode ?",
+   "options": [
+    "1 jour",
+    "2 jours",
+    "3 mois",
+    "7 jours",
+    "6 mois"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Contraceptifs oraux",
+     "url": "https://www.msdmanuals.com/fr/professional/gyn%C3%A9cologie-et-obst%C3%A9trique/planning-familial/contraceptifs-oraux",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1763",
+   "type": "qcm",
+   "theme": "Santé de la femme",
+   "cas": "",
+   "question": "Comment le lévonorgestrel d’urgence évite-t-il une grossesse ?",
+   "options": [
+    "Il décolle un embryon déjà implanté",
+    "Il détruit les spermatozoïdes du sperme",
+    "Il provoque des règles dans l’heure",
+    "Il bloque ou retarde l’ovulation",
+    "Il ferme les trompes de façon définitive"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Contraception d’urgence",
+     "url": "https://www.msdmanuals.com/fr/professional/gyn%C3%A9cologie-et-obst%C3%A9trique/planning-familial/contraception-d-urgence",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1764",
+   "type": "qcm",
+   "theme": "Santé de la femme",
+   "cas": "",
+   "question": "Quelle méthode d’urgence préfère-t-on chez une femme obèse ?",
+   "options": [
+    "Le lévonorgestrel oral",
+    "Le diaphragme",
+    "Le stérilet au cuivre",
+    "Le spermicide",
+    "La pilule œstroprogestative"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Contraception d’urgence",
+     "url": "https://www.msdmanuals.com/fr/professional/gyn%C3%A9cologie-et-obst%C3%A9trique/planning-familial/contraception-d-urgence",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1765",
+   "type": "qcm",
+   "theme": "Santé de la femme",
+   "cas": "",
+   "question": "Tous les combien fait-on l’injection contraceptive de médroxyprogestérone retard ?",
+   "options": [
+    "Toutes les semaines",
+    "Tous les mois",
+    "Tous les ans",
+    "Tous les 3 mois",
+    "Tous les 3 ans"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Injections de progestatifs contraceptifs",
+     "url": "https://www.msdmanuals.com/fr/professional/gyn%C3%A9cologie-et-obst%C3%A9trique/planning-familial/injections-de-progestatifs-contraceptifs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1766",
+   "type": "qcm",
+   "theme": "Santé de la femme",
+   "cas": "",
+   "question": "Quel est l’effet indésirable le plus fréquent des injections contraceptives ?",
+   "options": [
+    "Une phlébite du bras",
+    "Une chute des cheveux",
+    "Des saignements irréguliers",
+    "Une surdité passagère",
+    "Une jaunisse"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Injections de progestatifs contraceptifs",
+     "url": "https://www.msdmanuals.com/fr/professional/gyn%C3%A9cologie-et-obst%C3%A9trique/planning-familial/injections-de-progestatifs-contraceptifs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1767",
+   "type": "qcm",
+   "theme": "Santé de la femme",
+   "cas": "",
+   "question": "Quel préservatif ne protège pas de la plupart des virus ?",
+   "options": [
+    "Celui en latex",
+    "Celui en polyuréthane",
+    "Celui en polyisoprène",
+    "Celui en caoutchouc de silicone",
+    "Celui en intestin d’agneau"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Contraceptifs barrières et autres péricoïtaux",
+     "url": "https://www.msdmanuals.com/fr/professional/gyn%C3%A9cologie-et-obst%C3%A9trique/planning-familial/contraceptifs-barri%C3%A8res-et-autres-p%C3%A9ricoitaux",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1768",
+   "type": "qcm",
+   "theme": "Santé de la femme",
+   "cas": "",
+   "question": "Quel aspect des pertes évoque une vaginose bactérienne ?",
+   "options": [
+    "Blanches et épaisses, comme du lait caillé",
+    "Rouges, avec des caillots de sang",
+    "Transparentes, sans aucune odeur",
+    "Grises et fluides, à odeur de poisson",
+    "Noires et collantes, à odeur sucrée"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Vaginose bactérienne",
+     "url": "https://www.msdmanuals.com/fr/professional/gyn%C3%A9cologie-et-obst%C3%A9trique/vaginite-cervicite-et-maladie-inflammatoire-pelvienne/vaginose-bact%C3%A9rienne",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1769",
+   "type": "qcm",
+   "theme": "Santé de la femme",
+   "cas": "",
+   "question": "Que sont les « clue cells » de la vaginose bactérienne ?",
+   "options": [
+    "Des globules blancs remplis de levures",
+    "Des spermatozoïdes immobiles",
+    "Des globules rouges déformés",
+    "Des parasites à flagelles",
+    "Des cellules couvertes de bactéries"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Vaginose bactérienne",
+     "url": "https://www.msdmanuals.com/fr/professional/gyn%C3%A9cologie-et-obst%C3%A9trique/vaginite-cervicite-et-maladie-inflammatoire-pelvienne/vaginose-bact%C3%A9rienne",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1770",
+   "type": "qcm",
+   "theme": "Santé de la femme",
+   "cas": "",
+   "question": "Quelles propositions sont exactes pour la trichomonase ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Trichomonase",
+     "url": "https://www.msdmanuals.com/fr/professional/maladies-infectieuses/infections-sexuellement-transmissibles-ist/trichomonase",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "propositions": [
+    "Les pertes peuvent être mousseuses",
+    "Le partenaire est traité aussi",
+    "L’homme infecté n’a souvent aucun signe",
+    "Elle se traite par un antifongique"
+   ]
   }
  ]
 }
