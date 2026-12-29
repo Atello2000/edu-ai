@@ -61240,6 +61240,620 @@
    ]
   },
   {
+   "id": "t1481",
+   "type": "qcm",
+   "theme": "Conseils à l'officine",
+   "cas": "",
+   "question": "À partir de combien de temps une toux est-elle dite chronique ?",
+   "options": [
+    "1 semaine",
+    "8 semaines",
+    "2 semaines",
+    "3 semaines",
+    "6 mois"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Toux chez l’adulte",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-pulmonaires/sympt%C3%B4mes-des-troubles-pulmonaires/toux-chez-l-adulte",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1482",
+   "type": "qcm",
+   "theme": "Conseils à l'officine",
+   "cas": "",
+   "question": "Quelle classe de médicaments peut causer une toux sèche la nuit ?",
+   "options": [
+    "Les statines",
+    "Les macrolides",
+    "Les diurétiques",
+    "Les IEC",
+    "Les biguanides"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Toux chez l’adulte",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-pulmonaires/sympt%C3%B4mes-des-troubles-pulmonaires/toux-chez-l-adulte",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1483",
+   "type": "qcm",
+   "theme": "Conseils à l'officine",
+   "cas": "",
+   "question": "Quels signes associés à une toux doivent faire consulter ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Toux chez l’adulte",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-pulmonaires/sympt%C3%B4mes-des-troubles-pulmonaires/toux-chez-l-adulte",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "Une perte de poids",
+    "Du sang dans les crachats",
+    "Des sueurs la nuit",
+    "Des éternuements"
+   ]
+  },
+  {
+   "id": "t1484",
+   "type": "qcm",
+   "theme": "Conseils à l'officine",
+   "cas": "",
+   "question": "Où le dextrométhorphane agit-il contre la toux ?",
+   "options": [
+    "Sur les glandes des bronches",
+    "Sur les cils des bronches",
+    "Sur les récepteurs β2",
+    "Sur le centre de la toux, dans le bulbe",
+    "Sur la muqueuse du nez"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Toux chez l’adulte",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-pulmonaires/sympt%C3%B4mes-des-troubles-pulmonaires/toux-chez-l-adulte",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1485",
+   "type": "qcm",
+   "theme": "Conseils à l'officine",
+   "cas": "",
+   "question": "Combien de jours au plus conseille-t-on un vasoconstricteur nasal ?",
+   "options": [
+    "3 à 5 jours",
+    "1 mois",
+    "15 jours",
+    "10 jours",
+    "Sans limite"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Rhume banal",
+     "url": "https://www.msdmanuals.com/fr/professional/maladies-infectieuses/virus-respiratoires/rhume-banal",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "explication": "Au-delà, une congestion de rebond peut apparaître."
+  },
+  {
+   "id": "t1486",
+   "type": "qcm",
+   "theme": "Conseils à l'officine",
+   "cas": "",
+   "question": "Un patient enrhumé a un nez qui coule jaune et épais. Que signifie ce signe ?",
+   "options": [
+    "Il impose un antibiotique pendant une semaine",
+    "Il annonce une pneumonie",
+    "Il prouve une sinusite",
+    "Il indique une allergie",
+    "Il ne prouve pas une infection bactérienne"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Rhume banal",
+     "url": "https://www.msdmanuals.com/fr/professional/maladies-infectieuses/virus-respiratoires/rhume-banal",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1487",
+   "type": "qcm",
+   "theme": "Conseils à l'officine",
+   "cas": "",
+   "question": "Quels conseils donner à une personne qui a des brûlures d’estomac par reflux ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Reflux gastro-œsophagien",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-gastro-intestinaux/troubles-%C5%93sophagiens-et-de-la-d%C3%A9glutition/reflux-gastro-%C5%93sophagien",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "Éviter de manger avant le coucher",
+    "Surélever la tête du lit",
+    "Arrêter de fumer",
+    "Boire des sodas au repas"
+   ]
+  },
+  {
+   "id": "t1488",
+   "type": "qcm",
+   "theme": "Conseils à l'officine",
+   "cas": "",
+   "question": "Quel est le signe principal du reflux gastro-œsophagien chez l’adulte ?",
+   "options": [
+    "La diarrhée",
+    "L’ictère",
+    "Le hoquet",
+    "Le pyrosis",
+    "La constipation"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Reflux gastro-œsophagien",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-gastro-intestinaux/troubles-%C5%93sophagiens-et-de-la-d%C3%A9glutition/reflux-gastro-%C5%93sophagien",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1489",
+   "type": "qcm",
+   "theme": "Conseils à l'officine",
+   "cas": "",
+   "question": "Quel trouble digestif favorise les hémorroïdes ?",
+   "options": [
+    "La constipation",
+    "Le reflux acide",
+    "L’aérophagie",
+    "L’ulcère de l’estomac",
+    "L’intolérance au lactose"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Hémorroïdes",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-gastro-intestinaux/troubles-anorectaux/h%C3%A9morro%C3%AFdes",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1490",
+   "type": "qcm",
+   "theme": "Conseils à l'officine",
+   "cas": "",
+   "question": "Un patient pense que son saignement anal vient d’hémorroïdes. Quel est le bon conseil ?",
+   "options": [
+    "Consulter pour écarter une autre cause",
+    "Attendre six mois avant de consulter",
+    "Prendre un anticoagulant",
+    "Arrêter les fibres",
+    "Prendre un antidiarrhéique"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Hémorroïdes",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-gastro-intestinaux/troubles-anorectaux/h%C3%A9morro%C3%AFdes",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1491",
+   "type": "qcm",
+   "theme": "Conseils à l'officine",
+   "cas": "",
+   "question": "Quels traitements soulagent les hémorroïdes ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Hémorroïdes",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-gastro-intestinaux/troubles-anorectaux/h%C3%A9morro%C3%AFdes",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "Un laxatif émollient",
+    "Un bain de siège",
+    "Un antalgique",
+    "Un antifongique"
+   ]
+  },
+  {
+   "id": "t1492",
+   "type": "qcm",
+   "theme": "Conseils à l'officine",
+   "cas": "",
+   "question": "Une douleur de dent au froid s’arrête dès que le froid cesse. Qu’en penser ?",
+   "options": [
+    "La dent est morte",
+    "Un abcès s’est formé sous la dent",
+    "La pulpe est sans doute saine",
+    "L’os est atteint",
+    "La dent doit être arrachée"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Douleurs et infections dentaires",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-dentaires/sympt%C3%B4mes-des-pathologies-dentaires-et-buccales/douleurs-et-infections-dentaires",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1493",
+   "type": "qcm",
+   "theme": "Conseils à l'officine",
+   "cas": "",
+   "question": "Quelle est la cause la plus habituelle du mal de dents ?",
+   "options": [
+    "La sinusite",
+    "Le bruxisme",
+    "L’aphte",
+    "Le tartre",
+    "La carie"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Douleurs et infections dentaires",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-dentaires/sympt%C3%B4mes-des-pathologies-dentaires-et-buccales/douleurs-et-infections-dentaires",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1494",
+   "type": "qcm",
+   "theme": "Conseils à l'officine",
+   "cas": "",
+   "question": "Quelles substances expliquent la douleur des règles ?",
+   "options": [
+    "Les leucotriènes seuls",
+    "Les endorphines",
+    "Les prostaglandines",
+    "Les cytokines du foie",
+    "Les hormones thyroïdiennes"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Dysménorrhée",
+     "url": "https://www.msdmanuals.com/fr/professional/gyn%C3%A9cologie-et-obst%C3%A9trique/saignement-ut%C3%A9rin-anormal/dysm%C3%A9norrh%C3%A9e",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1495",
+   "type": "qcm",
+   "theme": "Conseils à l'officine",
+   "cas": "",
+   "question": "Quelle est la cause la plus fréquente de règles douloureuses secondaires ?",
+   "options": [
+    "La carence en fer",
+    "L’endométriose",
+    "La cystite",
+    "La grossesse",
+    "L’hypothyroïdie"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Dysménorrhée",
+     "url": "https://www.msdmanuals.com/fr/professional/gyn%C3%A9cologie-et-obst%C3%A9trique/saignement-ut%C3%A9rin-anormal/dysm%C3%A9norrh%C3%A9e",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1496",
+   "type": "qcm",
+   "theme": "Conseils à l'officine",
+   "cas": "",
+   "question": "Quel dispositif contraceptif peut aggraver les règles douloureuses ?",
+   "options": [
+    "Le préservatif",
+    "Le stérilet au cuivre",
+    "La pilule",
+    "L’implant sous la peau du bras",
+    "Le diaphragme"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Dysménorrhée",
+     "url": "https://www.msdmanuals.com/fr/professional/gyn%C3%A9cologie-et-obst%C3%A9trique/saignement-ut%C3%A9rin-anormal/dysm%C3%A9norrh%C3%A9e",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1497",
+   "type": "qcm",
+   "theme": "Conseils à l'officine",
+   "cas": "",
+   "question": "Quel aspect de pertes évoque une mycose vaginale ?",
+   "options": [
+    "Vertes et mousseuses, avec une odeur forte",
+    "Blanches et épaisses, comme du lait caillé",
+    "Grises à odeur de poisson",
+    "Rouges et liquides",
+    "Claires et filantes"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Vaginite candidosique",
+     "url": "https://www.msdmanuals.com/fr/professional/gyn%C3%A9cologie-et-obst%C3%A9trique/vaginite-cervicite-et-maladie-inflammatoire-pelvienne/vaginite-candidosique",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1498",
+   "type": "qcm",
+   "theme": "Conseils à l'officine",
+   "cas": "",
+   "question": "Quelles situations favorisent une mycose vaginale ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Vaginite candidosique",
+     "url": "https://www.msdmanuals.com/fr/professional/gyn%C3%A9cologie-et-obst%C3%A9trique/vaginite-cervicite-et-maladie-inflammatoire-pelvienne/vaginite-candidosique",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "Un antibiotique à large spectre",
+    "Un diabète",
+    "Une grossesse",
+    "Un sous-vêtement ample en coton"
+   ]
+  },
+  {
+   "id": "t1499",
+   "type": "qcm",
+   "theme": "Conseils à l'officine",
+   "cas": "",
+   "question": "Quel conseil d’habillement donner en cas de mycose vaginale ?",
+   "options": [
+    "Des vêtements serrés",
+    "Des vêtements amples en coton",
+    "Des sous-vêtements serrés en nylon",
+    "Un protège-slip plastifié",
+    "Des collants épais"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Vaginite candidosique",
+     "url": "https://www.msdmanuals.com/fr/professional/gyn%C3%A9cologie-et-obst%C3%A9trique/vaginite-cervicite-et-maladie-inflammatoire-pelvienne/vaginite-candidosique",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
    "id": "t1624",
    "type": "qcm",
    "theme": "Hématologie",
