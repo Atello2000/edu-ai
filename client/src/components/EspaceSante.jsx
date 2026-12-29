@@ -1,4 +1,4 @@
-import { useState, useEffect, useCallback } from 'react';
+import { useState, useEffect, useCallback, useRef } from 'react';
 import { apiFetch } from '../utils/apiFetch';
 import toast from '../utils/toast';
 import eventBus from '../utils/eventBus';
@@ -33,6 +33,45 @@ function Sources({ sources }) {
   );
 }
 
+// Texte d'article : paragraphes, « ## » pour un intertitre, « - » pour une liste.
+function TexteArticle({ texte }) {
+  const blocs = [];
+  for (const ligne of texte.split('\n').map(l => l.trim()).filter(Boolean)) {
+    const dernier = blocs[blocs.length - 1];
+    if (ligne.startsWith('## ')) blocs.push({ t: 'h', x: ligne.slice(3) });
+    else if (!ligne.startsWith('- ')) blocs.push({ t: 'p', x: ligne });
+    else if (dernier?.t === 'l') dernier.x.push(ligne.slice(2));
+    else blocs.push({ t: 'l', x: [ligne.slice(2)] });
+  }
+  return (
+    <div className="sante-article-texte">
+      {blocs.map((b, i) => {
+        if (b.t === 'h') return <h4 key={i}>{b.x}</h4>;
+        if (b.t === 'p') return <p key={i}>{b.x}</p>;
+        return <ul key={i}>{b.x.map((x, j) => <li key={j}>{x}</li>)}</ul>;
+      })}
+    </div>
+  );
+}
+
+function Article({ a, onRetour, onExercer }) {
+  const haut = useRef(null);
+  useEffect(() => { haut.current?.scrollIntoView({ block: 'start' }); }, []);
+  return (
+    <article ref={haut} className="quiz-question sante-article">
+      <div className="quiz-file-title">{a.theme}</div>
+      <h3 className="sante-article-titre">{a.question}</h3>
+      <TexteArticle texte={a.reponse} />
+      <h4 className="sante-article-sources">Sources</h4>
+      <Sources sources={a.sources} />
+      <div className="sante-actions">
+        <button className="ghost-btn" onClick={onRetour}>Retour</button>
+        {onExercer && <button className="act-btn blue" onClick={onExercer}>S&apos;entraîner sur ce thème</button>}
+      </div>
+    </article>
+  );
+}
+
 function Enonce({ q }) {
   return (
     <>
@@ -47,9 +86,10 @@ function Reponse({ q }) {
   return (
     <div className="quiz-review-card">
       <div className="quiz-review-title">
-        {q.type === 'qcm' ? `Réponse : ${q.reponse.join(', ')}` : 'Réponse'}
+        {q.type === 'article' ? 'Texte' : q.type === 'qcm' ? `Réponse : ${q.reponse.join(', ')}` : 'Réponse'}
       </div>
       {q.type === 'ouverte' && <div className="sante-reponse">{q.reponse}</div>}
+      {q.type === 'article' && <TexteArticle texte={q.reponse} />}
       {q.noteSenegal && <div className="explanation"><strong>Au Sénégal.</strong> {q.noteSenegal}</div>}
       <Sources sources={q.sources} />
     </div>
@@ -194,8 +234,8 @@ function CarteRelecture({ q, onFait }) {
       </p>
       {edition && (
         <label className="sante-edition">
-          {q.type === 'qcm' ? 'Lettres justes, par exemple A,C' : 'Bonne réponse'}
-          <textarea rows={q.type === 'qcm' ? 1 : 4} maxLength={2000} value={texte} onChange={e => setTexte(e.target.value)} />
+          {q.type === 'qcm' ? 'Lettres justes, par exemple A,C' : q.type === 'article' ? 'Texte corrigé (## pour un intertitre, - pour une liste)' : 'Bonne réponse'}
+          <textarea rows={q.type === 'qcm' ? 1 : q.type === 'article' ? 16 : 4} maxLength={q.type === 'article' ? 8000 : 2000} value={texte} onChange={e => setTexte(e.target.value)} />
         </label>
       )}
       <div className="sante-actions">
@@ -209,20 +249,22 @@ function CarteRelecture({ q, onFait }) {
   );
 }
 
+const TYPES = [['', 'Tous'], ['qcm', 'QCM'], ['ouverte', 'Cartes'], ['article', 'Articles']];
 const ETATS = [['a_relire', 'À relire'], ['garder', 'Gardées'], ['corriger', 'Corrigées'], ['jeter', 'Jetées']];
 
 function Relecture({ themes, compte, onChange }) {
   const [theme, setTheme] = useState('');
+  const [type, setType] = useState('');
   const [etat, setEtat] = useState('a_relire');
   const [data, setData] = useState(null);
   const [erreur, setErreur] = useState('');
 
   const charger = useCallback(async () => {
     try {
-      const d = await lireJson(`/api/sante/relecture?${new URLSearchParams({ etat, theme, n: TAILLE })}`);
+      const d = await lireJson(`/api/sante/relecture?${new URLSearchParams({ etat, theme, type, n: TAILLE })}`);
       setData(d); setErreur('');
     } catch (err) { setErreur(err.message); }
-  }, [etat, theme]);
+  }, [etat, theme, type]);
 
   // eslint-disable-next-line react-hooks/set-state-in-effect
   useEffect(() => { charger(); }, [charger]);
@@ -236,12 +278,17 @@ function Relecture({ themes, compte, onChange }) {
 
   return (
     <>
-      <p className="sante-intro">Les étudiants voient une question seulement quand vous l&apos;avez gardée ou corrigée.</p>
+      <p className="sante-intro">Une question ou un article n&apos;apparaît dans l&apos;app que si vous l&apos;avez gardé ou corrigé.</p>
       <div className="sante-filtres">
         <label>Thème
           <select value={theme} onChange={e => setTheme(e.target.value)}>
             <option value="">Tous</option>
             {themes.map(t => <option key={t}>{t}</option>)}
+          </select>
+        </label>
+        <label>Type
+          <select value={type} onChange={e => setType(e.target.value)}>
+            {TYPES.map(([v, nom]) => <option key={v} value={v}>{nom}</option>)}
           </select>
         </label>
         <label>État
@@ -251,7 +298,7 @@ function Relecture({ themes, compte, onChange }) {
         </label>
       </div>
       {erreur && <div className="error-banner" role="alert">{erreur}</div>}
-      {data && !data.questions.length && <p className="sante-intro">Aucune question ici.</p>}
+      {data && !data.questions.length && <p className="sante-intro">Rien à afficher ici.</p>}
       {data?.questions.map(q => <CarteRelecture key={`${q.id}-${etat}`} q={q} onFait={fait} />)}
     </>
   );
@@ -263,9 +310,14 @@ export default function EspaceSante({ isAdmin, demande }) {
   const [erreur, setErreur] = useState('');
   const [onglet, setOnglet] = useState('reviser');
   const [serie, setSerie] = useState(null);
+  const [articles, setArticles] = useState([]);
+  const [article, setArticle] = useState(null);
 
   const charger = useCallback(async () => {
-    try { setInfos(await lireJson('/api/sante/themes')); setErreur(''); }
+    try {
+      const [t, a] = await Promise.all([lireJson('/api/sante/themes'), lireJson('/api/sante/articles').catch(() => ({ articles: [] }))]);
+      setInfos(t); setArticles(a.articles); setErreur('');
+    }
     catch (err) { setErreur(err.message); }
   }, []);
   // eslint-disable-next-line react-hooks/set-state-in-effect
@@ -279,6 +331,7 @@ export default function EspaceSante({ isAdmin, demande }) {
         toast.warn(q ? `Aucune question relue sur « ${q} » pour l'instant.` : 'Aucune question disponible ici.');
         return;
       }
+      setArticle(null);
       setSerie({ questions: d.questions, sujet: theme || q });
     } catch (err) { toast.error(err.message); }
   }, []);
@@ -287,13 +340,16 @@ export default function EspaceSante({ isAdmin, demande }) {
   // eslint-disable-next-line react-hooks/set-state-in-effect
   useEffect(() => { if (demande) lancer(demande); }, [demande, lancer]);
 
+  const themeArticle = article && infos?.themes.find(t => t.theme === article.theme);
+  const rien = infos && !infos.themes.length && !articles.length;
+
   return (
     <>
       <div className="panel-header">
         <div>
           <h2 className="panel-title">Questions de pharmacie</h2>
         </div>
-        {isAdmin && !serie && (
+        {isAdmin && !serie && !article && (
           <div className="sante-onglets" role="group" aria-label="Affichage">
             <button className="ghost-btn" aria-pressed={onglet === 'reviser'} onClick={() => { setOnglet('reviser'); charger(); }}>Réviser</button>
             <button className="ghost-btn" aria-pressed={onglet === 'relire'} onClick={() => setOnglet('relire')}>Relire</button>
@@ -306,18 +362,26 @@ export default function EspaceSante({ isAdmin, demande }) {
 
       {serie && <Serie key={serie.questions.map(q => q.id).join()} questions={serie.questions} sujet={serie.sujet} onFin={() => setSerie(null)} />}
 
-      {infos && !serie && onglet === 'relire' && isAdmin && (
+      {article && !serie && (
+        <Article
+          a={article}
+          onRetour={() => setArticle(null)}
+          onExercer={themeArticle && (() => lancer({ theme: article.theme, type: themeArticle.qcm ? 'qcm' : 'ouverte' }))}
+        />
+      )}
+
+      {infos && !serie && !article && onglet === 'relire' && isAdmin && (
         <Relecture themes={infos.tousThemes || []} compte={infos.relecture} onChange={() => { charger(); eventBus.emit('sante:relue'); }} />
       )}
 
-      {infos && !serie && onglet === 'reviser' && (
+      {infos && !serie && !article && onglet === 'reviser' && (
         <>
           <p className="sante-intro">
-            {infos.themes.length
-              ? 'Des questions relues par un pharmacien, avec leurs sources. Aucun jeton utilisé.'
+            {!rien
+              ? 'Des questions et des articles relus par un pharmacien, avec leurs sources. Aucun jeton utilisé.'
               : 'Les questions sont en cours de relecture par un pharmacien. Elles arriveront ici thème par thème.'}
           </p>
-          {!infos.themes.length && <Vide type="fiole">Bientôt : des questions vérifiées, thème par thème.</Vide>}
+          {rien && <Vide type="fiole">Bientôt : des questions vérifiées, thème par thème.</Vide>}
           <div className="sante-themes">
             {infos.themes.map(t => (
               <div key={t.theme} className="sante-theme">
@@ -330,6 +394,20 @@ export default function EspaceSante({ isAdmin, demande }) {
               </div>
             ))}
           </div>
+          {articles.length > 0 && (
+            <section className="sante-lire">
+              <h3>À lire</h3>
+              <ul>
+                {articles.map(a => (
+                  <li key={a.id}>
+                    <button type="button" onClick={() => setArticle(a)}>
+                      <strong>{a.question}</strong><span>{a.theme}</span>
+                    </button>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
           <p className="sante-credit">
             {infos.credit.texte} <a href={infos.credit.licence} target="_blank" rel="noopener noreferrer">Voir la licence</a>.
             {' '}Pour réviser, pas pour soigner : en pratique, suivez les protocoles nationaux en vigueur.

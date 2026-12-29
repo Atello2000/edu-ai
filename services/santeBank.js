@@ -3,6 +3,7 @@
  *
  * Les questions sont livrées avec le code (content/sante/questions.json).
  * La relecture par un pharmacien est en base (table sante_reviews).
+ * Un article (type « article ») a son titre dans `question` et son texte dans `reponse`.
  * Une question n'est servie aux étudiants que si elle a été gardée ou corrigée,
  * et si son contenu n'a pas changé depuis (version = empreinte du contenu).
  */

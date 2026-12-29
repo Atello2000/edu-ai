@@ -1,9 +1,10 @@
 /**
- * routes/sante.js — Espace santé (questions de pharmacie vérifiées)
+ * routes/sante.js — Espace santé (questions et articles de pharmacie vérifiés)
  *
  * GET  /api/sante/themes         → thèmes et nombre de questions disponibles
  * GET  /api/sante/questions      → tirage au sort (theme, type, q = mots cherchés, n)
- * GET  /api/sante/relecture      → questions à relire (admin)
+ * GET  /api/sante/articles       → articles à lire
+ * GET  /api/sante/relecture      → contenus à relire (admin)
  * PUT  /api/sante/relecture/:id  → garder / corriger / jeter (admin)
  *
  * Aucun appel IA : aucun jeton n'est déduit.
@@ -16,6 +17,7 @@ const bank     = require('../services/santeBank');
 
 const VERDICTS = new Set(['garder', 'corriger', 'jeter']);
 const ETATS    = new Set(['a_relire', ...VERDICTS]);
+const estArticle = q => q.type === 'article';
 
 function requireAdmin(req, res, next) {
   if (!req.user.is_admin) return res.status(403).json({ error: 'Accès refusé.' });
@@ -23,7 +25,7 @@ function requireAdmin(req, res, next) {
 }
 
 // La note du relecteur et l'état de vérification sont internes : jamais envoyés aux étudiants.
-function pourEtudiant({ noteRelecteur, verification, version, etat, mediqal, ...q }) { return q; }
+function pourEtudiant({ noteRelecteur, verification, version, etat, mediqal, fmq, ...q }) { return q; }
 
 async function loadReviews() {
   const { rows } = await pool.query('SELECT question_id, version, verdict, correction FROM sante_reviews');
@@ -39,17 +41,20 @@ router.get('/themes', async (req, res, next) => {
   try {
     const reviews = await loadReviews();
     const themes  = new Map();
+    let articles  = 0;
     const relecture = { a_relire: 0, garder: 0, corriger: 0, jeter: 0 };
     for (const q of bank.QUESTIONS) {
       const review = reviews.get(q.id);
       relecture[bank.etatOf(q, review)]++;
       if (!bank.visible(q, review)) continue;
+      if (estArticle(q)) { articles++; continue; }
       const t = themes.get(q.theme) || { theme: q.theme, qcm: 0, ouverte: 0 };
       t[q.type]++;
       themes.set(q.theme, t);
     }
     const out = {
       themes: [...themes.values()].sort((a, b) => a.theme.localeCompare(b.theme, 'fr')),
+      articles,
       credit: bank.CREDIT,
     };
     if (req.user.is_admin) {
@@ -67,11 +72,23 @@ router.get('/questions', async (req, res, next) => {
     const n = borne(req.query.n, 10, 30);
     const reviews = await loadReviews();
     const choix = bank.QUESTIONS.filter(q =>
+      !estArticle(q) &&
       bank.visible(q, reviews.get(q.id)) &&
       (!theme || q.theme === theme) &&
       (!type || q.type === type) &&
       bank.contient(q, mots));
     res.json({ questions: bank.shuffle(choix).slice(0, n).map(q => pourEtudiant(bank.present(q, reviews.get(q.id)))) });
+  } catch (err) { next(err); }
+});
+
+router.get('/articles', async (req, res, next) => {
+  try {
+    const reviews = await loadReviews();
+    res.json({
+      articles: bank.QUESTIONS
+        .filter(q => estArticle(q) && bank.visible(q, reviews.get(q.id)))
+        .map(q => pourEtudiant(bank.present(q, reviews.get(q.id)))),
+    });
   } catch (err) { next(err); }
 });
 
@@ -82,7 +99,8 @@ router.get('/relecture', requireAdmin, async (req, res, next) => {
     const reviews = await loadReviews();
     const liste = bank.QUESTIONS.filter(q =>
       bank.etatOf(q, reviews.get(q.id)) === etat &&
-      (!req.query.theme || q.theme === req.query.theme));
+      (!req.query.theme || q.theme === req.query.theme) &&
+      (!req.query.type || q.type === req.query.type));
     res.json({
       total: liste.length,
       questions: liste.slice(0, n).map(q => ({
@@ -104,7 +122,7 @@ router.put('/relecture/:id', requireAdmin, async (req, res, next) => {
 
   let correction = null;
   if (verdict === 'corriger') {
-    correction = String(req.body.correction || '').trim().slice(0, 2000);
+    correction = String(req.body.correction || '').trim().slice(0, estArticle(q) ? 8000 : 2000);
     if (!correction) return res.status(400).json({ error: 'Écrivez la bonne réponse.' });
     if (q.type === 'qcm') {
       const lettres = bank.parseLettres(correction, q);

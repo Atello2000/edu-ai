@@ -36,6 +36,7 @@ const app  = require('../app');
 const bank = require('../services/santeBank');
 const qcm     = bank.QUESTIONS.find(q => q.type === 'qcm');
 const ouverte = bank.QUESTIONS.find(q => q.type === 'ouverte');
+const article = bank.QUESTIONS.find(q => q.type === 'article');
 const relire = (q, body) => request(app).put(`/api/sante/relecture/${q.id}`).send({ version: q.version, ...body });
 
 beforeEach(() => { mockReviews.clear(); mockAdmin = false; });
@@ -49,6 +50,47 @@ describe('contenu de la banque', () => {
       else expect(typeof q.reponse === 'string' && q.reponse.length > 0).toBe(true);
       for (const s of q.sources) if (s.url) expect(s.url).toMatch(/^https:\/\//);
     }
+  });
+});
+
+describe('sources', () => {
+  it('chaque question reprise ou article a au moins une source avec un lien', () => {
+    for (const q of bank.QUESTIONS.filter(x => x.fmq || !x.mediqal))
+      expect({ id: q.id, ok: q.sources.some(s => s.url) }).toEqual({ id: q.id, ok: true });
+  });
+});
+
+describe('articles', () => {
+  const garder = () => mockReviews.set(article.id, { question_id: article.id, version: article.version, verdict: 'garder', correction: null });
+
+  it('restent cachés tant qu\'ils ne sont pas relus', async () => {
+    expect((await request(app).get('/api/sante/articles')).body.articles).toEqual([]);
+  });
+
+  it('une fois gardés, se lisent sans note interne et ne tombent jamais dans une série', async () => {
+    garder();
+    const lus = (await request(app).get('/api/sante/articles')).body.articles;
+    expect(lus.map(a => a.id)).toEqual([article.id]);
+    expect(lus[0].reponse).toBe(article.reponse);
+    expect(lus[0].noteRelecteur).toBeUndefined();
+    const themes = (await request(app).get('/api/sante/themes')).body;
+    expect(themes.themes).toEqual([]);
+    expect(themes.articles).toBe(1);
+    expect((await request(app).get('/api/sante/questions')).body.questions).toEqual([]);
+  });
+
+  it('se corrigent avec un texte long', async () => {
+    mockAdmin = true;
+    const texte = 'mot '.repeat(1000).trim();
+    expect((await relire(article, { verdict: 'corriger', correction: texte })).status).toBe(200);
+    expect((await request(app).get('/api/sante/articles')).body.articles[0].reponse).toBe(texte);
+  });
+
+  it('se filtrent dans la relecture', async () => {
+    mockAdmin = true;
+    const res = await request(app).get('/api/sante/relecture').query({ type: 'article' });
+    expect(res.body.questions.every(q => q.type === 'article')).toBe(true);
+    expect(res.body.total).toBe(bank.QUESTIONS.filter(q => q.type === 'article').length);
   });
 });
 
