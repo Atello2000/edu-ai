@@ -1997,6 +1997,17 @@ kbd {
 .dash-qaction-label { font:600 .82rem 'Outfit',sans-serif; color:var(--text); }
 .dash-qaction-hint { font-family:'DM Mono',monospace; font-size:.62rem; color:var(--muted); }
 
+.dash-sante {
+  display:flex; align-items:center; gap:1rem; width:100%; text-align:left;
+  padding:1rem 1.1rem; margin-bottom:2rem; border-radius:14px;
+  background:var(--surface); border:1px solid var(--border); cursor:pointer;
+  transition:border-color .2s ease;
+}
+.dash-sante:hover { border-color:var(--gold); }
+.dash-sante .dash-qaction-icon { background:var(--gold-bg); color:var(--gold); flex-shrink:0; }
+.dash-sante-titre { display:block; font:600 .95rem 'Outfit',sans-serif; color:var(--text); }
+.dash-sante-texte { display:block; font:400 .82rem 'Outfit',sans-serif; color:var(--muted); margin-top:.15rem; }
+
 .dq-purple { border-color:rgba(167,139,250,.25); }
 .dq-purple:hover { border-color:var(--purple); }
 .dq-purple .dash-qaction-icon { background:var(--purple-bg); color:var(--purple); }

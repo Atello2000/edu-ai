@@ -38,6 +38,7 @@ const SocraticSection      = lazy(() => import('../components/SocraticSection.js
 const StudyPlanSection     = lazy(() => import('../components/StudyPlanSection.jsx'));
 const PredictSection       = lazy(() => import('../components/PredictSection.jsx'));
 const ErrorAnalysisSection = lazy(() => import('../components/ErrorAnalysisSection.jsx'));
+const EspaceSante          = lazy(() => import('../components/EspaceSante.jsx'));
 import toast from '../utils/toast';
 import PlansModal from '../components/PlansModal';
 import eventBus from '../utils/eventBus';
@@ -186,6 +187,7 @@ export default function AppPage() {
   const handleDashStats    = useCallback(() => setActivePanel('stats-panel'), []);
   const handleDashFolders  = useCallback(() => setActivePanel('folders-panel'), []);
   const handleDashLibrary  = useCallback(() => setActivePanel('library-panel'), []);
+  const handleDashSante    = useCallback(() => setActivePanel('sante-panel'), []);
 
   // ── Révision SRS depuis le dashboard ──────────────────────────────────────
   const handleSRSReview = useCallback(() => {
@@ -690,6 +692,7 @@ export default function AppPage() {
             onContinue={handleDashContinue}
             onFolders={handleDashFolders}
             onLibrary={handleDashLibrary}
+            onSante={handleDashSante}
             onHistory={handleDashHistory}
             onStats={handleDashStats}
             onLastSession={setLastSession}
@@ -697,6 +700,15 @@ export default function AppPage() {
             onSRSReview={handleSRSReview}
           />
         </div>
+
+        {/* ESPACE SANTÉ */}
+        {mountedPanels.has('sante-panel') && <div className={`panel${activePanel !== 'sante-panel' ? ' hidden' : ''}`} id="sante-panel">
+          <ErrorBoundary>
+            <Suspense fallback={<div className="loader-inline"><div className="spinner" style={{width:20,height:20}}/></div>}>
+              <EspaceSante isAdmin={!!user?.is_admin} />
+            </Suspense>
+          </ErrorBoundary>
+        </div>}
 
         {/* STATISTIQUES */}
         <div className={`panel${activePanel !== 'stats-panel' ? ' hidden' : ''}`} id="stats-panel">

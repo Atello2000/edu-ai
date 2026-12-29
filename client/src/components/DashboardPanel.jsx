@@ -1,3 +1,5 @@
+import { useState, useEffect } from 'react';
+import { apiFetch } from '../utils/apiFetch';
 import DashboardStats from './DashboardStats.jsx';
 import ForYouSection from './ForYouSection.jsx';
 import ActivitySection from './ActivitySection.jsx';
@@ -11,9 +13,22 @@ import eventBus from '../utils/eventBus';
  */
 export default function DashboardPanel({
   greeting, user, lastSession, activityKey,
-  onUpload, onContinue, onFolders, onLibrary, onHistory, onStats,
+  onUpload, onContinue, onFolders, onLibrary, onSante, onHistory, onStats,
   onLastSession, onActivity, onSRSReview,
 }) {
+  // Espace santé : caché aux étudiants tant qu'aucune question n'a été validée.
+  const isAdmin = !!user?.is_admin;
+  const [santeOuvert, setSanteOuvert] = useState(false);
+  useEffect(() => {
+    if (!user || isAdmin) return undefined;
+    let actif = true;
+    apiFetch('/api/sante/themes')
+      .then(res => (res.ok ? res.json() : null))
+      .then(d => { if (actif) setSanteOuvert(!!d?.themes?.length); })
+      .catch(() => {});
+    return () => { actif = false; };
+  }, [user, isAdmin]);
+
   return (
     <>
       <div className="dash-greeting">
@@ -44,6 +59,13 @@ export default function DashboardPanel({
           <span className="dash-qaction-hint">Tous les cours</span>
         </button>
       </div>
+      {(isAdmin || santeOuvert) && <button className="dash-sante" onClick={onSante}>
+        <span className="dash-qaction-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M10.5 20.5 3.5 13.5a5 5 0 0 1 7-7l7 7a5 5 0 0 1-7 7z"/><path d="m8.5 8.5 7 7"/></svg></span>
+        <span>
+          <span className="dash-sante-titre">Espace santé</span>
+          <span className="dash-sante-texte">Questions de pharmacie avec leurs sources</span>
+        </span>
+      </button>}
       <div className="dash-stats-row">
         <div className="panel-header" style={{ marginBottom: '.5rem' }}>
           <div className="panel-label">Progression</div>

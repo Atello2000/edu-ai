@@ -273,7 +273,16 @@ async function initSchema() {
     { id: 'idx_refresh_tokens_user', sql: "CREATE INDEX IF NOT EXISTS idx_refresh_tokens_user ON refresh_tokens(user_id)" },
     { id: 'idx_refresh_tokens_expires', sql: "CREATE INDEX IF NOT EXISTS idx_refresh_tokens_expires ON refresh_tokens(expires_at)" },
     // Passage de 40 → 80 jetons pour les utilisateurs free existants (bêta).
-    { id: 'free_jetons_80', sql: "UPDATE users SET jetons = GREATEST(jetons, 80) WHERE plan = 'free'" }
+    { id: 'free_jetons_80', sql: "UPDATE users SET jetons = GREATEST(jetons, 80) WHERE plan = 'free'" },
+    // Espace santé : décision du pharmacien relecteur, une ligne par question.
+    { id: 'create_sante_reviews', sql: `CREATE TABLE IF NOT EXISTS sante_reviews (
+      question_id TEXT PRIMARY KEY,
+      version     TEXT NOT NULL,
+      verdict     TEXT NOT NULL CHECK (verdict IN ('garder','corriger','jeter')),
+      correction  TEXT,
+      reviewer_id INTEGER REFERENCES users(id) ON DELETE SET NULL,
+      updated_at  TIMESTAMPTZ NOT NULL DEFAULT NOW()
+    )` }
   ];
 
   const EXPECTED_CODES = new Set(['42701', '42P07', '42710']);
