@@ -62966,6 +62966,161 @@
    "niveau": "M1"
   },
   {
+   "id": "t1535",
+   "type": "qcm",
+   "theme": "Tuberculose",
+   "cas": "",
+   "question": "Quel antituberculeux empêche la fabrication des acides mycoliques ?",
+   "options": [
+    "L’isoniazide",
+    "L’éthambutol",
+    "La rifampicine",
+    "La streptomycine",
+    "Le pyrazinamide"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 7.5",
+     "url": "https://openstax.org/books/pharmacology/pages/7-5-introduction-to-tuberculosis-and-antitubercular-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1536",
+   "type": "qcm",
+   "theme": "Tuberculose",
+   "cas": "",
+   "question": "Quel examen surveiller en priorité sous éthambutol ?",
+   "options": [
+    "L’audition",
+    "L’odorat",
+    "La vision",
+    "La glycémie",
+    "La densité osseuse"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 7.5",
+     "url": "https://openstax.org/books/pharmacology/pages/7-5-introduction-to-tuberculosis-and-antitubercular-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1537",
+   "type": "qcm",
+   "theme": "Tuberculose",
+   "cas": "",
+   "question": "Quel antituberculeux augmente l’acide urique dans le sang ?",
+   "options": [
+    "L’isoniazide",
+    "La rifampicine",
+    "Le pyrazinamide",
+    "La rifabutine",
+    "La streptomycine"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 7.5",
+     "url": "https://openstax.org/books/pharmacology/pages/7-5-introduction-to-tuberculosis-and-antitubercular-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1538",
+   "type": "qcm",
+   "theme": "Tuberculose",
+   "cas": "",
+   "question": "Un patient traité pour la tuberculose a les urines orange. Quel médicament l’explique ?",
+   "options": [
+    "L’isoniazide",
+    "La rifampicine",
+    "L’éthambutol",
+    "Le pyrazinamide",
+    "La streptomycine"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 7.5",
+     "url": "https://openstax.org/books/pharmacology/pages/7-5-introduction-to-tuberculosis-and-antitubercular-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1539",
+   "type": "qcm",
+   "theme": "Tuberculose",
+   "cas": "",
+   "question": "Quelle rifamycine est la moins inductrice des enzymes du foie ?",
+   "options": [
+    "La rifabutine",
+    "La rifampicine",
+    "La rifapentine",
+    "Elles sont toutes égales",
+    "Aucune n’est inductrice"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 7.5",
+     "url": "https://openstax.org/books/pharmacology/pages/7-5-introduction-to-tuberculosis-and-antitubercular-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
    "id": "t1624",
    "type": "qcm",
    "theme": "Hématologie",
@@ -63038,6 +63193,105 @@
     "L’ankylostomiase",
     "Le rhume"
    ]
+  },
+  {
+   "id": "t1626",
+   "type": "qcm",
+   "theme": "Tuberculose",
+   "cas": "",
+   "question": "Quels signes doivent faire penser à une tuberculose pulmonaire ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : tuberculose",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/tuberculosis",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "Une toux prolongée",
+    "Des sueurs la nuit",
+    "Un amaigrissement",
+    "Une prise de poids"
+   ]
+  },
+  {
+   "id": "t1627",
+   "type": "qcm",
+   "theme": "Tuberculose",
+   "cas": "",
+   "question": "Une personne atteinte d’une infection tuberculeuse latente est-elle contagieuse ?",
+   "options": [
+    "Oui, surtout la nuit",
+    "Oui, mais par la salive seulement",
+    "Oui, pendant deux mois",
+    "Non, et elle ne se sent pas malade",
+    "Oui, par le sang"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : tuberculose",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/tuberculosis",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1628",
+   "type": "qcm",
+   "theme": "Tuberculose",
+   "cas": "",
+   "question": "Quel est le danger d’un traitement antituberculeux arrêté trop tôt ?",
+   "options": [
+    "Le vaccin devient inutile",
+    "Le bacille devient résistant",
+    "Le foie grossit",
+    "Le vaccin BCG perd son effet",
+    "La peau se tache"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : tuberculose",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/tuberculosis",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
   },
   {
    "id": "t1641",
