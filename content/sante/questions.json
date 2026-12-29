@@ -14658,7 +14658,7 @@
    "cas": "",
    "question": "Comment la sitagliptine agit-elle ?",
    "options": [
-    "Elle retarde la digestion des glucides",
+    "Elle retarde la digestion des glucides en bloquant les alpha-glucosidases",
     "Elle augmente les taux des incrétines actives, comme le GLP-1",
     "Elle bloque la réabsorption rénale du glucose",
     "Elle inhibe la pompe à protons",
@@ -15416,7 +15416,7 @@
    "question": "Qu'est-ce qu'un pharmacophore ?",
    "options": [
     "La forme galénique qui protège le principe actif",
-    "Le métabolite inactif éliminé par le rein",
+    "Le métabolite inactif obtenu après les réactions de phase I et de phase II, puis éliminé par le rein dans les urines",
     "L'ensemble des caractéristiques stériques et électroniques nécessaires à l'interaction optimale avec la cible",
     "L'excipient qui améliore l'absorption",
     "La protéine qui transporte le médicament dans le sang"
@@ -15447,7 +15447,7 @@
    "cas": "",
    "question": "Quelle est la définition d'une prodrogue ?",
    "options": [
-    "Un composé qui n'est jamais métabolisé",
+    "Un composé actif tel quel, que l'organisme élimine sans jamais le métaboliser ni le transformer",
     "Un placebo utilisé dans un essai clinique",
     "Un composé qui doit subir une biotransformation avant d'exercer son effet pharmacologique",
     "Un médicament vendu sans ordonnance",
@@ -15504,7 +15504,7 @@
    "options": [
     "Modifier un composé actif pour qu'il ait les propriétés physicochimiques, pharmacocinétiques et toxicologiques voulues en clinique",
     "Fixer le prix du médicament",
-    "Surveiller les effets rares après la mise sur le marché",
+    "Surveiller les effets indésirables rares chez les patients pendant plusieurs années après la mise sur le marché du médicament",
     "Choisir le nom commercial",
     "Comparer le médicament à un placebo chez des milliers de patients"
    ],
@@ -15590,7 +15590,7 @@
    "cas": "",
    "question": "Dans une dénomination commune internationale, que signale le segment « -pril » ?",
    "options": [
-    "Un inhibiteur calcique",
+    "Un inhibiteur calcique de la famille des dihydropyridines, actif sur les vaisseaux",
     "Un antifongique",
     "Un inhibiteur de l'enzyme de conversion de l'angiotensine",
     "Un antagoniste H2",
@@ -15693,7 +15693,7 @@
    "question": "Dans le vocabulaire de la chimie médicinale, qu'est-ce qu'un « soft drug » ?",
    "options": [
     "Un composé dégradé dans l'organisme en métabolites prévisibles, non toxiques et inactifs, après avoir agi",
-    "Un composé qui n'est pas métabolisable",
+    "Un composé que l'organisme ne peut pas métaboliser et qui est éliminé tel quel, sans aucune transformation",
     "Un médicament sous forme de capsule molle",
     "Une drogue récréative peu puissante",
     "Un médicament réservé à l'enfant"
@@ -15725,7 +15725,7 @@
    "question": "Comment la néostigmine agit-elle ?",
    "options": [
     "Elle bloque les récepteurs muscariniques",
-    "Elle bloque les récepteurs nicotiniques",
+    "Elle bloque les récepteurs nicotiniques et provoque un relâchement des muscles",
     "Elle inhibe les cholinestérases et prolonge les effets de l'acétylcholine",
     "Elle empêche la libération d'acétylcholine",
     "Elle stimule les récepteurs bêta-2"
@@ -16080,7 +16080,7 @@
     "Seulement les récepteurs alpha",
     "Seulement les récepteurs bêta-2",
     "Les récepteurs alpha et bêta-adrénergiques",
-    "Les récepteurs muscariniques",
+    "Les récepteurs muscariniques et nicotiniques seulement",
     "Les récepteurs H1 de l'histamine"
    ],
    "reponse": [
@@ -16392,7 +16392,7 @@
    "cas": "",
    "question": "Quelle est la principale action de la méthylergométrine ?",
    "options": [
-    "Elle relâche l'utérus",
+    "Elle relâche l'utérus et retarde le déclenchement de l'accouchement",
     "Elle freine la sécrétion de prolactine",
     "Elle augmente le tonus et les contractions de l'utérus",
     "Elle dilate les coronaires",
@@ -16459,7 +16459,7 @@
    "options": [
     "Un blocage des récepteurs H1",
     "Une action agoniste sur les récepteurs 5-HT1B et 5-HT1D",
-    "Une inhibition de la cyclo-oxygénase",
+    "Une inhibition de la cyclo-oxygénase et de la synthèse des prostaglandines",
     "Un blocage des canaux sodiques",
     "Une stimulation des récepteurs bêta-2"
    ],
@@ -16699,7 +16699,7 @@
    "question": "Comment la clonidine abaisse-t-elle la pression artérielle ?",
    "options": [
     "Elle bloque les récepteurs AT1",
-    "Elle inhibe l'enzyme de conversion",
+    "Elle inhibe l'enzyme de conversion et réduit la formation d'angiotensine II",
     "Elle bloque les canaux calciques des vaisseaux",
     "Elle agit sur les récepteurs alpha-2 centraux et réduit le tonus sympathique",
     "Elle bloque les récepteurs bêta-1 du cœur"
@@ -16814,7 +16814,7 @@
    "cas": "",
    "question": "Quelles sont les caractéristiques de la toux liée aux IEC ?",
    "options": [
-    "Elle est grasse et fébrile",
+    "Elle est grasse, fébrile et accompagnée de crachats jaunes abondants",
     "Elle est sèche, persistante et disparaît à l'arrêt du traitement",
     "Elle ne survient que la nuit chez l'enfant",
     "Elle persiste toujours après l'arrêt",
@@ -17041,7 +17041,7 @@
    "cas": "",
    "question": "Quels récepteurs l'urapidil bloque-t-il en périphérie ?",
    "options": [
-    "Les récepteurs bêta-1",
+    "Les récepteurs bêta-1 adrénergiques des cellules du cœur",
     "Les récepteurs AT1",
     "Les récepteurs alpha-adrénergiques post-synaptiques",
     "Les récepteurs muscariniques",
@@ -17077,7 +17077,7 @@
     "Le récepteur nicotinique",
     "Le complexe récepteur du GABA, qui module l'ouverture du canal chlore",
     "Le transporteur de la sérotonine",
-    "Le récepteur D2 de la dopamine"
+    "Le récepteur D2 de la dopamine, qui module la production d'AMP cyclique"
    ],
    "reponse": [
     "C"
@@ -17199,7 +17199,7 @@
    "cas": "",
    "question": "Pourquoi l'oxazépam est-il peu modifié en cas de cirrhose ou chez le sujet âgé ?",
    "options": [
-    "Il n'est pas absorbé par l'intestin",
+    "Il n'est pas absorbé par l'intestin et reste donc entièrement dans le tube digestif",
     "Il est transformé en diazépam",
     "Il est éliminé par les poumons",
     "Il ne franchit pas la barrière hémato-encéphalique",
@@ -17232,7 +17232,7 @@
    "question": "Quelle est la durée maximale de traitement par zolpidem ?",
    "options": [
     "3 jours",
-    "12 semaines",
+    "12 semaines, diminution de la dose comprise",
     "6 mois",
     "4 semaines, diminution de la dose comprise",
     "Il n'y a pas de limite"
@@ -17686,7 +17686,7 @@
    "question": "Quels signes évoquent un syndrome sérotoninergique ?",
    "options": [
     "Agitation, tremblements et hyperthermie",
-    "Toux sèche et angio-œdème",
+    "Toux sèche, angio-œdème et baisse de la tension",
     "Goût amer et constipation",
     "Gynécomastie et crampes",
     "Jaunisse et prurit isolés"
@@ -17881,7 +17881,7 @@
    "options": [
     "Un dosage quotidien de la glycémie",
     "Des numérations régulières, à cause du risque d'agranulocytose",
-    "Un dosage hebdomadaire de la créatinine",
+    "Un dosage hebdomadaire de la créatinine, à cause du risque d'insuffisance rénale",
     "Une mesure de l'INR",
     "Aucune surveillance"
    ],
@@ -18037,7 +18037,7 @@
    "cas": "",
    "question": "Que mesure la dose infectante 50 (DI50) ?",
    "options": [
-    "Le nombre de germes qui tue 50 % des animaux",
+    "Le nombre de germes nécessaire pour tuer 50 % des animaux inoculés en quelques jours",
     "La dose d'antibiotique qui guérit 50 % des malades",
     "Le pourcentage de porteurs sains",
     "Le nombre de germes nécessaire pour infecter 50 % des animaux inoculés",
@@ -18073,7 +18073,7 @@
     "À coaguler le plasma",
     "À fixer le germe sur des récepteurs des cellules de l'hôte",
     "À former des spores",
-    "À dégrader les antibiotiques"
+    "À dégrader les antibiotiques avant leur entrée dans la bactérie"
    ],
    "reponse": [
     "C"
@@ -18391,7 +18391,7 @@
    "options": [
     "Elle se fixe sur la région constante des anticorps",
     "Elle détruit le complément",
-    "Elle dégrade la fibrine",
+    "Elle dégrade la fibrine qui entoure le foyer d'infection",
     "Elle bloque la synthèse de l'ADN",
     "Elle neutralise la pénicilline"
    ],
@@ -18861,7 +18861,7 @@
    "cas": "",
    "question": "Comment les pneumocoques se transmettent-ils ?",
    "options": [
-    "Par l'eau de boisson",
+    "Par l'eau de boisson et les aliments souillés par des selles humaines",
     "Par les particules respiratoires et les sécrétions de la gorge",
     "Par piqûre de moustique",
     "Par la viande mal cuite",
@@ -19458,7 +19458,7 @@
    "cas": "",
    "question": "Quel est le réservoir de Salmonella typhi ?",
    "options": [
-    "Les volailles",
+    "Les volailles et les œufs",
     "Les reptiles",
     "L'être humain seulement",
     "Les bovins",
@@ -19681,7 +19681,7 @@
    "question": "Quelle cellule la toxine de Shiga vise-t-elle ?",
    "options": [
     "Le globule rouge",
-    "Le neurone moteur",
+    "Le neurone moteur de la corne antérieure de la moelle",
     "La cellule bêta du pancréas",
     "Le lymphocyte B",
     "La cellule endothéliale des petits vaisseaux"
@@ -19712,7 +19712,7 @@
    "cas": "",
    "question": "Comment la toxine de Shiga agit-elle dans la cellule ?",
    "options": [
-    "Elle augmente l'AMPc",
+    "Elle augmente l'AMPc et fait sortir l'eau et le chlore dans l'intestin",
     "Elle ouvre des pores dans la membrane",
     "Elle bloque la libération d'acétylcholine",
     "Elle bloque la synthèse des protéines au niveau du ribosome",
@@ -19748,7 +19748,7 @@
     "Shigella dysenteriae de type 1",
     "Toutes les espèces",
     "Aucune",
-    "Salmonella typhi"
+    "Salmonella typhi, et non une Shigella"
    ],
    "reponse": [
     "B"
@@ -19886,7 +19886,7 @@
    "cas": "",
    "question": "Quel est le traitement de la plupart des cas de choléra ?",
    "options": [
-    "Un antibiotique injectable",
+    "Un antibiotique injectable pendant dix jours",
     "Un antidiarrhéique",
     "Un corticoïde",
     "Un antiviral",
@@ -19960,7 +19960,7 @@
     "Elle est détruite par la salive",
     "Elle ne se fixe qu'au poumon",
     "La bactérie est tuée par l'acidité de l'estomac",
-    "Elle est éliminée par le foie"
+    "Elle est éliminée par le foie avant d'atteindre l'intestin"
    ],
    "reponse": [
     "D"
@@ -20345,7 +20345,7 @@
    "question": "Quel est le seul traitement recommandé par l'OMS pour la syphilis de la femme enceinte ?",
    "options": [
     "La doxycycline",
-    "L'azithromycine",
+    "L'azithromycine par voie orale en une seule prise",
     "La ceftriaxone",
     "Le métronidazole",
     "La benzathine benzylpénicilline"
@@ -20462,7 +20462,7 @@
    "options": [
     "Ils ont une paroi de peptidoglycane",
     "Ils ont de l'ADN et de l'ARN",
-    "Ils ont une enveloppe lipidique",
+    "Ils ont une enveloppe lipidique issue de la cellule infectée",
     "Ils ont besoin d'une cellule hôte pour se multiplier",
     "Ils sont sensibles aux antibiotiques"
    ],
@@ -20492,7 +20492,7 @@
    "cas": "",
    "question": "D'où vient l'enveloppe d'un virus ?",
    "options": [
-    "De la paroi d'une bactérie",
+    "De la paroi d'une bactérie voisine infectée",
     "Du génome viral seul",
     "D'une membrane de la cellule hôte",
     "Du plasma sanguin",
@@ -20872,7 +20872,7 @@
    "cas": "",
    "question": "Que devient le plus souvent une infection à HPV à risque élevé ?",
    "options": [
-    "Elle évolue toujours vers un cancer",
+    "Elle évolue toujours vers un cancer en quelques mois",
     "Elle est éliminée par le système immunitaire",
     "Elle devient une hépatite",
     "Elle entraîne toujours des verrues",
@@ -21032,7 +21032,7 @@
     "Dans les 24 heures après la naissance",
     "À 6 mois",
     "À 1 an",
-    "À l'entrée à l'école",
+    "À l'entrée à l'école, vers l'âge de six ans",
     "À l'adolescence"
    ],
    "reponse": [
@@ -21478,7 +21478,7 @@
     "L'Afghanistan et le Pakistan",
     "Le Sénégal et le Mali",
     "L'Inde et le Népal",
-    "Le Nigéria et le Tchad",
+    "Le Nigéria, le Tchad et le Cameroun",
     "Le Brésil et le Pérou"
    ],
    "reponse": [
@@ -21589,7 +21589,7 @@
     "Vaccination seule, au bout d'un mois",
     "Antibiotique seul",
     "Nettoyage, vaccination immédiate et immunoglobulines ou anticorps monoclonaux",
-    "Aucune mesure si le chien paraît sain"
+    "Aucune mesure si le chien paraît sain et si la plaie est petite et bien nettoyée"
    ],
    "reponse": [
     "D"
@@ -22070,7 +22070,7 @@
     "La rougeole",
     "Les oreillons",
     "La poliomyélite",
-    "Tous les virus"
+    "Tous les virus qui donnent une éruption"
    ],
    "reponse": [
     "A"
@@ -22289,7 +22289,7 @@
    "question": "En quelles cellules les monocytes se différencient-ils ?",
    "options": [
     "En plasmocytes",
-    "En polynucléaires neutrophiles",
+    "En polynucléaires neutrophiles et en éosinophiles",
     "En lymphocytes NK",
     "En plaquettes",
     "En macrophages et en cellules dendritiques"
@@ -22478,7 +22478,7 @@
    "cas": "",
    "question": "Qu'est-ce qu'un épitope ?",
    "options": [
-    "La partie constante de l'anticorps",
+    "La partie constante de l'anticorps fixée par les phagocytes",
     "Une cellule présentatrice",
     "La partie de l'antigène reconnue par l'anticorps",
     "Une protéine du complément",
@@ -22578,7 +22578,7 @@
     "Une protéine virale",
     "Une anatoxine",
     "Un polysaccharide de capsule bactérienne",
-    "Une enzyme bactérienne",
+    "Une enzyme sécrétée par une bactérie intestinale",
     "Une albumine étrangère"
    ],
    "reponse": [
@@ -22866,7 +22866,7 @@
    "question": "Quelle classe d'anticorps domine dans le mucus ?",
    "options": [
     "Les IgG",
-    "Les IgM",
+    "Les IgM pentamériques",
     "Les IgD",
     "Les IgE",
     "Les IgA sécrétoires"
@@ -22900,7 +22900,7 @@
     "Les globules rouges",
     "Les mastocytes et les basophiles",
     "Les plaquettes",
-    "Les hépatocytes",
+    "Les hépatocytes et les cellules du rein",
     "Les neurones"
    ],
    "reponse": [
@@ -22932,7 +22932,7 @@
     "Sa région variable",
     "La région constante de ses chaînes lourdes",
     "L'épitope reconnu",
-    "Sa concentration dans le sang",
+    "Sa concentration dans le sang au moment du dosage",
     "Le type de cellule infectée"
    ],
    "reponse": [
@@ -23033,7 +23033,7 @@
    "options": [
     "Leurs cytokines activent les lymphocytes B et orientent la production d'anticorps",
     "Ils sécrètent les anticorps",
-    "Ils tuent les cellules infectées",
+    "Ils tuent directement les cellules infectées avec la perforine et les granzymes",
     "Ils phagocytent les bactéries",
     "Ils forment le complexe d'attaque membranaire"
    ],
@@ -23064,7 +23064,7 @@
    "question": "Qu'est-ce que la commutation de classe ?",
    "options": [
     "Le changement d'épitope reconnu",
-    "La transformation d'un lymphocyte B en lymphocyte T",
+    "La transformation d'un lymphocyte B en lymphocyte T au contact de l'antigène",
     "Le passage d'une classe d'anticorps à une autre, avec la même spécificité",
     "La destruction des anticorps",
     "Le passage d'un anticorps dans le lait"
@@ -23285,7 +23285,7 @@
    "cas": "",
    "question": "Que recherche le test de Coombs direct ?",
    "options": [
-    "Des anticorps libres contre un virus",
+    "Des anticorps libres dans le plasma, dirigés contre un virus récent",
     "Le groupe ABO",
     "Le nombre de plaquettes",
     "Des anticorps ou du complément fixés sur les globules rouges",
@@ -23359,7 +23359,7 @@
     "Si le donneur est anémié",
     "Si le receveur a de la fièvre",
     "Le taux de fer du donneur",
-    "La durée de vie des plaquettes"
+    "Combien de temps les plaquettes du donneur vivront dans le sang du receveur"
    ],
    "reponse": [
     "A"
@@ -23410,7 +23410,7 @@
    "cas": "",
    "question": "Que reconnaît le récepteur des lymphocytes T ?",
    "options": [
-    "Un antigène libre dans le plasma",
+    "Un antigène libre dans le plasma, sans l'aide d'une autre cellule",
     "La région Fc d'un anticorps",
     "Un antigène apprêté et présenté par une molécule du CMH",
     "Un polysaccharide libre",
@@ -23541,7 +23541,7 @@
    "options": [
     "Il détruit les anticorps",
     "Il active un très grand nombre de lymphocytes T sans spécificité",
-    "Il bloque toutes les cytokines",
+    "Il bloque toutes les cytokines et empêche la réponse inflammatoire",
     "Il empêche la phagocytose",
     "Il se fixe sur l'ADN"
    ],
@@ -23574,7 +23574,7 @@
     "Par des anticorps",
     "Par phagocytose",
     "Par la perforine et les granzymes, qui provoquent l'apoptose",
-    "Par le complexe d'attaque membranaire",
+    "Par le complexe d'attaque membranaire, qui perce sa membrane cellulaire",
     "Par l'histamine"
    ],
    "reponse": [
@@ -23705,7 +23705,7 @@
    "cas": "",
    "question": "Que permet la présentation croisée ?",
    "options": [
-    "Fabriquer des anticorps sans lymphocyte B",
+    "Fabriquer des anticorps très spécifiques sans l'aide d'aucun lymphocyte B ni d'aucun lymphocyte T",
     "Transférer des anticorps au fœtus",
     "Activer le complément sans antigène",
     "Présenter un antigène venu de l'extérieur par le CMH I et activer des lymphocytes CD8",
@@ -23931,7 +23931,7 @@
     "Une absence de plaquettes",
     "Un défaut de la NADPH oxydase des phagocytes",
     "Un excès d'histamine",
-    "Un défaut du CMH I"
+    "Un défaut du CMH I sur les cellules présentatrices"
    ],
    "reponse": [
     "C"
@@ -24017,7 +24017,7 @@
     "La production d'anticorps seulement",
     "La production d'anticorps et l'activation de lymphocytes T",
     "L'activation des plaquettes",
-    "Une immunité passive",
+    "Une immunité passive par transfert d'anticorps déjà formés",
     "Aucune mémoire immunitaire"
    ],
    "reponse": [
@@ -24119,7 +24119,7 @@
    "options": [
     "Des protéines solubles qui servent de messagers entre les cellules",
     "Des anticorps de membrane",
-    "Des enzymes digestives",
+    "Des enzymes digestives qui dégradent les protéines des aliments",
     "Des lipides de réserve",
     "Des récepteurs du CMH"
    ],
@@ -24347,7 +24347,7 @@
    "cas": "",
    "question": "De quoi est formée la molécule du CMH de classe I ?",
    "options": [
-    "De deux chaînes lourdes d'anticorps",
+    "De deux chaînes lourdes et de deux chaînes légères d'anticorps",
     "D'une chaîne alpha et de la bêta-2-microglobuline",
     "De deux chaînes alpha",
     "De cinq monomères",
@@ -24635,7 +24635,7 @@
    "options": [
     "Il fabrique des anticorps",
     "Il active les plaquettes",
-    "Il neutralise les toxines",
+    "Il neutralise les toxines libres dans le plasma",
     "Il répare les tissus",
     "Il crée des pores dans la membrane du germe"
    ],
@@ -24865,7 +24865,7 @@
    "cas": "",
    "question": "Que désigne l'index thérapeutique ?",
    "options": [
-    "Le rapport entre la dose orale et la dose intraveineuse",
+    "Le rapport entre la dose donnée par la bouche et la dose donnée par voie intraveineuse",
     "Le rapport entre la concentration toxique minimale et la concentration efficace médiane",
     "Le temps nécessaire pour éliminer la moitié du médicament",
     "La fraction liée aux protéines",
@@ -24900,7 +24900,7 @@
     "Des médicaments qui donnent des concentrations équivalentes dans le plasma et les tissus dans les mêmes conditions",
     "Des médicaments qui ont les mêmes excipients",
     "Des médicaments qui ont la même couleur",
-    "Des médicaments de la même classe",
+    "Des médicaments de la même classe, avec des principes actifs différents mais un même effet sur la maladie",
     "Des médicaments qui ont le même prix"
    ],
    "reponse": [
@@ -25095,7 +25095,7 @@
    "options": [
     "Le pH du sang",
     "La dose toxique",
-    "Le pH où il est entièrement ionisé",
+    "Le pH auquel le médicament est entièrement sous forme ionisée et soluble",
     "La vitesse d'absorption",
     "Le pH auquel les formes ionisée et non ionisée sont en quantités égales"
    ],
@@ -25159,7 +25159,7 @@
    "options": [
     "Dans l'estomac",
     "Dans l'œsophage",
-    "Dans le côlon",
+    "Dans le côlon transverse et descendant",
     "Dans le rectum",
     "Dans l'intestin grêle"
    ],
@@ -25289,7 +25289,7 @@
     "Augmenter la dose toxique",
     "Supprimer l'élimination rénale",
     "Réduire le nombre de prises et les variations de concentration",
-    "Rendre le médicament injectable",
+    "Rendre le médicament injectable par voie intraveineuse lente",
     "Obtenir un effet immédiat"
    ],
    "reponse": [
@@ -25409,7 +25409,7 @@
     "La constante d'élimination multipliée par le volume de distribution",
     "La demi-vie multipliée par la dose",
     "La fraction liée aux protéines",
-    "Le volume divisé par la constante d'élimination"
+    "Le volume de distribution divisé par la constante d'élimination"
    ],
    "reponse": [
     "B"
@@ -25763,7 +25763,7 @@
     "Une substance peu ou pas active qui donne un métabolite actif",
     "Un médicament sans excipient",
     "Un médicament sans ordonnance",
-    "Un métabolite toxique",
+    "Un métabolite toxique formé par le foie en cas de surdosage",
     "Un médicament générique"
    ],
    "reponse": [
@@ -25826,7 +25826,7 @@
    "question": "Pourquoi le chloramphénicol est-il dangereux chez le nouveau-né ?",
    "options": [
     "L'absorption est nulle",
-    "Le rein l'élimine trop vite",
+    "Le rein l'élimine trop vite pour qu'il soit efficace",
     "La glucuroconjugaison est plus lente à cet âge",
     "L'albumine est absente",
     "Le CYP450 est trop actif"
@@ -25923,7 +25923,7 @@
    "options": [
     "Il accélère son élimination",
     "Il l'inactive dans l'estomac",
-    "Il bloque son absorption",
+    "Il bloque son absorption intestinale et diminue sa concentration dans le sang",
     "Il bloque sa sécrétion tubulaire et prolonge sa présence dans le sang",
     "Il augmente sa filtration"
    ],
@@ -26158,7 +26158,7 @@
    "cas": "",
    "question": "Pourquoi évite-t-on d'associer un neuroleptique comme la chlorpromazine et la lévodopa ?",
    "options": [
-    "La lévodopa détruit la chlorpromazine",
+    "La lévodopa détruit la chlorpromazine avant son arrivée au cerveau",
     "Le rein cesse de les éliminer",
     "Leurs effets s'opposent au niveau des récepteurs dopaminergiques",
     "Ils forment un complexe insoluble",
@@ -26250,7 +26250,7 @@
    "cas": "",
    "question": "Que mesure l'affinité d'un médicament pour un récepteur ?",
    "options": [
-    "L'intensité maximale de l'effet",
+    "L'intensité maximale de l'effet obtenu une fois le récepteur occupé",
     "Sa vitesse d'élimination",
     "La probabilité qu'il occupe ce récepteur à un moment donné",
     "Sa solubilité",
@@ -26282,7 +26282,7 @@
    "cas": "",
    "question": "Que fait un agoniste inverse ?",
    "options": [
-    "Il active le récepteur au maximum",
+    "Il active le récepteur au maximum, plus que le ligand naturel",
     "Il stabilise le récepteur dans sa conformation inactive",
     "Il détruit le récepteur",
     "Il augmente la dose de l'agoniste",
@@ -26380,7 +26380,7 @@
    "question": "Quel type de récepteur se trouve dans la cellule et agit comme facteur de transcription ?",
    "options": [
     "Le récepteur des hormones stéroïdiennes",
-    "Le récepteur nicotinique",
+    "Le récepteur nicotinique de la plaque motrice",
     "Le récepteur de l'insuline",
     "Le récepteur bêta-adrénergique",
     "Le récepteur GABA-A"
@@ -26505,7 +26505,7 @@
    "question": "Quel est le rôle de l'adénylate cyclase ?",
    "options": [
     "Transformer l'ATP en AMP cyclique",
-    "Transformer le GTP en ADN",
+    "Transformer le GTP en ADN dans le noyau",
     "Dégrader l'acétylcholine",
     "Ouvrir le canal sodium",
     "Couper les phospholipides"
@@ -26537,7 +26537,7 @@
    "question": "Quels seconds messagers la phospholipase C produit-elle ?",
    "options": [
     "L'AMP cyclique et le GMP cyclique",
-    "Le glucose et le lactate",
+    "Le glucose et le lactate produits par la glycolyse",
     "Le sodium et le potassium",
     "Le diacylglycérol et l'inositol triphosphate",
     "L'adrénaline et la noradrénaline"
@@ -26569,7 +26569,7 @@
    "question": "Quel est l'effet de l'inositol triphosphate ?",
    "options": [
     "Bloquer la synthèse d'ATP",
-    "Ouvrir les canaux du chlore",
+    "Ouvrir les canaux du chlore de la membrane",
     "Libérer le calcium stocké dans la cellule",
     "Détruire la protéine G",
     "Fermer le noyau"
@@ -26659,7 +26659,7 @@
     "Elle bloque la pompe à protons",
     "Elle inhibe l'entrée du calcium dans les cellules musculaires du cœur et des vaisseaux",
     "Elle active les récepteurs bêta",
-    "Elle inhibe la recapture de la noradrénaline"
+    "Elle inhibe la recapture de la noradrénaline dans les terminaisons nerveuses sympathiques"
    ],
    "reponse": [
     "C"
@@ -26687,7 +26687,7 @@
    "cas": "",
    "question": "Quel est l'effet de la spironolactone sur les ions ?",
    "options": [
-    "Elle augmente l'excrétion du potassium",
+    "Elle augmente l'excrétion du potassium et la réabsorption du sodium",
     "Elle bloque l'entrée du calcium",
     "Elle ouvre le canal chlore",
     "Elle réduit la réabsorption du sodium et l'excrétion du potassium",
@@ -26854,7 +26854,7 @@
    "question": "Comment la noradrénaline est-elle surtout retirée de la synapse ?",
    "options": [
     "Par l'acétylcholinestérase",
-    "Par filtration rénale directe",
+    "Par filtration rénale directe, sans recapture",
     "Par recapture dans la cellule présynaptique",
     "Par les anticorps",
     "Par le protéasome"
@@ -26952,7 +26952,7 @@
     "Par l'acétylcholinestérase",
     "Par les récepteurs D2",
     "Par des protéines de transport de la cellule présynaptique",
-    "Par la barrière hématoencéphalique",
+    "Par la barrière hématoencéphalique, qui la rejette dans le sang",
     "Par la phospholipase C"
    ],
    "reponse": [
@@ -27053,7 +27053,7 @@
    "options": [
     "Une cécité définitive",
     "Une surdité",
-    "Une paralysie faciale",
+    "Une paralysie faciale définitive",
     "Une méningite",
     "Des troubles extrapyramidaux"
    ],
@@ -27086,7 +27086,7 @@
     "Corrosif, mortel ou radioactif",
     "Chimique, minéral ou résistant",
     "Cardiaque, musculaire ou rénal",
-    "Contaminant, métallique ou résiduel",
+    "Contaminant, métallique ou résiduel dans les aliments gras",
     "Cancérogène, mutagène ou toxique pour la reproduction"
    ],
    "reponse": [
@@ -27189,7 +27189,7 @@
     "La dose maximale en une seule prise",
     "La dose minimale efficace",
     "La quantité qu'on peut consommer chaque jour toute la vie sans risque appréciable",
-    "La quantité trouvée dans un aliment"
+    "La quantité moyenne réellement trouvée dans un aliment au moment de sa mise en vente au public"
    ],
    "reponse": [
     "D"
@@ -27308,7 +27308,7 @@
     "Son foie le fabrique",
     "Il en absorbe deux fois moins",
     "Il peut en absorber 4 à 5 fois plus pour la même quantité ingérée",
-    "Son sang n'en contient pas"
+    "Son sang n'en contient pas, car tout le plomb ingéré part dans les os"
    ],
    "reponse": [
     "D"
@@ -27426,7 +27426,7 @@
     "La glycémie",
     "La calcémie",
     "La créatininémie",
-    "Le plomb dans la salive",
+    "Le plomb mesuré dans la salive le matin à jeun",
     "La plombémie, c'est-à-dire le plomb dans le sang"
    ],
    "reponse": [
@@ -27489,7 +27489,7 @@
    "options": [
     "À tuer les virus",
     "À colorer les aliments",
-    "À augmenter leur poids",
+    "À augmenter leur poids en retenant de l'eau à la cuisson",
     "À les protéger des altérations dues à l'oxydation",
     "À les sucrer"
    ],
@@ -27521,7 +27521,7 @@
    "options": [
     "Le sel détruit l'ADN",
     "Le sucre est un antibiotique",
-    "Le pH devient très basique",
+    "Le pH devient très basique et dissout les micro-organismes",
     "L'eau sort des cellules des micro-organismes",
     "La température baisse"
    ],
@@ -27644,7 +27644,7 @@
    "cas": "",
    "question": "Quel traitement permet de garder longtemps le lait sans réfrigération en emballage fermé ?",
    "options": [
-    "La pasteurisation à 72 °C",
+    "La pasteurisation à 72 °C pendant 15 secondes, sans autre traitement",
     "La réfrigération",
     "La filtration sur papier",
     "Le chauffage à 40 °C",
@@ -27812,7 +27812,7 @@
    "options": [
     "Un résidu de pesticide",
     "Une substance ajoutée volontairement dans un but technologique",
-    "Un métal lourd venu du sol",
+    "Un métal lourd venu du sol et retrouvé dans les récoltes",
     "Un aliment consommé seul",
     "Une bactérie de fermentation"
    ],
@@ -27844,7 +27844,7 @@
    "options": [
     "Le Comité international olympique",
     "La Croix-Rouge",
-    "L'Agence de l'énergie atomique",
+    "L'Agence internationale de l'énergie atomique, basée à Vienne en Autriche",
     "La Banque mondiale",
     "Le Comité mixte FAO/OMS d'experts des additifs alimentaires"
    ],
@@ -27875,7 +27875,7 @@
    "question": "Quel est le rôle d'un émulsifiant ?",
    "options": [
     "Donner un goût sucré",
-    "Empêcher l'oxydation",
+    "Empêcher l'oxydation des graisses au contact de l'air",
     "Colorer l'aliment",
     "Maintenir mélangées deux phases comme l'huile et l'eau",
     "Augmenter l'acidité"
@@ -27969,7 +27969,7 @@
    "options": [
     "Elle les recommande à tous",
     "Elle les réserve aux enfants",
-    "Elle les impose dans les sodas",
+    "Elle les impose dans les sodas vendus aux enfants",
     "Elle recommande de ne pas les utiliser",
     "Elle ne s'est jamais exprimée"
    ],
@@ -28001,7 +28001,7 @@
    "options": [
     "La couleur du produit",
     "Le prix du produit",
-    "La vitesse de la chaîne de production",
+    "La vitesse maximale de la chaîne de production dans l'usine",
     "Si un produit ou un lot mis sur le marché est acceptable",
     "Le nombre d'employés"
    ],
@@ -28158,7 +28158,7 @@
    "options": [
     "Penicillium et Byssochlamys",
     "Aspergillus flavus et Aspergillus parasiticus",
-    "Fusarium",
+    "Fusarium graminearum et Fusarium verticillioides",
     "Candida albicans",
     "Saccharomyces cerevisiae"
    ],
@@ -28552,7 +28552,7 @@
    "cas": "",
    "question": "Comment le plomb arrive-t-il souvent dans l'eau du robinet ?",
    "options": [
-    "Par le chlore",
+    "Par le chlore ajouté à l'eau dans les stations de traitement",
     "Par la pluie seulement",
     "Par le filtre à café",
     "Par les bactéries",
@@ -28609,7 +28609,7 @@
    "options": [
     "La dose mortelle",
     "La concentration maximale autorisée dans un aliment",
-    "La dose à épandre par hectare",
+    "La dose la plus forte à épandre sur un hectare de culture",
     "La quantité dans le sol",
     "La dose journalière admissible"
    ],
@@ -28673,7 +28673,7 @@
    "options": [
     "Ils sont détruits en un jour",
     "Ils n'ont jamais été interdits",
-    "Ils ne se trouvent que dans l'air",
+    "Ils ne se trouvent que dans l'air des grandes villes",
     "Ce sont des engrais",
     "Ils persistent des années dans les sols et l'eau"
    ],
@@ -28770,7 +28770,7 @@
    "options": [
     "À fixer le prix du médicament",
     "À choisir la voie d'injection",
-    "À doser le médicament chez l'homme",
+    "À calculer la dose du même médicament quand on le donne à un enfant ou à un adulte",
     "À colorer la viande",
     "À fixer le temps d'attente et à contrôler les aliments d'origine animale"
    ],
@@ -28802,7 +28802,7 @@
    "options": [
     "L'apparition et la propagation de bactéries résistantes",
     "Une hausse de la vitamine C",
-    "Une disparition de toutes les bactéries",
+    "Une disparition complète de toutes les bactéries de l'élevage",
     "Une baisse du sel dans la viande",
     "Un changement de couleur du lait"
    ],
@@ -28962,7 +28962,7 @@
     "Elle donne des fruits trop petits",
     "Les racines ne sont pas en contact avec le sol vivant",
     "Elle utilise des animaux",
-    "Elle est trop lente"
+    "Elle est trop lente pour nourrir un élevage ou un village"
    ],
    "reponse": [
     "C"
@@ -29023,7 +29023,7 @@
    "question": "À quelle température garde-t-on le poisson frais ?",
    "options": [
     "À 15 °C",
-    "À 25 °C",
+    "À 25 °C, dans un endroit sec et bien aéré de la cuisine",
     "À une température proche de celle de la glace fondante",
     "À 37 °C",
     "À 40 °C"
@@ -29058,7 +29058,7 @@
     "Des parasites visibles",
     "Du mercure",
     "De l'histamine",
-    "Des pesticides"
+    "Des traces de pesticides"
    ],
    "reponse": [
     "B"
@@ -29183,7 +29183,7 @@
    "question": "Quelle teneur maximale en caféine un extrait de café « décaféiné » a-t-il dans l'Union européenne ?",
    "options": [
     "0,3 % de la matière sèche du café",
-    "3 %",
+    "3 % de la matière sèche du café en moyenne",
     "10 %",
     "25 %",
     "0 %, sans aucune trace"
@@ -29285,7 +29285,7 @@
    "question": "Dans l'Union européenne, qu'est-ce qu'un jus de fruits ?",
    "options": [
     "Une boisson à l'arôme de fruit",
-    "Un mélange d'eau, de sucre et de colorant",
+    "Un mélange d'eau, de sucre et de colorant auquel on ajoute un arôme de fruit naturel",
     "Un produit fermenté",
     "Un sirop de sucre",
     "Un produit non fermenté, obtenu à partir de la partie comestible de fruits sains et mûrs"
@@ -29318,7 +29318,7 @@
    "options": [
     "Le nectar contient de l'eau ajoutée, avec ou sans sucre ou miel",
     "Le nectar est fermenté",
-    "Le nectar ne contient aucun fruit",
+    "Le nectar ne contient aucun fruit, seulement un arôme et du sucre",
     "Le jus contient toujours de l'alcool",
     "Il n'y en a pas"
    ],
@@ -29516,7 +29516,7 @@
    "options": [
     "Parce qu'elle est sucrée",
     "Parce qu'elle est cuite",
-    "Par les pesticides",
+    "Par les pesticides répandus sur les champs avant la récolte des grains",
     "Par l'eau de pluie",
     "Par contamination lors de la récolte, du transport ou du stockage"
    ],
@@ -29684,7 +29684,7 @@
     "Seulement chez l'homme",
     "Seulement mélangé au tabac",
     "Oui, il augmente par exemple le risque de cancer du sein, du foie et de l'œsophage",
-    "Seulement les alcools forts"
+    "Seulement les alcools forts, jamais la bière ni le vin, même en grande quantité chaque jour"
    ],
    "reponse": [
     "D"
@@ -29744,7 +29744,7 @@
    "cas": "",
    "question": "Quelle altération l'indice de peroxyde surveille-t-il ?",
    "options": [
-    "La présence d'eau",
+    "La présence d'eau dans le produit fini",
     "La présence de sucre",
     "L'ajout de sel",
     "L'oxydation de la matière grasse",
@@ -29776,7 +29776,7 @@
    "cas": "",
    "question": "Comment se forment les acides gras trans industriels ?",
    "options": [
-    "Par pasteurisation",
+    "Par pasteurisation rapide à haute température",
     "Par hydrogénation partielle d'huiles liquides",
     "Par fermentation",
     "Par filtration",
@@ -29808,10 +29808,10 @@
    "cas": "",
    "question": "Quelle limite l'OMS conseille-t-elle pour les acides gras trans chez l'adulte ?",
    "options": [
-    "Moins de 10 %",
-    "Moins de 20 %",
+    "Moins de 10 % de l'apport énergétique",
+    "Moins de 20 % de l'apport énergétique",
     "Moins de 1 % de l'apport énergétique",
-    "Moins de 30 %",
+    "Moins de 30 % de l'apport énergétique",
     "Aucune limite"
    ],
    "reponse": [
@@ -29875,7 +29875,7 @@
    "options": [
     "Pour un aliment très périssable, vite dangereux pour la santé",
     "Pour le sel et le sucre",
-    "Pour tous les aliments",
+    "Pour tous les aliments, même le sel, le sucre et le vinaigre",
     "Pour le vin",
     "Pour les fruits frais entiers"
    ],
@@ -29905,7 +29905,7 @@
    "cas": "",
    "question": "Que garantit la date de durabilité minimale ?",
    "options": [
-    "L'aliment est toxique après cette date",
+    "L'aliment est toxique après cette date et doit toujours être détruit sans délai",
     "L'aliment est stérile",
     "L'aliment ne contient pas d'allergène",
     "L'aliment est biologique",
@@ -30143,7 +30143,7 @@
    "options": [
     "Les clostridies",
     "Les mycobactéries",
-    "Les salmonelles",
+    "Les salmonelles, comme Salmonella enteritidis et typhimurium",
     "Les légionelles",
     "Les bactéries lactiques, comme Lactobacillus et Streptococcus"
    ],
@@ -42190,7 +42190,7 @@
    "cas": "",
    "question": "Quel système corrige les erreurs restées après la réplication ?",
    "options": [
-    "L’épissage",
+    "L’épissage des introns de l’ARN messager",
     "La réparation des mésappariements",
     "La traduction",
     "La méthylation du ribosome",
@@ -43712,7 +43712,7 @@
    "options": [
     "Un proton",
     "Un neutron",
-    "Un électron seul",
+    "Un seul électron de valence",
     "Un doublet d’électrons",
     "Un noyau"
    ],
@@ -45644,7 +45644,7 @@
     "Dans le cortex",
     "Dans la moelle épinière",
     "Dans le thalamus",
-    "Il ne croise pas"
+    "Il ne croise jamais la ligne médiane"
    ],
    "reponse": [
     "C"
@@ -45735,7 +45735,7 @@
    "options": [
     "Le cortex visuel",
     "Le cortex moteur primaire",
-    "Le cortex auditif",
+    "Le cortex auditif primaire",
     "L’hippocampe",
     "L’hypothalamus"
    ],
@@ -47315,7 +47315,7 @@
    "cas": "",
    "question": "Quelle est la cible des sulfamides et du triméthoprime ?",
    "options": [
-    "La synthèse de la paroi",
+    "La synthèse de la paroi bactérienne",
     "L’ARN polymérase",
     "La membrane externe",
     "L’ADN gyrase",
@@ -48088,7 +48088,7 @@
    "cas": "",
    "question": "Quel est l’effet d’un inhibiteur de protéase comme le ritonavir ?",
    "options": [
-    "Il bloque l’entrée du virus",
+    "Il bloque l’entrée du virus dans la cellule",
     "Il coupe l’ARN viral",
     "Il active les lymphocytes",
     "Il bloque la neuraminidase",
@@ -48213,7 +48213,7 @@
    "question": "Pourquoi ne peut-on pas cultiver un virus sur une gélose nutritive seule ?",
    "options": [
     "Il lui faut du sel",
-    "La gélose est trop froide",
+    "La gélose est trop froide pour lui",
     "Il lui faut de la lumière",
     "Il lui faut des cellules vivantes",
     "La gélose détruit l’ARN"
@@ -49021,7 +49021,7 @@
     "Par inhibition",
     "Par diffusion",
     "Par dilution",
-    "Par dénaturation"
+    "Par dénaturation de l’enzyme"
    ],
    "reponse": [
     "A"
@@ -49389,7 +49389,7 @@
    "cas": "",
    "question": "Que produit un tour de cycle de Krebs ?",
    "options": [
-    "2 NADH, 2 FADH2 et 4 ATP",
+    "2 NADH, 2 FADH2 et 4 GTP ou ATP",
     "3 NADH, 1 FADH2 et 1 GTP ou ATP",
     "1 NADH, 3 FADH2 et 2 GTP",
     "6 NADH et aucun FADH2",
@@ -50042,7 +50042,7 @@
     "Une membrane semi-perméable",
     "Une couche d’air",
     "Un filtre à café",
-    "Un gel conducteur"
+    "Un gel conducteur d’électricité"
    ],
    "reponse": [
     "B"
@@ -51369,7 +51369,7 @@
     "Un alcane",
     "Un dibromure vicinal",
     "Un alcool",
-    "Un acide bromé",
+    "Un acide bromé très fort",
     "Un éther"
    ],
    "reponse": [
@@ -52833,7 +52833,7 @@
    "cas": "",
    "question": "Où les vers adultes de la filariose lymphatique vivent-ils ?",
    "options": [
-    "Dans l’intestin grêle",
+    "Dans l’intestin grêle et le côlon",
     "Dans le foie",
     "Sous la peau du pied",
     "Dans les vaisseaux lymphatiques",
@@ -52960,7 +52960,7 @@
     "Porter une moustiquaire",
     "Se faire vacciner",
     "Cuire la viande",
-    "Prendre un antibiotique",
+    "Prendre un antibiotique chaque semaine",
     "Filtrer l’eau avant de la boire"
    ],
    "reponse": [
@@ -53422,7 +53422,7 @@
    "cas": "",
    "question": "Quel est toujours le premier hôte intermédiaire des trématodes transmis par les aliments ?",
    "options": [
-    "Un poisson de mer",
+    "Un poisson de mer mal cuit",
     "Un chien",
     "Un mollusque d’eau douce",
     "Un moustique",
