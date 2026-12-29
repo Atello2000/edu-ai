@@ -42267,6 +42267,1090 @@
    "mediqal": "",
    "modifiee": false,
    "niveau": "L2"
+  },
+  {
+   "id": "t881",
+   "type": "qcm",
+   "theme": "Biologie végétale",
+   "cas": "",
+   "question": "Quel est le rôle de la grande vacuole centrale ?",
+   "options": [
+    "Produire l’ATP",
+    "Fabriquer les protéines",
+    "Maintenir la pression de turgescence",
+    "Porter les gènes de la cellule",
+    "Former le fuseau mitotique"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 4.3",
+     "url": "https://openstax.org/books/biology-2e/pages/4-3-eukaryotic-cells",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t882",
+   "type": "qcm",
+   "theme": "Biologie végétale",
+   "cas": "",
+   "question": "Comment appelle-t-on les canaux qui relient deux cellules végétales voisines ?",
+   "options": [
+    "Les desmosomes",
+    "Les stomates",
+    "Les lenticelles",
+    "Les jonctions serrées",
+    "Les plasmodesmes"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 4.6",
+     "url": "https://openstax.org/books/biology-2e/pages/4-6-connections-between-cells-and-cellular-activities",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t883",
+   "type": "qcm",
+   "theme": "Biologie végétale",
+   "cas": "",
+   "question": "Quel méristème assure la croissance en longueur ?",
+   "options": [
+    "Le cambium vasculaire",
+    "Le méristème apical",
+    "Le cambium du liège",
+    "Le péricycle seul",
+    "Le méristème latéral"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 30.1",
+     "url": "https://openstax.org/books/biology-2e/pages/30-1-the-plant-body",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t884",
+   "type": "qcm",
+   "theme": "Biologie végétale",
+   "cas": "",
+   "question": "Quelles cellules végétales sont mortes à maturité et très rigides ?",
+   "options": [
+    "Celles du parenchyme",
+    "Celles du collenchyme",
+    "Celles du sclérenchyme",
+    "Celles du méristème",
+    "Les cellules de garde"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 30.2",
+     "url": "https://openstax.org/books/biology-2e/pages/30-2-stems",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t885",
+   "type": "qcm",
+   "theme": "Biologie végétale",
+   "cas": "",
+   "question": "Quelles associations entre un tissu et son rôle sont exactes ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 30.1",
+     "url": "https://openstax.org/books/biology-2e/pages/30-1-the-plant-body",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2",
+   "propositions": [
+    "Xylème – transport de l’eau",
+    "Phloème – transport de l’eau seule",
+    "Épiderme – protection",
+    "Parenchyme – production du liège"
+   ]
+  },
+  {
+   "id": "t886",
+   "type": "qcm",
+   "theme": "Biologie végétale",
+   "cas": "",
+   "question": "Comment les faisceaux vasculaires sont-ils disposés dans la tige d’une dicotylédone ?",
+   "options": [
+    "Dispersés sans ordre",
+    "En anneau",
+    "Au centre en étoile",
+    "Sous l’épiderme d’un seul côté",
+    "Il n’y en a pas"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 30.2",
+     "url": "https://openstax.org/books/biology-2e/pages/30-2-stems",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t887",
+   "type": "qcm",
+   "theme": "Biologie végétale",
+   "cas": "",
+   "question": "Comment les faisceaux vasculaires sont-ils disposés dans la tige d’une monocotylédone ?",
+   "options": [
+    "En un anneau régulier",
+    "Dispersés dans la tige",
+    "En étoile au centre",
+    "En une seule colonne",
+    "Seulement dans l’écorce"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 30.2",
+     "url": "https://openstax.org/books/biology-2e/pages/30-2-stems",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t888",
+   "type": "qcm",
+   "theme": "Biologie végétale",
+   "cas": "",
+   "question": "Quelle structure de la racine contrôle l’entrée de l’eau et des minéraux vers le cylindre central ?",
+   "options": [
+    "La coiffe et ses cellules mortes",
+    "L’endoderme et sa bande de Caspary",
+    "L’épiderme et sa cuticule",
+    "La moelle et ses réserves",
+    "Le cambium et ses divisions"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 30.3",
+     "url": "https://openstax.org/books/biology-2e/pages/30-3-roots",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t889",
+   "type": "qcm",
+   "theme": "Biologie végétale",
+   "cas": "",
+   "question": "Quel rôle joue la coiffe de la racine ?",
+   "options": [
+    "Absorber la lumière",
+    "Stocker l’amidon des graines",
+    "Fixer l’azote",
+    "Protéger l’apex",
+    "Porter les stomates"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 30.3",
+     "url": "https://openstax.org/books/biology-2e/pages/30-3-roots",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t890",
+   "type": "qcm",
+   "theme": "Biologie végétale",
+   "cas": "",
+   "question": "Que forme le cambium vasculaire vers l’intérieur de la tige ?",
+   "options": [
+    "Du phloème secondaire",
+    "De l’épiderme",
+    "Du liège",
+    "Du collenchyme",
+    "Du xylème secondaire"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 30.2",
+     "url": "https://openstax.org/books/biology-2e/pages/30-2-stems",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t891",
+   "type": "qcm",
+   "theme": "Biologie végétale",
+   "cas": "",
+   "question": "Quelles cellules ouvrent et ferment le stomate ?",
+   "options": [
+    "Les cellules compagnes",
+    "Les cellules de garde",
+    "Les trachéides",
+    "Les poils absorbants",
+    "Les cellules du liège"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 30.4",
+     "url": "https://openstax.org/books/biology-2e/pages/30-4-leaves",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t892",
+   "type": "qcm",
+   "theme": "Biologie végétale",
+   "cas": "",
+   "question": "Quelle hormone végétale lève la dormance des graines ?",
+   "options": [
+    "L’acide abscissique",
+    "L’éthylène",
+    "L’auxine",
+    "La cytokinine",
+    "La gibbérelline"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 30.6",
+     "url": "https://openstax.org/books/biology-2e/pages/30-6-plant-sensory-systems-and-responses",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t893",
+   "type": "qcm",
+   "theme": "Biologie végétale",
+   "cas": "",
+   "question": "Quelle hormone végétale maintient la dormance ?",
+   "options": [
+    "La gibbérelline",
+    "L’acide abscissique",
+    "L’auxine",
+    "La cytokinine",
+    "Le brassinostéroïde"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 30.6",
+     "url": "https://openstax.org/books/biology-2e/pages/30-6-plant-sensory-systems-and-responses",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t894",
+   "type": "qcm",
+   "theme": "Biologie végétale",
+   "cas": "",
+   "question": "Pendant la germination, à quoi servent les enzymes de la couche à aleurone ?",
+   "options": [
+    "À fixer le pollen",
+    "À fabriquer le tégument",
+    "À capter la lumière",
+    "À dégrader les réserves",
+    "À ouvrir les stomates"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 32.2",
+     "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t895",
+   "type": "qcm",
+   "theme": "Biologie végétale",
+   "cas": "",
+   "question": "Quel est le but de la scarification d’une graine ?",
+   "options": [
+    "Tuer l’embryon",
+    "Colorer la graine",
+    "Retirer les cotylédons",
+    "Fragiliser le tégument",
+    "Empêcher la germination"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 32.2",
+     "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t896",
+   "type": "qcm",
+   "theme": "Biologie végétale",
+   "cas": "",
+   "question": "Quelle partie de l’embryon donnera la racine ?",
+   "options": [
+    "La plumule",
+    "La radicule",
+    "Le cotylédon",
+    "L’épicotyle",
+    "Le tégument"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 32.2",
+     "url": "https://openstax.org/books/biology-2e/pages/32-2-pollination-and-fertilization",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t897",
+   "type": "qcm",
+   "theme": "Biologie végétale",
+   "cas": "",
+   "question": "Quelles associations entre une hormone végétale et son effet sont exactes ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 30.6",
+     "url": "https://openstax.org/books/biology-2e/pages/30-6-plant-sensory-systems-and-responses",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2",
+   "propositions": [
+    "Auxine – allongement cellulaire",
+    "Cytokinine – division cellulaire",
+    "Éthylène – maturation des fruits",
+    "Gibbérelline – fermeture des stomates"
+   ]
+  },
+  {
+   "id": "t898",
+   "type": "qcm",
+   "theme": "Biologie végétale",
+   "cas": "",
+   "question": "Quelle hormone végétale est un gaz ?",
+   "options": [
+    "L’auxine",
+    "L’éthylène",
+    "La gibbérelline",
+    "L’acide abscissique",
+    "La cytokinine"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 30.6",
+     "url": "https://openstax.org/books/biology-2e/pages/30-6-plant-sensory-systems-and-responses",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t899",
+   "type": "qcm",
+   "theme": "Biologie végétale",
+   "cas": "",
+   "question": "Quelle hormone végétale explique la dominance apicale ?",
+   "options": [
+    "L’éthylène",
+    "L’auxine",
+    "L’acide abscissique",
+    "La gibbérelline",
+    "La strigolactone seule"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 30.6",
+     "url": "https://openstax.org/books/biology-2e/pages/30-6-plant-sensory-systems-and-responses",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t900",
+   "type": "qcm",
+   "theme": "Biologie végétale",
+   "cas": "",
+   "question": "Quelle hormone ferme les stomates pendant la sécheresse ?",
+   "options": [
+    "L’acide abscissique",
+    "L’auxine",
+    "La cytokinine",
+    "La gibbérelline",
+    "L’éthylène"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 30.6",
+     "url": "https://openstax.org/books/biology-2e/pages/30-6-plant-sensory-systems-and-responses",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 30.5",
+     "url": "https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t901",
+   "type": "qcm",
+   "theme": "Biologie végétale",
+   "cas": "",
+   "question": "Comment appelle-t-on la croissance d’une tige vers la lumière ?",
+   "options": [
+    "Le gravitropisme",
+    "Le phototropisme",
+    "Le thigmotropisme",
+    "La photopériode",
+    "La vernalisation"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 30.6",
+     "url": "https://openstax.org/books/biology-2e/pages/30-6-plant-sensory-systems-and-responses",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t902",
+   "type": "qcm",
+   "theme": "Biologie végétale",
+   "cas": "",
+   "question": "Quelle est la principale force qui fait monter la sève brute dans le xylème ?",
+   "options": [
+    "La transpiration des feuilles",
+    "La contraction des vaisseaux",
+    "La poussée des graines",
+    "La pesanteur",
+    "La photosynthèse des racines"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 30.5",
+     "url": "https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t903",
+   "type": "qcm",
+   "theme": "Biologie végétale",
+   "cas": "",
+   "question": "Dans quel sens l’eau se déplace-t-elle selon le potentiel hydrique ?",
+   "options": [
+    "Du potentiel le plus bas au plus haut",
+    "Du potentiel le plus haut au plus bas",
+    "Toujours vers les racines",
+    "Toujours vers le sol",
+    "Sans lien avec le potentiel"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 30.5",
+     "url": "https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t904",
+   "type": "qcm",
+   "theme": "Biologie végétale",
+   "cas": "",
+   "question": "Quel est l’effet d’un soluté ajouté à l’eau pure sur le potentiel hydrique ?",
+   "options": [
+    "Il augmente",
+    "Il ne change pas",
+    "Il devient toujours nul",
+    "Il diminue",
+    "Il double"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 30.5",
+     "url": "https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t905",
+   "type": "qcm",
+   "theme": "Biologie végétale",
+   "cas": "",
+   "question": "Que transporte le phloème ?",
+   "options": [
+    "De l’eau pure seulement",
+    "De l’oxygène gazeux",
+    "Des sucres",
+    "Des grains de pollen",
+    "De la lignine"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 30.5",
+     "url": "https://openstax.org/books/biology-2e/pages/30-5-transport-of-water-and-solutes-in-plants",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t906",
+   "type": "qcm",
+   "theme": "Biologie végétale",
+   "cas": "",
+   "question": "Lesquels de ces éléments sont des macronutriments pour la plante ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 31.1",
+     "url": "https://openstax.org/books/biology-2e/pages/31-1-nutritional-requirements-of-plants",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2",
+   "propositions": [
+    "L’azote",
+    "Le potassium",
+    "Le phosphore",
+    "Le zinc"
+   ]
+  },
+  {
+   "id": "t907",
+   "type": "qcm",
+   "theme": "Biologie végétale",
+   "cas": "",
+   "question": "Que font les bactéries Rhizobium dans les nodosités des légumineuses ?",
+   "options": [
+    "Elles absorbent la lumière",
+    "Elles digèrent la cellulose",
+    "Elles produisent de l’oxygène",
+    "Elles détruisent le nitrate",
+    "Elles fixent l’azote de l’air"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 31.3",
+     "url": "https://openstax.org/books/biology-2e/pages/31-3-nutritional-adaptations-of-plants",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t908",
+   "type": "qcm",
+   "theme": "Biologie végétale",
+   "cas": "",
+   "question": "Qu’est-ce qu’une mycorhize ?",
+   "options": [
+    "Une racine sans poil absorbant",
+    "Une association racine-champignon",
+    "Un parasite des feuilles",
+    "Une réserve d’amidon",
+    "Une bactérie du sol isolée"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 31.3",
+     "url": "https://openstax.org/books/biology-2e/pages/31-3-nutritional-adaptations-of-plants",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t909",
+   "type": "qcm",
+   "theme": "Biologie végétale",
+   "cas": "",
+   "question": "Où se déroulent les réactions claires de la photosynthèse ?",
+   "options": [
+    "Dans la membrane des thylakoïdes",
+    "Dans le stroma",
+    "Dans la matrice mitochondriale",
+    "Dans le cytosol",
+    "Dans la vacuole"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 8.1",
+     "url": "https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 8.2",
+     "url": "https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t910",
+   "type": "qcm",
+   "theme": "Biologie végétale",
+   "cas": "",
+   "question": "D’où vient l’oxygène libéré par la photosynthèse ?",
+   "options": [
+    "Du dioxyde de carbone",
+    "Du glucose",
+    "De l’ATP",
+    "De l’eau",
+    "Du nitrate"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 8.2",
+     "url": "https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t911",
+   "type": "qcm",
+   "theme": "Biologie végétale",
+   "cas": "",
+   "question": "Quels produits des réactions claires le cycle de Calvin utilise-t-il ?",
+   "options": [
+    "L’oxygène et l’eau",
+    "Le glucose et le FADH2",
+    "Le pyruvate et le NADH",
+    "L’amidon et l’ADP",
+    "L’ATP et le NADPH"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 8.3",
+     "url": "https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 8.1",
+     "url": "https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t912",
+   "type": "qcm",
+   "theme": "Biologie végétale",
+   "cas": "",
+   "question": "Quelle enzyme fixe le CO2 dans le cycle de Calvin ?",
+   "options": [
+    "La RuBisCO",
+    "L’ATP synthase",
+    "L’amylase",
+    "La nitrogénase",
+    "L’hexokinase"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 8.3",
+     "url": "https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t913",
+   "type": "qcm",
+   "theme": "Biologie végétale",
+   "cas": "",
+   "question": "Quelle couleur de lumière la chlorophylle réfléchit-elle surtout ?",
+   "options": [
+    "Le vert",
+    "Le rouge",
+    "Le bleu",
+    "Le violet",
+    "L’orange"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 8.2",
+     "url": "https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t914",
+   "type": "ouverte",
+   "theme": "Biologie végétale",
+   "cas": "",
+   "question": "Où se passent les réactions claires et le cycle de Calvin, et comment sont-ils liés ?",
+   "options": [],
+   "reponse": "Les réactions claires se passent dans les thylakoïdes. Elles captent la lumière, scindent l’eau, libèrent l’oxygène et forment l’ATP et le NADPH. Le cycle de Calvin se passe dans le stroma. Il utilise l’ATP et le NADPH pour fabriquer des sucres à partir du CO2.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 8.1",
+     "url": "https://openstax.org/books/biology-2e/pages/8-1-overview-of-photosynthesis",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 8.3",
+     "url": "https://openstax.org/books/biology-2e/pages/8-3-using-light-energy-to-make-organic-molecules",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
   }
  ]
 }
