@@ -64544,6 +64544,235 @@
    "niveau": "M1"
   },
   {
+   "id": "t1585",
+   "type": "qcm",
+   "theme": "Diabète",
+   "cas": "",
+   "question": "Quelle insuline a un aspect trouble normal ?",
+   "options": [
+    "L’insuline NPH",
+    "L’insuline glargine",
+    "L’insuline lispro",
+    "L’insuline rapide humaine",
+    "L’insuline détémir"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 28.2",
+     "url": "https://openstax.org/books/pharmacology/pages/28-2-insulin-and-non-insulin-injectable-diabetes-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1586",
+   "type": "qcm",
+   "theme": "Diabète",
+   "cas": "",
+   "question": "Pourquoi faut-il changer de point d’injection de l’insuline ?",
+   "options": [
+    "Pour éviter une allergie au produit",
+    "Pour éviter une fièvre",
+    "Pour éviter une anémie",
+    "Pour éviter une lipodystrophie",
+    "Pour éviter une carie"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 28.2",
+     "url": "https://openstax.org/books/pharmacology/pages/28-2-insulin-and-non-insulin-injectable-diabetes-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1587",
+   "type": "qcm",
+   "theme": "Diabète",
+   "cas": "",
+   "question": "Quelles insulines sont d’action longue ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 28.2",
+     "url": "https://openstax.org/books/pharmacology/pages/28-2-insulin-and-non-insulin-injectable-diabetes-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "La glargine",
+    "La lispro",
+    "La détémir",
+    "L’asparte"
+   ]
+  },
+  {
+   "id": "t1588",
+   "type": "qcm",
+   "theme": "Diabète",
+   "cas": "",
+   "question": "Quels signes évoquent une hypoglycémie ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 28.2",
+     "url": "https://openstax.org/books/pharmacology/pages/28-2-insulin-and-non-insulin-injectable-diabetes-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "Des tremblements",
+    "Des sueurs",
+    "Une confusion",
+    "Une soif intense depuis des semaines"
+   ]
+  },
+  {
+   "id": "t1589",
+   "type": "qcm",
+   "theme": "Diabète",
+   "cas": "",
+   "question": "Que donner à une personne diabétique inconsciente en hypoglycémie ?",
+   "options": [
+    "Un jus de fruits",
+    "Du glucagon en injection",
+    "Du sucre en poudre dans la bouche",
+    "De l’insuline",
+    "De la metformine"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 28.2",
+     "url": "https://openstax.org/books/pharmacology/pages/28-2-insulin-and-non-insulin-injectable-diabetes-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1590",
+   "type": "qcm",
+   "theme": "Diabète",
+   "cas": "",
+   "question": "Comment les sulfamides hypoglycémiants agissent-ils ?",
+   "options": [
+    "Ils font sécréter l’insuline",
+    "Ils bloquent l’absorption du sucre",
+    "Ils font uriner le sucre",
+    "Ils remplacent l’insuline",
+    "Ils détruisent le glucagon"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 28.3",
+     "url": "https://openstax.org/books/pharmacology/pages/28-3-oral-antidiabetic-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1591",
+   "type": "qcm",
+   "theme": "Diabète",
+   "cas": "",
+   "question": "Comment la pioglitazone fait-elle baisser la glycémie ?",
+   "options": [
+    "Elle fait sécréter l’insuline par le pancréas",
+    "Elle bloque l’alpha-glucosidase",
+    "Elle fait uriner le glucose",
+    "Elle ralentit l’estomac",
+    "Elle diminue la résistance à l’insuline"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 28.3",
+     "url": "https://openstax.org/books/pharmacology/pages/28-3-oral-antidiabetic-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
    "id": "t1604",
    "type": "qcm",
    "theme": "HTA et cœur",
@@ -65015,6 +65244,167 @@
     {
      "nom": "Manuel MSD, Traitement des exacerbations aiguës de l’asthme",
      "url": "https://www.msdmanuals.com/fr/professional/troubles-pulmonaires/asthme-et-troubles-associ%C3%A9s/traitement-des-exacerbations-aigu%C3%ABs-de-l-asthme",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1619",
+   "type": "qcm",
+   "theme": "Diabète",
+   "cas": "",
+   "question": "Quels signes font penser à un diabète ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : diabète",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/diabetes",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "Une forte soif",
+    "Des urines fréquentes",
+    "Un amaigrissement involontaire",
+    "Une prise de poids rapide avec des œdèmes"
+   ]
+  },
+  {
+   "id": "t1620",
+   "type": "qcm",
+   "theme": "Diabète",
+   "cas": "",
+   "question": "Quelle part des personnes diabétiques a un diabète de type 2 ?",
+   "options": [
+    "Environ 10 %",
+    "Environ 30 %",
+    "Environ 50 %",
+    "Plus de 95 %",
+    "Environ 70 %"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : diabète",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/diabetes",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1621",
+   "type": "qcm",
+   "theme": "Diabète",
+   "cas": "",
+   "question": "Pourquoi un diabétique peut-il avoir des ulcères aux pieds ?",
+   "options": [
+    "Sa peau manque de vitamine C",
+    "Son insuline irrite la peau de ses pieds",
+    "Ses os sont trop fragiles",
+    "Ses nerfs et sa circulation sont abîmés",
+    "Il transpire trop"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : diabète",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/diabetes",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1622",
+   "type": "qcm",
+   "theme": "Diabète",
+   "cas": "",
+   "question": "Quand le diabète gestationnel survient-il ?",
+   "options": [
+    "À la puberté",
+    "À la ménopause",
+    "Après 65 ans",
+    "Pendant l’allaitement",
+    "Pendant la grossesse"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : diabète",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/diabetes",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1623",
+   "type": "qcm",
+   "theme": "Diabète",
+   "cas": "",
+   "question": "Quel volume d’exercice modéré l’OMS conseille-t-elle pour prévenir le diabète de type 2 ?",
+   "options": [
+    "Au moins 15 minutes par semaine",
+    "Au moins 60 minutes par mois",
+    "Au moins 150 minutes par semaine",
+    "Au moins 5 heures par jour",
+    "Aucun exercice"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : diabète",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/diabetes",
      "date": "29/12/2026"
     }
    ],
