@@ -71442,6 +71442,490 @@
    "mediqal": "",
    "modifiee": false,
    "niveau": "M2"
+  },
+  {
+   "id": "t1800",
+   "type": "qcm",
+   "theme": "Dermopharmacie",
+   "cas": "",
+   "question": "Classez du plus gras au moins gras : quel ordre est exact ?",
+   "options": [
+    "Gel, lotion, crème, pommade",
+    "Pommade, crème, lotion, gel",
+    "Crème, gel, pommade, lotion",
+    "Lotion, pommade, gel, crème",
+    "Lotion, gel, crème, pommade"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Principes du traitement local en dermatologie",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-dermatologiques/principes-du-traitement-local-en-dermatologie/principes-du-traitement-local-en-dermatologie",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1801",
+   "type": "qcm",
+   "theme": "Dermopharmacie",
+   "cas": "",
+   "question": "Pourquoi une pommade fait-elle mieux pénétrer un médicament ?",
+   "options": [
+    "Elle est acide",
+    "Elle est froide",
+    "Elle contient beaucoup d’eau",
+    "Elle contient de l’alcool",
+    "Elle est occlusive"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Principes du traitement local en dermatologie",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-dermatologiques/principes-du-traitement-local-en-dermatologie/principes-du-traitement-local-en-dermatologie",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1802",
+   "type": "qcm",
+   "theme": "Dermopharmacie",
+   "cas": "",
+   "question": "Quels effets locaux un corticoïde appliqué sur la peau peut-il donner ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Principes du traitement local en dermatologie",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-dermatologiques/principes-du-traitement-local-en-dermatologie/principes-du-traitement-local-en-dermatologie",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "propositions": [
+    "Une atrophie de la peau",
+    "Des vergetures",
+    "Une éruption qui ressemble à l’acné",
+    "Une coloration bleue des ongles"
+   ]
+  },
+  {
+   "id": "t1803",
+   "type": "qcm",
+   "theme": "Dermopharmacie",
+   "cas": "",
+   "question": "Que fait un pansement occlusif posé sur un corticoïde local ?",
+   "options": [
+    "Il bloque son effet",
+    "Il le détruit par la chaleur",
+    "Il empêche tout effet indésirable",
+    "Il augmente son absorption",
+    "Il le transforme en antifongique"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Principes du traitement local en dermatologie",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-dermatologiques/principes-du-traitement-local-en-dermatologie/principes-du-traitement-local-en-dermatologie",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1804",
+   "type": "qcm",
+   "theme": "Dermopharmacie",
+   "cas": "",
+   "question": "Quels rayons provoquent surtout les coups de soleil ?",
+   "options": [
+    "Les UVA longs",
+    "Les UVC",
+    "Les infrarouges",
+    "Les UVB",
+    "La lumière bleue"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Coup de soleil",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-dermatologiques/r%C3%A9actions-%C3%A0-la-lumi%C3%A8re-solaire/coup-de-soleil",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1805",
+   "type": "qcm",
+   "theme": "Dermopharmacie",
+   "cas": "",
+   "question": "Quels rayons ultraviolets n’atteignent pas la surface de la terre ?",
+   "options": [
+    "Les UVC",
+    "Les UVA",
+    "Les UVB",
+    "Les UVA et les UVB",
+    "Aucun, tous l’atteignent"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Revue générale des effets du soleil",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-dermatologiques/r%C3%A9actions-%C3%A0-la-lumi%C3%A8re-solaire/revue-g%C3%A9n%C3%A9rale-des-effets-du-soleil",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1806",
+   "type": "qcm",
+   "theme": "Dermopharmacie",
+   "cas": "",
+   "question": "Que signifie « large spectre » sur un écran solaire ?",
+   "options": [
+    "Il filtre les UVA et les UVB",
+    "Il convient à toute la famille",
+    "Il protège pendant 24 heures",
+    "Il agit aussi contre les insectes",
+    "Il résiste à toutes les baignades"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Revue générale des effets du soleil",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-dermatologiques/r%C3%A9actions-%C3%A0-la-lumi%C3%A8re-solaire/revue-g%C3%A9n%C3%A9rale-des-effets-du-soleil",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1807",
+   "type": "qcm",
+   "theme": "Dermopharmacie",
+   "cas": "",
+   "question": "Quels médicaments pris par la bouche peuvent donner une réaction phototoxique ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Photosensibilité",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-dermatologiques/r%C3%A9actions-%C3%A0-la-lumi%C3%A8re-solaire/photosensibilit%C3%A9",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "propositions": [
+    "Les tétracyclines",
+    "Le paracétamol",
+    "Les thiazides",
+    "Le fer"
+   ]
+  },
+  {
+   "id": "t1808",
+   "type": "qcm",
+   "theme": "Dermopharmacie",
+   "cas": "",
+   "question": "En quoi la photoallergie diffère-t-elle de la phototoxicité ?",
+   "options": [
+    "Elle est bien plus fréquente",
+    "Elle est une réponse immunitaire",
+    "Elle survient sans aucune lumière",
+    "Elle ne touche que les yeux",
+    "Elle ne dépend d’aucun produit"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Photosensibilité",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-dermatologiques/r%C3%A9actions-%C3%A0-la-lumi%C3%A8re-solaire/photosensibilit%C3%A9",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1809",
+   "type": "qcm",
+   "theme": "Dermopharmacie",
+   "cas": "",
+   "question": "Quelle est la lésion de départ de l’acné ?",
+   "options": [
+    "La bulle",
+    "Le kyste osseux",
+    "La vergeture",
+    "L’escarre",
+    "Le comédon"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Acné vulgaire",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-dermatologiques/acn%C3%A9-et-pathologies-apparent%C3%A9es/acn%C3%A9-vulgaire",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1810",
+   "type": "qcm",
+   "theme": "Dermopharmacie",
+   "cas": "",
+   "question": "De quoi faut-il prévenir un patient qui utilise du peroxyde de benzoyle ?",
+   "options": [
+    "Il colore les urines en rouge",
+    "Il fait pousser les poils",
+    "Il se prend au milieu du repas",
+    "Il rend la peau plus grasse",
+    "Il peut décolorer les vêtements"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Acné vulgaire",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-dermatologiques/acn%C3%A9-et-pathologies-apparent%C3%A9es/acn%C3%A9-vulgaire",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1811",
+   "type": "qcm",
+   "theme": "Dermopharmacie",
+   "cas": "",
+   "question": "Quelles précautions l’isotrétinoïne orale impose-t-elle à une femme en âge d’avoir des enfants ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Acné vulgaire",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-dermatologiques/acn%C3%A9-et-pathologies-apparent%C3%A9es/acn%C3%A9-vulgaire",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "propositions": [
+    "Un test de grossesse avant le traitement",
+    "Une contraception commencée 1 mois avant",
+    "Une contraception poursuivie 1 mois après l’arrêt",
+    "Un arrêt du traitement seulement après l’accouchement"
+   ],
+   "explication": "Le médicament est contre-indiqué pendant la grossesse."
+  },
+  {
+   "id": "t1812",
+   "type": "qcm",
+   "theme": "Dermopharmacie",
+   "cas": "",
+   "question": "Quelle levure joue un rôle dans la dermite séborrhéique ?",
+   "options": [
+    "Cryptococcus",
+    "Aspergillus",
+    "Histoplasma",
+    "Malassezia",
+    "Pneumocystis"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Dermite séborrhéique",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-dermatologiques/dermatite/dermite-s%C3%A9borrh%C3%A9ique",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1813",
+   "type": "qcm",
+   "theme": "Dermopharmacie",
+   "cas": "",
+   "question": "Quel principe actif d’un shampooing agit bien contre les pellicules de la dermite séborrhéique ?",
+   "options": [
+    "L’érythromycine",
+    "L’aciclovir",
+    "L’ivermectine",
+    "La lidocaïne",
+    "Le kétoconazole"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Dermite séborrhéique",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-dermatologiques/dermatite/dermite-s%C3%A9borrh%C3%A9ique",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1814",
+   "type": "qcm",
+   "theme": "Dermopharmacie",
+   "cas": "",
+   "question": "Quel test cherche la cause d’une dermatite de contact allergique ?",
+   "options": [
+    "Le test à l’urée",
+    "L’hémoculture",
+    "Le test à la sueur",
+    "Le frottis sanguin",
+    "Le patch test"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Dermatite de contact",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-dermatologiques/dermatite/dermatite-de-contact",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
   }
  ]
 }
