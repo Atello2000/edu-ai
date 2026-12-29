@@ -49775,6 +49775,1371 @@
    "mediqal": "",
    "modifiee": false,
    "niveau": "L2"
+  },
+  {
+   "id": "t1120",
+   "type": "qcm",
+   "theme": "Biophysique",
+   "cas": "",
+   "question": "De quoi les propriétés colligatives d’une solution dépendent-elles ?",
+   "options": [
+    "De la couleur du soluté",
+    "De la nature chimique du soluté",
+    "Du nombre de particules dissoutes",
+    "De la forme du récipient",
+    "De la pression de l’air seule"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 11.4",
+     "url": "https://openstax.org/books/chemistry-2e/pages/11-4-colligative-properties",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1121",
+   "type": "qcm",
+   "theme": "Biophysique",
+   "cas": "",
+   "question": "Lesquelles de ces grandeurs sont des propriétés colligatives ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 11.4",
+     "url": "https://openstax.org/books/chemistry-2e/pages/11-4-colligative-properties",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2",
+   "propositions": [
+    "L’abaissement du point de congélation",
+    "La viscosité",
+    "La pression osmotique",
+    "Le pouvoir rotatoire"
+   ]
+  },
+  {
+   "id": "t1122",
+   "type": "qcm",
+   "theme": "Biophysique",
+   "cas": "",
+   "question": "Qu’arrive-t-il à un globule rouge placé dans une solution hypotonique ?",
+   "options": [
+    "Il gonfle et peut éclater",
+    "Il perd de l’eau",
+    "Il ne change pas",
+    "Il se divise",
+    "Il devient un globule blanc"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 11.4",
+     "url": "https://openstax.org/books/chemistry-2e/pages/11-4-colligative-properties",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1123",
+   "type": "qcm",
+   "theme": "Biophysique",
+   "cas": "",
+   "question": "Quelle est l’unité de la molalité ?",
+   "options": [
+    "La mole par litre de solution",
+    "La mole par kilogramme de solvant",
+    "Le gramme par litre",
+    "La mole par mole",
+    "Le gramme par mole"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 11.4",
+     "url": "https://openstax.org/books/chemistry-2e/pages/11-4-colligative-properties",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1124",
+   "type": "qcm",
+   "theme": "Biophysique",
+   "cas": "",
+   "question": "Que vaut le facteur de van ’t Hoff idéal du chlorure de sodium ?",
+   "options": [
+    "1",
+    "3",
+    "0",
+    "2",
+    "4"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 11.4",
+     "url": "https://openstax.org/books/chemistry-2e/pages/11-4-colligative-properties",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2",
+   "explication": "NaCl donne deux ions : Na⁺ et Cl⁻."
+  },
+  {
+   "id": "t1125",
+   "type": "qcm",
+   "theme": "Biophysique",
+   "cas": "",
+   "question": "Quelle formule donne la pression osmotique d’une solution diluée ?",
+   "options": [
+    "Π = M / RT",
+    "Π = mgh / T",
+    "Π = RT / M",
+    "Π = MRT",
+    "Π = M + RT"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 11.4",
+     "url": "https://openstax.org/books/chemistry-2e/pages/11-4-colligative-properties",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1126",
+   "type": "qcm",
+   "theme": "Biophysique",
+   "cas": "",
+   "question": "Comment appelle-t-on la diffusion de la lumière par un colloïde ?",
+   "options": [
+    "L’effet Doppler",
+    "L’effet Joule",
+    "L’effet Tyndall",
+    "La polarisation",
+    "L’osmose"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 11.5",
+     "url": "https://openstax.org/books/chemistry-2e/pages/11-5-colloids",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1127",
+   "type": "qcm",
+   "theme": "Biophysique",
+   "cas": "",
+   "question": "Dans quel sens un soluté diffuse-t-il ?",
+   "options": [
+    "Du moins concentré vers le plus concentré",
+    "Toujours vers le haut",
+    "Toujours vers le froid",
+    "Du plus concentré vers le moins concentré",
+    "Sans aucun sens moyen"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, College Physics 2e (manuel universitaire, en anglais), 12.7",
+     "url": "https://openstax.org/books/college-physics-2e/pages/12-7-molecular-transport-phenomena-diffusion-osmosis-and-related-processes",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1128",
+   "type": "qcm",
+   "theme": "Biophysique",
+   "cas": "",
+   "question": "Que traverse surtout l’eau au cours de l’osmose ?",
+   "options": [
+    "Un tube métallique",
+    "Une membrane semi-perméable",
+    "Une couche d’air",
+    "Un filtre à café",
+    "Un gel conducteur"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, College Physics 2e (manuel universitaire, en anglais), 12.7",
+     "url": "https://openstax.org/books/college-physics-2e/pages/12-7-molecular-transport-phenomena-diffusion-osmosis-and-related-processes",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1129",
+   "type": "qcm",
+   "theme": "Biophysique",
+   "cas": "",
+   "question": "Que faut-il appliquer pour obtenir une osmose inverse ?",
+   "options": [
+    "Une température très basse",
+    "Un champ magnétique",
+    "Un soluté coloré",
+    "Une pression assez forte",
+    "Une lumière polarisée"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, College Physics 2e (manuel universitaire, en anglais), 12.7",
+     "url": "https://openstax.org/books/college-physics-2e/pages/12-7-molecular-transport-phenomena-diffusion-osmosis-and-related-processes",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 11.4",
+     "url": "https://openstax.org/books/chemistry-2e/pages/11-4-colligative-properties",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1130",
+   "type": "qcm",
+   "theme": "Biophysique",
+   "cas": "",
+   "question": "Comment appelle-t-on le transport qui consomme de l’énergie contre le gradient ?",
+   "options": [
+    "L’osmose",
+    "Le transport actif",
+    "La dialyse",
+    "La diffusion simple",
+    "La filtration"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, College Physics 2e (manuel universitaire, en anglais), 12.7",
+     "url": "https://openstax.org/books/college-physics-2e/pages/12-7-molecular-transport-phenomena-diffusion-osmosis-and-related-processes",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1131",
+   "type": "qcm",
+   "theme": "Biophysique",
+   "cas": "",
+   "question": "Comment appelle-t-on le passage d’autres molécules que l’eau à travers une membrane, par différence de concentration ?",
+   "options": [
+    "L’osmose",
+    "La convection",
+    "La sédimentation",
+    "La dialyse",
+    "La capillarité"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, College Physics 2e (manuel universitaire, en anglais), 12.7",
+     "url": "https://openstax.org/books/college-physics-2e/pages/12-7-molecular-transport-phenomena-diffusion-osmosis-and-related-processes",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1132",
+   "type": "qcm",
+   "theme": "Biophysique",
+   "cas": "",
+   "question": "Que devient le débit dans un tube si son rayon double, selon la loi de Poiseuille ?",
+   "options": [
+    "Il est multiplié par 2",
+    "Il est multiplié par 4",
+    "Il est multiplié par 8",
+    "Il est multiplié par 16",
+    "Il ne change pas"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, College Physics 2e (manuel universitaire, en anglais), 12.4",
+     "url": "https://openstax.org/books/college-physics-2e/pages/12-4-viscosity-and-laminar-flow-poiseuilles-law",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2",
+   "explication": "Le débit varie comme la puissance 4 du rayon : 2⁴ = 16."
+  },
+  {
+   "id": "t1133",
+   "type": "qcm",
+   "theme": "Biophysique",
+   "cas": "",
+   "question": "Quelle grandeur permet de prévoir si un écoulement est laminaire ou turbulent ?",
+   "options": [
+    "Le nombre d’Avogadro",
+    "La constante de Planck",
+    "L’indice de réfraction",
+    "Le pouvoir rotatoire",
+    "Le nombre de Reynolds"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, College Physics 2e (manuel universitaire, en anglais), 12.6",
+     "url": "https://openstax.org/books/college-physics-2e/pages/12-6-motion-of-an-object-in-a-viscous-fluid",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1134",
+   "type": "qcm",
+   "theme": "Biophysique",
+   "cas": "",
+   "question": "Pourquoi une centrifugeuse accélère-t-elle la sédimentation ?",
+   "options": [
+    "Elle chauffe le liquide jusqu’à l’ébullition",
+    "Elle augmente la viscosité",
+    "Elle charge les particules",
+    "Elle réduit la masse des particules",
+    "Elle crée une forte accélération"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, College Physics 2e (manuel universitaire, en anglais), 12.6",
+     "url": "https://openstax.org/books/college-physics-2e/pages/12-6-motion-of-an-object-in-a-viscous-fluid",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1135",
+   "type": "qcm",
+   "theme": "Biophysique",
+   "cas": "",
+   "question": "Quand une particule qui tombe dans un liquide atteint-elle sa vitesse limite ?",
+   "options": [
+    "Quand elle touche le fond",
+    "Quand le liquide gèle",
+    "Quand son accélération s’annule",
+    "Quand sa masse devient nulle",
+    "Quand elle se dissout"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, College Physics 2e (manuel universitaire, en anglais), 12.6",
+     "url": "https://openstax.org/books/college-physics-2e/pages/12-6-motion-of-an-object-in-a-viscous-fluid",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1136",
+   "type": "qcm",
+   "theme": "Biophysique",
+   "cas": "",
+   "question": "Quelles forces expliquent la tension superficielle d’un liquide ?",
+   "options": [
+    "Les forces nucléaires",
+    "Les forces magnétiques",
+    "Les forces d’adhésion seules",
+    "La pesanteur",
+    "Les forces de cohésion"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, College Physics 2e (manuel universitaire, en anglais), 11.8",
+     "url": "https://openstax.org/books/college-physics-2e/pages/11-8-cohesion-and-adhesion-in-liquids-surface-tension-and-capillary-action",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1137",
+   "type": "qcm",
+   "theme": "Biophysique",
+   "cas": "",
+   "question": "Quel est l’effet d’un surfactant sur la tension superficielle ?",
+   "options": [
+    "Il l’augmente",
+    "Il ne la change pas",
+    "Il l’inverse",
+    "Il la diminue",
+    "Il la rend infinie"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, College Physics 2e (manuel universitaire, en anglais), 11.8",
+     "url": "https://openstax.org/books/college-physics-2e/pages/11-8-cohesion-and-adhesion-in-liquids-surface-tension-and-capillary-action",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1138",
+   "type": "qcm",
+   "theme": "Biophysique",
+   "cas": "",
+   "question": "Quel rôle le surfactant joue-t-il dans les alvéoles du poumon ?",
+   "options": [
+    "Il réduit la tension de surface",
+    "Il fixe l’oxygène à l’hémoglobine",
+    "Il tue les bactéries seulement",
+    "Il colore le mucus",
+    "Il ferme les bronches"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, College Physics 2e (manuel universitaire, en anglais), 11.8",
+     "url": "https://openstax.org/books/college-physics-2e/pages/11-8-cohesion-and-adhesion-in-liquids-surface-tension-and-capillary-action",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1139",
+   "type": "qcm",
+   "theme": "Biophysique",
+   "cas": "",
+   "question": "L’angle de contact d’un liquide est petit. Que fait ce liquide sur la surface ?",
+   "options": [
+    "Il s’étale",
+    "Il forme une goutte ronde",
+    "Il s’évapore aussitôt",
+    "Il devient solide",
+    "Il repousse la surface"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, College Physics 2e (manuel universitaire, en anglais), 11.8",
+     "url": "https://openstax.org/books/college-physics-2e/pages/11-8-cohesion-and-adhesion-in-liquids-surface-tension-and-capillary-action",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1140",
+   "type": "qcm",
+   "theme": "Biophysique",
+   "cas": "",
+   "question": "Que devient la hauteur d’ascension capillaire quand le tube est plus fin ?",
+   "options": [
+    "Elle diminue",
+    "Elle ne change pas",
+    "Elle s’annule",
+    "Elle devient négative",
+    "Elle augmente"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, College Physics 2e (manuel universitaire, en anglais), 11.8",
+     "url": "https://openstax.org/books/college-physics-2e/pages/11-8-cohesion-and-adhesion-in-liquids-surface-tension-and-capillary-action",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1141",
+   "type": "qcm",
+   "theme": "Biophysique",
+   "cas": "",
+   "question": "Quelle propriété mesure un polarimètre ?",
+   "options": [
+    "L’absorption de la lumière rouge",
+    "La masse d’une molécule",
+    "La température d’une solution",
+    "La conductivité",
+    "La rotation de la lumière polarisée"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 5.3",
+     "url": "https://openstax.org/books/organic-chemistry/pages/5-3-optical-activity",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1142",
+   "type": "qcm",
+   "theme": "Biophysique",
+   "cas": "",
+   "question": "Comment appelle-t-on une substance qui tourne le plan de polarisation vers la droite ?",
+   "options": [
+    "Lévogyre",
+    "Racémique",
+    "Dextrogyre",
+    "Achirale",
+    "Isotonique"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 5.3",
+     "url": "https://openstax.org/books/organic-chemistry/pages/5-3-optical-activity",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1143",
+   "type": "qcm",
+   "theme": "Biophysique",
+   "cas": "",
+   "question": "Quel est le pouvoir rotatoire d’un mélange racémique ?",
+   "options": [
+    "Positif",
+    "Négatif",
+    "Le double de l’énantiomère pur",
+    "Variable selon l’heure",
+    "Nul"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 5.8",
+     "url": "https://openstax.org/books/organic-chemistry/pages/5-8-racemic-mixtures-and-the-resolution-of-enantiomers",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1144",
+   "type": "qcm",
+   "theme": "Biophysique",
+   "cas": "",
+   "question": "De quoi l’angle de rotation mesuré au polarimètre dépend-il ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 5.3",
+     "url": "https://openstax.org/books/organic-chemistry/pages/5-3-optical-activity",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2",
+   "propositions": [
+    "La concentration",
+    "La longueur du tube",
+    "La longueur d’onde",
+    "La forme du flacon de réserve"
+   ]
+  },
+  {
+   "id": "t1145",
+   "type": "qcm",
+   "theme": "Biophysique",
+   "cas": "",
+   "question": "Quelle est la gamme de fréquences entendue par l’oreille humaine ?",
+   "options": [
+    "2 à 200 Hz",
+    "200 à 200 000 Hz",
+    "20 à 20 000 Hz",
+    "1 à 20 Hz",
+    "20 000 à 2 000 000 Hz"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, College Physics 2e (manuel universitaire, en anglais), 17.6",
+     "url": "https://openstax.org/books/college-physics-2e/pages/17-6-hearing",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1146",
+   "type": "qcm",
+   "theme": "Biophysique",
+   "cas": "",
+   "question": "Comment appelle-t-on un son de fréquence supérieure à 20 000 Hz ?",
+   "options": [
+    "Un ultrason",
+    "Un infrason",
+    "Un écho",
+    "Un décibel",
+    "Un bruit blanc"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, College Physics 2e (manuel universitaire, en anglais), 17.6",
+     "url": "https://openstax.org/books/college-physics-2e/pages/17-6-hearing",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1147",
+   "type": "qcm",
+   "theme": "Biophysique",
+   "cas": "",
+   "question": "Que vaut le seuil d’audition en décibels ?",
+   "options": [
+    "10 dB",
+    "60 dB",
+    "0 dB",
+    "120 dB",
+    "−100 dB"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, College Physics 2e (manuel universitaire, en anglais), 17.6",
+     "url": "https://openstax.org/books/college-physics-2e/pages/17-6-hearing",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1148",
+   "type": "qcm",
+   "theme": "Biophysique",
+   "cas": "",
+   "question": "L’intensité d’un son est multipliée par 10. De combien son niveau augmente-t-il ?",
+   "options": [
+    "10 dB",
+    "1 dB",
+    "3 dB",
+    "20 dB",
+    "100 dB"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, College Physics 2e (manuel universitaire, en anglais), 17.3",
+     "url": "https://openstax.org/books/college-physics-2e/pages/17-3-sound-intensity-and-sound-level",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1149",
+   "type": "qcm",
+   "theme": "Biophysique",
+   "cas": "",
+   "question": "Quelle partie de l’oreille transforme les vibrations en signal nerveux ?",
+   "options": [
+    "Le tympan",
+    "Le pavillon",
+    "L’étrier",
+    "La trompe d’Eustache",
+    "La cochlée"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, College Physics 2e (manuel universitaire, en anglais), 17.6",
+     "url": "https://openstax.org/books/college-physics-2e/pages/17-6-hearing",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1150",
+   "type": "qcm",
+   "theme": "Biophysique",
+   "cas": "",
+   "question": "Après trois périodes, quelle part d’un radioélément reste-t-il ?",
+   "options": [
+    "1/8",
+    "1/3",
+    "1/4",
+    "1/6",
+    "1/16"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, College Physics 2e (manuel universitaire, en anglais), 31.5",
+     "url": "https://openstax.org/books/college-physics-2e/pages/31-5-half-life-and-activity",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2",
+   "explication": "À chaque période, il reste la moitié : ½ × ½ × ½ = 1/8."
+  },
+  {
+   "id": "t1151",
+   "type": "qcm",
+   "theme": "Biophysique",
+   "cas": "",
+   "question": "Quelle est l’unité internationale de l’activité d’une source ?",
+   "options": [
+    "Le becquerel",
+    "Le gray",
+    "Le sievert",
+    "Le curie",
+    "Le tesla"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, College Physics 2e (manuel universitaire, en anglais), 31.5",
+     "url": "https://openstax.org/books/college-physics-2e/pages/31-5-half-life-and-activity",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1152",
+   "type": "qcm",
+   "theme": "Biophysique",
+   "cas": "",
+   "question": "Quel rayonnement une feuille de papier arrête-t-elle ?",
+   "options": [
+    "Les rayons gamma",
+    "Les particules alpha",
+    "Les particules bêta",
+    "Les rayons X",
+    "Les neutrons"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, College Physics 2e (manuel universitaire, en anglais), 31.1",
+     "url": "https://openstax.org/books/college-physics-2e/pages/31-1-nuclear-radioactivity",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1153",
+   "type": "qcm",
+   "theme": "Biophysique",
+   "cas": "",
+   "question": "Quel type de rayonnement est le plus pénétrant ?",
+   "options": [
+    "Les particules alpha",
+    "Le rayonnement gamma",
+    "Les particules bêta",
+    "Les ions lourds",
+    "Les électrons lents"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, College Physics 2e (manuel universitaire, en anglais), 31.1",
+     "url": "https://openstax.org/books/college-physics-2e/pages/31-1-nuclear-radioactivity",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1154",
+   "type": "qcm",
+   "theme": "Biophysique",
+   "cas": "",
+   "question": "Que détecte la tomographie par émission de positons (TEP) ?",
+   "options": [
+    "Un seul électron très lent",
+    "Des ultrasons",
+    "Des particules alpha",
+    "La chaleur du corps",
+    "Deux photons gamma opposés"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, College Physics 2e (manuel universitaire, en anglais), 32.1",
+     "url": "https://openstax.org/books/college-physics-2e/pages/32-1-diagnostics-and-medical-imaging",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1155",
+   "type": "qcm",
+   "theme": "Biophysique",
+   "cas": "",
+   "question": "Quelle est l’énergie de chaque photon émis lors de l’annihilation d’un positon ?",
+   "options": [
+    "0,140 MeV",
+    "5,11 MeV",
+    "13,6 eV",
+    "1 MeV",
+    "0,511 MeV"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, College Physics 2e (manuel universitaire, en anglais), 32.1",
+     "url": "https://openstax.org/books/college-physics-2e/pages/32-1-diagnostics-and-medical-imaging",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1156",
+   "type": "qcm",
+   "theme": "Biophysique",
+   "cas": "",
+   "question": "Quel élément radioactif est un marqueur très utilisé en imagerie médicale ?",
+   "options": [
+    "L’uranium 238",
+    "Le carbone 14",
+    "Le technétium 99m",
+    "Le radon 222",
+    "Le plutonium 239"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, College Physics 2e (manuel universitaire, en anglais), 32.1",
+     "url": "https://openstax.org/books/college-physics-2e/pages/32-1-diagnostics-and-medical-imaging",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 21.5",
+     "url": "https://openstax.org/books/chemistry-2e/pages/21-5-uses-of-radioisotopes",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1157",
+   "type": "qcm",
+   "theme": "Biophysique",
+   "cas": "",
+   "question": "Pourquoi utilise-t-on l’iode 131 pour la thyroïde ?",
+   "options": [
+    "L’iode est coloré",
+    "L’iode n’est pas radioactif",
+    "La thyroïde produit l’iode",
+    "L’iode détruit le foie",
+    "La thyroïde capte l’iode"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 21.5",
+     "url": "https://openstax.org/books/chemistry-2e/pages/21-5-uses-of-radioisotopes",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, College Physics 2e (manuel universitaire, en anglais), 32.1",
+     "url": "https://openstax.org/books/college-physics-2e/pages/32-1-diagnostics-and-medical-imaging",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, College Physics 2e (manuel universitaire, en anglais), 32.3",
+     "url": "https://openstax.org/books/college-physics-2e/pages/32-3-therapeutic-uses-of-ionizing-radiation",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1158",
+   "type": "qcm",
+   "theme": "Biophysique",
+   "cas": "",
+   "question": "Quelle unité mesure l’énergie absorbée par kilogramme de tissu ?",
+   "options": [
+    "Le becquerel",
+    "Le curie",
+    "Le gray",
+    "Le hertz",
+    "Le décibel"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, College Physics 2e (manuel universitaire, en anglais), 32.2",
+     "url": "https://openstax.org/books/college-physics-2e/pages/32-2-biological-effects-of-ionizing-radiation",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1159",
+   "type": "qcm",
+   "theme": "Biophysique",
+   "cas": "",
+   "question": "Quelle unité tient compte de l’effet biologique du rayonnement ?",
+   "options": [
+    "Le sievert",
+    "Le becquerel",
+    "Le curie",
+    "Le joule",
+    "Le volt"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, College Physics 2e (manuel universitaire, en anglais), 32.2",
+     "url": "https://openstax.org/books/college-physics-2e/pages/32-2-biological-effects-of-ionizing-radiation",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1160",
+   "type": "qcm",
+   "theme": "Biophysique",
+   "cas": "",
+   "question": "Que se passe-t-il pour une protéine placée dans un champ électrique à son point isoélectrique ?",
+   "options": [
+    "Elle ne migre pas",
+    "Elle va vers l’anode",
+    "Elle va vers la cathode",
+    "Elle se coupe en acides aminés",
+    "Elle devient radioactive"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 26.2",
+     "url": "https://openstax.org/books/organic-chemistry/pages/26-2-amino-acids-and-the-henderson-hasselbalch-equation-isoelectric-points",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1161",
+   "type": "qcm",
+   "theme": "Biophysique",
+   "cas": "",
+   "question": "Qu’est-ce qui fait migrer les molécules dans une électrophorèse ?",
+   "options": [
+    "Un champ magnétique",
+    "La pesanteur",
+    "La lumière polarisée",
+    "La pression osmotique",
+    "Un champ électrique"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Organic Chemistry (manuel universitaire, en anglais), 26.2",
+     "url": "https://openstax.org/books/organic-chemistry/pages/26-2-amino-acids-and-the-henderson-hasselbalch-equation-isoelectric-points",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Biology 2e (manuel universitaire, en anglais), 17.1",
+     "url": "https://openstax.org/books/biology-2e/pages/17-1-biotechnology",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1162",
+   "type": "ouverte",
+   "theme": "Biophysique",
+   "cas": "",
+   "question": "Expliquez pourquoi une solution injectée en grande quantité dans une veine doit être isotonique au sang.",
+   "options": [],
+   "reponse": "Une solution isotonique a la même pression osmotique que le sérum. Si elle est hypotonique, l’eau entre dans les globules rouges, qui gonflent et éclatent : c’est l’hémolyse. Si elle est hypertonique, l’eau sort des globules rouges, qui se ratatinent.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Chemistry 2e (manuel universitaire, en anglais), 11.4",
+     "url": "https://openstax.org/books/chemistry-2e/pages/11-4-colligative-properties",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
   }
  ]
 }
