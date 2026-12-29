@@ -32506,6 +32506,1446 @@
    "mediqal": "",
    "modifiee": false,
    "niveau": "L1"
+  },
+  {
+   "id": "t574",
+   "type": "qcm",
+   "theme": "Histologie et embryologie",
+   "cas": "",
+   "question": "Comment un épithélium est-il nourri ?",
+   "options": [
+    "Par diffusion depuis le conjonctif",
+    "Par ses propres artères",
+    "Par ses propres veines",
+    "Par les poils",
+    "Par le liquide céphalorachidien"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 4.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-2-epithelial-tissue",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1",
+   "explication": "Un épithélium ne contient pas de vaisseaux sanguins."
+  },
+  {
+   "id": "t575",
+   "type": "qcm",
+   "theme": "Histologie et embryologie",
+   "cas": "",
+   "question": "Quel épithélium tapisse les alvéoles pulmonaires ?",
+   "options": [
+    "Pavimenteux stratifié",
+    "Cylindrique simple",
+    "Cubique stratifié",
+    "De transition",
+    "Pavimenteux simple"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 4.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-2-epithelial-tissue",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t576",
+   "type": "qcm",
+   "theme": "Histologie et embryologie",
+   "cas": "",
+   "question": "Où trouve-t-on un épithélium de transition ?",
+   "options": [
+    "Dans les alvéoles",
+    "Dans l’épiderme",
+    "Dans l’intestin grêle",
+    "Dans les vaisseaux",
+    "Dans la vessie"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 4.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-2-epithelial-tissue",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1",
+   "explication": "Il change de forme quand l’organe se remplit."
+  },
+  {
+   "id": "t577",
+   "type": "qcm",
+   "theme": "Histologie et embryologie",
+   "cas": "",
+   "question": "Que sécrète une cellule caliciforme ?",
+   "options": [
+    "Du mucus",
+    "Du sébum",
+    "De la sueur",
+    "De l’insuline",
+    "De l’acide chlorhydrique"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 4.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-2-epithelial-tissue",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t578",
+   "type": "qcm",
+   "theme": "Histologie et embryologie",
+   "cas": "",
+   "question": "Quel épithélium borde la trachée ?",
+   "options": [
+    "Pavimenteux simple",
+    "Pseudostratifié cylindrique cilié",
+    "Pavimenteux stratifié kératinisé",
+    "Cubique simple",
+    "De transition"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 4.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-2-epithelial-tissue",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t579",
+   "type": "qcm",
+   "theme": "Histologie et embryologie",
+   "cas": "",
+   "question": "Comment une glande holocrine libère-t-elle son produit ?",
+   "options": [
+    "Par exocytose, sans perte de cytoplasme",
+    "Par perte du seul pôle apical",
+    "Par passage direct dans le sang",
+    "Par diffusion à travers un canal ionique",
+    "La cellule entière se rompt et meurt"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 4.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-2-epithelial-tissue",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1",
+   "explication": "La glande sébacée en est un exemple."
+  },
+  {
+   "id": "t580",
+   "type": "qcm",
+   "theme": "Histologie et embryologie",
+   "cas": "",
+   "question": "Quelles associations sont exactes ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 4.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-2-epithelial-tissue",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1",
+   "propositions": [
+    "Glande endocrine : libère des hormones sans conduit",
+    "Glande exocrine : ne libère que des hormones dans le sang",
+    "Glande exocrine : sécrète par un conduit vers une surface",
+    "Glande endocrine : s’ouvre toujours sur la peau"
+   ]
+  },
+  {
+   "id": "t581",
+   "type": "ouverte",
+   "theme": "Histologie et embryologie",
+   "cas": "",
+   "question": "Qu’est-ce que la lame basale ?",
+   "options": [],
+   "reponse": "Une couche fine qui attache l’épithélium au tissu conjonctif situé dessous. Avec la lame réticulaire, elle forme la membrane basale.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 4.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-2-epithelial-tissue",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t582",
+   "type": "qcm",
+   "theme": "Histologie et embryologie",
+   "cas": "",
+   "question": "Quelle cellule fabrique les fibres du tissu conjonctif ?",
+   "options": [
+    "L’adipocyte",
+    "Le mastocyte",
+    "Le neurone",
+    "Le kératinocyte",
+    "Le fibroblaste"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 4.3",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-3-connective-tissue-supports-and-protects",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t583",
+   "type": "qcm",
+   "theme": "Histologie et embryologie",
+   "cas": "",
+   "question": "Quelle propriété les fibres de collagène donnent-elles au tissu ?",
+   "options": [
+    "La capacité de se contracter",
+    "La conduction électrique",
+    "La résistance à la traction",
+    "La production d’hormones",
+    "La couleur de la peau"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 4.3",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-3-connective-tissue-supports-and-protects",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t584",
+   "type": "qcm",
+   "theme": "Histologie et embryologie",
+   "cas": "",
+   "question": "Quel tissu forme les tendons ?",
+   "options": [
+    "Conjonctif dense régulier",
+    "Conjonctif lâche",
+    "Cartilage hyalin",
+    "Tissu réticulaire",
+    "Tissu adipeux"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 4.3",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-3-connective-tissue-supports-and-protects",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t585",
+   "type": "qcm",
+   "theme": "Histologie et embryologie",
+   "cas": "",
+   "question": "Quelle cellule du tissu conjonctif libère de l’histamine ?",
+   "options": [
+    "Le fibrocyte",
+    "L’adipocyte",
+    "Le mastocyte",
+    "Le chondrocyte",
+    "L’ostéocyte"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 4.3",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-3-connective-tissue-supports-and-protects",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t586",
+   "type": "qcm",
+   "theme": "Histologie et embryologie",
+   "cas": "",
+   "question": "À propos du cartilage, quelles propositions sont exactes ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 4.3",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-3-connective-tissue-supports-and-protects",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1",
+   "propositions": [
+    "Il ne contient pas de vaisseaux sanguins",
+    "Il est très riche en vaisseaux",
+    "Ses cellules sont les chondrocytes",
+    "Ses cellules sont les ostéoclastes"
+   ],
+   "explication": "Sans vaisseaux, il guérit lentement."
+  },
+  {
+   "id": "t587",
+   "type": "qcm",
+   "theme": "Histologie et embryologie",
+   "cas": "",
+   "question": "Quel type de cartilage forme les disques intervertébraux ?",
+   "options": [
+    "Le cartilage hyalin",
+    "Le cartilage élastique",
+    "Le tissu réticulaire",
+    "Le tissu adipeux",
+    "Le fibrocartilage"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 4.3",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-3-connective-tissue-supports-and-protects",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t588",
+   "type": "qcm",
+   "theme": "Histologie et embryologie",
+   "cas": "",
+   "question": "Quel tissu conjonctif soutient les cellules de la rate et des ganglions ?",
+   "options": [
+    "Le tissu réticulaire",
+    "Le cartilage élastique",
+    "Le tissu osseux compact",
+    "Le tissu dense régulier",
+    "Le tissu adipeux"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 4.3",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-3-connective-tissue-supports-and-protects",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t589",
+   "type": "ouverte",
+   "theme": "Histologie et embryologie",
+   "cas": "",
+   "question": "Quels sont les trois éléments de base d’un tissu conjonctif ?",
+   "options": [],
+   "reponse": "Des cellules, de la substance fondamentale et des fibres protéiques.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 4.3",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-3-connective-tissue-supports-and-protects",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t590",
+   "type": "qcm",
+   "theme": "Histologie et embryologie",
+   "cas": "",
+   "question": "Où les spermatozoïdes sont-ils produits ?",
+   "options": [
+    "Dans l’épididyme",
+    "Dans la prostate",
+    "Dans les tubes séminifères",
+    "Dans les vésicules séminales",
+    "Dans l’urètre"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 27.1",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t591",
+   "type": "qcm",
+   "theme": "Histologie et embryologie",
+   "cas": "",
+   "question": "Quelles cellules du testicule produisent la testostérone ?",
+   "options": [
+    "Les cellules de Sertoli",
+    "Les spermatogonies",
+    "Les spermatides",
+    "Les cellules de Leydig",
+    "Les cellules de la prostate"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 27.1",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t592",
+   "type": "qcm",
+   "theme": "Histologie et embryologie",
+   "cas": "",
+   "question": "Combien de spermatozoïdes une méiose complète donne-t-elle à partir d’un spermatocyte primaire ?",
+   "options": [
+    "Un",
+    "Deux",
+    "Quatre",
+    "Huit",
+    "Seize"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 27.1",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t593",
+   "type": "qcm",
+   "theme": "Histologie et embryologie",
+   "cas": "",
+   "question": "Combien d’ovocytes mûrs une ovogonie donne-t-elle au maximum ?",
+   "options": [
+    "Un seul",
+    "Deux",
+    "Quatre",
+    "Huit",
+    "Seize"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 27.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1",
+   "explication": "Les autres cellules sont des globules polaires."
+  },
+  {
+   "id": "t594",
+   "type": "qcm",
+   "theme": "Histologie et embryologie",
+   "cas": "",
+   "question": "À quelle étape l’ovocyte primaire reste-t-il bloqué jusqu’à la puberté ?",
+   "options": [
+    "Pendant la deuxième division de méiose",
+    "Pendant la première division de méiose",
+    "Pendant une mitose",
+    "Après la fécondation",
+    "Avant toute réplication de l’ADN"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 27.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t595",
+   "type": "qcm",
+   "theme": "Histologie et embryologie",
+   "cas": "",
+   "question": "Quelle hormone déclenche l’ovulation par un pic ?",
+   "options": [
+    "La prolactine",
+    "La LH",
+    "L’ocytocine",
+    "L’insuline",
+    "La testostérone"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 27.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t596",
+   "type": "qcm",
+   "theme": "Histologie et embryologie",
+   "cas": "",
+   "question": "Quelle hormone le corps jaune sécrète-t-il surtout ?",
+   "options": [
+    "La FSH",
+    "La LH",
+    "La prolactine",
+    "La progestérone",
+    "L’ocytocine"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 27.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t597",
+   "type": "ouverte",
+   "theme": "Histologie et embryologie",
+   "cas": "",
+   "question": "Quel est le rôle de l’acrosome du spermatozoïde ?",
+   "options": [],
+   "reponse": "C’est une poche d’enzymes qui coiffe la tête. Ces enzymes aident le spermatozoïde à traverser les enveloppes de l’ovocyte.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 27.1",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 28.1",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-1-fertilization",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t598",
+   "type": "qcm",
+   "theme": "Histologie et embryologie",
+   "cas": "",
+   "question": "Où la fécondation a-t-elle lieu le plus souvent ?",
+   "options": [
+    "Dans la trompe utérine",
+    "Dans le col de l’utérus",
+    "Dans l’ovaire",
+    "Dans la cavité utérine",
+    "Dans le vagin"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 28.1",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-1-fertilization",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 27.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-2-anatomy-and-physiology-of-the-ovarian-reproductive-system",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t599",
+   "type": "qcm",
+   "theme": "Histologie et embryologie",
+   "cas": "",
+   "question": "Qu’est-ce que la capacitation ?",
+   "options": [
+    "La division du zygote",
+    "La fixation de l’embryon à l’utérus",
+    "La maturation finale du spermatozoïde",
+    "La formation du corps jaune",
+    "L’expulsion du globule polaire"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 28.1",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-1-fertilization",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t600",
+   "type": "qcm",
+   "theme": "Histologie et embryologie",
+   "cas": "",
+   "question": "Quelle enveloppe de l’ovocyte le spermatozoïde doit-il traverser grâce à ses enzymes ?",
+   "options": [
+    "L’endomètre",
+    "L’amnios",
+    "La zone pellucide",
+    "La lame basale",
+    "Le chorion"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 28.1",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-1-fertilization",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t601",
+   "type": "qcm",
+   "theme": "Histologie et embryologie",
+   "cas": "",
+   "question": "À quoi sert la réaction corticale de l’ovocyte ?",
+   "options": [
+    "À déclencher l’ovulation",
+    "À nourrir le corps jaune",
+    "À expulser le placenta",
+    "À former les villosités",
+    "À bloquer les autres spermatozoïdes"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 28.1",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-1-fertilization",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t602",
+   "type": "qcm",
+   "theme": "Histologie et embryologie",
+   "cas": "",
+   "question": "Que fait l’ovocyte juste après l’entrée du spermatozoïde ?",
+   "options": [
+    "Il termine sa deuxième division de méiose",
+    "Il commence sa première division de méiose",
+    "Il redevient une ovogonie",
+    "Il perd tous ses chromosomes",
+    "Il sécrète la LH"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 28.1",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-1-fertilization",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t603",
+   "type": "qcm",
+   "theme": "Histologie et embryologie",
+   "cas": "",
+   "question": "Combien de chromosomes contient un zygote humain normal ?",
+   "options": [
+    "23",
+    "45",
+    "47",
+    "92",
+    "46"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 28.1",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-1-fertilization",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t604",
+   "type": "qcm",
+   "theme": "Histologie et embryologie",
+   "cas": "",
+   "question": "À propos des jumeaux, quelles propositions sont exactes ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 28.1",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-1-fertilization",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1",
+   "propositions": [
+    "Les jumeaux monozygotes viennent d’un seul zygote",
+    "Les jumeaux monozygotes viennent de deux ovocytes",
+    "Les jumeaux dizygotes viennent de deux ovocytes fécondés",
+    "Les jumeaux dizygotes viennent d’un seul zygote"
+   ]
+  },
+  {
+   "id": "t605",
+   "type": "qcm",
+   "theme": "Histologie et embryologie",
+   "cas": "",
+   "question": "Comment appelle-t-on l’embryon formé d’une boule pleine de cellules, avant le blastocyste ?",
+   "options": [
+    "La gastrula",
+    "Le chorion",
+    "Le fœtus",
+    "L’amnios",
+    "La morula"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 28.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t606",
+   "type": "qcm",
+   "theme": "Histologie et embryologie",
+   "cas": "",
+   "question": "Quelle partie du blastocyste donnera l’embryon ?",
+   "options": [
+    "Le trophoblaste",
+    "La zone pellucide",
+    "La corona radiata",
+    "L’endomètre",
+    "La masse cellulaire interne"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 28.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t607",
+   "type": "qcm",
+   "theme": "Histologie et embryologie",
+   "cas": "",
+   "question": "Quelle hormone le trophoblaste sécrète-t-il pour maintenir le corps jaune ?",
+   "options": [
+    "La FSH",
+    "La prolactine",
+    "L’ocytocine",
+    "L’hCG",
+    "L’insuline"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 28.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1",
+   "explication": "Les tests de grossesse la recherchent."
+  },
+  {
+   "id": "t608",
+   "type": "qcm",
+   "theme": "Histologie et embryologie",
+   "cas": "",
+   "question": "Comment appelle-t-on la fixation du blastocyste dans la paroi de l’utérus ?",
+   "options": [
+    "La gastrulation",
+    "La capacitation",
+    "La neurulation",
+    "L’implantation",
+    "La segmentation"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 28.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t609",
+   "type": "qcm",
+   "theme": "Histologie et embryologie",
+   "cas": "",
+   "question": "Pendant la deuxième semaine, quelles couches forment le disque embryonnaire didermique ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 28.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1",
+   "propositions": [
+    "L’épiblaste",
+    "Le myoblaste",
+    "L’hypoblaste",
+    "L’ostéoblaste"
+   ]
+  },
+  {
+   "id": "t610",
+   "type": "qcm",
+   "theme": "Histologie et embryologie",
+   "cas": "",
+   "question": "Quelle cavité remplie de liquide protège l’embryon des chocs ?",
+   "options": [
+    "La cavité pleurale",
+    "La cavité péritonéale",
+    "La cavité péricardique",
+    "La cavité amniotique",
+    "La cavité utérine vide"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 28.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t611",
+   "type": "qcm",
+   "theme": "Histologie et embryologie",
+   "cas": "",
+   "question": "Qu’est-ce qu’une grossesse extra-utérine ?",
+   "options": [
+    "Un placenta situé sur le col de l’utérus",
+    "Une grossesse de jumeaux",
+    "Une grossesse sans fécondation",
+    "Une implantation hors de l’utérus",
+    "Une naissance avant terme"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 28.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t612",
+   "type": "qcm",
+   "theme": "Histologie et embryologie",
+   "cas": "",
+   "question": "Quel événement met en place les trois feuillets de l’embryon ?",
+   "options": [
+    "L’implantation",
+    "La capacitation",
+    "L’ovulation",
+    "La gastrulation",
+    "La cytocinèse"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 28.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t613",
+   "type": "qcm",
+   "theme": "Histologie et embryologie",
+   "cas": "",
+   "question": "Quel feuillet donne le système nerveux et l’épiderme ?",
+   "options": [
+    "Le mésoderme",
+    "L’endoderme",
+    "Le trophoblaste",
+    "L’ectoderme",
+    "L’hypoblaste"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 28.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t614",
+   "type": "qcm",
+   "theme": "Histologie et embryologie",
+   "cas": "",
+   "question": "Quel feuillet donne les muscles squelettiques et les os ?",
+   "options": [
+    "L’ectoderme",
+    "L’endoderme",
+    "Le chorion",
+    "Le mésoderme",
+    "L’amnios"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 28.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t615",
+   "type": "qcm",
+   "theme": "Histologie et embryologie",
+   "cas": "",
+   "question": "Quel feuillet donne la muqueuse du tube digestif et des poumons ?",
+   "options": [
+    "L’ectoderme",
+    "Le mésoderme",
+    "Le trophoblaste",
+    "L’endoderme",
+    "L’épiblaste seul"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 28.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t616",
+   "type": "qcm",
+   "theme": "Histologie et embryologie",
+   "cas": "",
+   "question": "Que contient normalement le cordon ombilical ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 28.2",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1",
+   "propositions": [
+    "Une veine",
+    "Deux veines",
+    "Deux artères",
+    "Quatre artères"
+   ]
+  },
+  {
+   "id": "t617",
+   "type": "qcm",
+   "theme": "Histologie et embryologie",
+   "cas": "",
+   "question": "À partir de quelle semaine de développement parle-t-on de fœtus ?",
+   "options": [
+    "La 2ᵉ",
+    "La 9ᵉ",
+    "La 4ᵉ",
+    "La 6ᵉ",
+    "La 20ᵉ"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 28.3",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-3-fetal-development",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t618",
+   "type": "qcm",
+   "theme": "Histologie et embryologie",
+   "cas": "",
+   "question": "Quel passage relie les deux oreillettes du cœur fœtal ?",
+   "options": [
+    "Le canal artériel",
+    "Le foramen ovale",
+    "Le ductus venosus",
+    "La veine ombilicale",
+    "Le sinus coronaire"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 28.3",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-3-fetal-development",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
+  },
+  {
+   "id": "t619",
+   "type": "ouverte",
+   "theme": "Histologie et embryologie",
+   "cas": "",
+   "question": "Quel vaisseau fœtal relie le tronc pulmonaire à l’aorte, et à quoi sert-il ?",
+   "options": [],
+   "reponse": "Le canal artériel (ductus arteriosus). Il détourne le sang des poumons, qui ne servent pas encore à la respiration.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Anatomy and Physiology 2e (manuel universitaire, en anglais), 28.3",
+     "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-3-fetal-development",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L1"
   }
  ]
 }
