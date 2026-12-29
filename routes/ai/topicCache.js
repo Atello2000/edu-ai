@@ -7,9 +7,9 @@ const crypto = require('crypto');
 const db     = require('../../db');
 
 function topicCacheKey(topic, type, lang, user) {
-  // « sante » : écarte ce qui a été généré avant le recentrage de l'app.
+  // « pharma » : écarte ce qui a été généré avant le recentrage de l'app.
   const domaines = Array.isArray(user?.domains) ? user.domains.join(',') : (user?.domains || '');
-  const data = `sante|${domaines}|${topic}|${type}|${lang}|${user?.level || ''}|${user?.specialty || ''}`;
+  const data = `pharma|${domaines}|${topic}|${type}|${lang}|${user?.level || ''}|${user?.specialty || ''}`;
   return 'topic:' + crypto.createHash('sha256').update(data).digest('hex').slice(0, 40);
 }
 

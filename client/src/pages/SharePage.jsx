@@ -33,7 +33,7 @@ export default function SharePage() {
     <div className="share-page">
       <header className="share-header">
         <Link to="/" className="share-logo"><Logo size={28} /></Link>
-        <Link to="/login?tab=register" className="share-cta">Essayer Jangalai gratuitement →</Link>
+        <Link to="/login?tab=register" className="share-cta">Essayer Jangpharma gratuitement →</Link>
       </header>
 
       <main className="share-content">
@@ -43,14 +43,14 @@ export default function SharePage() {
           <div className="share-error">
             <h1>Lien indisponible</h1>
             <p>{state.error}</p>
-            <p>Les liens de partage Jangalai expirent automatiquement au bout de 7 jours.</p>
-            <Link to="/" className="share-btn">Découvrir Jangalai</Link>
+            <p>Les liens de partage Jangpharma expirent automatiquement au bout de 7 jours.</p>
+            <Link to="/" className="share-btn">Découvrir Jangpharma</Link>
           </div>
         )}
 
         {state.data && (
           <>
-            <p className="share-kicker">Résumé partagé via Jangalai</p>
+            <p className="share-kicker">Résumé partagé via Jangpharma</p>
             <h1 className="share-title">{state.data.title || 'Résumé'}</h1>
             {results.map((r, i) => (
               <article key={i} className="share-card">
@@ -64,7 +64,7 @@ export default function SharePage() {
               </article>
             ))}
             <div className="share-footer-cta">
-              <p>Ce résumé a été généré par IA à partir d'un cours sur <strong>Jangalai</strong>.</p>
+              <p>Ce résumé a été généré par IA à partir d'un cours sur <strong>Jangpharma</strong>.</p>
               <Link to="/login?tab=register" className="share-btn">Créer mon compte gratuit</Link>
             </div>
           </>

@@ -9,17 +9,17 @@ function langLabel(lang) {
   return { fr: 'en français', en: 'in English', ar: 'باللغة العربية' }[lang] || 'en français';
 }
 
-// Jangalai est réservé aux études de santé : ce cadre précède tous les prompts.
-const CADRE_SANTE = "[Cadre : Jangalai est réservé aux études de santé, surtout au Sénégal et en Afrique de l'Ouest. Prends tes exemples dans la santé. Reste fidèle au cours fourni. N'invente jamais une posologie : si une dose n'est pas dans le cours, invite à la vérifier dans le protocole national ou la notice.]\n\n";
+// Jangpharma est réservé aux études de pharmacie : ce cadre précède tous les prompts.
+const CADRE_PHARMA = "[Cadre : Jangpharma est réservé aux études de pharmacie, surtout au Sénégal et en Afrique de l'Ouest. Prends tes exemples dans la pharmacie. Reste fidèle au cours fourni. N'invente jamais une posologie : si une dose n'est pas dans le cours, invite à la vérifier dans le protocole national ou la notice.]\n\n";
 
 // À ajouter quand l'étudiant choisit librement son sujet (sans cours à l'appui).
-const PERIMETRE_SANTE = "la santé (pharmacie, médecine, soins infirmiers, maïeutique, odontologie, biologie médicale, santé publique…) et les matières utiles à ces études (biologie, chimie, physique, statistiques, anglais médical, droit et gestion de la santé…)";
+const PERIMETRE_PHARMA = "la pharmacie (pharmacologie, thérapeutique, toxicologie, galénique, chimie du médicament, pharmacognosie, biologie médicale, officine, hôpital, industrie, réglementation…) et les matières utiles à ces études (biologie, maladies et leur traitement, chimie, physique, statistiques, santé publique, anglais médical, droit et gestion pharmaceutiques…)";
 
 // Anciens choix d'inscription hors santé : gardés en base, ignorés dans les prompts.
 const DOMAINES_HORS_SANTE = new Set(['informatique', 'droit', 'économie', 'langues', 'ingénierie', 'histoire']);
 
 function userContext(user) {
-  return CADRE_SANTE + profil(user);
+  return CADRE_PHARMA + profil(user);
 }
 
 function profil(user) {
@@ -31,7 +31,7 @@ function profil(user) {
     professionnel: 'professionnel en activité',
     autre:         'apprenant',
   };
-  const level = levelLabels[user.level] || '';
+  const level = levelLabels[user.level] || (user.level ? `niveau : ${user.level}` : '');
   let domains = [];
   try {
     const raw = user.domains;
@@ -99,4 +99,4 @@ function sseSetup(req, res) {
   return (data) => { res.write(`data: ${JSON.stringify(data)}\n\n`); res.flush?.(); };
 }
 
-module.exports = { VALID_LANGS, langLabel, PERIMETRE_SANTE, userContext, getFileText, parseJsonResponse, sseSetup, clientErrorMessage };
+module.exports = { VALID_LANGS, langLabel, PERIMETRE_PHARMA, userContext, getFileText, parseJsonResponse, sseSetup, clientErrorMessage };

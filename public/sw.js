@@ -47,7 +47,7 @@ self.addEventListener('activate', event => {
 self.addEventListener('push', event => {
   const data = event.data?.json() || {};
   event.waitUntil(
-    self.registration.showNotification(data.title || 'Jangalai', {
+    self.registration.showNotification(data.title || 'Jangpharma', {
       body: data.body || 'Vous avez des flashcards a reviser.',
       icon: data.icon || '/icon.svg',
       badge: '/icon.svg',
@@ -64,7 +64,7 @@ self.addEventListener('notificationclick', event => {
 function networkErrorResponse(request) {
   if (request.mode === 'navigate') {
     return new Response(
-      '<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Jangalai hors ligne</title></head><body><main style="font-family:system-ui,-apple-system,Segoe UI,sans-serif;max-width:36rem;margin:12vh auto;padding:0 1rem;line-height:1.5"><h1>Connexion indisponible</h1><p>Jangalai ne peut pas charger cette page pour le moment. Verifiez votre connexion puis rechargez la page.</p></main></body></html>',
+      '<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Jangpharma hors ligne</title></head><body><main style="font-family:system-ui,-apple-system,Segoe UI,sans-serif;max-width:36rem;margin:12vh auto;padding:0 1rem;line-height:1.5"><h1>Connexion indisponible</h1><p>Jangpharma ne peut pas charger cette page pour le moment. Verifiez votre connexion puis rechargez la page.</p></main></body></html>',
       {
         status: 503,
         statusText: 'Service Unavailable',

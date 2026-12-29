@@ -209,7 +209,7 @@ export default function ForYouSection({ onActivity, onUpload, onSRSReview }) {
         : {
             eyebrow: 'Commencer une session',
             title: 'Ajoutez votre prochain cours',
-            detail: 'Jangalai pourra ensuite identifier les notions à réviser en priorité.',
+            detail: 'Jangpharma pourra ensuite identifier les notions à réviser en priorité.',
             action: 'Charger un cours',
             tone: 'gold',
             run: onUpload,
@@ -354,7 +354,7 @@ export default function ForYouSection({ onActivity, onUpload, onSRSReview }) {
           <input
             className="fy-search-input"
             type="text"
-            placeholder="Réviser un sujet de santé…"
+            placeholder="Réviser un sujet de pharmacie…"
             value={custom}
             onChange={e => setCustom(e.target.value)}
             onKeyDown={e => { if (e.key === 'Enter' && custom.trim()) generate(custom.trim(), 'quiz'); }}

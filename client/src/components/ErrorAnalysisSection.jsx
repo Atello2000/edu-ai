@@ -29,7 +29,7 @@ export default function ErrorAnalysisSection({ patterns, message, loading, error
       {!patterns && !loading && (
         <div className="error-analysis-start">
           <p style={{color:'var(--muted)',fontSize:'.88rem',marginBottom:'1rem'}}>
-            Jangalai analyse vos réponses incorrectes et identifie vos confusions et lacunes récurrentes.
+            Jangpharma analyse vos réponses incorrectes et identifie vos confusions et lacunes récurrentes.
           </p>
           <button
             className="act-btn purple large"

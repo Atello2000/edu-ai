@@ -41,12 +41,12 @@ export async function exportExamSheetToPDF(fileName, md) {
     fillRect(0, bH, PW, 1.5, C.gold);
     if (isFirst) {
       pdf.setFont('helvetica', 'bold'); pdf.setFontSize(6.5); setRgb([212, 169, 76]);
-      pdf.text('JANGALAI', ML, 11, { charSpace: 2.5 });
+      pdf.text('JANGPHARMA', ML, 11, { charSpace: 2.5 });
       pdf.setFont('helvetica', 'bold'); pdf.setFontSize(15); setRgb([232, 236, 246]);
       pdf.text(wrap(fileName, CW), ML, 24);
       pdf.setFont('helvetica', 'normal'); pdf.setFontSize(7.5); setRgb([168, 184, 208]);
       const d = new Date().toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
-      pdf.text(d + '  ·  Fiche générée par Jangalai', ML, 36);
+      pdf.text(d + '  ·  Fiche générée par Jangpharma', ML, 36);
     } else {
       pdf.setFont('helvetica', 'bold'); pdf.setFontSize(7); setRgb([200, 210, 230]);
       pdf.text(fileName, ML, 9);
@@ -57,7 +57,7 @@ export async function exportExamSheetToPDF(fileName, md) {
   function drawFooter() {
     hline(ML, PH - 11, PW - MR, C.border);
     pdf.setFont('helvetica', 'normal'); pdf.setFontSize(7); setRgb(C.muted);
-    pdf.text('Jangalai', ML, PH - 6.5);
+    pdf.text('Jangpharma', ML, PH - 6.5);
     pdf.text(`Page ${pageNum}`, PW - MR, PH - 6.5, { align: 'right' });
   }
 

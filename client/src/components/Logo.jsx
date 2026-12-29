@@ -20,7 +20,7 @@ export default function Logo({ size = 32 }) {
         <circle cx="37" cy="9" r="3.5" fill="var(--teal)" opacity=".75"/>
         <circle cx="37" cy="9" r="1.8" fill="var(--bg)"/>
       </svg>
-      <span className="jlogo-word">jangal<em>ai</em></span>
+      <span className="jlogo-word">jang<em>pharma</em></span>
     </span>
   );
 }

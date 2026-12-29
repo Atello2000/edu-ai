@@ -1,6 +1,6 @@
-# Jangalai — Frontend
+# Jangpharma — Frontend
 
-Interface React + Vite de la plateforme Jangalai.
+Interface React + Vite de la plateforme Jangpharma.
 
 ## Développement
 

@@ -130,7 +130,7 @@ function VerifyEmailScreen({ user }) {
           {[
             ['1', 'Ouvrez votre boîte mail'],
             ['2', 'Cliquez sur le lien de confirmation'],
-            ['3', 'Accédez à Jangalai'],
+            ['3', 'Accédez à Jangpharma'],
           ].map(([n, label]) => (
             <div key={n} style={{ display: 'flex', alignItems: 'center', gap: '12px', marginBottom: n !== '3' ? '10px' : 0 }}>
               <span style={{

@@ -15,16 +15,16 @@ app.use(express.json(), (req, res, next) => { req.user = { id: 1 }; next(); }, r
 
 beforeEach(() => jest.clearAllMocks());
 
-it.each(['quiz', 'flashcards'])('hors santé (%s) : refuse, rend les jetons, ne met rien en cache', async type => {
-  mockAi.mockResolvedValue({ text: '{"hors_sante": true}' });
+it.each(['quiz', 'flashcards'])('hors pharmacie (%s) : refuse, rend les jetons, ne met rien en cache', async type => {
+  mockAi.mockResolvedValue({ text: '{"hors_pharma": true}' });
   const res = await request(app).post('/topic').send({ topic: 'Droit des contrats', type });
   expect(res.status).toBe(422);
-  expect(res.body.error).toContain('réservé à la santé');
+  expect(res.body.error).toContain('réservé à la pharmacie');
   expect(mockRefund).toHaveBeenCalledWith(1, type, 2);
   expect(mockSetCache).not.toHaveBeenCalled();
 });
 
-it('sujet de santé : renvoie les cartes', async () => {
+it('sujet de pharmacie : renvoie les cartes', async () => {
   mockAi.mockResolvedValue({ text: '{"flashcards":[{"front":"a","back":"b"}]}' });
   const res = await request(app).post('/topic').send({ topic: 'Paludisme', type: 'flashcards' });
   expect(res.status).toBe(200);

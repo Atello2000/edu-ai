@@ -4,35 +4,17 @@ import { apiFetch } from '../utils/apiFetch';
 import './Onboarding.css';
 
 const LEVELS = [
-  { value: 'licence',       icon: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>, label: 'Licence',       sub: 'Bac+3' },
-  { value: 'master',        icon: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>, label: 'Master',        sub: 'Bac+5' },
-  { value: 'doctorat',      icon: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M9 3H5a2 2 0 0 0-2 2v4m6-6h10a2 2 0 0 1 2 2v4M9 3v18m0 0h10a2 2 0 0 0 2-2V9M9 21H5a2 2 0 0 1-2-2V9m0 0h18"/></svg>, label: 'Doctorat',      sub: 'Pharmacie, médecine…' },
-  { value: 'professionnel', icon: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><line x1="12" y1="12" x2="12" y2="12" strokeWidth="3"/><path d="M2 12h20"/></svg>, label: 'Professionnel', sub: 'En activité' },
-  { value: 'autre',         icon: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg>, label: 'Autre',         sub: 'Précisez…' },
+  { value: '1re ou 2e année de pharmacie', icon: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>, label: '1re ou 2e année', sub: 'Bases scientifiques' },
+  { value: '3e ou 4e année de pharmacie', icon: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>, label: '3e ou 4e année', sub: 'Médicament et maladies' },
+  { value: '5e ou 6e année de pharmacie', icon: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M9 3H5a2 2 0 0 0-2 2v4m6-6h10a2 2 0 0 1 2 2v4M9 3v18m0 0h10a2 2 0 0 0 2-2V9M9 21H5a2 2 0 0 1-2-2V9m0 0h18"/></svg>, label: '5e ou 6e année', sub: 'Stages et thèse' },
+  { value: 'professionnel', icon: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><line x1="12" y1="12" x2="12" y2="12" strokeWidth="3"/><path d="M2 12h20"/></svg>, label: 'En exercice', sub: 'Officine, hôpital, industrie…' },
+  { value: 'autre', icon: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg>, label: 'Autre', sub: 'Précisez…' },
 ];
 
-const DOMAINS = [
-  { value: 'pharmacie', icon: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M10.5 20.5 3.5 13.5a5 5 0 0 1 7-7l7 7a5 5 0 0 1-7 7z"/><path d="m8.5 8.5 7 7"/></svg>, label: 'Pharmacie' },
-  { value: 'médecine', icon: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 3v6a5 5 0 0 0 10 0V3"/><path d="M10 14v2a5 5 0 0 0 10 0v-3"/><circle cx="20" cy="11" r="2"/></svg>, label: 'Médecine' },
-  { value: 'soins infirmiers', icon: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M12 8v8M8 12h8"/></svg>, label: 'Soins infirmiers' },
-  { value: 'sage-femme', icon: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M5 21a7 7 0 0 1 14 0"/><circle cx="12" cy="17" r="1.5"/></svg>, label: 'Sage-femme' },
-  { value: 'odontologie', icon: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 5c-2-2-7-2-7 3 0 4 2 5 2 9 0 3 3 3 3 0 0-2 1-3 2-3s2 1 2 3c0 3 3 3 3 0 0-4 2-5 2-9 0-5-5-5-7-3z"/></svg>, label: 'Odontologie' },
-  { value: 'biologie médicale', icon: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"/><path d="M8 15h8"/></svg>, label: 'Biologie médicale' },
-  { value: 'santé publique', icon: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20z"/></svg>, label: 'Santé publique' },
-  { value: 'kinésithérapie', icon: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><circle cx="12" cy="4" r="2"/><path d="M4 9h16M12 9v6M12 15l-4 6M12 15l4 6"/></svg>, label: 'Kinésithérapie' },
-  { value: 'autre', icon: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v8M8 12h8"/></svg>, label: 'Autre filière de santé' },
-];
+// L'app est réservée à la pharmacie : le domaine n'est plus demandé.
+const DOMAINE = 'pharmacie';
 
-const SPECIALTY_SUGGESTIONS = {
-  'pharmacie': ['Officine', 'Pharmacie hospitalière', 'Industrie du médicament', 'Réglementation', 'Pharmacologie'],
-  'médecine': ['Médecine générale', 'Pédiatrie', 'Chirurgie', 'Gynécologie-obstétrique', 'Cardiologie', 'Maladies infectieuses'],
-  'soins infirmiers': ['Soins généraux', 'Bloc opératoire', 'Anesthésie-réanimation', 'Santé communautaire'],
-  'sage-femme': ['Suivi de grossesse', 'Accouchement', 'Nouveau-né', 'Planification familiale'],
-  'odontologie': ['Chirurgie buccale', 'Orthodontie', 'Parodontologie', 'Prothèse'],
-  'biologie médicale': ['Biochimie', 'Hématologie', 'Microbiologie', 'Parasitologie', 'Immunologie'],
-  'santé publique': ['Épidémiologie', 'Nutrition', 'Gestion des services de santé', 'Vaccination'],
-  'kinésithérapie': ['Rééducation', 'Neurologie', 'Traumatologie', 'Sport'],
-};
+const INTERETS = ['Officine', 'Pharmacie hospitalière', 'Industrie du médicament', 'Réglementation', 'Biologie médicale', 'Pharmacologie', 'Santé publique'];
 
 export default function Onboarding({ onDone }) {
   const { user, setUser } = useAuth();
@@ -41,8 +23,6 @@ export default function Onboarding({ onDone }) {
   const [name, setName]               = useState(user?.name || '');
   const [level, setLevel]             = useState('');
   const [levelCustom, setLevelCustom] = useState('');
-  const [domain, setDomain]           = useState('');
-  const [domainCustom, setDomainCustom] = useState('');
   const [specialty, setSpecialty]     = useState('');
   const [specCustom, setSpecCustom]   = useState('');
   const [loading, setLoading]         = useState(false);
@@ -74,25 +54,14 @@ export default function Onboarding({ onDone }) {
       modal.removeEventListener('scroll', update);
       resizeObserver?.disconnect();
     };
-  }, [step, domain, specialty, level, levelCustom, domainCustom, specCustom]);
+  }, [step, specialty, level, levelCustom, specCustom]);
 
   function scrollModalDown() {
     modalRef.current?.scrollBy({ top: Math.round(window.innerHeight * 0.42), behavior: 'smooth' });
   }
 
-  function selectDomain(d) {
-    if (domain === d) return;
-    setDomain(d);
-    setSpecialty('');
-    setSpecCustom('');
-  }
-
   function getFinalLevel() {
     return level === 'autre' ? (levelCustom.trim() || 'autre') : level;
-  }
-
-  function getFinalDomain() {
-    return domain === 'autre' ? (domainCustom.trim() || 'autre') : domain;
   }
 
   function getFinalSpecialty() {
@@ -101,20 +70,16 @@ export default function Onboarding({ onDone }) {
   }
 
   const canProceedStep2 = level && (level !== 'autre' || levelCustom.trim());
-  const canProceedStep3 = domain && (domain !== 'autre' || domainCustom.trim());
-
-  const suggestions = SPECIALTY_SUGGESTIONS[domain] || [];
 
   async function submit(skip = false) {
     setLoading(true);
     try {
-      const finalDomain = getFinalDomain();
       const r = await apiFetch('/api/auth/onboarding', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(skip ? { level: null, domains: [], specialty: null, name: null } : {
+        body: JSON.stringify(skip ? { level: null, domains: [DOMAINE], specialty: null, name: null } : {
           level:     getFinalLevel(),
-          domains:   finalDomain ? [finalDomain] : [],
+          domains:   [DOMAINE],
           specialty: getFinalSpecialty(),
           name:      name.trim() || null,
         }),
@@ -140,7 +105,7 @@ export default function Onboarding({ onDone }) {
           <>
             <div className="ob-header">
               <h2>Comment devrions-nous vous <em>appeler</em> ?</h2>
-              <p>Entrez votre prénom et nom pour personnaliser votre espace Jangalai.</p>
+              <p>Entrez votre prénom et nom pour personnaliser votre espace Jangpharma.</p>
             </div>
             <div style={{ width: '100%', display: 'flex', flexDirection: 'column', gap: '.5rem', margin: '2rem 0' }}>
               <input
@@ -168,7 +133,7 @@ export default function Onboarding({ onDone }) {
           <>
             <div className="ob-header">
               <h2>Quel est votre <em>niveau</em> d&apos;études ?</h2>
-              <p>Jangalai adaptera le contenu généré à votre profil académique.</p>
+              <p>Jangpharma adaptera le contenu généré à votre profil académique.</p>
             </div>
             <div className="ob-grid">
               {LEVELS.map(l => (
@@ -205,75 +170,44 @@ export default function Onboarding({ onDone }) {
           </>
         )}
 
-        {/* ── Step 3 : Domaine principal + Spécialité ── */}
+        {/* ── Step 3 : Centre d'intérêt ── */}
         {step === 3 && (
           <>
             <div className="ob-header">
-              <h2>Votre <em>filière</em> de santé ?</h2>
-              <p>Jangalai est réservé aux études de santé.</p>
+              <h2>Qu&apos;est-ce qui vous <em>intéresse</em> le plus ?</h2>
+              <p>Choisissez un domaine de la pharmacie, ou continuez sans choisir.</p>
             </div>
 
-            <div className="ob-grid ob-grid-3">
-              {DOMAINS.map(d => (
-                <div
-                  key={d.value}
-                  className={`ob-card ${domain === d.value ? 'selected' : ''}`}
-                  onClick={() => selectDomain(d.value)}
-                >
-                  <div className="ob-icon">{d.icon}</div>
-                  <div className="ob-label">{d.label}</div>
-                </div>
-              ))}
-            </div>
-
-            {domain === 'autre' && (
-              <input
-                className="ob-custom-input"
-                type="text"
-                placeholder="Ex : Diététique, Optique, Imagerie médicale…"
-                value={domainCustom}
-                onChange={e => setDomainCustom(e.target.value)}
-                autoFocus
-                maxLength={60}
-              />
-            )}
-
-            {/* Spécialité — apparaît si le domaine a des suggestions */}
-            {suggestions.length > 0 && (
-              <div className="ob-spec-section">
-                <div className="ob-spec-label">
-                  Spécialité <span className="ob-spec-optional">(optionnel)</span>
-                </div>
-                <div className="ob-spec-chips">
-                  {suggestions.map(s => (
-                    <button
-                      key={s}
-                      className={`ob-spec-chip ${specialty === s ? 'selected' : ''}`}
-                      onClick={() => { setSpecialty(specialty === s ? '' : s); setSpecCustom(''); }}
-                    >
-                      {s}
-                    </button>
-                  ))}
+            <div className="ob-spec-section">
+              <div className="ob-spec-chips">
+                {INTERETS.map(s => (
                   <button
-                    className={`ob-spec-chip ob-spec-other ${specialty === '__autre__' ? 'selected' : ''}`}
-                    onClick={() => setSpecialty(specialty === '__autre__' ? '' : '__autre__')}
+                    key={s}
+                    className={`ob-spec-chip ${specialty === s ? 'selected' : ''}`}
+                    onClick={() => { setSpecialty(specialty === s ? '' : s); setSpecCustom(''); }}
                   >
-                    + Autre…
+                    {s}
                   </button>
-                </div>
-                {specialty === '__autre__' && (
-                  <input
-                    className="ob-custom-input"
-                    type="text"
-                    placeholder="Ex : Toxicologie, Neurochirurgie…"
-                    value={specCustom}
-                    onChange={e => setSpecCustom(e.target.value)}
-                    autoFocus
-                    maxLength={80}
-                  />
-                )}
+                ))}
+                <button
+                  className={`ob-spec-chip ob-spec-other ${specialty === '__autre__' ? 'selected' : ''}`}
+                  onClick={() => setSpecialty(specialty === '__autre__' ? '' : '__autre__')}
+                >
+                  + Autre…
+                </button>
               </div>
-            )}
+              {specialty === '__autre__' && (
+                <input
+                  className="ob-custom-input"
+                  type="text"
+                  placeholder="Ex : Toxicologie, Pharmacognosie…"
+                  value={specCustom}
+                  onChange={e => setSpecCustom(e.target.value)}
+                  autoFocus
+                  maxLength={80}
+                />
+              )}
+            </div>
 
             <div className="ob-actions">
               <button className="ob-btn-back" onClick={() => setStep(2)}>
@@ -281,7 +215,7 @@ export default function Onboarding({ onDone }) {
               </button>
               <button
                 className="ob-btn-primary"
-                disabled={!canProceedStep3 || loading}
+                disabled={loading}
                 onClick={() => submit(false)}
               >
                 {loading ? 'Enregistrement…' : <>Commencer <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></>}

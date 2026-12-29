@@ -1,5 +1,5 @@
 /* ═══════════════════════════════════════════════════════════════════
-   Jangalai  —  Style v2.0
+   Jangpharma  —  Style v2.0
    Responsive · Animations · Design Premium
    ═══════════════════════════════════════════════════════════════════ */
 
@@ -229,7 +229,7 @@ header.app-header {
 }
 .header-logo em { color: var(--blue); font-style: italic; }
 
-/* ── Jangalai brand logo ── */
+/* ── Jangpharma brand logo ── */
 .jlogo {
   display: inline-flex; align-items: center; gap: .35em;
   line-height: 1; user-select: none;

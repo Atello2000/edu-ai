@@ -228,7 +228,7 @@ export default function StudyPlanSection({ plan, loading, progress, error, files
       {!plan && !loading && (
         <div className="study-plan-form">
           <p className="sp-form-intro">
-            Jangalai génère un planning jour par jour <strong>basé sur les cours que vous avez chargés</strong>.
+            Jangpharma génère un planning jour par jour <strong>basé sur les cours que vous avez chargés</strong>.
             Les points faibles (quiz) et les révisions SRS liés à ces cours sont automatiquement intégrés.
           </p>
 
