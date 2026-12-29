@@ -75670,6 +75670,167 @@
    "mediqal": "",
    "modifiee": false,
    "niveau": "M2"
+  },
+  {
+   "id": "t1934",
+   "type": "qcm",
+   "theme": "Pharmacie clinique",
+   "cas": "",
+   "question": "À quel organe les inhibiteurs de la calcineurine peuvent-ils nuire au long cours chez un greffé ?",
+   "options": [
+    "La rate",
+    "Le pancréas exocrine",
+    "La vessie",
+    "L’œsophage",
+    "Le rein"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD professionnel : Transplantation rénale",
+     "url": "https://www.msdmanuals.com/fr/professional/immunologie-troubles-allergiques/transplantation/transplantation-r%C3%A9nale",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1935",
+   "type": "qcm",
+   "theme": "Pharmacie clinique",
+   "cas": "",
+   "question": "Combien de temps un greffé du rein prend-il ses immunosuppresseurs ?",
+   "options": [
+    "Pendant 1 semaine",
+    "Sans limite de durée",
+    "Pendant 1 mois",
+    "Pendant les 6 premiers mois",
+    "Pendant 1 an"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD professionnel : Transplantation rénale",
+     "url": "https://www.msdmanuals.com/fr/professional/immunologie-troubles-allergiques/transplantation/transplantation-r%C3%A9nale",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1936",
+   "type": "qcm",
+   "theme": "Pharmacie clinique",
+   "cas": "",
+   "question": "Quel risque augmente nettement chez les greffés du rein par rapport à la population générale ?",
+   "options": [
+    "La myopie",
+    "La goutte du nourrisson",
+    "L’appendicite",
+    "Le cancer",
+    "La surdité"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD professionnel : Transplantation rénale",
+     "url": "https://www.msdmanuals.com/fr/professional/immunologie-troubles-allergiques/transplantation/transplantation-r%C3%A9nale",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1937",
+   "type": "qcm",
+   "theme": "Pharmacie clinique",
+   "cas": "",
+   "question": "Quels médicaments un schéma antirejet de greffe du cœur associe-t-il en général ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD professionnel : Transplantation cardiaque",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-cardiovasculaires/insuffisance-cardiaque/transplantation-cardiaque",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "propositions": [
+    "Un anticorps contre le récepteur de l’IL-2",
+    "Un inhibiteur de la calcineurine",
+    "Un glucocorticoïde",
+    "Un vaccin vivant"
+   ]
+  },
+  {
+   "id": "t1938",
+   "type": "qcm",
+   "theme": "Pharmacie clinique",
+   "cas": "",
+   "question": "À quel moment le rejet aigu d’une greffe du cœur est-il le plus fréquent ?",
+   "options": [
+    "Vers 1 mois",
+    "Vers 5 ans",
+    "Vers 10 ans",
+    "Vers 20 ans",
+    "Jamais après l’opération"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD professionnel : Transplantation cardiaque",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-cardiovasculaires/insuffisance-cardiaque/transplantation-cardiaque",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
   }
  ]
 }
