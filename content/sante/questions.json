@@ -67302,6 +67302,335 @@
    "mediqal": "",
    "modifiee": false,
    "niveau": "M1"
+  },
+  {
+   "id": "t1671",
+   "type": "qcm",
+   "theme": "Système nerveux",
+   "cas": "",
+   "question": "Pourquoi un antidépresseur tricyclique est-il déconseillé en cas de glaucome ?",
+   "options": [
+    "Il détruit les cellules de la rétine",
+    "Il colore le cristallin en jaune",
+    "Il empêche les larmes de couler à vie",
+    "Il paralyse le muscle de la paupière",
+    "Il peut augmenter la pression dans l’œil"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 13.1",
+     "url": "https://openstax.org/books/pharmacology/pages/13-1-antidepressants",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1672",
+   "type": "qcm",
+   "theme": "Système nerveux",
+   "cas": "",
+   "question": "Comment un inhibiteur sélectif de la recapture agit-il sur la sérotonine ?",
+   "options": [
+    "Il la fait rester dans la synapse",
+    "Il la détruit dans la synapse",
+    "Il bloque sa fabrication dans l’intestin",
+    "Il la transforme en dopamine",
+    "Il la chasse vers le sang"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 13.1",
+     "url": "https://openstax.org/books/pharmacology/pages/13-1-antidepressants",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1673",
+   "type": "qcm",
+   "theme": "Système nerveux",
+   "cas": "",
+   "question": "Quel risque la fluoxétine augmente-t-elle pour le tube digestif ?",
+   "options": [
+    "Un calcul biliaire",
+    "Une occlusion par des vers",
+    "Une hernie",
+    "Un saignement",
+    "Une appendicite"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 13.1",
+     "url": "https://openstax.org/books/pharmacology/pages/13-1-antidepressants",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1674",
+   "type": "qcm",
+   "theme": "Système nerveux",
+   "cas": "",
+   "question": "Quels troubles sont des effets extrapyramidaux des neuroleptiques ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 13.2",
+     "url": "https://openstax.org/books/pharmacology/pages/13-2-antipsychotics",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "L’akathisie",
+    "La dystonie",
+    "La dyskinésie tardive",
+    "L’hypercalcémie"
+   ]
+  },
+  {
+   "id": "t1675",
+   "type": "qcm",
+   "theme": "Système nerveux",
+   "cas": "",
+   "question": "Pourquoi certains neuroleptiques donnent-ils une poussée des seins chez l’homme ?",
+   "options": [
+    "Ils contiennent des œstrogènes",
+    "Ils bloquent la thyroïde",
+    "Ils font monter la prolactine",
+    "Ils font baisser l’insuline",
+    "Ils font monter le calcium"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 13.2",
+     "url": "https://openstax.org/books/pharmacology/pages/13-2-antipsychotics",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1676",
+   "type": "qcm",
+   "theme": "Système nerveux",
+   "cas": "",
+   "question": "Quels effets sur le métabolisme sont plus fréquents avec les neuroleptiques de deuxième génération ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 13.2",
+     "url": "https://openstax.org/books/pharmacology/pages/13-2-antipsychotics",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "Une hyperglycémie",
+    "Une perte de calcium des os",
+    "Une prise de poids",
+    "Une baisse du fer"
+   ]
+  },
+  {
+   "id": "t1677",
+   "type": "qcm",
+   "theme": "Système nerveux",
+   "cas": "",
+   "question": "Pourquoi une constipation sous clozapine est-elle à prendre au sérieux ?",
+   "options": [
+    "Elle peut aller jusqu’à l’ischémie de l’intestin",
+    "Elle annonce toujours un cancer du côlon",
+    "Elle rend le médicament inactif en un jour",
+    "Elle provoque une insuffisance cardiaque",
+    "Elle montre une allergie au médicament"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 13.2",
+     "url": "https://openstax.org/books/pharmacology/pages/13-2-antipsychotics",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1678",
+   "type": "qcm",
+   "theme": "Système nerveux",
+   "cas": "",
+   "question": "Comment arrête-t-on une benzodiazépine prise depuis longtemps ?",
+   "options": [
+    "En un seul jour",
+    "En doublant d’abord la dose",
+    "En la remplaçant par de l’alcool",
+    "Peu à peu",
+    "En sautant une semaine sur deux"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 13.4",
+     "url": "https://openstax.org/books/pharmacology/pages/13-4-anxiolytics-and-sedative-hypnotics",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "explication": "Un arrêt brusque peut donner un sevrage."
+  },
+  {
+   "id": "t1679",
+   "type": "qcm",
+   "theme": "Système nerveux",
+   "cas": "",
+   "question": "Quelle est la dose maximale de lidocaïne sans adrénaline pour infiltrer une plaie, selon le Manuel MSD ?",
+   "options": [
+    "0,05 mg/kg",
+    "5 mg/kg",
+    "0,5 mg/kg",
+    "25 mg/kg",
+    "50 mg/kg"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Infiltration locale d’une plaie",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/comment-effectuer-des-proc%C3%A9dures-anesth%C3%A9siques/comment-effectuer-une-infiltration-locale-d-une-plaie",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1680",
+   "type": "qcm",
+   "theme": "Système nerveux",
+   "cas": "",
+   "question": "Quels signes font craindre un surdosage d’anesthésique local ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Infiltration locale d’une plaie",
+     "url": "https://www.msdmanuals.com/fr/professional/blessures-empoisonnement/comment-effectuer-des-proc%C3%A9dures-anesth%C3%A9siques/comment-effectuer-une-infiltration-locale-d-une-plaie",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "Des convulsions",
+    "Une chute des cheveux",
+    "Un trouble du rythme cardiaque",
+    "Une constipation chronique"
+   ]
   }
  ]
 }
