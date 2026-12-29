@@ -46705,6 +46705,1004 @@
    "mediqal": "",
    "modifiee": false,
    "niveau": "L2"
+  },
+  {
+   "id": "t1022",
+   "type": "qcm",
+   "theme": "Bactériologie",
+   "cas": "",
+   "question": "Quelles structures appartiennent à la paroi des bactéries à Gram négatif ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 3.3",
+     "url": "https://openstax.org/books/microbiology/pages/3-3-unique-characteristics-of-prokaryotic-cells",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2",
+   "propositions": [
+    "Une couche mince de peptidoglycane",
+    "Des acides téichoïques",
+    "Une membrane externe avec du lipopolysaccharide",
+    "Une couche très épaisse de peptidoglycane"
+   ]
+  },
+  {
+   "id": "t1023",
+   "type": "qcm",
+   "theme": "Bactériologie",
+   "cas": "",
+   "question": "Quelles molécules sont caractéristiques de la paroi des bactéries à Gram positif ?",
+   "options": [
+    "Les acides téichoïques",
+    "Les lipopolysaccharides",
+    "Les acides mycoliques",
+    "Les stérols",
+    "Les acides nucléiques"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 3.3",
+     "url": "https://openstax.org/books/microbiology/pages/3-3-unique-characteristics-of-prokaryotic-cells",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1024",
+   "type": "qcm",
+   "theme": "Bactériologie",
+   "cas": "",
+   "question": "À quoi sert l’endospore bactérienne ?",
+   "options": [
+    "À se reproduire plus vite",
+    "À se fixer aux cellules",
+    "À survivre en milieu hostile",
+    "À produire des antibiotiques",
+    "À se déplacer"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 3.3",
+     "url": "https://openstax.org/books/microbiology/pages/3-3-unique-characteristics-of-prokaryotic-cells",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1025",
+   "type": "qcm",
+   "theme": "Bactériologie",
+   "cas": "",
+   "question": "Qu’est-ce qu’un plasmide ?",
+   "options": [
+    "Un ribosome bactérien isolé",
+    "Un petit ADN circulaire à part",
+    "Un pilus qui sert au mouvement",
+    "Une réserve de glycogène",
+    "Un virus de bactérie"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 3.3",
+     "url": "https://openstax.org/books/microbiology/pages/3-3-unique-characteristics-of-prokaryotic-cells",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1026",
+   "type": "qcm",
+   "theme": "Bactériologie",
+   "cas": "",
+   "question": "Quel est le rôle du flagelle bactérien ?",
+   "options": [
+    "La synthèse des protéines",
+    "La réserve d’énergie",
+    "La division cellulaire",
+    "Le déplacement",
+    "La sporulation"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 3.3",
+     "url": "https://openstax.org/books/microbiology/pages/3-3-unique-characteristics-of-prokaryotic-cells",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1027",
+   "type": "qcm",
+   "theme": "Bactériologie",
+   "cas": "",
+   "question": "Quelle est la taille des ribosomes bactériens ?",
+   "options": [
+    "80S",
+    "60S",
+    "40S",
+    "70S",
+    "100S"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 3.3",
+     "url": "https://openstax.org/books/microbiology/pages/3-3-unique-characteristics-of-prokaryotic-cells",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1028",
+   "type": "qcm",
+   "theme": "Bactériologie",
+   "cas": "",
+   "question": "Quelle couleur prennent les bactéries à Gram positif après la coloration de Gram ?",
+   "options": [
+    "Rose",
+    "Vert",
+    "Violet",
+    "Jaune",
+    "Incolore"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 2.4",
+     "url": "https://openstax.org/books/microbiology/pages/2-4-staining-microscopic-specimens",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1029",
+   "type": "qcm",
+   "theme": "Bactériologie",
+   "cas": "",
+   "question": "Quel est le rôle de l’alcool dans la coloration de Gram ?",
+   "options": [
+    "Décolorer les bactéries à Gram négatif",
+    "Fixer le violet sur toutes les bactéries",
+    "Colorer le fond en rose",
+    "Tuer les spores",
+    "Remplacer le lugol"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 2.4",
+     "url": "https://openstax.org/books/microbiology/pages/2-4-staining-microscopic-specimens",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1030",
+   "type": "qcm",
+   "theme": "Bactériologie",
+   "cas": "",
+   "question": "Quelle coloration met en évidence les mycobactéries ?",
+   "options": [
+    "La coloration des spores au vert malachite",
+    "La coloration acido-alcoolo-résistante",
+    "La coloration des flagelles",
+    "La coloration négative",
+    "Le bleu de méthylène simple"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 2.4",
+     "url": "https://openstax.org/books/microbiology/pages/2-4-staining-microscopic-specimens",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1031",
+   "type": "qcm",
+   "theme": "Bactériologie",
+   "cas": "",
+   "question": "Comment la plupart des bactéries se multiplient-elles ?",
+   "options": [
+    "Par méiose",
+    "Par scissiparité",
+    "Par mitose",
+    "Par fécondation",
+    "Par sporulation seulement"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 9.1",
+     "url": "https://openstax.org/books/microbiology/pages/9-1-how-microbes-grow",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1032",
+   "type": "qcm",
+   "theme": "Bactériologie",
+   "cas": "",
+   "question": "Dans quel ordre se suivent les phases de la courbe de croissance bactérienne ?",
+   "options": [
+    "Latence, exponentielle, stationnaire, déclin",
+    "Exponentielle, latence, déclin, stationnaire",
+    "Latence, stationnaire, exponentielle, déclin",
+    "Stationnaire, latence, exponentielle, déclin",
+    "Déclin, latence, stationnaire, exponentielle"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 9.1",
+     "url": "https://openstax.org/books/microbiology/pages/9-1-how-microbes-grow",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1033",
+   "type": "qcm",
+   "theme": "Bactériologie",
+   "cas": "",
+   "question": "Dans quelle phase les bactéries sont-elles les plus sensibles aux antibiotiques qui visent la croissance ?",
+   "options": [
+    "La phase de latence",
+    "La phase stationnaire",
+    "La phase exponentielle",
+    "La phase de déclin",
+    "Toutes de la même façon"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 9.1",
+     "url": "https://openstax.org/books/microbiology/pages/9-1-how-microbes-grow",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1034",
+   "type": "qcm",
+   "theme": "Bactériologie",
+   "cas": "",
+   "question": "Une bactérie se divise toutes les 20 minutes. Combien de cellules donne une seule bactérie en 2 heures ?",
+   "options": [
+    "6",
+    "12",
+    "32",
+    "128",
+    "64"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 9.1",
+     "url": "https://openstax.org/books/microbiology/pages/9-1-how-microbes-grow",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2",
+   "explication": "2 heures font 6 divisions : 2⁶ = 64."
+  },
+  {
+   "id": "t1035",
+   "type": "qcm",
+   "theme": "Bactériologie",
+   "cas": "",
+   "question": "Comment appelle-t-on une bactérie tuée par l’oxygène ?",
+   "options": [
+    "Aérobie stricte",
+    "Anaérobie facultative",
+    "Microaérophile",
+    "Anaérobie stricte",
+    "Capnophile"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 9.2",
+     "url": "https://openstax.org/books/microbiology/pages/9-2-oxygen-requirements-for-microbial-growth",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1036",
+   "type": "qcm",
+   "theme": "Bactériologie",
+   "cas": "",
+   "question": "Comment appelle-t-on une bactérie qui pousse avec ou sans oxygène, mais mieux avec ?",
+   "options": [
+    "Anaérobie stricte",
+    "Anaérobie facultative",
+    "Aérobie stricte",
+    "Anaérobie aérotolérante",
+    "Microaérophile"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 9.2",
+     "url": "https://openstax.org/books/microbiology/pages/9-2-oxygen-requirements-for-microbial-growth",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1037",
+   "type": "qcm",
+   "theme": "Bactériologie",
+   "cas": "",
+   "question": "À quel groupe appartiennent les bactéries qui poussent le mieux à la température du corps humain ?",
+   "options": [
+    "Les psychrophiles",
+    "Les mésophiles",
+    "Les thermophiles",
+    "Les hyperthermophiles",
+    "Les psychrotrophes"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 9.4",
+     "url": "https://openstax.org/books/microbiology/pages/9-4-temperature-and-microbial-growth",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1038",
+   "type": "qcm",
+   "theme": "Bactériologie",
+   "cas": "",
+   "question": "Comment appelle-t-on un milieu qui laisse pousser certains germes et en bloque d’autres ?",
+   "options": [
+    "Un milieu défini",
+    "Un milieu enrichi",
+    "Un milieu d’hémoculture",
+    "Un milieu de transport",
+    "Un milieu sélectif"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 9.6",
+     "url": "https://openstax.org/books/microbiology/pages/9-6-media-used-for-bacterial-growth",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1039",
+   "type": "qcm",
+   "theme": "Bactériologie",
+   "cas": "",
+   "question": "Quelles associations entre un antibiotique et sa cible sont exactes ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 14.3",
+     "url": "https://openstax.org/books/microbiology/pages/14-3-mechanisms-of-antibacterial-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2",
+   "propositions": [
+    "Pénicillines – paroi",
+    "Aminosides – sous-unité 30S",
+    "Macrolides – sous-unité 50S",
+    "Fluoroquinolones – membrane"
+   ]
+  },
+  {
+   "id": "t1040",
+   "type": "qcm",
+   "theme": "Bactériologie",
+   "cas": "",
+   "question": "Sur quelle sous-unité du ribosome les tétracyclines agissent-elles ?",
+   "options": [
+    "La sous-unité 50S",
+    "La sous-unité 60S",
+    "La sous-unité 40S",
+    "La sous-unité 30S",
+    "Aucune"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 14.3",
+     "url": "https://openstax.org/books/microbiology/pages/14-3-mechanisms-of-antibacterial-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1041",
+   "type": "qcm",
+   "theme": "Bactériologie",
+   "cas": "",
+   "question": "Quelle est la cible des sulfamides et du triméthoprime ?",
+   "options": [
+    "La synthèse de la paroi",
+    "L’ARN polymérase",
+    "La membrane externe",
+    "L’ADN gyrase",
+    "La synthèse de l’acide folique"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 14.3",
+     "url": "https://openstax.org/books/microbiology/pages/14-3-mechanisms-of-antibacterial-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1042",
+   "type": "qcm",
+   "theme": "Bactériologie",
+   "cas": "",
+   "question": "Quelle enzyme bactérienne la rifampicine bloque-t-elle ?",
+   "options": [
+    "L’ADN gyrase",
+    "La transpeptidase",
+    "La bêta-lactamase",
+    "L’ARN polymérase",
+    "La catalase"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 14.3",
+     "url": "https://openstax.org/books/microbiology/pages/14-3-mechanisms-of-antibacterial-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1043",
+   "type": "qcm",
+   "theme": "Bactériologie",
+   "cas": "",
+   "question": "À quelle classe la vancomycine appartient-elle ?",
+   "options": [
+    "Les macrolides",
+    "Les bêta-lactamines",
+    "Les glycopeptides",
+    "Les aminosides",
+    "Les polymyxines"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 14.3",
+     "url": "https://openstax.org/books/microbiology/pages/14-3-mechanisms-of-antibacterial-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1044",
+   "type": "qcm",
+   "theme": "Bactériologie",
+   "cas": "",
+   "question": "Parmi ces antibiotiques, lequel n’agit pas sur la paroi bactérienne ?",
+   "options": [
+    "L’érythromycine",
+    "L’amoxicilline",
+    "La vancomycine",
+    "La bacitracine",
+    "La céfalexine"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 14.3",
+     "url": "https://openstax.org/books/microbiology/pages/14-3-mechanisms-of-antibacterial-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2",
+   "genre": "censure"
+  },
+  {
+   "id": "t1045",
+   "type": "qcm",
+   "theme": "Bactériologie",
+   "cas": "",
+   "question": "Que veut dire « bactériostatique » ?",
+   "options": [
+    "Qui tue toutes les bactéries",
+    "Qui détruit les virus",
+    "Qui arrête la croissance des bactéries",
+    "Qui agit sur toutes les espèces",
+    "Qui neutralise une toxine"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 14.2",
+     "url": "https://openstax.org/books/microbiology/pages/14-2-fundamentals-of-antimicrobial-chemotherapy",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1046",
+   "type": "qcm",
+   "theme": "Bactériologie",
+   "cas": "",
+   "question": "Pourquoi un antibiotique à large spectre peut-il causer une surinfection ?",
+   "options": [
+    "Il nourrit les bactéries résistantes",
+    "Il bloque les globules rouges",
+    "Il augmente la température",
+    "Il détruit une partie de la flore normale",
+    "Il change le groupe sanguin"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 14.2",
+     "url": "https://openstax.org/books/microbiology/pages/14-2-fundamentals-of-antimicrobial-chemotherapy",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1047",
+   "type": "qcm",
+   "theme": "Bactériologie",
+   "cas": "",
+   "question": "Comment une bêta-lactamase rend-elle une bactérie résistante ?",
+   "options": [
+    "Elle chasse l’antibiotique hors de la cellule",
+    "Elle modifie le ribosome",
+    "Elle épaissit la capsule",
+    "Elle ouvre le cycle bêta-lactame",
+    "Elle répare l’ADN"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 14.5",
+     "url": "https://openstax.org/books/microbiology/pages/14-5-drug-resistance",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1048",
+   "type": "qcm",
+   "theme": "Bactériologie",
+   "cas": "",
+   "question": "Comment Staphylococcus aureus devient-il résistant à la méticilline ?",
+   "options": [
+    "Il perd toute sa paroi",
+    "Il modifie son ribosome 50S",
+    "Il produit un lipopolysaccharide",
+    "Il acquiert une PLP de faible affinité",
+    "Il devient anaérobie"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 14.5",
+     "url": "https://openstax.org/books/microbiology/pages/14-5-drug-resistance",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1049",
+   "type": "qcm",
+   "theme": "Bactériologie",
+   "cas": "",
+   "question": "Que fait une pompe à efflux ?",
+   "options": [
+    "Elle détruit l’antibiotique par hydrolyse",
+    "Elle modifie la cible",
+    "Elle fait entrer l’antibiotique",
+    "Elle coupe l’ADN",
+    "Elle rejette l’antibiotique hors de la bactérie"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 14.5",
+     "url": "https://openstax.org/books/microbiology/pages/14-5-drug-resistance",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1050",
+   "type": "qcm",
+   "theme": "Bactériologie",
+   "cas": "",
+   "question": "Que mesure-t-on autour du disque dans la méthode de Kirby-Bauer ?",
+   "options": [
+    "Le nombre de colonies résistantes",
+    "La couleur du milieu",
+    "Le pH de la gélose",
+    "L’épaisseur de la capsule",
+    "Le diamètre de la zone d’inhibition"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 14.6",
+     "url": "https://openstax.org/books/microbiology/pages/14-6-testing-the-effectiveness-of-antimicrobials",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1051",
+   "type": "qcm",
+   "theme": "Bactériologie",
+   "cas": "",
+   "question": "Qu’est-ce que la CMI d’un antibiotique ?",
+   "options": [
+    "La plus forte concentration sans danger",
+    "La plus faible concentration qui empêche la croissance visible",
+    "La plus faible concentration qui tue 99,9 % des germes",
+    "La concentration dans le sang",
+    "La dose quotidienne"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 14.6",
+     "url": "https://openstax.org/books/microbiology/pages/14-6-testing-the-effectiveness-of-antimicrobials",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1052",
+   "type": "qcm",
+   "theme": "Bactériologie",
+   "cas": "",
+   "question": "Un tube sans croissance visible donne encore des colonies après repiquage sur gélose sans antibiotique. Que conclure ?",
+   "options": [
+    "Elle est bactéricide pour toute la souche",
+    "La bactérie est un virus",
+    "Elle inhibe sans tuer toutes les bactéries",
+    "La CMI n’est pas atteinte",
+    "Le disque était trop petit"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 14.6",
+     "url": "https://openstax.org/books/microbiology/pages/14-6-testing-the-effectiveness-of-antimicrobials",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
+  },
+  {
+   "id": "t1053",
+   "type": "ouverte",
+   "theme": "Bactériologie",
+   "cas": "",
+   "question": "Citez trois mécanismes de résistance des bactéries aux antibiotiques.",
+   "options": [],
+   "reponse": "La bactérie peut détruire ou modifier l’antibiotique (bêta-lactamases). Elle peut l’empêcher d’entrer ou le rejeter (pompes à efflux). Elle peut modifier sa cible (nouvelle PLP du staphylocoque résistant à la méticilline).",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 14.5",
+     "url": "https://openstax.org/books/microbiology/pages/14-5-drug-resistance",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "L2"
   }
  ]
 }
