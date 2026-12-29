@@ -67885,16 +67885,16 @@
    "type": "qcm",
    "theme": "Pharmacie clinique",
    "cas": "",
-   "question": "Quels comprimés ne faut-il jamais écraser ?",
+   "question": "À quelle hauteur lire le niveau d’un liquide dans un godet gradué ?",
    "options": [
-    "1 + 2 + 3",
-    "1 + 3",
-    "2 + 4",
-    "4 seulement",
-    "Une autre combinaison"
+    "Au-dessus de la tête",
+    "Posé au niveau des genoux",
+    "Au niveau de la taille",
+    "À la hauteur des yeux",
+    "La hauteur ne change rien"
    ],
    "reponse": [
-    "B"
+    "D"
    ],
    "senegal": "aucun_conflit",
    "noteSenegal": "",
@@ -67909,13 +67909,7 @@
    "verification": "Rédigée à partir de la source",
    "mediqal": "",
    "modifiee": false,
-   "niveau": "M1",
-   "propositions": [
-    "Un comprimé à libération prolongée",
-    "Un comprimé ordinaire",
-    "Un comprimé gastrorésistant",
-    "Un comprimé dont l’écrasement est autorisé"
-   ]
+   "niveau": "M1"
   },
   {
    "id": "t1690",
