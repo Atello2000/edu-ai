@@ -70787,6 +70787,661 @@
    "mediqal": "",
    "modifiee": false,
    "niveau": "M2"
+  },
+  {
+   "id": "t1779",
+   "type": "qcm",
+   "theme": "Nutrition",
+   "cas": "",
+   "question": "À partir de quel indice de masse corporelle parle-t-on d’obésité chez l’adulte ?",
+   "options": [
+    "18 kg/m²",
+    "20 kg/m²",
+    "30 kg/m²",
+    "25 kg/m²",
+    "45 kg/m²"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : malnutrition",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/malnutrition",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "Manuel MSD, Obésité",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-endocriniens-et-m%C3%A9taboliques/ob%C3%A9sit%C3%A9-et-syndrome-m%C3%A9tabolique/ob%C3%A9sit%C3%A9",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1780",
+   "type": "qcm",
+   "theme": "Nutrition",
+   "cas": "",
+   "question": "Chez l’enfant, que désigne l’émaciation ?",
+   "options": [
+    "Une taille trop faible pour l’âge",
+    "Un poids trop élevé pour la taille",
+    "Un poids trop faible pour la taille",
+    "Un manque isolé de vitamine A",
+    "Un tour de tête trop grand"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : malnutrition",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/malnutrition",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1781",
+   "type": "qcm",
+   "theme": "Nutrition",
+   "cas": "",
+   "question": "Chez l’enfant, que désigne le retard de croissance ?",
+   "options": [
+    "Une taille trop faible pour l’âge",
+    "Un poids trop faible pour la taille",
+    "Un poids trop élevé pour l’âge",
+    "Une puberté trop précoce",
+    "Une carence isolée en iode"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : malnutrition",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/malnutrition",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1782",
+   "type": "qcm",
+   "theme": "Nutrition",
+   "cas": "",
+   "question": "Quelle quantité de sel par jour l’OMS recommande-t-elle de ne pas atteindre chez l’adulte ?",
+   "options": [
+    "0,5 g",
+    "11 g",
+    "15 g",
+    "5 g",
+    "20 g"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : réduction de l’apport en sodium",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/sodium-reduction",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1783",
+   "type": "qcm",
+   "theme": "Nutrition",
+   "cas": "",
+   "question": "Quel est le principal effet d’une alimentation trop riche en sel ?",
+   "options": [
+    "L’anémie ferriprive",
+    "La cécité nocturne",
+    "Le goitre endémique",
+    "L’hypoglycémie du matin",
+    "L’hypertension artérielle"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : réduction de l’apport en sodium",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/sodium-reduction",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1784",
+   "type": "qcm",
+   "theme": "Nutrition",
+   "cas": "",
+   "question": "Quelle quantité de fruits et légumes l’OMS conseille-t-elle par jour après 10 ans ?",
+   "options": [
+    "Au moins 50 g",
+    "Au moins 400 g",
+    "Au moins 100 g",
+    "Au moins 2 kg",
+    "Au moins 1,5 kg"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : alimentation saine",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/healthy-diet",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1785",
+   "type": "qcm",
+   "theme": "Nutrition",
+   "cas": "",
+   "question": "Pourquoi l’OMS conseille-t-elle de limiter les jus de fruits ?",
+   "options": [
+    "Ils contiennent trop de sodium et de graisses",
+    "Ils empêchent l’absorption de toutes les vitamines",
+    "Ils contiennent beaucoup de sucres libres",
+    "Ils apportent trop de protéines pour le rein",
+    "Ils détruisent la flore de la bouche en un jour"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : alimentation saine",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/healthy-diet",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1786",
+   "type": "qcm",
+   "theme": "Nutrition",
+   "cas": "",
+   "question": "Quel trouble de la vue révèle une carence en vitamine A ?",
+   "options": [
+    "Le daltonisme",
+    "La myopie forte",
+    "La presbytie",
+    "La cécité nocturne",
+    "Le strabisme"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Déficit en vitamine A",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-nutritionnels/carence-d%C3%A9pendance-et-toxicit%C3%A9-des-vitamines/d%C3%A9ficit-en-vitamine-a",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1787",
+   "type": "qcm",
+   "theme": "Nutrition",
+   "cas": "",
+   "question": "Quelle maladie une carence grave en vitamine C provoque-t-elle ?",
+   "options": [
+    "Le béribéri",
+    "Le scorbut",
+    "La pellagre",
+    "Le rachitisme",
+    "Le goitre"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Carence en vitamine C",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-nutritionnels/carence-d%C3%A9pendance-et-toxicit%C3%A9-des-vitamines/carence-en-vitamine-c",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1788",
+   "type": "qcm",
+   "theme": "Nutrition",
+   "cas": "",
+   "question": "Quelle maladie des os la carence en vitamine D provoque-t-elle chez l’enfant ?",
+   "options": [
+    "Le rachitisme",
+    "L’arthrose",
+    "La goutte",
+    "Le scorbut",
+    "L’ostéosarcome"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Carence en vitamine D",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-nutritionnels/carence-d%C3%A9pendance-et-toxicit%C3%A9-des-vitamines/carence-et-d%C3%A9pendance-%C3%A0-la-vitamine-d",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1789",
+   "type": "qcm",
+   "theme": "Nutrition",
+   "cas": "",
+   "question": "Quels sont les « 3 D » de la pellagre ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Carence en niacine",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-nutritionnels/carence-d%C3%A9pendance-et-toxicit%C3%A9-des-vitamines/carence-en-niacine",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "propositions": [
+    "Une dermatite",
+    "Une diarrhée",
+    "Une démence",
+    "Un diabète"
+   ]
+  },
+  {
+   "id": "t1790",
+   "type": "qcm",
+   "theme": "Nutrition",
+   "cas": "",
+   "question": "Quelle alimentation expose à une carence en thiamine ?",
+   "options": [
+    "Une alimentation riche en légumes secs et en viande",
+    "Une alimentation surtout faite de poisson gras",
+    "Une alimentation riche en fruits et en céréales complètes",
+    "Une alimentation surtout faite de lait et d’œufs",
+    "Une alimentation surtout faite de riz blanc"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Carence en thiamine",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-nutritionnels/carence-d%C3%A9pendance-et-toxicit%C3%A9-des-vitamines/carence-en-thiamine",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1791",
+   "type": "qcm",
+   "theme": "Nutrition",
+   "cas": "",
+   "question": "Quel syndrome du cerveau la carence en thiamine donne-t-elle chez certains buveurs d’alcool ?",
+   "options": [
+    "Le syndrome de Stevens-Johnson",
+    "Le syndrome de Cushing",
+    "Le syndrome de Guillain-Barré",
+    "Le syndrome de Wernicke-Korsakoff",
+    "Le syndrome de Zollinger-Ellison"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Carence en thiamine",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-nutritionnels/carence-d%C3%A9pendance-et-toxicit%C3%A9-des-vitamines/carence-en-thiamine",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1792",
+   "type": "qcm",
+   "theme": "Nutrition",
+   "cas": "",
+   "question": "Que provoque une carence modérée en iode ?",
+   "options": [
+    "Une carie",
+    "Une anémie",
+    "Une cataracte",
+    "Une phlébite",
+    "Un goitre"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Carence en iode",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-nutritionnels/carence-en-min%C3%A9raux-et-intoxication-par-les-min%C3%A9raux/carence-en-iode",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1793",
+   "type": "ouverte",
+   "theme": "Nutrition",
+   "cas": "",
+   "question": "Pourquoi une alimentation surtout faite de maïs expose-t-elle à la pellagre ?",
+   "options": [],
+   "reponse": "La niacine du maïs est liée et mal assimilée par l’intestin. De plus, les protéines du maïs contiennent peu de tryptophane, que le corps peut utiliser à la place.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Carence en niacine",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-nutritionnels/carence-d%C3%A9pendance-et-toxicit%C3%A9-des-vitamines/carence-en-niacine",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1794",
+   "type": "qcm",
+   "theme": "Nutrition",
+   "cas": "",
+   "question": "Quel avantage la nutrition entérale a-t-elle sur la nutrition parentérale ?",
+   "options": [
+    "Elle convient même si l’intestin est bouché",
+    "Elle ne demande jamais de sonde",
+    "Elle donne sans doute moins d’infections",
+    "Elle passe directement dans une grosse veine",
+    "Elle apporte plus de lipides oméga-6"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Nutrition entérale",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-nutritionnels/support-nutritionnel/nutrition-ent%C3%A9rale",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1795",
+   "type": "qcm",
+   "theme": "Nutrition",
+   "cas": "",
+   "question": "Une alimentation par sonde est prévue pour 3 semaines. Quelle sonde choisit-on en général ?",
+   "options": [
+    "Une sonde de gastrostomie",
+    "Une sonde de jéjunostomie",
+    "Une sonde nasogastrique",
+    "Une sonde urinaire",
+    "Un cathéter veineux central"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Nutrition entérale",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-nutritionnels/support-nutritionnel/nutrition-ent%C3%A9rale",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1796",
+   "type": "qcm",
+   "theme": "Nutrition",
+   "cas": "",
+   "question": "Dans quelle position place-t-on le patient pendant une alimentation par sonde ?",
+   "options": [
+    "Couché à plat sur le dos",
+    "Couché sur le ventre",
+    "La tête plus basse que les pieds",
+    "Debout, bras levés",
+    "Assis, à 30 à 45°"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Nutrition entérale",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-nutritionnels/support-nutritionnel/nutrition-ent%C3%A9rale",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2",
+   "explication": "Cette position réduit le risque de pneumonie par inhalation."
+  },
+  {
+   "id": "t1797",
+   "type": "qcm",
+   "theme": "Nutrition",
+   "cas": "",
+   "question": "Au-delà de quelle osmolarité une nutrition parentérale demande-t-elle une voie centrale ?",
+   "options": [
+    "90 mOsm/L",
+    "200 mOsm/L",
+    "900 mOsm/L",
+    "290 mOsm/L",
+    "5 000 mOsm/L"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Nutrition parentérale",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-nutritionnels/support-nutritionnel/nutrition-parent%C3%A9rale-np",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1798",
+   "type": "qcm",
+   "theme": "Nutrition",
+   "cas": "",
+   "question": "Que risque-t-on en passant une solution très concentrée dans une petite veine ?",
+   "options": [
+    "Une hypotension",
+    "Une allergie",
+    "Une thrombophlébite",
+    "Une anémie",
+    "Une surdité"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Nutrition parentérale",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-nutritionnels/support-nutritionnel/nutrition-parent%C3%A9rale-np",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1799",
+   "type": "qcm",
+   "theme": "Nutrition",
+   "cas": "",
+   "question": "Que faut-il surveiller dans le sang d’un patient qui reçoit une émulsion lipidique en perfusion ?",
+   "options": [
+    "La bêta-hCG",
+    "La TSH",
+    "La vitamine B12",
+    "La carboxyhémoglobine",
+    "Les triglycérides"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Nutrition parentérale",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-nutritionnels/support-nutritionnel/nutrition-parent%C3%A9rale-np",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
   }
  ]
 }
