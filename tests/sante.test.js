@@ -39,6 +39,10 @@ const ouverte = bank.QUESTIONS.find(q => q.type === 'ouverte');
 const article = bank.QUESTIONS.find(q => q.type === 'article');
 const relire = (q, body) => request(app).put(`/api/sante/relecture/${q.id}`).send({ version: q.version, ...body });
 
+// Le tirage est au sort et limité à 30 : on cherche la question par ses propres mots.
+const trouver = async q => (await request(app).get('/api/sante/questions')
+  .query({ theme: q.theme, type: q.type, q: q.question, n: 30 })).body.questions.find(x => x.id === q.id);
+
 beforeEach(() => { mockReviews.clear(); mockAdmin = false; });
 
 describe('contenu de la banque', () => {
@@ -63,27 +67,26 @@ describe('sources', () => {
 describe('articles', () => {
   const garder = () => mockReviews.set(article.id, { question_id: article.id, version: article.version, verdict: 'garder', correction: null });
 
-  it('restent cachés tant qu\'ils ne sont pas relus', async () => {
-    expect((await request(app).get('/api/sante/articles')).body.articles).toEqual([]);
-  });
-
-  it('une fois gardés, se lisent sans note interne et ne tombent jamais dans une série', async () => {
+  it('se lisent tous, sans note interne, en disant lesquels sont relus', async () => {
     garder();
     const lus = (await request(app).get('/api/sante/articles')).body.articles;
-    expect(lus.map(a => a.id)).toEqual([article.id]);
-    expect(lus[0].reponse).toBe(article.reponse);
-    expect(lus[0].noteRelecteur).toBeUndefined();
-    const themes = (await request(app).get('/api/sante/themes')).body;
-    expect(themes.themes).toEqual([]);
-    expect(themes.articles).toBe(1);
-    expect((await request(app).get('/api/sante/questions')).body.questions).toEqual([]);
+    const nb = bank.QUESTIONS.filter(q => q.type === 'article').length;
+    expect(lus).toHaveLength(nb);
+    expect(lus.filter(a => a.relu).map(a => a.id)).toEqual([article.id]);
+    expect(lus.every(a => a.noteRelecteur === undefined && a.etat === undefined)).toBe(true);
+    expect((await request(app).get('/api/sante/themes')).body.articles).toBe(nb);
+  });
+
+  it('ne tombent jamais dans une série', async () => {
+    const res = await request(app).get('/api/sante/questions').query({ theme: article.theme, n: 30 });
+    expect(res.body.questions.every(q => q.type !== 'article')).toBe(true);
   });
 
   it('se corrigent avec un texte long', async () => {
     mockAdmin = true;
     const texte = 'mot '.repeat(1000).trim();
     expect((await relire(article, { verdict: 'corriger', correction: texte })).status).toBe(200);
-    expect((await request(app).get('/api/sante/articles')).body.articles[0].reponse).toBe(texte);
+    expect((await request(app).get('/api/sante/articles')).body.articles.find(a => a.id === article.id).reponse).toBe(texte);
   });
 
   it('se filtrent dans la relecture', async () => {
@@ -95,13 +98,16 @@ describe('articles', () => {
 });
 
 describe('étudiant', () => {
-  it('ne voit aucune question non relue', async () => {
+  it('voit toutes les questions sans attendre la relecture', async () => {
     const themes = await request(app).get('/api/sante/themes');
     expect(themes.status).toBe(200);
-    expect(themes.body.themes).toEqual([]);
+    expect(themes.body.themes.reduce((n, t) => n + t.qcm + t.ouverte, 0))
+      .toBe(bank.QUESTIONS.filter(q => q.type !== 'article').length);
     expect(themes.body.relecture).toBeUndefined();
-    const res = await request(app).get('/api/sante/questions');
-    expect(res.body.questions).toEqual([]);
+    const q = await trouver(qcm);
+    expect(q.relu).toBe(false);
+    expect(q.noteRelecteur).toBeUndefined();
+    expect(q.etat).toBeUndefined();
   });
 
   it('ne peut ni lire ni écrire la relecture', async () => {
@@ -110,31 +116,28 @@ describe('étudiant', () => {
     expect(mockReviews.size).toBe(0);
   });
 
-  it('voit une question gardée, sans la note interne', async () => {
+  it('voit qu\'une question gardée est relue', async () => {
     mockReviews.set(qcm.id, { question_id: qcm.id, version: qcm.version, verdict: 'garder', correction: null });
-    const res = await request(app).get('/api/sante/questions').query({ theme: qcm.theme, type: 'qcm' });
-    expect(res.body.questions).toHaveLength(1);
-    expect(res.body.questions[0].id).toBe(qcm.id);
-    expect(res.body.questions[0].noteRelecteur).toBeUndefined();
+    expect((await trouver(qcm)).relu).toBe(true);
   });
 
   it('cherche par mots, sans tenir compte des accents ni des majuscules', async () => {
-    mockReviews.set(qcm.id, { question_id: qcm.id, version: qcm.version, verdict: 'garder', correction: null });
-    const chercher = async q => (await request(app).get('/api/sante/questions').query({ q })).body.questions.length;
+    const chercher = async q => (await request(app).get('/api/sante/questions').query({ q, n: 30 })).body.questions.length;
     const mot = qcm.question.split(/[^\p{L}]+/u).find(m => m.length > 6);
-    expect(await chercher(mot.toUpperCase())).toBe(1);
+    expect(await chercher(mot.toUpperCase())).toBeGreaterThan(0);
     expect(await chercher(`${mot} zzzintrouvable`)).toBe(0);
   });
 
-  it('ne voit plus une question dont le contenu a changé après la relecture', async () => {
+  it('ne voit plus « relu » si le contenu a changé après la relecture', async () => {
     mockReviews.set(qcm.id, { question_id: qcm.id, version: 'ancienne', verdict: 'garder', correction: null });
-    expect((await request(app).get('/api/sante/questions')).body.questions).toEqual([]);
+    expect((await trouver(qcm)).relu).toBe(false);
   });
 
-  it('ne voit pas une question jetée', async () => {
-    mockReviews.set(qcm.id, { question_id: qcm.id, version: qcm.version, verdict: 'jeter', correction: null });
-    expect((await request(app).get('/api/sante/questions')).body.questions).toEqual([]);
-  });
+  it.each([['jeter', 'actuelle'], ['jeter', 'ancienne'], ['corriger', 'ancienne']])(
+    'ne voit pas une question à « %s » sur la version %s', async (verdict, version) => {
+      mockReviews.set(qcm.id, { question_id: qcm.id, version: version === 'actuelle' ? qcm.version : version, verdict, correction: 'A' });
+      expect(await trouver(qcm)).toBeUndefined();
+    });
 });
 
 describe('pharmacien relecteur', () => {
@@ -149,8 +152,7 @@ describe('pharmacien relecteur', () => {
 
   it('corrige les lettres d\'un QCM et les sert aux étudiants', async () => {
     expect((await relire(qcm, { verdict: 'corriger', correction: 'b, a' })).status).toBe(200);
-    const res = await request(app).get('/api/sante/questions');
-    expect(res.body.questions[0].reponse).toEqual(['A', 'B']);
+    expect((await trouver(qcm)).reponse).toEqual(['A', 'B']);
   });
 
   it('refuse une correction vide, des lettres inconnues ou un choix inconnu', async () => {

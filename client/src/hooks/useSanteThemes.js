@@ -3,7 +3,7 @@ import { apiFetch } from '../utils/apiFetch';
 import eventBus from '../utils/eventBus';
 
 /**
- * Thèmes de la banque ayant au moins une question validée par le pharmacien.
+ * Thèmes de la banque ayant au moins une question visible.
  * `themes` vaut null pendant le chargement. La section « Questions de pharmacie »
  * reste cachée aux autres comptes tant que rien n'est validé.
  */

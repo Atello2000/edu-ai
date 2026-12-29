@@ -64,11 +64,21 @@ function Article({ a, onRetour, onExercer }) {
       <TexteArticle texte={a.reponse} />
       <h4 className="sante-article-sources">Sources</h4>
       <Sources sources={a.sources} />
+      <Relu q={a} />
       <div className="sante-actions">
         <button className="ghost-btn" onClick={onRetour}>Retour</button>
         {onExercer && <button className="act-btn blue" onClick={onExercer}>S&apos;entraîner sur ce thème</button>}
       </div>
     </article>
+  );
+}
+
+// Dit honnêtement si un pharmacien a relu ce contenu
+function Relu({ q }) {
+  return (
+    <p className="sante-aide">
+      {q.relu ? 'Relu par un pharmacien.' : 'Préparé à partir des sources indiquées. Pas encore relu par un pharmacien.'}
+    </p>
   );
 }
 
@@ -177,7 +187,7 @@ function Serie({ questions, sujet, onFin }) {
           {montre && estQcm && (
             <p className={`sante-resultat ${correct ? 'ok' : 'non'}`}>{correct ? 'Bonne réponse' : 'À revoir'}</p>
           )}
-          {montre && <Reponse q={q} />}
+          {montre && <><Reponse q={q} /><Relu q={q} /></>}
         </div>
         <div className="sante-actions">
           {!montre && estQcm && <button className="act-btn blue" disabled={!choix.length} onClick={valider}>Valider</button>}
@@ -328,7 +338,7 @@ export default function EspaceSante({ isAdmin, demande }) {
       const d = await lireJson(`/api/sante/questions?${new URLSearchParams(q ? { q, n: TAILLE } : { theme, type, n: TAILLE })}`);
       if (!d.questions.length) {
         setSerie(null);
-        toast.warn(q ? `Aucune question relue sur « ${q} » pour l'instant.` : 'Aucune question disponible ici.');
+        toast.warn(q ? `Aucune question sur « ${q} » pour l'instant.` : 'Aucune question disponible ici.');
         return;
       }
       setArticle(null);
@@ -378,10 +388,10 @@ export default function EspaceSante({ isAdmin, demande }) {
         <>
           <p className="sante-intro">
             {!rien
-              ? 'Des questions et des articles relus par un pharmacien, avec leurs sources. Aucun jeton utilisé.'
-              : 'Les questions sont en cours de relecture par un pharmacien. Elles arriveront ici thème par thème.'}
+              ? 'Des questions et des articles avec leurs sources. Aucun jeton utilisé.'
+              : 'Aucune question disponible pour le moment.'}
           </p>
-          {rien && <Vide type="fiole">Bientôt : des questions vérifiées, thème par thème.</Vide>}
+          {rien && <Vide type="fiole">Bientôt : des questions, thème par thème.</Vide>}
           <div className="sante-themes">
             {infos.themes.map(t => (
               <div key={t.theme} className="sante-theme">
