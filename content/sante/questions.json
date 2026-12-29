@@ -67978,6 +67978,99 @@
    "mediqal": "",
    "modifiee": false,
    "niveau": "M1"
+  },
+  {
+   "id": "t1692",
+   "type": "qcm",
+   "theme": "Santé publique",
+   "cas": "",
+   "question": "Que mesure la couverture par le DTC 3 ?",
+   "options": [
+    "Le nombre de cas de tétanos dans l’année",
+    "Le prix de trois doses du vaccin",
+    "La part des enfants qui ont reçu 3 doses de DTC",
+    "La part des adultes guéris de la diphtérie",
+    "Le nombre de vaccins cassés pendant le transport"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : couverture vaccinale",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/immunization-coverage",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1693",
+   "type": "qcm",
+   "theme": "Santé publique",
+   "cas": "",
+   "question": "Qu’appelle-t-on un enfant « zéro dose » ?",
+   "options": [
+    "Un enfant qui a reçu tous ses vaccins",
+    "Un enfant qui n’a reçu aucun vaccin",
+    "Un enfant allergique à un vaccin",
+    "Un enfant né avant terme",
+    "Un enfant sans aucun traitement en cours"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : couverture vaccinale",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/immunization-coverage",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1694",
+   "type": "qcm",
+   "theme": "Santé publique",
+   "cas": "",
+   "question": "Sur combien d’États Membres de l’OMS la médecine traditionnelle est-elle signalée ?",
+   "options": [
+    "170 sur 194",
+    "10 sur 194",
+    "50 sur 194",
+    "100 sur 194",
+    "194 sur 194"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, questions et réponses : médecine traditionnelle",
+     "url": "https://www.who.int/fr/news-room/questions-and-answers/item/traditional-medicine",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
   }
  ]
 }
