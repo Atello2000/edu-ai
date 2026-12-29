@@ -13592,6 +13592,793 @@
    "verification": "Rédigé à partir des sources",
    "mediqal": "",
    "modifiee": false
+  },
+  {
+   "id": "k1",
+   "type": "ouverte",
+   "theme": "Coagulation",
+   "cas": "",
+   "question": "Quels sont les deux inhibiteurs de la coagulation qui dépendent de la vitamine K ?",
+   "options": [],
+   "reponse": "Les protéines C et S.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "COUMADINE 2 mg, comprimé sécable",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/64631925/extrait#tab-rcp",
+     "date": "01/12/2022"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "k2",
+   "type": "ouverte",
+   "theme": "Coagulation",
+   "cas": "",
+   "question": "Quelle enzyme dégrade la fibrine, et de quel précurseur vient-elle ?",
+   "options": [],
+   "reponse": "La plasmine. Elle vient du plasminogène, clivé par des activateurs comme le tPA.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Revue générale de l'hémostase",
+     "url": "https://www.msdmanuals.com/fr/professional/h%C3%A9matologie/h%C3%A9mostase/revue-g%C3%A9n%C3%A9rale-de-l-h%C3%A9mostase",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "k3",
+   "type": "ouverte",
+   "theme": "Coagulation",
+   "cas": "",
+   "question": "Que mesurent les D-dimères, et que signifie un taux élevé ?",
+   "options": [],
+   "reponse": "Ce sont des fragments de fibrine issus de sa dégradation par la plasmine. Un taux élevé indique que de la thrombine a été générée et qu'il y a eu formation, puis dégradation de fibrine.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Saignement excessif",
+     "url": "https://www.msdmanuals.com/fr/professional/h%C3%A9matologie/h%C3%A9mostase/saignement-excessif",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "k4",
+   "type": "qcm",
+   "theme": "Coagulation",
+   "cas": "",
+   "question": "Quel test surveille un traitement par antivitamine K ?",
+   "options": [
+    "Le TCA",
+    "L'activité anti-Xa",
+    "L'INR",
+    "Le temps de saignement",
+    "Les D-dimères"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "COUMADINE 2 mg, comprimé sécable",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/64631925/extrait#tab-rcp",
+     "date": "01/12/2022"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "k5",
+   "type": "ouverte",
+   "theme": "Coagulation",
+   "cas": "",
+   "question": "Un patient sous warfarine s'aperçoit d'un oubli 5 heures après l'heure habituelle. Que faire ? Et après 10 heures ?",
+   "options": [],
+   "reponse": "À 5 heures : prendre la dose, car l'oubli peut être rattrapé dans les 8 heures. À 10 heures : ne pas la prendre et attendre la dose suivante, sans doubler. Dans les deux cas, noter l'oubli dans le carnet de suivi.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "COUMADINE 2 mg, comprimé sécable",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/64631925/extrait#tab-rcp",
+     "date": "01/12/2022"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "k6",
+   "type": "qcm",
+   "theme": "Coagulation",
+   "cas": "",
+   "question": "Quelles associations sont contre-indiquées avec la warfarine ?",
+   "options": [
+    "Miconazole en gel buccal",
+    "Millepertuis",
+    "Phénylbutazone",
+    "Paracétamol à dose usuelle",
+    "Aliments contenant de la vitamine K"
+   ],
+   "reponse": [
+    "A",
+    "B",
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "COUMADINE 2 mg, comprimé sécable",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/64631925/extrait#tab-rcp",
+     "date": "01/12/2022"
+    }
+   ],
+   "noteRelecteur": "Les aliments riches en vitamine K ne sont pas interdits : l'apport doit rester régulier.",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "k7",
+   "type": "ouverte",
+   "theme": "Coagulation",
+   "cas": "",
+   "question": "Quel conseil alimentaire donner à un patient sous antivitamine K ?",
+   "options": [],
+   "reponse": "Garder un apport régulier en vitamine K, pour ne pas déséquilibrer l'INR. Les aliments les plus riches sont les choux, les épinards et les asperges.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "COUMADINE 2 mg, comprimé sécable",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/64631925/extrait#tab-rcp",
+     "date": "01/12/2022"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "k8",
+   "type": "ouverte",
+   "theme": "Coagulation",
+   "cas": "",
+   "question": "Un patient sous warfarine prend du paracétamol à 4 g par jour pendant 5 jours. Quel est le risque, et que faire ?",
+   "options": [],
+   "reponse": "L'effet anticoagulant et le risque de saignement peuvent augmenter (4 g par jour pendant au moins 4 jours). Il faut contrôler l'INR plus souvent et adapter la dose si besoin.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "COUMADINE 2 mg, comprimé sécable",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/64631925/extrait#tab-rcp",
+     "date": "01/12/2022"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "k9",
+   "type": "ouverte",
+   "theme": "Coagulation",
+   "cas": "",
+   "question": "Pourquoi une antivitamine K n'est-elle pas un traitement d'urgence ?",
+   "options": [],
+   "reponse": "Son effet est retardé de plusieurs jours : elle bloque la synthèse des formes actives des facteurs, mais les facteurs déjà présents doivent d'abord disparaître.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "COUMADINE 2 mg, comprimé sécable",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/64631925/extrait#tab-rcp",
+     "date": "01/12/2022"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "k10",
+   "type": "ouverte",
+   "theme": "Coagulation",
+   "cas": "",
+   "question": "Surdosage en antivitamine K avec hémorragie grave : quel traitement ?",
+   "options": [],
+   "reponse": "Suspendre l'antivitamine K. Donner 10 mg de vitamine K1, par la bouche ou en perfusion intraveineuse lente, avec des concentrés de complexes prothrombiniques (CCP), quel que soit l'INR de départ.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "VITAMINE K1 CHEPLAPHARM 10 mg/1 ml, solution buvable et injectable",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/60770621/extrait#tab-rcp",
+     "date": "22/04/2025"
+    }
+   ],
+   "noteRelecteur": "Prise en charge hospitalière. Référence française.",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "k11",
+   "type": "qcm",
+   "theme": "Coagulation",
+   "cas": "",
+   "question": "Par quel intermédiaire l'héparine agit-elle ?",
+   "options": [
+    "La vitamine K",
+    "La plasmine",
+    "Le récepteur P2Y12",
+    "L'antithrombine",
+    "La cyclo-oxygénase"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "HEPARINE SODIQUE PANPHARMA 5 000 UI/ml, solution injectable (I.V.)",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/64395923/extrait#tab-rcp",
+     "date": "07/09/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "k12",
+   "type": "ouverte",
+   "theme": "Coagulation",
+   "cas": "",
+   "question": "La protamine neutralise-t-elle complètement une héparine de bas poids moléculaire ?",
+   "options": [],
+   "reponse": "Non. Elle neutralise l'activité anti-IIa, mais seulement 50 à 60 % de l'activité anti-Xa.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "PROTAMINE CHOAY 1000 U.A.H./ml, solution injectable",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/60037327/extrait#tab-rcp",
+     "date": "22/04/2025"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "k13",
+   "type": "ouverte",
+   "theme": "Coagulation",
+   "cas": "",
+   "question": "Sous héparine non fractionnée, quelle surveillance des plaquettes est demandée, et pourquoi ?",
+   "options": [],
+   "reponse": "Une numération avant le traitement, puis deux fois par semaine pendant 21 jours. Elle recherche une thrombopénie induite par l'héparine (TIH).",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "HEPARINE SODIQUE PANPHARMA 5 000 UI/ml, solution injectable (I.V.)",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/64395923/extrait#tab-rcp",
+     "date": "07/09/2026"
+    }
+   ],
+   "noteRelecteur": "Selon la notice française de l'héparine sodique.",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "k14",
+   "type": "qcm",
+   "theme": "Coagulation",
+   "cas": "",
+   "question": "Un patient est traité par énoxaparine depuis 8 jours. Ses plaquettes ont baissé de moitié. À quoi faut-il penser d'abord ?",
+   "options": [
+    "Une carence en vitamine K",
+    "Une thrombopénie induite par l'héparine",
+    "Une hémophilie",
+    "Une carence en fer",
+    "Un effet normal du traitement"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "LOVENOX 4 000 UI (40 mg)/0,4 ml, solution injectable",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/60782303/extrait#tab-rcp",
+     "date": "04/08/2026"
+    },
+    {
+     "nom": "HEPARINE SODIQUE PANPHARMA 5 000 UI/ml, solution injectable (I.V.)",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/64395923/extrait#tab-rcp",
+     "date": "07/09/2026"
+    }
+   ],
+   "noteRelecteur": "C'est une urgence : contrôler les plaquettes et demander un avis spécialisé.",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "k15",
+   "type": "ouverte",
+   "theme": "Coagulation",
+   "cas": "",
+   "question": "Quel est le paradoxe clinique de la thrombopénie induite par l'héparine ?",
+   "options": [],
+   "reponse": "Les plaquettes sont basses, mais le saignement est rare. Le danger principal est la thrombose, car les plaquettes s'agrègent excessivement et bouchent les vaisseaux.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Thrombopénie : autres causes",
+     "url": "https://www.msdmanuals.com/fr/professional/h%C3%A9matologie/thrombop%C3%A9nie-et-dysfonctionnement-des-plaquettes/thrombop%C3%A9nie-autres-causes",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "k16",
+   "type": "qcm",
+   "theme": "Coagulation",
+   "cas": "",
+   "question": "Quels conseils donner pour une seringue préremplie d'énoxaparine à dose complète ?",
+   "options": [
+    "Injecter sous la peau",
+    "Injecter dans un muscle",
+    "Ne pas chasser la bulle d'air",
+    "Chasser la bulle d'air avant l'injection",
+    "Agiter avec force"
+   ],
+   "reponse": [
+    "A",
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "LOVENOX 4 000 UI (40 mg)/0,4 ml, solution injectable",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/60782303/extrait#tab-rcp",
+     "date": "04/08/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "k17",
+   "type": "qcm",
+   "theme": "Coagulation",
+   "cas": "",
+   "question": "Quel anticoagulant oral inhibe directement le facteur Xa ?",
+   "options": [
+    "Warfarine",
+    "Clopidogrel",
+    "Acénocoumarol",
+    "Rivaroxaban",
+    "Aspirine"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "EMA, Xarelto (rivaroxaban), informations sur le produit",
+     "url": "https://www.ema.europa.eu/fr/documents/product-information/xarelto-epar-product-information_fr.pdf",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "k18",
+   "type": "ouverte",
+   "theme": "Coagulation",
+   "cas": "",
+   "question": "Comment prendre le rivaroxaban à 15 mg ou 20 mg chez l'adulte ?",
+   "options": [],
+   "reponse": "Au cours des repas.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "EMA, Xarelto (rivaroxaban), informations sur le produit",
+     "url": "https://www.ema.europa.eu/fr/documents/product-information/xarelto-epar-product-information_fr.pdf",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "k19",
+   "type": "ouverte",
+   "theme": "Coagulation",
+   "cas": "",
+   "question": "Peut-on ouvrir une gélule de dabigatran pour faciliter la prise ?",
+   "options": [],
+   "reponse": "Non : cela peut augmenter le risque de saignement. La gélule s'avale entière, avec un verre d'eau.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "EMA, Pradaxa (dabigatran), informations sur le produit",
+     "url": "https://www.ema.europa.eu/fr/documents/product-information/pradaxa-epar-product-information_fr.pdf",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "k20",
+   "type": "qcm",
+   "theme": "Coagulation",
+   "cas": "",
+   "question": "Chez l'adulte, au-dessous de quelle clairance de la créatinine le dabigatran est-il contre-indiqué ?",
+   "options": [
+    "15 mL/min",
+    "30 mL/min",
+    "50 mL/min",
+    "60 mL/min",
+    "90 mL/min"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "EMA, Pradaxa (dabigatran), informations sur le produit",
+     "url": "https://www.ema.europa.eu/fr/documents/product-information/pradaxa-epar-product-information_fr.pdf",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "k21",
+   "type": "qcm",
+   "theme": "Coagulation",
+   "cas": "",
+   "question": "Quel médicament neutralise spécifiquement le dabigatran ?",
+   "options": [
+    "La vitamine K1",
+    "Le sulfate de protamine",
+    "L'idarucizumab",
+    "L'acide folinique",
+    "Le flumazénil"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "EMA, Praxbind (idarucizumab), informations sur le produit",
+     "url": "https://www.ema.europa.eu/fr/documents/product-information/praxbind-epar-product-information_fr.pdf",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "k22",
+   "type": "ouverte",
+   "theme": "Coagulation",
+   "cas": "",
+   "question": "Un patient sous apixaban ou rivaroxaban doit commencer la rifampicine. Quel est le risque, et que disent les notices ?",
+   "options": [],
+   "reponse": "Une perte d'efficacité : la rifampicine diminue d'environ 50 % l'exposition à ces anticoagulants. Avec le rivaroxaban, l'association est à éviter, sauf surveillance étroite des signes de thrombose. Avec l'apixaban, la conduite dépend de l'indication ; un risque accru de saignement a aussi été observé.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "EMA, Eliquis (apixaban), informations sur le produit",
+     "url": "https://www.ema.europa.eu/fr/documents/product-information/eliquis-epar-product-information_fr.pdf",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "EMA, Xarelto (rivaroxaban), informations sur le produit",
+     "url": "https://www.ema.europa.eu/fr/documents/product-information/xarelto-epar-product-information_fr.pdf",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "k23",
+   "type": "ouverte",
+   "theme": "Coagulation",
+   "cas": "",
+   "question": "Comment l'aspirine à faible dose empêche-t-elle l'activation des plaquettes ?",
+   "options": [],
+   "reponse": "Elle bloque la cyclo-oxygénase des plaquettes par acétylation. La synthèse du thromboxane A2, qui active les plaquettes, est inhibée.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "KARDEGIC 75 mg, poudre pour solution buvable",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/64755969/extrait#tab-rcp",
+     "date": "11/08/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "k24",
+   "type": "ouverte",
+   "theme": "Coagulation",
+   "cas": "",
+   "question": "Quels inhibiteurs de la pompe à protons posent problème avec le clopidogrel, et pourquoi ?",
+   "options": [],
+   "reponse": "L'oméprazole et l'ésoméprazole. Ils inhibent le CYP2C19, qui participe à la formation du métabolite actif du clopidogrel. L'effet antiplaquettaire peut donc diminuer.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "EMA, Plavix (clopidogrel), informations sur le produit",
+     "url": "https://www.ema.europa.eu/fr/documents/product-information/plavix-epar-product-information_fr.pdf",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "k25",
+   "type": "ouverte",
+   "theme": "Coagulation",
+   "cas": "",
+   "question": "Quel est le mécanisme de l'acide tranexamique, et dans quelle situation aiguë est-il contre-indiqué ?",
+   "options": [],
+   "reponse": "C'est un antifibrinolytique : il se lie au plasminogène et réduit l'action de la plasmine sur la fibrine. Il est contre-indiqué en cas de thrombose veineuse ou artérielle aiguë.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "EXACYL 500 mg, comprimé pelliculé",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/61224073/extrait#tab-rcp",
+     "date": "10/04/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "k26",
+   "type": "qcm",
+   "theme": "Coagulation",
+   "cas": "",
+   "question": "Un garçon a des saignements dans les articulations. Le TCA est allongé ; le temps de Quick et les plaquettes sont normaux. Quel diagnostic évoquer d'abord ?",
+   "options": [
+    "Coagulation intravasculaire disséminée",
+    "Carence en vitamine K",
+    "Thrombopénie induite par l'héparine",
+    "Surdosage en antivitamine K",
+    "Hémophilie"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Hémophilie",
+     "url": "https://www.msdmanuals.com/fr/professional/h%C3%A9matologie/troubles-de-la-coagulation/h%C3%A9mophilie",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "Le dosage des facteurs VIII et IX confirme.",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "k27",
+   "type": "qcm",
+   "theme": "Coagulation",
+   "cas": "",
+   "question": "Quels conseils donner à un patient hémophile ?",
+   "options": [
+    "Éviter l'aspirine",
+    "Éviter les anti-inflammatoires non stéroïdiens",
+    "Préférer les injections intramusculaires",
+    "Avoir des soins dentaires réguliers",
+    "Refuser tous les vaccins"
+   ],
+   "reponse": [
+    "A",
+    "B",
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Hémophilie",
+     "url": "https://www.msdmanuals.com/fr/professional/h%C3%A9matologie/troubles-de-la-coagulation/h%C3%A9mophilie",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "Les vaccins contre les hépatites A et B sont recommandés par la source.",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "k28",
+   "type": "ouverte",
+   "theme": "Coagulation",
+   "cas": "",
+   "question": "Quel facteur manque dans l'hémophilie A, et dans l'hémophilie B ? Laquelle est la plus fréquente ?",
+   "options": [],
+   "reponse": "Hémophilie A : facteur VIII. Hémophilie B : facteur IX. L'hémophilie A est la plus fréquente, environ 80 % des patients.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Hémophilie",
+     "url": "https://www.msdmanuals.com/fr/professional/h%C3%A9matologie/troubles-de-la-coagulation/h%C3%A9mophilie",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "k29",
+   "type": "qcm",
+   "theme": "Coagulation",
+   "cas": "",
+   "question": "Quel profil biologique évoque une coagulation intravasculaire disséminée aiguë ?",
+   "options": [
+    "D-dimères augmentés",
+    "Fibrinogène diminué",
+    "Plaquettes augmentées",
+    "Temps de Quick allongé",
+    "D-dimères normaux"
+   ],
+   "reponse": [
+    "A",
+    "B",
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Coagulation intravasculaire disséminée",
+     "url": "https://www.msdmanuals.com/fr/professional/h%C3%A9matologie/troubles-de-la-coagulation/coagulation-intravasculaire-diss%C3%A9min%C3%A9e-civd",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "k30",
+   "type": "ouverte",
+   "theme": "Coagulation",
+   "cas": "",
+   "question": "Quelle est la première mesure du traitement d'une coagulation intravasculaire disséminée ?",
+   "options": [],
+   "reponse": "Corriger la cause. En cas d'hémorragie grave, on apporte aussi des plaquettes, du plasma frais congelé ou du fibrinogène.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Coagulation intravasculaire disséminée",
+     "url": "https://www.msdmanuals.com/fr/professional/h%C3%A9matologie/troubles-de-la-coagulation/coagulation-intravasculaire-diss%C3%A9min%C3%A9e-civd",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
+  },
+  {
+   "id": "k31",
+   "type": "ouverte",
+   "theme": "Coagulation",
+   "cas": "",
+   "question": "Quelle vitamine prévient la maladie hémorragique du nouveau-né, et par quelles voies peut-on la donner ?",
+   "options": [],
+   "reponse": "La vitamine K1. Chez un nouveau-né en bonne santé, elle se donne en injection intramusculaire (1 mg à la naissance) ou par la bouche (2 mg à la naissance, puis d'autres prises).",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "VITAMINE K1 CHEPLAPHARM 2 mg/0,2 ml NOURRISSONS",
+     "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/64337140/extrait#tab-rcp",
+     "date": "22/04/2025"
+    }
+   ],
+   "noteRelecteur": "Référence française : vérifier le protocole national.",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false
   }
  ]
 }
