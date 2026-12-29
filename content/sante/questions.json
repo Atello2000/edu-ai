@@ -73960,6 +73960,657 @@
    "mediqal": "",
    "modifiee": false,
    "niveau": "M2"
+  },
+  {
+   "id": "t1879",
+   "type": "qcm",
+   "theme": "Pharmacie vétérinaire",
+   "cas": "",
+   "question": "Qu’est-ce qu’une zoonose ?",
+   "options": [
+    "Une maladie qui passe entre animaux vertébrés et humains",
+    "Une maladie qui ne touche que les animaux d’élevage du pays",
+    "Une allergie aux poils d’animaux",
+    "Une carence des ruminants",
+    "Une maladie propre aux insectes"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : zoonoses",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/zoonoses",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1880",
+   "type": "qcm",
+   "theme": "Pharmacie vétérinaire",
+   "cas": "",
+   "question": "Combien de temps laver une plaie de morsure par un animal peut-être enragé ?",
+   "options": [
+    "30 secondes",
+    "1 minute",
+    "3 minutes",
+    "Au moins 15 minutes",
+    "Il ne faut pas la laver"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : rage",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/rabies",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1881",
+   "type": "qcm",
+   "theme": "Pharmacie vétérinaire",
+   "cas": "",
+   "question": "Quelle mesure agit à la source pour prévenir la rage humaine transmise par le chien ?",
+   "options": [
+    "Traiter les chiens par antibiotique",
+    "Vacciner les moustiques",
+    "Cuire la viande de bœuf",
+    "Désinfecter l’eau de boisson",
+    "Vacciner les chiens"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : rage",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/rabies",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1882",
+   "type": "qcm",
+   "theme": "Pharmacie vétérinaire",
+   "cas": "",
+   "question": "Comment l’être humain attrape-t-il le plus souvent la fièvre de la vallée du Rift ?",
+   "options": [
+    "Par la toux ou les éternuements d’un autre malade",
+    "Par l’eau de puits",
+    "Par un légume mal lavé",
+    "Par une poignée de main",
+    "Par le sang ou les organes d’animaux infectés"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : fièvre de la vallée du Rift",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/rift-valley-fever",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1883",
+   "type": "qcm",
+   "theme": "Pharmacie vétérinaire",
+   "cas": "",
+   "question": "Quel signe dans un troupeau annonce souvent une épidémie de fièvre de la vallée du Rift ?",
+   "options": [
+    "Une hausse de la production de lait",
+    "Une chute des poils isolée",
+    "Une vague d’avortements inexpliqués",
+    "Une boiterie d’une seule patte",
+    "Un gain de poids rapide"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : fièvre de la vallée du Rift",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/rift-valley-fever",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1884",
+   "type": "qcm",
+   "theme": "Pharmacie vétérinaire",
+   "cas": "",
+   "question": "Quel vecteur transmet surtout la fièvre de la vallée du Rift entre animaux ?",
+   "options": [
+    "Un moustique du genre Aedes",
+    "Une tique dure du genre Ixodes",
+    "Une mouche tsé-tsé",
+    "Une puce de rat",
+    "Un pou de mouton"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : fièvre de la vallée du Rift",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/rift-valley-fever",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1885",
+   "type": "qcm",
+   "theme": "Pharmacie vétérinaire",
+   "cas": "",
+   "question": "Quelle forme prend le plus souvent la fièvre de la vallée du Rift chez l’être humain ?",
+   "options": [
+    "Une hémorragie mortelle en quelques jours",
+    "Une forme bénigne ou sans signe",
+    "Une cécité des deux yeux",
+    "Une méningite chronique",
+    "Une paralysie des jambes"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMS, principaux faits : fièvre de la vallée du Rift",
+     "url": "https://www.who.int/fr/news-room/fact-sheets/detail/rift-valley-fever",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1886",
+   "type": "qcm",
+   "theme": "Pharmacie vétérinaire",
+   "cas": "",
+   "question": "Comment les bovins contractent-ils l’encéphalopathie spongiforme bovine classique ?",
+   "options": [
+    "En respirant des spores présentes dans la terre",
+    "En mangeant un aliment contaminé par le prion",
+    "Par une piqûre de tique",
+    "Par une transfusion",
+    "Par un vaccin vivant"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMSA, encéphalopathie spongiforme bovine",
+     "url": "https://www.woah.org/fr/maladie/encephalopathie-spongiforme-bovine/",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1887",
+   "type": "qcm",
+   "theme": "Pharmacie vétérinaire",
+   "cas": "",
+   "question": "Quelle maladie humaine relie-t-on à l’encéphalopathie spongiforme bovine ?",
+   "options": [
+    "La variante de la maladie de Creutzfeldt-Jakob",
+    "La maladie d’Alzheimer à début précoce familial",
+    "La maladie de Parkinson",
+    "La sclérose en plaques",
+    "La maladie de Charcot"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMSA, encéphalopathie spongiforme bovine",
+     "url": "https://www.woah.org/fr/maladie/encephalopathie-spongiforme-bovine/",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1888",
+   "type": "qcm",
+   "theme": "Pharmacie vétérinaire",
+   "cas": "",
+   "question": "Quelle est la durée d’incubation de l’encéphalopathie spongiforme bovine ?",
+   "options": [
+    "De 2 à 10 heures",
+    "De 2 à 10 jours",
+    "De 2 à 10 semaines au plus",
+    "Moins d’une heure",
+    "De 2 à plus de 10 ans"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMSA, encéphalopathie spongiforme bovine",
+     "url": "https://www.woah.org/fr/maladie/encephalopathie-spongiforme-bovine/",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1889",
+   "type": "qcm",
+   "theme": "Pharmacie vétérinaire",
+   "cas": "",
+   "question": "Où apparaissent les lésions en vésicules de la fièvre aphteuse ?",
+   "options": [
+    "Sur les cornes, la queue et le long du dos seulement",
+    "Dans les poumons seulement",
+    "Dans les os longs",
+    "Dans la bouche, sur les trayons et entre les onglons",
+    "Sur la rétine"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMSA, fièvre aphteuse",
+     "url": "https://www.woah.org/fr/maladie/fievre-aphteuse/",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1890",
+   "type": "qcm",
+   "theme": "Pharmacie vétérinaire",
+   "cas": "",
+   "question": "Quel risque la fièvre aphteuse représente-t-elle pour l’être humain ?",
+   "options": [
+    "Une hépatite chronique dans la plupart des cas",
+    "Une méningite chez l’enfant",
+    "Aucun, elle ne lui est pas transmissible",
+    "Une pneumonie mortelle",
+    "Une anémie sévère"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMSA, fièvre aphteuse",
+     "url": "https://www.woah.org/fr/maladie/fievre-aphteuse/",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1891",
+   "type": "qcm",
+   "theme": "Pharmacie vétérinaire",
+   "cas": "",
+   "question": "Quel germe cause la péripneumonie contagieuse bovine ?",
+   "options": [
+    "Un mycoplasme",
+    "Un poxvirus",
+    "Un prion",
+    "Un trypanosome",
+    "Un champignon"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMSA, péripneumonie contagieuse bovine",
+     "url": "https://www.woah.org/fr/maladie/peripneumonie-contagieuse-bovine/",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1892",
+   "type": "qcm",
+   "theme": "Pharmacie vétérinaire",
+   "cas": "",
+   "question": "Pourquoi l’antibiotique n’est-il pas recommandé dans la péripneumonie contagieuse bovine ?",
+   "options": [
+    "L’antibiotique tue toujours le bovin en quelques jours",
+    "Le germe est un virus",
+    "L’animal paraît guéri mais reste contagieux",
+    "La maladie guérit en un jour",
+    "Le lait devient bleu"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMSA, péripneumonie contagieuse bovine",
+     "url": "https://www.woah.org/fr/maladie/peripneumonie-contagieuse-bovine/",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1893",
+   "type": "qcm",
+   "theme": "Pharmacie vétérinaire",
+   "cas": "",
+   "question": "Comment la dermatose nodulaire contagieuse se transmet-elle surtout ?",
+   "options": [
+    "Par contact direct entre deux animaux, avant tout autre moyen",
+    "Par le lait cuit",
+    "Par des graines moisies",
+    "Par la rosée du matin",
+    "Par des insectes ou tiques qui se nourrissent de sang"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMSA, dermatose nodulaire contagieuse",
+     "url": "https://www.woah.org/fr/maladie/dermatose-nodulaire-contagieuse/",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1894",
+   "type": "qcm",
+   "theme": "Pharmacie vétérinaire",
+   "cas": "",
+   "question": "Quels animaux la peste des petits ruminants touche-t-elle surtout ?",
+   "options": [
+    "Les chevaux et les ânes",
+    "Les moutons et les chèvres",
+    "Les poules et les canards",
+    "Les chiens et les chats",
+    "Les porcs et les sangliers"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMSA, peste des petits ruminants",
+     "url": "https://www.woah.org/fr/maladie/peste-des-petits-ruminants/",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1895",
+   "type": "qcm",
+   "theme": "Pharmacie vétérinaire",
+   "cas": "",
+   "question": "Pourquoi un sol peut-il transmettre le charbon bactérien pendant des décennies ?",
+   "options": [
+    "Le virus s’y multiplie",
+    "Les vers de terre le fabriquent",
+    "La bactérie y produit sans cesse de la chaleur",
+    "Les spores y survivent très longtemps",
+    "Le prion y est piégé"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Charbon (anthrax)",
+     "url": "https://www.msdmanuals.com/fr/professional/maladies-infectieuses/bacilles-%C3%A0-gram-positif/charbon-anthrax",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1896",
+   "type": "qcm",
+   "theme": "Pharmacie vétérinaire",
+   "cas": "",
+   "question": "Quelle est la forme la plus fréquente de charbon bactérien chez l’être humain ?",
+   "options": [
+    "La forme cutanée",
+    "La forme pulmonaire",
+    "La forme digestive",
+    "La forme méningée",
+    "La forme oculaire"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Charbon (anthrax)",
+     "url": "https://www.msdmanuals.com/fr/professional/maladies-infectieuses/bacilles-%C3%A0-gram-positif/charbon-anthrax",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1897",
+   "type": "qcm",
+   "theme": "Pharmacie vétérinaire",
+   "cas": "",
+   "question": "Quel aliment expose le plus à la brucellose ?",
+   "options": [
+    "Le pain blanc",
+    "Le riz cuit",
+    "Le lait cru",
+    "Le poisson séché",
+    "Le jus d’orange"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Brucellose",
+     "url": "https://www.msdmanuals.com/fr/professional/maladies-infectieuses/bacilles-gram-n%C3%A9gatifs/brucellose",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1898",
+   "type": "qcm",
+   "theme": "Pharmacie vétérinaire",
+   "cas": "",
+   "question": "Combien d’antibiotiques associe-t-on en général contre la brucellose ?",
+   "options": [
+    "Aucun",
+    "Un seul",
+    "Quatre",
+    "Six",
+    "Deux"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Brucellose",
+     "url": "https://www.msdmanuals.com/fr/professional/maladies-infectieuses/bacilles-gram-n%C3%A9gatifs/brucellose",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1899",
+   "type": "qcm",
+   "theme": "Pharmacie vétérinaire",
+   "cas": "",
+   "question": "Quelle atteinte la maladie de Newcastle des volailles peut-elle donner à l’être humain ?",
+   "options": [
+    "Une cirrhose",
+    "Une paralysie définitive",
+    "Une insuffisance rénale",
+    "Une conjonctivite légère",
+    "Une fausse couche"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OMSA, maladie de Newcastle",
+     "url": "https://www.woah.org/fr/maladie/maladie-de-newcastle/",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
   }
  ]
 }
