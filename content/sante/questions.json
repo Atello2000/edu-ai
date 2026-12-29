@@ -62650,6 +62650,322 @@
    "niveau": "M1"
   },
   {
+   "id": "t1525",
+   "type": "qcm",
+   "theme": "Infections et antibiotiques",
+   "cas": "",
+   "question": "Quelle structure chimique est commune aux pénicillines et aux céphalosporines ?",
+   "options": [
+    "Le noyau stéroïde",
+    "Le cycle bêta-lactame",
+    "Le noyau quinoléine",
+    "Le cycle imidazole",
+    "Le noyau tropane"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 7.2",
+     "url": "https://openstax.org/books/pharmacology/pages/7-2-antibiotic-antiviral-anti-covid-19-and-antifungal-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1526",
+   "type": "qcm",
+   "theme": "Infections et antibiotiques",
+   "cas": "",
+   "question": "Quelle est la cible des pénicillines dans la bactérie ?",
+   "options": [
+    "Les protéines qui lient la pénicilline",
+    "La sous-unité 30S du ribosome",
+    "La grande sous-unité 50S du ribosome",
+    "L’ADN gyrase",
+    "L’ergostérol"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 7.2",
+     "url": "https://openstax.org/books/pharmacology/pages/7-2-antibiotic-antiviral-anti-covid-19-and-antifungal-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1527",
+   "type": "qcm",
+   "theme": "Infections et antibiotiques",
+   "cas": "",
+   "question": "À quoi sert l’acide clavulanique associé à l’amoxicilline ?",
+   "options": [
+    "À bloquer les bêta-lactamases",
+    "À masquer le goût",
+    "À ralentir l’élimination par le rein",
+    "À tuer les champignons",
+    "À protéger l’estomac"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 7.2",
+     "url": "https://openstax.org/books/pharmacology/pages/7-2-antibiotic-antiviral-anti-covid-19-and-antifungal-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1528",
+   "type": "qcm",
+   "theme": "Infections et antibiotiques",
+   "cas": "",
+   "question": "Quelle céphalosporine est de troisième génération ?",
+   "options": [
+    "La ceftriaxone",
+    "La céfazoline",
+    "La céfalexine",
+    "La céfoxitine",
+    "Le céfépime"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 7.2",
+     "url": "https://openstax.org/books/pharmacology/pages/7-2-antibiotic-antiviral-anti-covid-19-and-antifungal-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1529",
+   "type": "qcm",
+   "theme": "Infections et antibiotiques",
+   "cas": "",
+   "question": "Quelle céphalosporine agit sur le staphylocoque doré résistant à la méticilline ?",
+   "options": [
+    "La céfazoline",
+    "La ceftriaxone",
+    "La ceftaroline",
+    "La céfalexine",
+    "Le céfotaxime"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 7.2",
+     "url": "https://openstax.org/books/pharmacology/pages/7-2-antibiotic-antiviral-anti-covid-19-and-antifungal-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1530",
+   "type": "qcm",
+   "theme": "Infections et antibiotiques",
+   "cas": "",
+   "question": "Quels antibiotiques agissent sur la sous-unité 50S du ribosome ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Microbiology (manuel universitaire, en anglais), 14.3",
+     "url": "https://openstax.org/books/microbiology/pages/14-3-mechanisms-of-antibacterial-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "Les macrolides",
+    "Les aminosides",
+    "Le chloramphénicol",
+    "Les tétracyclines"
+   ]
+  },
+  {
+   "id": "t1531",
+   "type": "qcm",
+   "theme": "Infections et antibiotiques",
+   "cas": "",
+   "question": "Pourquoi éviter les tétracyclines chez le jeune enfant ?",
+   "options": [
+    "Elles rendent sourd",
+    "Elles bloquent la thyroïde",
+    "Elles font baisser la glycémie",
+    "Elles abîment la cornée",
+    "Elles colorent les dents"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 7.2",
+     "url": "https://openstax.org/books/pharmacology/pages/7-2-antibiotic-antiviral-anti-covid-19-and-antifungal-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1532",
+   "type": "qcm",
+   "theme": "Infections et antibiotiques",
+   "cas": "",
+   "question": "Quel trouble cardiaque un macrolide peut-il provoquer ?",
+   "options": [
+    "Une péricardite",
+    "Un rétrécissement de la valve aortique",
+    "Un allongement de l’intervalle QT",
+    "Une endocardite",
+    "Une embolie"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 7.2",
+     "url": "https://openstax.org/books/pharmacology/pages/7-2-antibiotic-antiviral-anti-covid-19-and-antifungal-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1533",
+   "type": "qcm",
+   "theme": "Infections et antibiotiques",
+   "cas": "",
+   "question": "Que risque-t-on si la vancomycine est perfusée trop vite ?",
+   "options": [
+    "Une cécité brutale",
+    "Une hémorragie digestive grave",
+    "Une hypoglycémie",
+    "Une forte rougeur du corps",
+    "Une crise de goutte"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 7.2",
+     "url": "https://openstax.org/books/pharmacology/pages/7-2-antibiotic-antiviral-anti-covid-19-and-antifungal-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1534",
+   "type": "qcm",
+   "theme": "Infections et antibiotiques",
+   "cas": "",
+   "question": "Qu’est-ce qu’une surinfection due à un antibiotique à large spectre ?",
+   "options": [
+    "Une infection par des germes résistants",
+    "Une allergie de la peau au médicament",
+    "Un surdosage",
+    "Une rechute du même germe sensible",
+    "Une infection virale bénigne"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "OpenStax, Pharmacology for Nurses (manuel universitaire, en anglais), 7.2",
+     "url": "https://openstax.org/books/pharmacology/pages/7-2-antibiotic-antiviral-anti-covid-19-and-antifungal-drugs",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
    "id": "t1624",
    "type": "qcm",
    "theme": "Hématologie",
