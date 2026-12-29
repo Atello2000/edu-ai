@@ -14132,9 +14132,9 @@
    "type": "ouverte",
    "theme": "Coagulation",
    "cas": "",
-   "question": "Un patient sous apixaban ou rivaroxaban doit commencer la rifampicine. Quel est le risque ?",
+   "question": "Un patient sous apixaban ou rivaroxaban doit commencer la rifampicine. Quel est le risque, et que disent les notices ?",
    "options": [],
-   "reponse": "Une perte d'efficacité. La rifampicine diminue d'environ 50 % l'exposition à ces anticoagulants : il faut prévenir le prescripteur avant de délivrer.",
+   "reponse": "Une perte d'efficacité : la rifampicine diminue d'environ 50 % l'exposition à ces anticoagulants. Avec le rivaroxaban, l'association est à éviter, sauf surveillance étroite des signes de thrombose. Avec l'apixaban, la conduite dépend de l'indication ; un risque accru de saignement a aussi été observé.",
    "senegal": "aucun_conflit",
    "noteSenegal": "",
    "sources": [
@@ -14149,7 +14149,7 @@
      "date": "29/12/2026"
     }
    ],
-   "noteRelecteur": "Fréquent en pratique lors d'un traitement de la tuberculose. La phrase « prévenir le prescripteur » est un conseil, pas une citation de la notice.",
+   "noteRelecteur": "",
    "verification": "Rédigée à partir de la source",
    "mediqal": "",
    "modifiee": false
