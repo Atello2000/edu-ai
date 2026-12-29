@@ -56350,6 +56350,724 @@
     "Être disponible au Sénégal ou dans la sous-région",
     "Être comestible"
    ]
+  },
+  {
+   "id": "t1327",
+   "type": "qcm",
+   "theme": "Phytothérapie",
+   "cas": "",
+   "question": "Quel composant actif donne ses propriétés à la réglisse naturelle ?",
+   "options": [
+    "L’hyperforine",
+    "La glycyrrhizine",
+    "L’allicine",
+    "La silymarine",
+    "Le gingérol"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Réglisse",
+     "url": "https://www.msdmanuals.com/fr/professional/sujets-sp%C3%A9ciaux/compl%C3%A9ments-alimentaires/r%C3%A9glisse",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1328",
+   "type": "qcm",
+   "theme": "Phytothérapie",
+   "cas": "",
+   "question": "Quelles associations entre une plante et ses composants actifs sont exactes ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Millepertuis",
+     "url": "https://www.msdmanuals.com/fr/professional/sujets-sp%C3%A9ciaux/compl%C3%A9ments-alimentaires/millepertuis",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "Manuel MSD, Chardon-Marie",
+     "url": "https://www.msdmanuals.com/fr/professional/sujets-sp%C3%A9ciaux/compl%C3%A9ments-alimentaires/chardon-marie",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "Manuel MSD, Gingembre",
+     "url": "https://www.msdmanuals.com/fr/professional/sujets-sp%C3%A9ciaux/compl%C3%A9ments-alimentaires/gingembre",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "Millepertuis – hypéricine et hyperforine",
+    "Chardon-Marie – silymarine",
+    "Gingembre – gingérols",
+    "Ail – ginsénosides"
+   ]
+  },
+  {
+   "id": "t1329",
+   "type": "qcm",
+   "theme": "Phytothérapie",
+   "cas": "",
+   "question": "Quelle partie de la valériane contient les composants actifs ?",
+   "options": [
+    "Les fleurs",
+    "Les graines",
+    "Les racines et rhizomes",
+    "Les feuilles et les fleurs séchées",
+    "L’écorce"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Valériane",
+     "url": "https://www.msdmanuals.com/fr/professional/sujets-sp%C3%A9ciaux/compl%C3%A9ments-alimentaires/val%C3%A9riane",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1330",
+   "type": "qcm",
+   "theme": "Phytothérapie",
+   "cas": "",
+   "question": "Quelle partie du ginkgo utilise-t-on en phytothérapie ?",
+   "options": [
+    "Les graines crues",
+    "Les feuilles",
+    "La pulpe du fruit",
+    "Les racines",
+    "L’écorce"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Ginkgo",
+     "url": "https://www.msdmanuals.com/fr/professional/sujets-sp%C3%A9ciaux/compl%C3%A9ments-alimentaires/ginkgo",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1331",
+   "type": "qcm",
+   "theme": "Phytothérapie",
+   "cas": "",
+   "question": "Quel est le principal composant actif du bulbe d’ail ?",
+   "options": [
+    "La silybine",
+    "La valériane",
+    "Le ginkgolide",
+    "L’hypéricine",
+    "L’allicine"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Ail",
+     "url": "https://www.msdmanuals.com/fr/professional/sujets-sp%C3%A9ciaux/compl%C3%A9ments-alimentaires/ail",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1332",
+   "type": "qcm",
+   "theme": "Phytothérapie",
+   "cas": "",
+   "question": "Quelle est l’allégation la plus connue du chardon-Marie ?",
+   "options": [
+    "Protéger le foie",
+    "Faire dormir",
+    "Calmer la toux",
+    "Baisser la fièvre",
+    "Soigner les brûlures"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Chardon-Marie",
+     "url": "https://www.msdmanuals.com/fr/professional/sujets-sp%C3%A9ciaux/compl%C3%A9ments-alimentaires/chardon-marie",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1333",
+   "type": "qcm",
+   "theme": "Phytothérapie",
+   "cas": "",
+   "question": "Pour quel trouble le gingembre est-il surtout utilisé ?",
+   "options": [
+    "L’insomnie",
+    "L’épilepsie",
+    "Les nausées",
+    "La goutte",
+    "L’anémie"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Gingembre",
+     "url": "https://www.msdmanuals.com/fr/professional/sujets-sp%C3%A9ciaux/compl%C3%A9ments-alimentaires/gingembre",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1334",
+   "type": "qcm",
+   "theme": "Phytothérapie",
+   "cas": "",
+   "question": "Comment les proanthocyanidines de la canneberge agiraient-elles dans les voies urinaires ?",
+   "options": [
+    "Elles détruisent la paroi d’E. coli",
+    "Elles dissolvent les calculs d’urate",
+    "Elles empêchent E. coli de se fixer",
+    "Elles bloquent le ribosome d’E. coli",
+    "Elles rendent l’urine alcaline"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Canneberge",
+     "url": "https://www.msdmanuals.com/fr/professional/sujets-sp%C3%A9ciaux/compl%C3%A9ments-alimentaires/canneberge",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1335",
+   "type": "qcm",
+   "theme": "Phytothérapie",
+   "cas": "",
+   "question": "Que risque une personne qui consomme beaucoup de réglisse naturelle ?",
+   "options": [
+    "Une hypotension avec hyperkaliémie",
+    "Une hypoglycémie avec coma",
+    "Une surdité avec vertiges",
+    "Une hypertension avec hypokaliémie",
+    "Une anémie avec ictère"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Réglisse",
+     "url": "https://www.msdmanuals.com/fr/professional/sujets-sp%C3%A9ciaux/compl%C3%A9ments-alimentaires/r%C3%A9glisse",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1336",
+   "type": "qcm",
+   "theme": "Phytothérapie",
+   "cas": "",
+   "question": "Quel organe le kava peut-il léser gravement ?",
+   "options": [
+    "Le poumon",
+    "La thyroïde",
+    "L’oreille interne",
+    "Le pancréas",
+    "Le foie"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Kava",
+     "url": "https://www.msdmanuals.com/fr/professional/sujets-sp%C3%A9ciaux/compl%C3%A9ments-alimentaires/kava",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1337",
+   "type": "qcm",
+   "theme": "Phytothérapie",
+   "cas": "",
+   "question": "Combien de temps avant une opération faut-il arrêter le ginkgo ?",
+   "options": [
+    "La veille",
+    "Au moins 2 jours",
+    "Au moins 3 mois",
+    "Au moins 2 semaines",
+    "Aucun arrêt n’est utile"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Ginkgo",
+     "url": "https://www.msdmanuals.com/fr/professional/sujets-sp%C3%A9ciaux/compl%C3%A9ments-alimentaires/ginkgo",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "explication": "Le ginkgo peut augmenter le risque de saignement."
+  },
+  {
+   "id": "t1338",
+   "type": "qcm",
+   "theme": "Phytothérapie",
+   "cas": "",
+   "question": "Quel effet sur la peau le millepertuis peut-il donner ?",
+   "options": [
+    "Une dépigmentation définitive",
+    "Une pelade",
+    "Une photosensibilité",
+    "Un lupus",
+    "Un mycétome"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Millepertuis",
+     "url": "https://www.msdmanuals.com/fr/professional/sujets-sp%C3%A9ciaux/compl%C3%A9ments-alimentaires/millepertuis",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1339",
+   "type": "qcm",
+   "theme": "Phytothérapie",
+   "cas": "",
+   "question": "Pour laquelle de ces plantes le Manuel MSD ne signale-t-il aucun effet indésirable connu ?",
+   "options": [
+    "Le kava",
+    "Le ginkgo",
+    "La canneberge",
+    "Le millepertuis",
+    "La réglisse"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Canneberge",
+     "url": "https://www.msdmanuals.com/fr/professional/sujets-sp%C3%A9ciaux/compl%C3%A9ments-alimentaires/canneberge",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "Manuel MSD, Kava",
+     "url": "https://www.msdmanuals.com/fr/professional/sujets-sp%C3%A9ciaux/compl%C3%A9ments-alimentaires/kava",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "Manuel MSD, Ginkgo",
+     "url": "https://www.msdmanuals.com/fr/professional/sujets-sp%C3%A9ciaux/compl%C3%A9ments-alimentaires/ginkgo",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "Manuel MSD, Millepertuis",
+     "url": "https://www.msdmanuals.com/fr/professional/sujets-sp%C3%A9ciaux/compl%C3%A9ments-alimentaires/millepertuis",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "genre": "censure"
+  },
+  {
+   "id": "t1340",
+   "type": "qcm",
+   "theme": "Phytothérapie",
+   "cas": "",
+   "question": "Pourquoi un diabétique doit-il éviter la plupart des jus de canneberge du commerce ?",
+   "options": [
+    "Ils contiennent de l’alcool",
+    "Ils bloquent l’insuline",
+    "Ils sont trop salés",
+    "Ils sont très sucrés",
+    "Ils contiennent du plomb"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Canneberge",
+     "url": "https://www.msdmanuals.com/fr/professional/sujets-sp%C3%A9ciaux/compl%C3%A9ments-alimentaires/canneberge",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1341",
+   "type": "qcm",
+   "theme": "Phytothérapie",
+   "cas": "",
+   "question": "Avec quels médicaments le millepertuis peut-il interagir ?",
+   "options": [
+    "1 + 2 + 3",
+    "1 + 3",
+    "2 + 4",
+    "4 seulement",
+    "Une autre combinaison"
+   ],
+   "reponse": [
+    "A"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Millepertuis",
+     "url": "https://www.msdmanuals.com/fr/professional/sujets-sp%C3%A9ciaux/compl%C3%A9ments-alimentaires/millepertuis",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1",
+   "propositions": [
+    "La ciclosporine",
+    "Les contraceptifs oraux",
+    "La warfarine",
+    "Aucun médicament"
+   ]
+  },
+  {
+   "id": "t1342",
+   "type": "ouverte",
+   "theme": "Phytothérapie",
+   "cas": "",
+   "question": "Une patiente sous contraception orale demande du millepertuis pour son moral. Que lui répondre ?",
+   "options": [],
+   "reponse": "Le millepertuis peut interagir avec les contraceptifs oraux. Il ne faut pas l’associer sans avis. Il interagit aussi avec d’autres antidépresseurs, la warfarine et la ciclosporine. Une tristesse qui dure doit conduire à consulter.",
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Millepertuis",
+     "url": "https://www.msdmanuals.com/fr/professional/sujets-sp%C3%A9ciaux/compl%C3%A9ments-alimentaires/millepertuis",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1343",
+   "type": "qcm",
+   "theme": "Phytothérapie",
+   "cas": "",
+   "question": "Quel est l’effet de la réglisse sur un traitement antihypertenseur ?",
+   "options": [
+    "Elle double son efficacité",
+    "Elle le rend toxique pour le foie",
+    "Elle diminue son efficacité",
+    "Elle bloque son absorption",
+    "Elle n’a aucun effet"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Réglisse",
+     "url": "https://www.msdmanuals.com/fr/professional/sujets-sp%C3%A9ciaux/compl%C3%A9ments-alimentaires/r%C3%A9glisse",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1344",
+   "type": "qcm",
+   "theme": "Phytothérapie",
+   "cas": "",
+   "question": "Quel médicament du cœur devient plus dangereux si la réglisse fait baisser le potassium ?",
+   "options": [
+    "Le bisoprolol",
+    "L’aspirine",
+    "La trinitrine",
+    "L’atorvastatine",
+    "La digoxine"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Réglisse",
+     "url": "https://www.msdmanuals.com/fr/professional/sujets-sp%C3%A9ciaux/compl%C3%A9ments-alimentaires/r%C3%A9glisse",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1345",
+   "type": "qcm",
+   "theme": "Phytothérapie",
+   "cas": "",
+   "question": "Quel risque commun fait éviter l’ail et le gingembre à forte dose avec la warfarine ?",
+   "options": [
+    "La convulsion",
+    "La surdité",
+    "L’hémorragie",
+    "L’ictère",
+    "La constipation"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Ail",
+     "url": "https://www.msdmanuals.com/fr/professional/sujets-sp%C3%A9ciaux/compl%C3%A9ments-alimentaires/ail",
+     "date": "29/12/2026"
+    },
+    {
+     "nom": "Manuel MSD, Gingembre",
+     "url": "https://www.msdmanuals.com/fr/professional/sujets-sp%C3%A9ciaux/compl%C3%A9ments-alimentaires/gingembre",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1346",
+   "type": "qcm",
+   "theme": "Phytothérapie",
+   "cas": "",
+   "question": "Pourquoi un malade de Parkinson doit-il éviter le kava ?",
+   "options": [
+    "Il augmente trop la dopamine",
+    "Il provoque une hypokaliémie",
+    "Il augmente l’absorption du fer alimentaire",
+    "Il bloque la thyroïde",
+    "Il diminue l’effet de la lévodopa"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Kava",
+     "url": "https://www.msdmanuals.com/fr/professional/sujets-sp%C3%A9ciaux/compl%C3%A9ments-alimentaires/kava",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1347",
+   "type": "qcm",
+   "theme": "Phytothérapie",
+   "cas": "",
+   "question": "Avec quoi la valériane ne doit-elle pas être prise ?",
+   "options": [
+    "Le lait ou un yaourt",
+    "Un sel de fer",
+    "Une vitamine C",
+    "Un antiacide",
+    "L’alcool ou un sédatif"
+   ],
+   "reponse": [
+    "E"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Valériane",
+     "url": "https://www.msdmanuals.com/fr/professional/sujets-sp%C3%A9ciaux/compl%C3%A9ments-alimentaires/val%C3%A9riane",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
+  },
+  {
+   "id": "t1348",
+   "type": "qcm",
+   "theme": "Phytothérapie",
+   "cas": "",
+   "question": "Quel risque le ginseng fait-il courir à un patient sous antidiabétique ?",
+   "options": [
+    "Une acidose",
+    "Une hypoglycémie",
+    "Une hyperkaliémie",
+    "Une hypercalcémie",
+    "Une anémie"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Ginseng",
+     "url": "https://www.msdmanuals.com/fr/professional/sujets-sp%C3%A9ciaux/compl%C3%A9ments-alimentaires/ginseng",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M1"
   }
  ]
 }
