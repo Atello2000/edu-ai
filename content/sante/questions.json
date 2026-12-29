@@ -69349,6 +69349,161 @@
    "mediqal": "",
    "modifiee": false,
    "niveau": "M2"
+  },
+  {
+   "id": "t1734",
+   "type": "qcm",
+   "theme": "Coagulation",
+   "cas": "",
+   "question": "D’où vient le plus souvent le caillot d’une embolie pulmonaire ?",
+   "options": [
+    "Des artères des jambes ou du bassin",
+    "Des veines des bras et des mains",
+    "Des grosses veines des jambes ou du bassin",
+    "De l’oreillette gauche du cœur",
+    "Des petites veines du foie et de la rate"
+   ],
+   "reponse": [
+    "C"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Embolie pulmonaire",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-pulmonaires/embolie-pulmonaire/embolie-pulmonaire",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1735",
+   "type": "qcm",
+   "theme": "Coagulation",
+   "cas": "",
+   "question": "Quel examen confirme le plus souvent une embolie pulmonaire ?",
+   "options": [
+    "La radiographie du bassin",
+    "L’angiographie par scanner",
+    "L’électroencéphalogramme",
+    "La spirométrie de repos",
+    "Le dosage du cholestérol"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Embolie pulmonaire",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-pulmonaires/embolie-pulmonaire/embolie-pulmonaire",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1736",
+   "type": "qcm",
+   "theme": "Coagulation",
+   "cas": "",
+   "question": "Quel produit neutralise l’héparine non fractionnée ?",
+   "options": [
+    "La vitamine K",
+    "La naloxone",
+    "Le flumazénil",
+    "La protamine",
+    "L’acétylcystéine"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Embolie pulmonaire",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-pulmonaires/embolie-pulmonaire/embolie-pulmonaire",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1737",
+   "type": "qcm",
+   "theme": "Coagulation",
+   "cas": "",
+   "question": "Après une embolie due à un facteur passager, comme une opération, combien de temps dure en général l’anticoagulant ?",
+   "options": [
+    "3 jours",
+    "2 semaines",
+    "5 ans",
+    "3 mois",
+    "Toute la vie"
+   ],
+   "reponse": [
+    "D"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Embolie pulmonaire",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-pulmonaires/embolie-pulmonaire/embolie-pulmonaire",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
+  },
+  {
+   "id": "t1738",
+   "type": "qcm",
+   "theme": "Coagulation",
+   "cas": "",
+   "question": "Quel antibiotique diminue la concentration de l’apixaban et du rivaroxaban ?",
+   "options": [
+    "L’amoxicilline",
+    "La rifampicine",
+    "La doxycycline",
+    "La gentamicine",
+    "La fosfomycine"
+   ],
+   "reponse": [
+    "B"
+   ],
+   "senegal": "aucun_conflit",
+   "noteSenegal": "",
+   "sources": [
+    {
+     "nom": "Manuel MSD, Embolie pulmonaire",
+     "url": "https://www.msdmanuals.com/fr/professional/troubles-pulmonaires/embolie-pulmonaire/embolie-pulmonaire",
+     "date": "29/12/2026"
+    }
+   ],
+   "noteRelecteur": "",
+   "verification": "Rédigée à partir de la source",
+   "mediqal": "",
+   "modifiee": false,
+   "niveau": "M2"
   }
  ]
 }
